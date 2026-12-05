@@ -10,6 +10,7 @@ import { useCatalog } from '../content/useCatalog';
 import { useI18n, withWords } from '../i18n';
 import type { I18nContextValue } from '../i18n/I18nProvider';
 import './AboutPage.css';
+import { PartnerOrganisations } from './about/PartnerOrganisations';
 import { SiteVideo } from './siteVideo/SiteVideo';
 
 const MASCOT_SRC = '/images/thinkerwell-mascot-transparent.png';
@@ -205,6 +206,8 @@ function LinkedInLink({ href, name }: { href: string; name: string }) {
  * Both team members are shown with their photos (public/images/, made
  * from the originals in docs/design-system/assets/ by
  * scripts/optimise_images.py) and a link to their LinkedIn profiles.
+ * Under them, the partner organisations (./about/, Justin's brief of
+ * 5 December 2026).
  *
  * Under the mission, "How our lessons work": the five steps, a line on the
  * research behind them and, folded away, the studies (the team's brief,
@@ -308,6 +311,8 @@ export function AboutPage() {
           </article>
         </div>
       </section>
+
+      <PartnerOrganisations />
 
       <section aria-labelledby="about-credits" className="tw-about-card tw-about-credits">
         <h2 id="about-credits" className="h2">

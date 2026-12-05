@@ -25,6 +25,31 @@ describe('AboutPage', () => {
     expect(screen.getByRole('img', { name: 'Nick Thiery' })).toHaveAttribute('src', '/images/nick-thiery.jpg');
   });
 
+  it('lists Friends of Thai Daughters under "Partner organisations", right after the team', () => {
+    render(<AboutPage />);
+    const team = screen.getByRole('region', { name: 'Who makes Thinkerwell' });
+    const partners = screen.getByRole('region', { name: 'Partner organisations' });
+    expect(team.nextElementSibling).toBe(partners);
+    expect(
+      within(partners).getByText('Meet the organisations working with Thinkerwell to expand access to free social studies education and help youth explore the world.'),
+    ).toBeInTheDocument();
+    const card = within(partners).getByRole('article', { name: 'Friends of Thai Daughters' });
+    expect(within(card).getByText('Pilot partner')).toBeInTheDocument();
+    expect(within(card).getByText('Northern Thailand')).toBeInTheDocument();
+    expect(within(card).getByText('Pilot starting January 2027')).toBeInTheDocument();
+    expect(within(card).getByRole('img', { name: 'Friends of Thai Daughters logo' })).toHaveAttribute(
+      'src',
+      '/images/partner-friends-of-thai-daughters.png',
+    );
+    const visit = within(card).getByRole('link', { name: 'Visit the website of Friends of Thai Daughters (opens in a new tab)' });
+    expect(visit).toHaveAttribute('href', 'https://friendsofthaidaughters.org/');
+    expect(visit).toHaveAttribute('target', '_blank');
+    expect(visit).toHaveAttribute('rel', 'noopener noreferrer');
+    expect(visit).toHaveTextContent('Visit organisation');
+    // The address is only the link's destination, never written beside it.
+    expect(within(partners).queryByText(/friendsofthaidaughters\.org/)).not.toBeInTheDocument();
+  });
+
   it('has an "Our mission" card with the approved mission and nothing else', () => {
     render(<AboutPage />);
     expect(screen.getByText('Free social studies learning for youth across Southeast Asia, especially those facing barriers to education.')).toBeInTheDocument();

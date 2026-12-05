@@ -22,6 +22,7 @@
   .tw-about-hero,
   .tw-about-cards,
   .tw-about-team,
+  .tw-about-partners,
   .tw-about-credits {
     grid-column: 1 / -1;
   }
@@ -378,6 +379,111 @@
 
   .tw-about-team-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Partner organisations, under the team: one wide card each, the logo on a white tile beside the words. */
+.tw-about-partners-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.tw-about-partners-head p {
+  margin: 0;
+  max-inline-size: 68ch;
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.tw-about-partner-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.tw-about-partner {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--lavender-wash);
+}
+
+.tw-about-partner-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1;
+  padding: var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+}
+
+.tw-about-partner-logo img {
+  display: block;
+  inline-size: 100%;
+  max-inline-size: 200px;
+  block-size: auto;
+  object-fit: contain;
+}
+
+.tw-about-partner-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.tw-about-partner-text h3,
+.tw-about-partner-text p {
+  margin: 0;
+}
+
+.tw-about-partner-text p {
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.tw-about-partner-badge {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--lemon);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+.tw-about-partner-text .tw-about-partner-place {
+  color: var(--ink-muted);
+  margin-block-start: calc(-1 * var(--space-1));
+}
+
+.tw-about-partner-text .tw-about-partner-date {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-weight: 700;
+}
+
+.tw-about-partner-link {
+  margin-block: var(--space-2) 0;
+  padding-inline: var(--space-4) var(--space-3);
+}
+
+@media (max-width: 700px) {
+  .tw-about-partner {
+    grid-template-columns: 1fr;
+    padding: var(--space-5);
+  }
+
+  .tw-about-partner-logo {
+    aspect-ratio: auto;
+    min-block-size: 160px;
   }
 }
 

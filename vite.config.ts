@@ -868,13 +868,17 @@ function offline(): Plugin[] {
       // link-sharing picture (only apps previewing a link fetch it) and
       // Thinkerwell's own videos (public/video/: downloaded only when someone
       // taps Watch; the MP4 and caption files don't match the patterns
-      // above, but anything else put there would).
+      // above, but anything else put there would) and partner organisations'
+      // logos (About: not learning material; a device keeps one in its own
+      // cache once About has been opened, and offline the tile shows its alt
+      // text).
       globIgnores: [
         'icons/**',
         'video/**',
         'images/thinkerwell-mascot-white-background.png',
         'images/thinkerwell-mascot-yellow-background.png',
         'social-card.png',
+        'images/partner-*.png',
         ...languagePrecacheIgnores(messageFileCodes()),
         // Preview courses: only devices that turned one on load it (src/courses/build.ts).
         ...PREVIEW_PRECACHE_IGNORES,

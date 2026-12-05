@@ -6,7 +6,8 @@ in docs/design-system/assets/.
 Needs Pillow and pyoxipng (.venv/bin/python -m pip install pillow pyoxipng).
 Run it again whenever an original changes or a new image is added, and
 commit both. Every image here is precached for offline use (vite.config.ts),
-so each kilobyte is downloaded by every device.
+so each kilobyte is downloaded by every device; partner organisations' logos
+(About) and the other files vite.config.ts names in globIgnores are not.
 
 Every PNG is then recompressed by oxipng (zopfli), which is lossless: the
 pixels are exactly the same, only the file is smaller (about 15%).
@@ -23,6 +24,9 @@ pixels are exactly the same, only the file is smaller (about 15%).
   enlarged three times beside the full-colour version.
 - The two team photos are shown at 104px, so they are resized to 208px wide
   (sharp on 2x screens) as progressive JPEGs without their metadata.
+- Partner organisations' logos (About) are their own files, unchanged
+  apart from size: resized to 400px wide, in proportion (shown up to 200px),
+  as 256-colour PNGs that keep their transparency.
 - The app icons (public/icons/, for the web app manifest and iOS home
   screens) are the transparent mascot, whole and unchanged, scaled onto a
   lemon square, as in thinkerwell-mascot-yellow-background.png. The
@@ -62,6 +66,8 @@ MASCOTS = [
 ]
 UN_GOALS = ["sdg-04.png", "sdg-10.png", "sdg-16.png", "sdg-17.png"]
 PHOTOS = {"founder-justin-park.jpg": 208, "nick-thiery.jpg": 208}
+# name: width. Partner organisations' own logos (About), shown up to 200px wide.
+PARTNER_LOGOS = {"partner-friends-of-thai-daughters.png": 400}
 SOCIAL_CARD = "social-card.png"
 ICON_BOX = 144
 # name: (square size, how tall the mascot is drawn in it)
@@ -99,6 +105,15 @@ def resized_jpeg(src: Path, dest: Path, width: int) -> None:
     height = round(image.height * width / image.width)
     image = image.resize((width, height), Image.Resampling.LANCZOS)
     image.save(dest, quality=80, optimize=True, progressive=True)
+
+
+def resized_logo(src: Path, dest: Path, width: int) -> None:
+    """An organisation's logo, whole and in proportion, as a 256-colour PNG that keeps its transparency."""
+    image = Image.open(src).convert("RGBA")
+    height = round(image.height * width / image.width)
+    image = image.resize((width, height), Image.Resampling.LANCZOS)
+    image.quantize(256, method=Image.Quantize.FASTOCTREE).save(dest, optimize=True)
+    lossless(dest)
 
 
 def social_card(src: Path, dest: Path) -> None:
@@ -144,6 +159,7 @@ def main() -> int:
         [(name, lambda s, d: palette_png(s, d)) for name in MASCOTS]
         + [(name, lambda s, d: resized_palette_png(s, d, ICON_BOX)) for name in UN_GOALS]
         + [(name, lambda s, d, w=w: resized_jpeg(s, d, w)) for name, w in PHOTOS.items()]
+        + [(name, lambda s, d, w=w: resized_logo(s, d, w)) for name, w in PARTNER_LOGOS.items()]
     )
     known = {name for name, _ in jobs} | {SOCIAL_CARD}
     unknown = sorted(p.name for p in SOURCE.iterdir() if p.is_file() and p.name not in known)
