@@ -97,9 +97,11 @@ export function LessonPrintSheet({ lesson, titleId = 'print-title', newPage = fa
         <h1 id={titleId} className="tw-print-title" tabIndex={-1} {...en}>
           {lesson.title}
         </h1>
-        <p className="tw-print-question" {...en}>
-          {lesson.essentialQuestion}
-        </p>
+        {lesson.essentialQuestion.trim() === lesson.title.trim() ? null : (
+          <p className="tw-print-question" {...en}>
+            {lesson.essentialQuestion}
+          </p>
+        )}
         <p>
           <strong>{t('print.learningGoal')}</strong> <En>{lesson.learningGoal}</En>
         </p>

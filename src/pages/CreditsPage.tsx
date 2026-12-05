@@ -192,7 +192,7 @@ interface CreditsCourse {
 }
 
 /**
- * One course's lessons grouped in its sections, each section folded (73
+ * One course's lessons grouped in its sections, each section folded (91
  * lessons would otherwise be one very long page). `render` gives what each
  * lesson has to list; a lesson with nothing to list is left out, and a
  * section with none, too.

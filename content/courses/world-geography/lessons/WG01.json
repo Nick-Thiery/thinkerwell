@@ -1,0 +1,163 @@
+{
+  "id": "wg-02-maps-scale-and-purpose",
+  "oldId": null,
+  "number": 1,
+  "section": "explaining-places",
+  "title": "How do map choices change what we notice?",
+  "essentialQuestion": "How do map choices change what we notice?",
+  "learningGoal": "Explain how purpose, scale and projection shape what a map shows, compare what two maps reveal and leave out, and use map words in a new explanation.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A real world map, and a made-up town drawn in two ways. Look at what each one shows, and at what it leaves out.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "A world map in the Mercator projection, made by Mdf from NASA satellite images, 2008",
+            "details": [
+              "A processed map of the whole Earth, not one photograph.",
+              "Areas near the poles look much larger than they really are.",
+              "It cannot be used to compare the real sizes of countries."
+            ]
+          },
+          {
+            "caption": "One fictional town, two map purposes: a Thinkerwell diagram",
+            "details": [
+              "The same three stops on a street map and on a route diagram.",
+              "Based on National Geographic Education and USGS explanations of maps.",
+              "The town is made up, and the route diagram is not to scale."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A map is made for a purpose",
+        "text": "A map is designed for a purpose. A transport map helps passengers follow routes. A relief map shows the shape and height of land. Neither needs to contain every feature of a place. The title names the subject, and the legend explains the symbols. The date tells us when the information applies. These details help readers judge whether a map can answer their question.\n\nScale connects a map to real distance. A scale bar marked zero, one and two kilometres stands for distance on the ground. A neighbourhood map can show single streets because it covers a small area in detail. A world map covers a much larger area and leaves those streets out. Making a world map bigger on a screen does not add street details that were never included. A route's real length can also differ from the straight-line distance between its ends.",
+        "simpler": "A map is made for a purpose. A bus map helps people follow routes. A relief map shows the shape and height of land. No map shows everything. Before you use a map, check its title, date and symbols. The legend explains the symbols.\n\nA scale bar links distance on the map with distance on the ground. A street map covers a small area, so it can show each street. A world map covers a huge area, so it leaves streets out. Making a world map bigger does not add the missing streets. A real route can also be longer than a straight line."
+      },
+      {
+        "heading": "A round world cannot be flattened perfectly",
+        "text": "A projection is a way of showing Earth's curved surface on a flat page or screen. Every world projection changes some mix of area, shape, distance or direction. This change is called distortion. Mercator maps greatly enlarge areas towards the poles. An equal-area projection keeps relative areas but changes shapes. Neither is a view from nowhere. A cartographer, or mapmaker, chooses a projection that suits a task.\n\nMaps can also be centred differently. Southeast Asia may sit near the middle of one world map and near the edge of another. Its position on Earth has not changed. Reading maps well means understanding their choices. No map is a complete photograph of the world.\n\nThe town diagram shows why leaving things out can help. On its route diagram, three bus stops are evenly spaced, so the order is easy to follow. On the street map, the same stops are unevenly spaced because the distances differ. Both can be useful. A reader needs to know the question: \"Which stop comes next?\" or \"How far will I travel?\"",
+        "simpler": "Earth is round. A flat world map must change some shapes, sizes, distances or directions. This change is called distortion. A projection is one way to put the round Earth on a flat page. The Mercator map makes places near the poles look much bigger. An equal-area map keeps sizes fair, but it changes shapes. A cartographer is a mapmaker. The cartographer picks the projection that fits the job.\n\nA map can also put a different place in the middle. Southeast Asia can be in the middle or near the edge. It has not moved.\n\nThe town diagram shows the same three stops in two ways. One map helps us judge distance. The other makes the order of stops clear. Choose the map that fits your question."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "legend",
+        "definition": "The part of a map that explains its symbols.",
+        "example": "The legend shows that a blue line is a river."
+      },
+      {
+        "word": "scale",
+        "definition": "How distance on a map compares with distance on the ground.",
+        "example": "The scale bar shows that one centimetre stands for one kilometre."
+      },
+      {
+        "word": "projection",
+        "forms": [
+          "projections"
+        ],
+        "definition": "A way of showing the round Earth on a flat surface.",
+        "example": "This world map uses the Mercator projection."
+      },
+      {
+        "word": "distortion",
+        "definition": "A change in shape, size, distance or direction on a flat map.",
+        "example": "On this map, the distortion makes Greenland look huge."
+      },
+      {
+        "word": "cartographer",
+        "forms": [
+          "cartographers"
+        ],
+        "definition": "A person who makes maps.",
+        "example": "The cartographer chose which roads to show."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "A learner needs to see which bus to take across a city. Explain one advantage and one limitation of a simplified route map.",
+    "sentenceStarters": [
+      "This map is useful for ... because ...",
+      "One thing it does not show is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "This map is useful for finding the right bus because it shows the stops in order and makes changes between lines clear. The learner can quickly see which stop comes next. One thing it does not show is real distance. Two stops that look close on the diagram may be far apart on the street. It also leaves out the street layout and landmarks, so the learner may need a street map to walk from the stop to the place they want to visit."
+  },
+  "speak": {
+    "partnerTask": "With a partner, explain one distortion in the Mercator map and why a map's purpose matters.",
+    "independentTask": "Use the map's caption and the town diagram to explain one choice a mapmaker makes. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What information will you check first the next time you see an unfamiliar map?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 1. You looked at how purpose, scale and projection change what a map shows."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Mdf's world map in the Mercator projection, made from NASA's Blue Marble satellite images (2008, Wikimedia Commons, public domain): the whole Earth, with Greenland and Antarctica greatly enlarged.",
+    "alt": "World map in the Mercator projection, with Greenland and Antarctica appearing greatly enlarged compared with land near the Equator.",
+    "src": "visuals/WG-01-A.jpg",
+    "caption": "Earth shown in the Mercator projection. Areas near the poles look larger than they are; this is a processed map, not one photograph of a flat Earth.",
+    "credit": {
+      "title": "Mercator-projection.jpg",
+      "creator": "Mdf, from NASA Blue Marble images",
+      "created": "8 March 2008",
+      "institution": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercator-projection.jpg",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "changes": "Resized from 1280×992 to 1100×852 pixels and saved as a JPEG."
+    }
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Thinkerwell diagram (brief G01): one fictional town in two panels. Left, a street map with three stops (Home, Library, Market) at uneven distances and a 0–1–2 km scale bar. Right, the same stops evenly spaced on a route diagram marked not to scale.",
+    "alt": "The same three stops appear unevenly spaced on a street map and evenly spaced on a simplified route diagram.",
+    "src": "visuals/WG-01-B.svg",
+    "caption": "A Thinkerwell diagram of a fictional town. A route diagram makes the order of stops easy to follow but leaves out real distance; both panels show the same journey.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "National Geographic Education: Map",
+      "url": "https://education.nationalgeographic.org/resource/map/"
+    },
+    {
+      "label": "USGS: How are different map projections used?",
+      "url": "https://www.usgs.gov/faqs/how-are-different-map-projections-used"
+    },
+    {
+      "label": "NOAA: What are latitude and longitude?",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_nautical_charts/nautical_charts02_information_2b.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: a simplified bus map makes routes or changes between lines clear; it may leave out real distance, the street layout or local landmarks. Accept equivalent answers tied to the town diagram.",
+    "A map that distorts one property is not useless: judge it against its purpose. No projection equations or scale calculations are needed. A scale bar resizes with its map, while a printed ratio becomes wrong when a map is resized.",
+    "Optional recap, outside the reading: a country is a political area, a city is a settlement, and a region groups places for a stated purpose. Latitude measures degrees north or south of the Equator; longitude measures degrees east or west of the prime meridian (NOAA).",
+    "The Mercator image is a processed map from NASA satellite images, not one photograph. Don't compare countries' areas from its pixels."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

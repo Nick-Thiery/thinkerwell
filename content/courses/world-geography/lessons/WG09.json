@@ -1,0 +1,158 @@
+{
+  "id": "wg-11-where-people-live",
+  "oldId": null,
+  "number": 9,
+  "section": "population-movement-cities",
+  "title": "Why do people live in some places more than others?",
+  "essentialQuestion": "Why do people live in some places more than others?",
+  "learningGoal": "Tell population distribution apart from average density, use Java and Mongolia to explain why an average does not describe every place, and see how land and people's decisions work together.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A city photo from Mongolia, and a diagram of two areas with the same number of people. Think about what one number for a whole country can hide.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "Ulaanbaatar, Mongolia, photographed by Francisco Anzola on 30 May 2008",
+            "details": [
+              "Apartment buildings and streets, with hills behind.",
+              "It shows that a busy city exists in Mongolia.",
+              "It does not measure density or count the people."
+            ]
+          },
+          {
+            "caption": "The same average can hide different patterns: a Thinkerwell diagram",
+            "details": [
+              "Two equal squares, each with 20 dots, spread out or clustered.",
+              "An illustration, not a map of real people.",
+              "Based on Indonesia's 2020 census, a UNDP report and World Bank data."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Distribution and density",
+        "text": "People are not spread evenly across Earth's land. Some places contain many settlements close together. Other places have large areas with fairly few permanent residents. Population distribution describes this pattern: where people live. A map can help us see concentrations and gaps, but the pattern alone does not explain how it developed.\n\nPopulation density is the average number of people in a unit of land, often a square kilometre. Think of it as sharing an area's population across all its land, so that areas can be compared. People do not actually live in equally spaced squares. A national average may combine crowded neighbourhoods, farmland, mountains and forests. Density is also different from crowding inside a home or classroom.",
+        "simpler": "Population distribution describes where people live. In some places, many people live close together. In other places, few people live. A map can show this pattern. It cannot explain why it formed.\n\nPopulation density is an average. It compares the number of people with the size of the land. People do not really live evenly across every square kilometre. One average can mix busy towns, farms and mountains."
+      },
+      {
+        "heading": "Java and Mongolia",
+        "text": "Indonesia gives a striking example of uneven distribution. Its 2020 census found that Java held 56.10% of the country's population, on about 7% of its land. These figures describe 2020; they are not an unchanging fact about Indonesia. They show a strong concentration on one island. They do not mean every part of Java looks the same.\n\nNow consider Mongolia. A 2024 United Nations Development Programme report describes a country with a low average density, yet about half its people live in the capital, Ulaanbaatar. A lightly populated country can contain a busy city. Java is an island and Mongolia is a country, so these cases show different scales, not a simple league table.\n\nTo explain a population pattern, geographers look at several influences together. Water, terrain and climate affect what is possible. Transport routes, jobs, public services, earlier settlement and people's relationships also matter. Once a place has roads and services, more settlement may grow around them. A map is the beginning of an explanation, not a reason to assume how everyone there lives.",
+        "simpler": "In 2020, Indonesia's census found that more than half its people lived on Java. Java has only a small part of the country's land. This shows a strong concentration of people. It does not mean every part of Java is crowded.\n\nA 2024 UN report says Mongolia has a low average density. But about half its people live in one city, Ulaanbaatar. So a country with few people overall can still have a big city. The city photo makes this easier to see. It does not measure the population.\n\nWater and land can shape where people live. So can jobs, roads, services and history. A map shows a pattern. We need more evidence to explain it."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "population distribution",
+        "definition": "The pattern of where people live.",
+        "example": "The map shows the population distribution of Indonesia."
+      },
+      {
+        "word": "population density",
+        "definition": "The number of people compared with the size of an area.",
+        "example": "Mongolia has a low population density."
+      },
+      {
+        "word": "average",
+        "forms": [
+          "averages"
+        ],
+        "definition": "One number that sums up a whole set or a whole area.",
+        "example": "The average hides the busy city."
+      },
+      {
+        "word": "concentration",
+        "forms": [
+          "concentrations",
+          "concentrated"
+        ],
+        "definition": "Many people or things gathered in one place.",
+        "example": "There is a concentration of people on Java."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "In two or three sentences, explain how Mongolia can have a low national population density and still contain a large city.",
+    "sentenceStarters": [
+      "The national average can be low even when ...",
+      "This is because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The national average can be low even when one city is busy. Mongolia's density is worked out by sharing all its people across all its land, and much of that land has few residents. This is because about half the population lives in Ulaanbaatar, so people are concentrated in one place. The average hides this pattern. A population map would show where people actually live better than one national number."
+  },
+  "speak": {
+    "partnerTask": "With a partner, describe what a population map adds to a country's total population.",
+    "independentTask": "Explain the difference between distribution and density, using the dot diagram. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "One thing a population map can show is ... One thing I would still need to find out is ...",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 9. You told population distribution from density and compared Java with Mongolia."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Francisco Anzola's photograph of Ulaanbaatar, 30 May 2008 (Wikimedia Commons, CC BY 2.0): apartment blocks and streets with hills behind.",
+    "alt": "Apartment buildings, streets and other urban buildings in Ulaanbaatar, with hills behind them.",
+    "src": "visuals/WG-09-A.jpg",
+    "caption": "Ulaanbaatar, photographed in May 2008. A busy city can exist in a country whose average density is low; the photo does not measure density.",
+    "credit": {
+      "title": "Ulaanbaatar skyline (2536894811).jpg",
+      "creator": "Francisco Anzola",
+      "created": "30 May 2008",
+      "institution": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ulaanbaatar_skyline_(2536894811).jpg",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized from 1280×852 to 1100×732 pixels and saved as a JPEG."
+    }
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Thinkerwell diagram (brief G06): two equal squares, each with exactly 20 same-size dots; in one the dots are spread out, in the other clustered. Labels: same total, same land area, same average density, different distribution.",
+    "alt": "Two equal squares contain the same number of dots; one spreads them across the area and the other clusters them together.",
+    "src": "visuals/WG-09-B.svg",
+    "caption": "A Thinkerwell illustration, not a map of real people. Two areas can have the same average density while people are spread out very differently.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Cabinet Secretariat of Indonesia: 2020 population census results (in Indonesian)",
+      "url": "https://setkab.go.id/hasil-sensus-penduduk-2020-bps-meski-lambat-ada-pergeseran-penduduk-antarpulau/"
+    },
+    {
+      "label": "UNDP Mongolia: National Human Development Paper 2024",
+      "url": "https://www.undp.org/sites/g/files/zskgke326/files/2024-11/nhdp_full_mongolia_final.pdf"
+    },
+    {
+      "label": "World Bank: Population density indicator",
+      "url": "https://data.worldbank.org/indicator/EN.POP.DNST?locations=MN"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: national density is an average across all land; people can be concentrated in Ulaanbaatar while other areas have fewer residents. No calculation is needed.",
+    "Prevent the idea that dense means badly planned and sparse means empty or unused: land can be used in ways a settlement map does not show.",
+    "Java's share (56.10% of the population on about 7% of the land) is from the 2020 census, not a current estimate. Don't compare an island's total with a country's density as if they were the same measure."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

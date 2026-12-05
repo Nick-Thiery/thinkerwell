@@ -58,8 +58,8 @@ describe('LearnerDashboard: offline badge', () => {
   it('counts the lessons that work offline once the site is on the device', async () => {
     const disconnect = await connect(true);
     renderDashboard();
-    // Here nothing else is kept on the device, so only Our World's 24 of all 73 are ready.
-    expect(await screen.findByText('24 of 73 lessons ready offline')).toBeInTheDocument();
+    // Here nothing else is kept on the device, so only Our World's 24 of all 91 are ready.
+    expect(await screen.findByText('24 of 91 lessons ready offline')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Save all courses for offline use' })).toHaveAttribute('href', '/settings#course-files');
     expect(screen.getByText(/Save all courses in Settings first\. Videos need internet/)).toBeInTheDocument();
     expect(screen.getByText('Saved on this device')).toBeInTheDocument();
@@ -104,13 +104,13 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     );
   }
 
-  it('starts a new learner with a progress bar over all 73 lessons and a "Choose a course" card', async () => {
+  it('starts a new learner with a progress bar over all 91 lessons and a "Choose a course" card', async () => {
     renderWith(new Map());
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Amina' })).toBeInTheDocument();
     const bar = screen.getByRole('progressbar', { name: 'Your progress' });
     expect(bar).toHaveAttribute('aria-valuenow', '0');
-    expect(bar).toHaveAttribute('aria-valuemax', '73');
-    expect(screen.getByText('0 of 73 lessons completed')).toBeInTheDocument();
+    expect(bar).toHaveAttribute('aria-valuemax', '91');
+    expect(screen.getByText('0 of 91 lessons completed')).toBeInTheDocument();
     expect(screen.getByText('Start here')).toBeInTheDocument();
     expect(screen.getByText('Choose a course to start learning.')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Choose a course' })).toBeInTheDocument();
@@ -125,17 +125,18 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(mascot).toHaveAttribute('alt', '');
   });
 
-  it('lists the four courses with their own counts and a named Open course link', () => {
+  it('lists the five courses with their own counts and a named Open course link', () => {
     renderWith(new Map([[ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
     const rows = within(screen.getByRole('list', { name: '' })).getAllByRole('listitem');
-    expect(rows).toHaveLength(4);
+    expect(rows).toHaveLength(5);
     expect(within(rows[0]!).getByText('1 of 24 lessons')).toBeInTheDocument();
     expect(within(rows[1]!).getByText('0 of 17 lessons')).toBeInTheDocument();
     expect(within(rows[2]!).getByText('0 of 12 lessons')).toBeInTheDocument();
     expect(within(rows[3]!).getByText('0 of 20 lessons')).toBeInTheDocument();
+    expect(within(rows[4]!).getByText('0 of 18 lessons')).toBeInTheDocument();
     expect(within(rows[0]!).getByRole('link')).toHaveAttribute('href', '/course');
     expect(within(rows[1]!).getByRole('link', { name: /^Open / })).toHaveAttribute('href', '/course/digital-world');
-    expect(screen.getByText('1 of 73 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('1 of 91 lessons completed')).toBeInTheDocument();
   });
 
   it('resumes the lesson touched most recently, in any course, at its step', () => {
@@ -160,10 +161,10 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(screen.getByText('17 of 17 lessons')).toBeInTheDocument();
   });
 
-  it('says "Keep exploring" once all 73 lessons are finished', () => {
+  it('says "Keep exploring" once all 91 lessons are finished', () => {
     const every = [...ourWorld.map((l) => l.id), ...Object.values(courseSummaries).flatMap((c) => [...c.lessonIds])];
     renderWith(new Map(every.map((id) => [id, done(id, '2026-09-02T00:00:00.000Z')])));
-    expect(screen.getByText('73 of 73 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('91 of 91 lessons completed')).toBeInTheDocument();
     expect(screen.getByText('Keep exploring')).toBeInTheDocument();
     expect(screen.queryByText('Resume here')).not.toBeInTheDocument();
   });

@@ -32,12 +32,13 @@ const lessonFile = (name: string) => structuredClone(dwLessons[`${DW}/lessons/${
 const retiredFile = (name: string) => structuredClone(read(DW, 'retired', name)) as DigitalWorldLesson;
 
 describe('the course list', () => {
-  it('has Our World first, as the default, then the three preview courses', () => {
+  it('has Our World first, as the default, then the four preview courses', () => {
     expect(COURSES[0]).toMatchObject({ id: DEFAULT_COURSE_ID, dir: '', preview: false });
-    expect(PREVIEW_COURSES.map((course) => course.id)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society']);
+    expect(PREVIEW_COURSES.map((course) => course.id)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography']);
     expect(findPreviewCourse('digital-world')?.lessonIdPrefix).toBe('dw-');
     expect(findPreviewCourse('southeast-asia-through-time')?.lessonIdPrefix).toBe('sat-');
     expect(findPreviewCourse('art-architecture-society')?.lessonIdPrefix).toBe('aas-');
+    expect(findPreviewCourse('world-geography')?.lessonIdPrefix).toBe('wg-');
   });
 
   it('never treats Our World, or an unknown id, as a preview course', () => {

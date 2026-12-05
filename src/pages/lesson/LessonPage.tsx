@@ -255,9 +255,12 @@ function AboutLesson({ lesson }: { lesson: CourseLesson }) {
   const [min, max] = lesson.estimatedMinutes;
   return (
     <LessonDisclosure className="tw-lesson-about" summary={t('lessonPlayer.shell.aboutLesson')} defaultOpen={atStart}>
-      <p className="tw-lesson-question" {...contentLang}>
-        {lesson.essentialQuestion}
-      </p>
+      {/* A lesson whose title is its question (World Geography's) doesn't say it twice. */}
+      {lesson.essentialQuestion.trim() === lesson.title.trim() ? null : (
+        <p className="tw-lesson-question" {...contentLang}>
+          {lesson.essentialQuestion}
+        </p>
+      )}
       <div className="tw-lesson-goal">
         <span className="eyebrow tw-lesson-goal-label">
           <Icon name="Target" size={16} />

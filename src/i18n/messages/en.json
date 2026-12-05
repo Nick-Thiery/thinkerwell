@@ -499,9 +499,9 @@
       "intro": "Thinkerwell offers free social studies courses and educator resources for youth across Southeast Asia. Use them with a group on shared devices or in print. Explore the courses and teaching materials, or get in touch about using Thinkerwell in your learning space.",
       "honesty": "Thinkerwell is a student-led platform. It is not a registered charity or nonprofit.",
       "whatTitle": "What Thinkerwell offers",
-      "whatBody": "Four courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt and ภาษาไทย). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt or ภาษาไทย. Lessons work offline once a course is saved on the device; the optional videos need the internet.",
+      "whatBody": "Five courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. World Geography: People and Places: {geography} lessons about how places, people and environments are connected. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt and ภาษาไทย). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt or ภาษาไทย. Lessons work offline once a course is saved on the device; the optional videos need the internet.",
       "getTitle": "What you get",
-      "get1": "All four courses, free. No accounts, no ads, and nothing locked.",
+      "get1": "All five courses, free. No accounts, no ads, and nothing locked.",
       "get2": "A teacher guide for every lesson, answer keys for the section checks, and every lesson ready to print.",
       "get3": "A checklist for setting up each device, learner code cards and a one-page session guide for staff.",
       "get4": "Answers to your questions, and changes to the course based on what you tell us.",
@@ -1875,6 +1875,12 @@
     "switch": {
       "onBody": "This device now shows Art, Architecture and Society, a draft course about what art and buildings teach us about the societies that make, use and keep them, through real objects, paintings, homes and streets. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
       "reviewNote": "It hasn’t been reviewed yet. An art historian still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet."
+    }
+  },
+  "worldGeography": {
+    "switch": {
+      "onBody": "This device now shows World Geography: People and Places, a draft course about how places, people and environments are connected, through rivers, climate, cities, resources and global connections. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
+      "reviewNote": "It hasn’t been reviewed yet. A geography teacher still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet."
     }
   },
   "privacy": {

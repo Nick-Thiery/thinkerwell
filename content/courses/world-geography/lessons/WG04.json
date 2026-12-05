@@ -1,0 +1,165 @@
+{
+  "id": "wg-06-rivers-deltas-and-people",
+  "oldId": null,
+  "number": 4,
+  "section": "land-water-climate",
+  "title": "How do rivers build places and connect people?",
+  "essentialQuestion": "How do rivers build places and connect people?",
+  "learningGoal": "Explain a drainage basin, sediment and a delta, and connect places upstream with places downstream.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A satellite view of the Mekong in flood season, and a diagram of how a river system works. Find the river, the lake and the delta.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "The Mekong and Tonle Sap on 15 September 2001, from NASA's MODIS satellite instrument",
+            "details": [
+              "Water spread across parts of the Mekong system and the Tonle Sap region.",
+              "The colours are processed to show water carrying sediment.",
+              "One view in one flood season: it does not show which way water flows."
+            ]
+          },
+          {
+            "caption": "A river system and Tonle Sap's seasonal flow: a Thinkerwell diagram",
+            "details": [
+              "Tributaries, a main river, a floodplain and a delta, with sediment.",
+              "Based on the Mekong River Commission and the US National Park Service.",
+              "A schematic, not to scale and not a map."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Rivers connect a whole landscape",
+        "text": "A river carries more than water. Rain falling across a drainage basin can reach the main river through smaller streams called tributaries. Moving water wears away some soil and rock and carries these particles as sediment. So changes far upstream can affect places downstream, even when a border separates them.\n\nWhere water spreads and slows, some sediment settles. Over time, this builds floodplains beside rivers. At some river mouths, sediment builds up faster than waves and currents can remove it, and a delta forms. Deltas have different shapes; they are not all neat triangles. River channels, tides and waves keep reshaping them.",
+        "simpler": "A drainage basin is all the land whose water flows towards one river. Smaller streams, called tributaries, join the main river. Rivers carry water. They also carry tiny pieces of soil and rock, called sediment. So a change upstream can matter downstream.\n\nWhen water slows down, some sediment settles. Over time, this can build a floodplain beside a river. Near the sea, it can build a delta. Deltas have many shapes. They are not always triangles."
+      },
+      {
+        "heading": "The Mekong and Tonle Sap",
+        "text": "The Mekong gives a regional example. The Mekong River Commission describes a river that passes through different landscapes before it reaches its delta. Near Phnom Penh in Cambodia, the Bassac branches from the main river. Farther downstream, channels and canals cross the low-lying delta in southern Viet Nam. Water connects farming, fishing, transport and settlements across this landscape.\n\nAnother connection changes with the seasons. When the Mekong is high, water flows up the Tonle Sap River into Cambodia's Great Lake. When water levels fall, it flows back towards the Mekong. This seasonal movement supports a changing lake and floodplain environment. A flood can nourish land and habitats. Unusually high or poorly managed flooding can also harm homes and livelihoods.\n\nUnderstanding a river means looking beyond one town or one country. Water use, building and changes in sediment have connected effects. Communities and public institutions need knowledge of the whole basin, as well as of each place's needs.",
+        "simpler": "The Mekong River flows through several countries. Near Phnom Penh, a river called the Bassac splits from it. Farther on, rivers and canals cross the delta in southern Viet Nam. Farms, fishing, boats and towns depend on this water.\n\nTonle Sap also changes with the seasons. When the Mekong is high, water flows towards the lake. When the river is low, water flows back to the Mekong. Floods can help farms and wildlife. Very big floods can also harm homes.\n\nTo understand a river, look at the whole basin, not just one town."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "drainage basin",
+        "definition": "All the land whose water drains towards one river system.",
+        "example": "Rain anywhere in the drainage basin can end up in the river."
+      },
+      {
+        "word": "tributary",
+        "forms": [
+          "tributaries"
+        ],
+        "definition": "A stream or river that joins a larger river.",
+        "example": "A small tributary joins the Mekong in the hills."
+      },
+      {
+        "word": "sediment",
+        "definition": "Small pieces of soil and rock carried by water.",
+        "example": "The river turns brown when it carries a lot of sediment."
+      },
+      {
+        "word": "floodplain",
+        "forms": [
+          "floodplains"
+        ],
+        "definition": "Flat land beside a river that can flood.",
+        "example": "Farmers grow rice on the floodplain."
+      },
+      {
+        "word": "delta",
+        "forms": [
+          "deltas"
+        ],
+        "definition": "Land built from sediment where a river meets the sea.",
+        "example": "The Mekong Delta has many canals."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "In two or three sentences, explain one connection between a place upstream and a place downstream.",
+    "sentenceStarters": [
+      "A change upstream can affect ... downstream because ...",
+      "For example, ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A change upstream can affect farmers in the delta downstream because the river carries sediment from far away. When the sediment settles, it helps build up the land where they grow crops. For example, if less sediment arrives, the delta may stop growing, even though the change happened in another country. This shows that one river connects places that are governed separately, so people need to understand the whole basin."
+  },
+  "speak": {
+    "partnerTask": "With a partner, explain how the flow between the Mekong and Tonle Sap changes between seasons. Use the diagram.",
+    "independentTask": "Explain how the flow between the Mekong and Tonle Sap changes between seasons, using the diagram. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What does a river map show that a map of national borders might hide?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 4. You followed water and sediment through a river basin, from the Mekong to Tonle Sap and the delta."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "MODIS image of mainland Southeast Asia on 15 September 2001 (NASA Earth Observatory, Jacques Descloitres, MODIS Land Rapid Response Team): floodwater around the Mekong and Tonle Sap, in enhanced colours.",
+    "alt": "Satellite view of mainland Southeast Asia with broad water-covered areas around the Mekong system and Tonle Sap, shown in processed colours.",
+    "src": "visuals/WG-04-A.jpg",
+    "caption": "The Mekong system and Tonle Sap on 15 September 2001, seen by NASA's MODIS instrument. The colours are processed; this is one flood-season view.",
+    "credit": {
+      "title": "Mekong Floods Fill Tonle Sap",
+      "creator": "Jacques Descloitres, MODIS Land Rapid Response Team, NASA GSFC",
+      "created": "15 September 2001",
+      "institution": null,
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/mekong-floods-fill-tonle-sap-1778/",
+      "licence": "NASA media guidelines (educational use with credit)",
+      "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "Resized from 1600×2081 to 846×1100 pixels and saved as a JPEG."
+    }
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Thinkerwell diagram (brief G02): a basin-to-delta schematic with tributaries, a main river carrying sediment, a floodplain and a delta, and an inset showing water flowing towards Tonle Sap when the Mekong is high and back to the river when it is low.",
+    "alt": "Tributaries feed a main river carrying sediment towards a floodplain and delta; two arrows show seasonal flow to and from Tonle Sap.",
+    "src": "visuals/WG-04-B.svg",
+    "caption": "A Thinkerwell diagram, not to scale. Water and sediment connect places upstream and downstream, and Tonle Sap's flow changes direction with the seasons.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Mekong River Commission: Geographic regions",
+      "url": "https://www.mrcmekong.org/geographic-regions/"
+    },
+    {
+      "label": "Mekong River Commission: Hydrology",
+      "url": "https://www.mrcmekong.org/hydrology/"
+    },
+    {
+      "label": "US National Park Service: Delta landforms",
+      "url": "https://home.nps.gov/articles/delta-landforms.htm"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: accept a connection through water, sediment, navigation or habitats with an explained mechanism. \"It crosses a border\" alone names a connection without explaining it.",
+    "Flood benefits do not mean every flood is good; the lesson gives no emergency advice. Not every Mekong country is a member of the Mekong River Commission.",
+    "The National Park Service page's aerial photograph shows a delta in Alaska, not the Mekong, and is not used here. The MODIS image's date of capture (15 September 2001) differs from its publication date."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

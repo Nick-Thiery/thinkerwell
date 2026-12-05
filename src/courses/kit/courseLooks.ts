@@ -27,4 +27,10 @@ export const COURSE_SECTION_LOOKS = {
     'stories-lives-memory': { tone: 'culture', icon: 'BookOpen' },
     'museums-heritage-connections': { tone: 'civics', icon: 'Globe' },
   },
+  'world-geography': {
+    'explaining-places': { tone: 'history', icon: 'Map' },
+    'land-water-climate': { tone: 'geography', icon: 'Sprout' },
+    'population-movement-cities': { tone: 'culture', icon: 'Users' },
+    'resources-global-connections': { tone: 'civics', icon: 'Package' },
+  },
 } as const;

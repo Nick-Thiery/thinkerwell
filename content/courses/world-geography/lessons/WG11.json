@@ -1,0 +1,173 @@
+{
+  "id": "wg-13-how-cities-grow",
+  "oldId": null,
+  "number": 11,
+  "section": "population-movement-cities",
+  "title": "How do cities grow and change?",
+  "essentialQuestion": "How do cities grow and change?",
+  "learningGoal": "Tell urban population growth, urbanisation and physical growth apart, explain several causes of growth, and compare planning needs in Hanoi and Nairobi.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Two satellite images of Jakarta, 29 years apart. Compare how far the built-up land reaches in each.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "Jakarta on 9 July 1990, from NASA Earth Observatory (Landsat 5 data)",
+            "details": [
+              "Built-up land over a smaller area than in 2019.",
+              "It records land and buildings from above.",
+              "It is not a census: it does not count residents."
+            ]
+          },
+          {
+            "caption": "Jakarta on 11 September 2019, from NASA Earth Observatory (Landsat 8 data)",
+            "details": [
+              "Built-up land reaching farther inland and along the coast.",
+              "Season and camera differences can change the colours.",
+              "It cannot show water and sanitation services."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Different kinds of growth",
+        "text": "A city can change in several ways. More people may live in it. Buildings may spread into surrounding land, or become taller and closer together. Its official boundary may also change. These changes are related, but they are not the same measurement.\n\nUrbanisation means a growing share of a population living in urban settlements. Urban growth means an increase in the number of urban residents. A city can gain residents when births outnumber deaths, when people move in, or when a boundary change includes places that already existed. United Nations researchers account for these different processes when they compare cities over time. They also check whether a figure describes the official city or a wider connected urban area.\n\nThe paired NASA images of Jakarta in 1990 and 2019 show physical growth. Built-up land spreads farther inland and along parts of the coast in the later view. The images record land cover; they do not count residents. Their dates and matching areas matter for the comparison.",
+        "simpler": "A city can change in different ways. It can gain people. It can gain buildings. Its official boundary can move. A boundary is the line that marks where a place ends. These changes are linked, but they are not the same.\n\nUrban means to do with towns and cities. Urbanisation means a bigger share of people living in urban places. A city can grow because of births, because people move in, or because its boundary moves.\n\nThe Jakarta images show built-up land spreading between 1990 and 2019. Satellite images show land and buildings. They do not count the people."
+      },
+      {
+        "heading": "Hanoi and Nairobi",
+        "text": "Hanoi, Viet Nam's capital, gives visible evidence of growth. A European Space Agency feature from June 2026 uses satellite mapping to show new building from July 2016 to January 2026. It also compares this growth with areas that could flood. Some new building happened in places exposed to flooding. So the location of new buildings matters, not only their number. A risk map does not say a particular flood definitely happened.\n\nNairobi, Kenya's capital in East Africa, shows another part of urban change: extending infrastructure such as water pipes and sewers. A water and sanitation project supported by the World Bank ran from 2012 to 2018. The Bank's 2020 account describes work with Nairobi's water company and residents to make household connections easier to get. It reports more access to clean water and sewer connections. This is a dated project account, not proof that every neighbourhood now has good services.\n\nHanoi and Nairobi have different histories and settings. Together, they show that buildings, people, land and networks must be understood together. Residents, service workers, authorities and other organisations all shape urban life.",
+        "simpler": "Hanoi is the capital of Viet Nam. A 2026 report from the European Space Agency compares new buildings with places that could flood. Some new buildings are in places at risk. A risk map does not prove that a flood happened.\n\nNairobi is the capital of Kenya. It needs infrastructure, like water pipes and sewers. Sanitation means safe ways to deal with toilet waste. A World Bank project from 2012 to 2018 helped more homes connect to water and sewers. It does not prove that every area has good services now.\n\nCities need homes, land and services together. Good explanations check the dates and limits of each source."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "urban",
+        "definition": "To do with towns and cities.",
+        "example": "Jakarta is a large urban area."
+      },
+      {
+        "word": "urbanisation",
+        "definition": "A growing share of people living in towns and cities.",
+        "example": "Urbanisation means more of a country's people live in cities."
+      },
+      {
+        "word": "boundary",
+        "forms": [
+          "boundaries"
+        ],
+        "definition": "The line that marks the edge of a place.",
+        "example": "The city's boundary moved to include nearby villages."
+      },
+      {
+        "word": "infrastructure",
+        "definition": "Basic systems a place needs, such as water pipes, roads and power.",
+        "example": "New homes need infrastructure such as water and power."
+      },
+      {
+        "word": "sanitation",
+        "definition": "Safe ways to deal with toilet waste and dirty water.",
+        "example": "Good sanitation helps keep people healthy."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain one planning need shown by Hanoi and one shown by Nairobi.",
+    "sentenceStarters": [
+      "Hanoi shows that ...",
+      "Nairobi shows that ...",
+      "The Jakarta images show ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Hanoi shows that a growing city needs to plan where new buildings go. The European Space Agency found that some new building happened in places that could flood, so location matters as well as size. Nairobi shows that a city needs infrastructure to grow with it. The World Bank project helped more homes connect to water and sewers. Neither case stands for a whole continent, and each source has a date and limits."
+  },
+  "speak": {
+    "partnerTask": "With a partner, explain how a city's population can grow even when no one moves into it.",
+    "independentTask": "Explain how a city's population can grow without anyone moving in, using births or a change of boundary. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "One kind of evidence I would use to understand a changing city is ..., because ...",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 11. You told urbanisation from physical growth and compared Jakarta, Hanoi and Nairobi."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "NASA Earth Observatory image of Jakarta, 9 July 1990 (Lauren Dauphin, using Landsat 5 data from the USGS).",
+    "alt": "1990 satellite view of Jakarta and its coast, with urban land concentrated in a smaller area than in the paired 2019 view.",
+    "src": "visuals/WG-11-A.jpg",
+    "caption": "Jakarta on 9 July 1990. Compare how far built-up land reaches with the 2019 view; the image records the surface, not a census count.",
+    "credit": {
+      "title": "As Jakarta Grows, So Do the Water Issues (1990)",
+      "creator": "NASA Earth Observatory / Lauren Dauphin, with USGS Landsat data",
+      "created": "9 July 1990",
+      "institution": null,
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/as-jakarta-grows-so-do-the-water-issues-148303/",
+      "licence": "NASA media guidelines (educational use with credit)",
+      "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "Resized from 1600×1250 to 1100×859 pixels and saved as a JPEG."
+    }
+  },
+  "secondVisual": {
+    "type": "photo",
+    "description": "NASA Earth Observatory image of Jakarta, 11 September 2019 (Lauren Dauphin, using Landsat 8 data from the USGS), matching the 1990 view.",
+    "alt": "2019 satellite view of Jakarta showing more extensive urban land than in the paired 1990 scene.",
+    "src": "visuals/WG-11-B.jpg",
+    "caption": "Jakarta on 11 September 2019. Built-up areas reach farther inland and along parts of the coast than in 1990.",
+    "credit": {
+      "title": "As Jakarta Grows, So Do the Water Issues (2019)",
+      "creator": "NASA Earth Observatory / Lauren Dauphin, with USGS Landsat data",
+      "created": "11 September 2019",
+      "institution": null,
+      "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/as-jakarta-grows-so-do-the-water-issues-148303/",
+      "licence": "NASA media guidelines (educational use with credit)",
+      "licenceUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "Resized from 1600×1250 to 1100×859 pixels and saved as a JPEG."
+    }
+  },
+  "sources": [
+    {
+      "label": "UN DESA: World Urbanization Prospects, methodology",
+      "url": "https://population.un.org/wup/methodology"
+    },
+    {
+      "label": "NASA Earth Observatory: As Jakarta grows, so do the water issues",
+      "url": "https://science.nasa.gov/earth/earth-observatory/as-jakarta-grows-so-do-the-water-issues-148303/"
+    },
+    {
+      "label": "ESA: Urban expansion and flood risk in Hanoi, 2016–2026",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2026/06/Urban_expansion_and_flood_risk_in_Hanoi_2016_2026"
+    },
+    {
+      "label": "World Bank: Sanitation and water services for low-income communities in Nairobi (2020)",
+      "url": "https://www.worldbank.org/en/news/feature/2020/02/19/providing-sustainable-sanitation-and-water-services-to-low-income-communities-in-nairobi"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: Hanoi links growth with possible flood exposure; Nairobi links settlement with access to water and sanitation networks. Neither case stands for a whole continent.",
+    "Prevent the ideas that all urban growth comes from rural migration, or that a larger built-up area proves the same increase in population. Don't use informal settlements as a picture shorthand for Africa.",
+    "The ESA visual itself is not used (its reuse would need permission); the reading reports its findings. Don't turn the World Bank's older forecasts or personal stories into current statistics."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

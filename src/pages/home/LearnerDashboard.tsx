@@ -37,7 +37,7 @@ function useNamed() {
 /**
  * The learner Home once a profile is chosen (Justin's brief of 10 November
  * 2026, section 16): a greeting, one progress bar over every course, one card
- * for where to go next, the four courses, the journal and the language.
+ * for where to go next, the five courses, the journal and the language.
  * Everything is worked out from the saved progress and the build-time lesson
  * lists (./platformProgress.ts), so no course has to be loaded to show it.
  */

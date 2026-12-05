@@ -81,13 +81,13 @@ test('a new profile opens Home with no lesson activity, and the journal keeps ev
   await page.getByLabel('First name or nickname').fill('Ada');
   await page.keyboard.press('Enter');
   await homeOf(page, 'Ada');
-  await expect(page.getByText('0 of 73 lessons completed')).toBeVisible();
+  await expect(page.getByText('0 of 91 lessons completed')).toBeVisible();
   await expect(page.getByText('Start here')).toBeVisible();
   expect(visited.filter((p) => p.startsWith('/lesson/'))).toEqual([]);
   expect((await dumpEverything(page)).stores.progress ?? []).toHaveLength(0);
   await page.reload();
   await homeOf(page, 'Ada');
-  await expect(page.getByText('0 of 73 lessons completed')).toBeVisible();
+  await expect(page.getByText('0 of 91 lessons completed')).toBeVisible();
 
   // Ada's work: Our World and Digital World.
   await write(page, OUR_WORLD_L10, 'write', A_OUR_WORLD);
@@ -158,7 +158,7 @@ test('a new profile opens Home with no lesson activity, and the journal keeps ev
   await page.goto('/');
   await homeOf(page, 'Cleo');
   await expect(page.locator('html')).toHaveAttribute('lang', 'ms');
-  await expect(page.getByText(word('ms', 'pages.home.dashboard.progressCount.other').replace('{completed}', '0').replace('{total}', '73'))).toBeVisible();
+  await expect(page.getByText(word('ms', 'pages.home.dashboard.progressCount.other').replace('{completed}', '0').replace('{total}', '91'))).toBeVisible();
 
   expect(errors).toEqual([]);
 });

@@ -1,0 +1,161 @@
+{
+  "id": "wg-10-climate-change-and-coastal-adaptation",
+  "oldId": null,
+  "number": 8,
+  "section": "land-water-climate",
+  "title": "How are communities adapting to a changing climate?",
+  "essentialQuestion": "How are communities adapting to a changing climate?",
+  "learningGoal": "Connect global climate change with local processes, and tell adaptation apart from reducing emissions.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A radar view of the Mekong Delta, and a diagram of three parts of the delta. Notice how different the parts of one delta can be.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "The Mekong Delta from radar images taken by ESA's Envisat satellite in 2007",
+            "details": [
+              "A composite of three dates: 9 January, 13 February and 20 November 2007.",
+              "Its colours show differences between the dates, not natural colours.",
+              "It is not a map of salt, floods or people."
+            ]
+          },
+          {
+            "caption": "Different delta conditions, different responses: a Thinkerwell diagram",
+            "details": [
+              "Inland, estuary and coast, each with a possible kind of response.",
+              "Based on the IPCC and a World Bank account from 2021.",
+              "A schematic, not a project map."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "One challenge, different local conditions",
+        "text": "Earth's climate has changed in the past. The rapid warming seen in recent decades is mainly driven by human activities that add heat-trapping greenhouse gases, especially burning fossil fuels. A warmer climate changes more than temperature. It affects water, ice, sea level and the conditions people plan their lives around.\n\nLocal effects depend on the place. In Viet Nam's Mekong Delta, farming, fishing, canals and settlements are closely connected to water. Sea-level rise can add to pressures on the coast. Subsidence means the land itself sinks. Pumping groundwater and changes in sediment supply can add to these problems. It is wrong to explain every flooded field or eroding riverbank by climate change alone.\n\nSalt water can also move farther into freshwater areas under some conditions. This raises the salinity, or saltiness, of water for drinking and farming. A crop suited to fresh water may struggle where water becomes saltier. Different parts of the delta need different responses.",
+        "simpler": "People are warming the planet, mainly by burning fossil fuels. These fuels release greenhouse gases, which trap heat. A warmer climate affects water, ice and sea level.\n\nIn the Mekong Delta, farms, fishing and towns depend on water. Sea-level rise can put pressure on the coast. Subsidence means the land itself is sinking. Pumping water from underground can make it sink. Less sediment from the river can matter too. So not every flood is caused by climate change alone.\n\nSalt water can also move into fresh water. This raises its salinity, or saltiness. Some crops struggle in salty water. Different parts of the delta need different answers."
+      },
+      {
+        "heading": "Adapting, and reducing emissions",
+        "text": "A World Bank account published in 2021 describes work with Vietnamese farmers, scientists and public institutions to change livelihoods and water management. In some places, the approach includes keeping seasonal floodwater. In others, it includes adapting farming to saltier conditions. These are examples of adaptation: changing practices to manage actual or expected effects. Such changes need resources, knowledge and cooperation, and their results should be checked, not assumed.\n\nAdaptation works alongside reducing the emissions that drive warming. Communities can improve drainage or farming while governments, businesses and households also change energy and transport. No single solution fits every delta, and responsibility does not rest on youth alone.",
+        "simpler": "Adaptation means changing what we do to cope with changes. A 2021 World Bank account describes farmers, scientists and officials working together. In some places, they kept floodwater. In others, they changed farming to suit saltier water.\n\nThese are examples, not promises that work for everyone. People need money, knowledge and help. We should check results over time. Adaptation also does not remove the need to stop more warming."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "greenhouse gas",
+        "forms": [
+          "greenhouse gases"
+        ],
+        "definition": "A gas in the air that traps heat.",
+        "example": "Burning coal releases a greenhouse gas called carbon dioxide."
+      },
+      {
+        "word": "sea-level rise",
+        "definition": "An increase in the height of the sea over time.",
+        "example": "Sea-level rise puts pressure on low coasts."
+      },
+      {
+        "word": "subsidence",
+        "definition": "When the ground slowly sinks.",
+        "example": "Pumping too much groundwater can cause subsidence."
+      },
+      {
+        "word": "salinity",
+        "definition": "How salty water is.",
+        "example": "The salinity of the river rises in the dry season."
+      },
+      {
+        "word": "adaptation",
+        "definition": "Changing what people do to cope with changing conditions.",
+        "example": "Storing floodwater for later is one kind of adaptation."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why two places in the same delta might need different adaptations.",
+    "sentenceStarters": [
+      "These two places may need different responses because ...",
+      "For example, ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "These two places may need different responses because their conditions are not the same. A farm far inland may face seasonal floodwater, so keeping and storing that water could help. A farm near the sea may face saltier water, so the family might change what they grow. For example, a crop that needs fresh water may not grow well there. Each response also depends on money, knowledge and support, so results should be checked over time."
+  },
+  "speak": {
+    "partnerTask": "With a partner, describe how one response connects the environment with people's livelihoods.",
+    "independentTask": "Explain one part of the delta diagram and the response linked to it. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you want to know about a place before deciding whether an adaptation could work there?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 8. You explained why places in one delta face different pressures and need different responses."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "ESA radar composite of Viet Nam's Mekong Delta from Envisat ASAR acquisitions on 9 January, 13 February and 20 November 2007 (ESA, CC BY-SA 3.0 IGO, via Wikimedia Commons).",
+    "alt": "Multicoloured radar composite of the Mekong Delta, showing branching channels, coastal land and contrasting surface patterns.",
+    "src": "visuals/WG-08-A.jpg",
+    "caption": "The Mekong Delta, combined from ESA radar images taken in January, February and November 2007. The colours show differences between dates, not natural colours.",
+    "credit": {
+      "title": "Vietnam's Mekong Delta",
+      "creator": "ESA / Envisat ASAR",
+      "created": "9 January, 13 February and 20 November 2007",
+      "institution": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vietnam%27s_Mekong_Delta.jpg",
+      "licence": "CC BY-SA 3.0 IGO",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+      "changes": "RESIZE"
+    }
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Thinkerwell diagram (brief G05): a schematic strip from inland delta to estuary to coast, each paired with a possible response (seasonal water retention; responding to salinity; coastal protection and habitat care), with three callouts above: rising sea, sinking land, changing sediment supply. Marked not a project map.",
+    "alt": "A schematic delta separates inland, estuary and coastal settings and links each to a different kind of possible adaptation.",
+    "src": "visuals/WG-08-B.svg",
+    "caption": "A Thinkerwell diagram, not a project map. Places in the same delta face different pressures and need different responses.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "NASA Science: What is climate change?",
+      "url": "https://science.nasa.gov/climate-change/what-is-climate-change/"
+    },
+    {
+      "label": "IPCC AR6 Working Group I, Chapter 12",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-12/"
+    },
+    {
+      "label": "World Bank: For Mekong Delta farmers, diversification is the key to climate resilience (2021)",
+      "url": "https://www.worldbank.org/en/news/feature/2021/10/21/for-mekong-delta-farmers-diversification-is-the-key-to-climate-resilience"
+    }
+  ],
+  "sensitiveNotes": [
+    "Climate change can worry learners. Keep to the evidence and to what communities are doing, and avoid any \"this place will disappear by year X\" claim. No personal climate pledge or project is needed."
+  ],
+  "educatorNotes": [
+    "Answer points for Write: compare keeping freshwater upstream with coping with salinity nearer the estuary, linked to different local conditions and livelihoods. Adaptation alone does not remove the need to limit warming.",
+    "Keep observed change, projected change and a project's reported activities apart. Don't present rice and shrimp farming, a seawall or mangroves as right for every household.",
+    "The World Bank account is a funder's description of its own project, not an independent evaluation. Check the exact IPCC passage before adding any numbers about subsidence."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

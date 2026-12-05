@@ -1,0 +1,180 @@
+{
+  "id": "wg-05-evidence-of-place-change",
+  "oldId": null,
+  "number": 3,
+  "section": "explaining-places",
+  "title": "How can we explain a changing coastline?",
+  "essentialQuestion": "How can we explain a changing coastline?",
+  "learningGoal": "Explain a recorded change in a shoreline with more than one source, link local evidence with wider decisions about land and building, and tell observation, explanation and uncertainty apart.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Two satellite images of Singapore, taken 45 years apart. Compare the coast in both before you read why it changed.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "Singapore on 17 October 1973, recorded by Landsat 1 (USGS Earthshots)",
+            "details": [
+              "A processed satellite image: its colours are not natural.",
+              "Clouds hide some areas.",
+              "It shows the surface, not why it later changed."
+            ]
+          },
+          {
+            "caption": "Singapore on 24 May 2018, recorded by Landsat 8 (USGS Earthshots)",
+            "details": [
+              "The same island, recorded by a newer satellite.",
+              "Coastal land reaches farther out in several places.",
+              "Project records, not the image, explain the purposes of new land."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Comparing images of a place",
+        "text": "Places can change while their names stay the same. A familiar coastline, road network or built-up area may look different in an older image. Geographers compare evidence from different dates to describe those changes. Before comparing, they check what the images show, when they were recorded and whether they cover the same area. An image published recently may contain observations made many years earlier.\n\nSingapore gives a real example. The US Geological Survey (USGS) Earthshots collection includes Landsat satellite images of Singapore from 17 October 1973 and 24 May 2018. They show changes along parts of the coast. These are processed images. Their colours help tell surface features apart, and they may not match what a person would see from an aeroplane. Different sensors and processing can also affect comparisons.",
+        "simpler": "Places change over time. Satellite images help us compare them. A satellite image is a picture taken from space. First check the dates and the area shown. Check what the colours mean. A new web page can show an old image.\n\nThe Singapore images were taken in 1973 and 2018. Parts of the coast reach farther out in the later image. The colours are processed. They can differ because of the cameras and methods used. A colour change alone does not prove that land changed."
+      },
+      {
+        "heading": "Explaining the change",
+        "text": "Singapore's official account explains that land reclamation created space for Changi Airport, Jurong Island and Tuas Port. Reclamation changes the shoreline by creating usable land where there was water. This written source helps explain a pattern that a satellite image alone cannot fully explain.\n\nScale changes the explanation too. A close view helps us describe one stretch of shore. A view of the whole island can link that change with airports, industrial areas and ports. A regional map shows Singapore beside wider shipping routes. Each view adds something different. Still, the wider view does not prove why one patch of coast changed; project records are needed for that.",
+        "simpler": "Singapore's official records explain land reclamation. Land reclamation means making new land where there was water. Singapore used new land for an airport, industry and ports. The images show what changed. The written source helps explain why.\n\nDifferent views help in different ways. A close view shows one stretch of coast. A view of the whole island links the change to airports and ports. A map of the region shows the shipping routes nearby."
+      },
+      {
+        "heading": "Observation, explanation and limits",
+        "text": "Observation and explanation do different jobs. \"The shoreline reaches farther into this area in the later image\" describes visible evidence. \"Land was created for a particular project\" needs records about that project. Neither statement tells us how every resident or coastal species was affected. Those questions need other kinds of evidence.\n\nA street photograph could add details too small to see from space. An official map might name the purpose of a developed area. Sources need not agree on everything to be useful, but differences should be explained. Careful accounts combine sources and state their limits. They make uncertainty clear where the evidence cannot answer a question.",
+        "simpler": "An observation says what we can see. An explanation says why it happened. We need more evidence to know how people or animals were affected.\n\nA street photo can show small details. An official map can show what a place is used for. A careful answer says what we can see and what a source explains. It also says what we still do not know."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "satellite image",
+        "forms": [
+          "satellite images"
+        ],
+        "definition": "A picture of Earth recorded by an instrument in space.",
+        "example": "The satellite image shows the coast from above."
+      },
+      {
+        "word": "land reclamation",
+        "definition": "Making usable land where there was water before.",
+        "example": "Land reclamation made space for a new port."
+      },
+      {
+        "word": "source",
+        "forms": [
+          "sources"
+        ],
+        "definition": "Where information comes from.",
+        "example": "The official account is a written source about the new land."
+      },
+      {
+        "word": "observation",
+        "forms": [
+          "observations"
+        ],
+        "definition": "A description of what evidence shows.",
+        "example": "My observation is that the coast reaches farther out in 2018."
+      },
+      {
+        "word": "evidence",
+        "definition": "Information used to support an explanation.",
+        "example": "The two images are evidence that the coast changed."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain one change in the shoreline that you can observe in the two images, using the written project account. Add one wider connection that helps explain why it matters. Three short sentences are enough.",
+    "sentenceStarters": [
+      "I can observe ...",
+      "The written source helps explain ...",
+      "This matters for a wider area because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I can observe that the coast in the south and east reaches farther out in the 2018 image than in the 1973 image. The written source helps explain this, because Singapore's official account says reclaimed land was used for places like Changi Airport and Tuas Port. This matters for a wider area because the port connects Singapore with shipping routes through the nearby straits. The images alone cannot tell us how the change affected people living nearby."
+  },
+  "speak": {
+    "partnerTask": "With a partner, explain why an image's date and colours matter when you compare two images.",
+    "independentTask": "Explain why an image's date and colours matter, using the two captions. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Name one question about the changing coast that these images cannot answer on their own.",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 3. You compared two dated images and used a written source to explain a changing coast."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Landsat 1 image of Singapore, 17 October 1973, from USGS EROS Earthshots: processed colours, some cloud.",
+    "alt": "Processed 1973 satellite view of Singapore, with a less extended southern and eastern coastline than in the paired 2018 view.",
+    "src": "visuals/WG-03-A.jpg",
+    "caption": "Singapore on 17 October 1973, recorded by Landsat 1. The colours are processed; compare the shoreline with the 2018 image, not the colours.",
+    "credit": {
+      "title": "Earthshots: Singapore, 1973",
+      "creator": "USGS / Landsat, via Earthshots",
+      "created": "17 October 1973",
+      "institution": null,
+      "sourceUrl": "https://eros.usgs.gov/earthshots/singapore",
+      "licence": "Public domain (USGS-produced Landsat imagery)",
+      "licenceUrl": null,
+      "changes": "Saved as a JPEG at its original size (1000×784 pixels)."
+    }
+  },
+  "secondVisual": {
+    "type": "photo",
+    "description": "Landsat 8 image of Singapore, 24 May 2018, from USGS EROS Earthshots: the same area as the 1973 image.",
+    "alt": "Processed 2018 satellite view of Singapore showing expanded coastal land and developed port and airport areas compared with 1973.",
+    "src": "visuals/WG-03-B.jpg",
+    "caption": "Singapore on 24 May 2018, recorded by Landsat 8. New coastal land is visible in several places; project records explain the purposes of particular developments.",
+    "credit": {
+      "title": "Earthshots: Singapore, 2018",
+      "creator": "USGS / Landsat, via Earthshots",
+      "created": "24 May 2018",
+      "institution": null,
+      "sourceUrl": "https://eros.usgs.gov/earthshots/singapore",
+      "licence": "Public domain (USGS-produced Landsat imagery)",
+      "licenceUrl": null,
+      "changes": "Saved as a JPEG at its original size (1000×783 pixels)."
+    }
+  },
+  "sources": [
+    {
+      "label": "USGS EROS: Earthshots, Singapore",
+      "url": "https://eros.usgs.gov/earthshots/singapore"
+    },
+    {
+      "label": "SG101: Land reclamation in Singapore",
+      "url": "https://www.sg101.gov.sg/resources/archives/environment-land-reclamation-in-singapore/"
+    },
+    {
+      "label": "International Maritime Organization: straits used for international navigation",
+      "url": "https://www.imo.org/en/mediacentre/hottopics/pages/faq-safety-of-straits-used-for-international-navigation-.aspx"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: an observable change; the separate official account linking reclamation with named infrastructure; one island-wide or regional connection. Don't accept invented area percentages, or images alone as proof of motives or of all social effects.",
+    "Different colours do not necessarily mean a place changed: sensors, processing, season, clouds and tides affect how an image looks. No percentage of reclaimed land or current land area is needed.",
+    "The Earthshots page is used for its images and dates only, not as a history of Singapore. SG101's account gives particular purposes of reclamation, not a full assessment of its effects on the environment."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

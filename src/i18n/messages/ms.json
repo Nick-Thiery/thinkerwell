@@ -491,9 +491,9 @@
       "intro": "Thinkerwell menawarkan kursus kajian sosial percuma dan sumber untuk pendidik, bagi belia di seluruh Asia Tenggara. Gunakannya bersama kumpulan pada peranti yang dikongsi atau dalam bentuk cetakan. Terokai kursus dan bahan pengajaran, atau hubungi kami tentang penggunaan Thinkerwell di tempat pembelajaran anda.",
       "honesty": "Thinkerwell ialah platform yang diterajui pelajar. Ia bukan badan amal atau pertubuhan bukan berasaskan keuntungan yang berdaftar.",
       "whatTitle": "Apa yang ditawarkan Thinkerwell",
-      "whatBody": "Empat kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun. Meneroka Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya dan kehidupan sivik. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara Merentasi Zaman: {southeastAsia} pelajaran tentang masa lalu rantau ini, daripada benda, peta dan surat yang sebenar. Seni, Seni Bina dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari seluruh dunia. Kebanyakan pelajaran mempunyai lima langkah: baca, tulis, cakap, tonton dan refleksi (empat jika pelajaran tiada video, seperti semua pelajaran dalam bahasa Indonesia, bahasa Melayu, Tiếng Việt dan ภาษาไทย). Semuanya berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu atau Tiếng Việt. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet.",
+      "whatBody": "Lima kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun. Meneroka Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya dan kehidupan sivik. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara Merentasi Zaman: {southeastAsia} pelajaran tentang masa lalu rantau ini, daripada benda, peta dan surat yang sebenar. Seni, Seni Bina dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari seluruh dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang cara tempat, manusia dan alam sekitar saling berkait. Kebanyakan pelajaran mempunyai lima langkah: baca, tulis, cakap, tonton dan refleksi (empat jika pelajaran tiada video, seperti semua pelajaran dalam bahasa Indonesia, bahasa Melayu, Tiếng Việt dan ภาษาไทย). Semuanya berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu atau Tiếng Việt. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet.",
       "getTitle": "Apa yang anda dapat",
-      "get1": "Keempat-empat kursus, percuma. Tiada akaun, tiada iklan dan tiada apa-apa yang dikunci.",
+      "get1": "Kelima-lima kursus, percuma. Tiada akaun, tiada iklan dan tiada apa-apa yang dikunci.",
       "get2": "Panduan guru untuk setiap pelajaran, skema jawapan untuk semakan bahagian, dan setiap pelajaran sedia untuk dicetak.",
       "get3": "Senarai semak untuk menyediakan setiap peranti, kad kod pelajar dan panduan sesi satu halaman untuk kakitangan.",
       "get4": "Jawapan kepada soalan anda, dan perubahan pada kursus berdasarkan maklum balas anda.",
@@ -1850,6 +1850,12 @@
     "switch": {
       "onBody": "Peranti ini kini memaparkan Seni, Seni Bina dan Masyarakat, sebuah kursus draf tentang apa yang boleh diajarkan oleh seni dan bangunan tentang masyarakat yang membuat, menggunakan dan menjaganya, melalui objek, lukisan, rumah dan jalan yang sebenar. Tiada orang lain yang melihatnya, dan tiada apa-apa tentangnya yang dihantar ke mana-mana. Kursus ini kekal hidup sehingga kamu mematikannya.",
       "reviewNote": "Kursus ini belum disemak. Seorang ahli sejarah seni masih perlu menyemak faktanya, dan sebuah organisasi rakan kongsi menyemak topik yang sensitif. Jangan gunakannya dengan pelajar lagi."
+    }
+  },
+  "worldGeography": {
+    "switch": {
+      "onBody": "Peranti ini kini memaparkan Geografi Dunia: Manusia dan Tempat, sebuah kursus draf tentang cara tempat, manusia dan alam sekitar saling berkait, melalui sungai, iklim, bandar, sumber dan hubungan global. Tiada orang lain yang melihatnya, dan tiada apa-apa tentangnya yang dihantar ke mana-mana. Kursus ini kekal hidup sehingga kamu mematikannya.",
+      "reviewNote": "Kursus ini belum disemak. Seorang guru geografi masih perlu menyemak faktanya, dan sebuah organisasi rakan kongsi menyemak topik sensitifnya. Jangan gunakannya dengan pelajar lagi."
     }
   },
   "privacy": {

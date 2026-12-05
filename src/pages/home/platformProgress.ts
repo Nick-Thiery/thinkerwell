@@ -25,7 +25,7 @@ export function courseCount(course: PlatformCourse, progress: ProgressByLessonId
   return { id: course.id, completed, total: course.lessonIds.length };
 }
 
-/** "N of 73 lessons completed": finished lessons over every lesson of every course shown. */
+/** "N of 91 lessons completed": finished lessons over every lesson of every course shown. */
 export function platformCount(courses: readonly PlatformCourse[], progress: ProgressByLessonId): { completed: number; total: number } {
   return courses.reduce(
     (sum, course) => {
