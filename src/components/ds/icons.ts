@@ -8,8 +8,10 @@
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   Award,
   BookOpen,
+  Calendar,
   Captions,
   Check,
   ChevronDown,
@@ -126,7 +128,10 @@ export type IconName =
   // Not in the design-system list: the links to a printable certificate.
   | 'Award'
   // Not in the design-system list: the educators' "Set up this device" checklist.
-  | 'ListChecks';
+  | 'ListChecks'
+  // Not in the design-system list: About's partner organisations (the date line and "Visit organisation").
+  | 'Calendar'
+  | 'ArrowUpRight';
 
 /**
  * Icon names that point along the reading direction and must be mirrored
@@ -138,6 +143,7 @@ export const DIRECTIONAL_ICONS: ReadonlySet<IconName> = new Set<IconName>([
   'ArrowLeft',
   'ChevronRight',
   'LogOut',
+  'ArrowUpRight',
 ]);
 
 export const ICONS: Record<IconName, LucideIcon> = {
@@ -197,4 +203,6 @@ export const ICONS: Record<IconName, LucideIcon> = {
   Upload,
   Award,
   ListChecks,
+  Calendar,
+  ArrowUpRight,
 };

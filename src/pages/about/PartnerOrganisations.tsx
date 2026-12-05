@@ -1,0 +1,67 @@
+import { Icon } from '../../components/ds';
+import { useI18n } from '../../i18n';
+import { PARTNERS, type Partner } from './partners';
+
+/** One organisation: its logo on a white tile, then its badge, name, place, description, date line and link. */
+function PartnerCard({ partner }: { partner: Partner }) {
+  const { t, formatDate } = useI18n();
+  const words = (part: 'name' | 'location' | 'description' | 'logoAlt') => t(`pages.about.partners.${partner.key}.${part}`);
+  const name = words('name');
+  const headingId = `about-partner-${partner.key}`;
+  return (
+    <article aria-labelledby={headingId} className="tw-about-partner">
+      <div className="tw-about-partner-logo">
+        <img src={partner.logo.src} alt={words('logoAlt')} width={partner.logo.width} height={partner.logo.height} />
+      </div>
+      <div className="tw-about-partner-text">
+        {partner.relationship ? <span className="tw-about-partner-badge">{t(`pages.about.partnerBadge.${partner.relationship}`)}</span> : null}
+        <h3 id={headingId} className="h2">
+          {name}
+        </h3>
+        <p className="tw-about-partner-place">{words('location')}</p>
+        <p>{words('description')}</p>
+        {partner.startsOn ? (
+          <p className="tw-about-partner-date">
+            <Icon name="Calendar" size={20} />
+            {t('pages.about.partnerStarting', { date: formatDate(partner.startsOn, { month: 'long', year: 'numeric' }) })}
+          </p>
+        ) : null}
+        <a
+          href={partner.website}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="tw-about-linkedin tw-about-partner-link"
+          aria-label={t('pages.about.partnerVisitLabel', { name })}
+        >
+          {t('pages.about.partnerVisit')}
+          <Icon name="ArrowUpRight" size={20} />
+        </a>
+      </div>
+    </article>
+  );
+}
+
+/**
+ * "Partner organisations" on About, under the team (Justin's brief of
+ * 5 December 2026): one wide card per organisation in ./partners.ts. Nothing
+ * is shown when the list is empty.
+ */
+export function PartnerOrganisations() {
+  const { t } = useI18n();
+  if (PARTNERS.length === 0) return null;
+  return (
+    <section aria-labelledby="about-partners" className="tw-about-team tw-about-partners">
+      <div className="tw-about-partners-head">
+        <h2 id="about-partners" className="h2">
+          {t('pages.about.partnersTitle')}
+        </h2>
+        <p>{t('pages.about.partnersIntro')}</p>
+      </div>
+      <div className="tw-about-partner-list">
+        {PARTNERS.map((partner) => (
+          <PartnerCard key={partner.key} partner={partner} />
+        ))}
+      </div>
+    </section>
+  );
+}

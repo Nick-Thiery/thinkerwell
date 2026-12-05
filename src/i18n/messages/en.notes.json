@@ -393,5 +393,15 @@
   "stages.write": "A lesson step's name. See the note on stages.read.",
   "videoReview.summaryLesson": "A line in the text the reviewer copies and sends to the team. {answer} is one of the three answers, or \"Not reviewed yet\".",
   "videoReview.title": "A page only for the people who review the local-language Watch videos (/review/videos), never linked and never seen by learners. {language} is the language's own name, \"Bahasa Indonesia\".",
-  "videoReview.use": "The reviewer's three answers: use the video as it is, use it with the changes they write, or don't use it."
+  "videoReview.use": "The reviewer's three answers: use the video as it is, use it with the changes they write, or don't use it.",
+  "pages.about.partnersTitle": "About: heading of the section under the team that lists the organisations working with Thinkerwell.",
+  "pages.about.partnersIntro": "About: one line under \"Partner organisations\". Use the word for youth, not \"young people\" (docs/content/PUBLIC_COPY.md).",
+  "pages.about.partnerBadge.pilot": "About: small yellow badge on a partner's card, for an organisation running a pilot with Thinkerwell.",
+  "pages.about.partnerStarting": "About: date line on a partner's card. {date} is the month and year, written by the app in the language on screen (for example \"January 2027\").",
+  "pages.about.partnerVisit": "About: button on a partner's card that opens the organisation's own website in a new tab.",
+  "pages.about.partnerVisitLabel": "About: what a screen reader says for \"Visit organisation\". {name} is the organisation's name.",
+  "pages.about.partners.ftd.name": "The organisation's own name. Keep it in English.",
+  "pages.about.partners.ftd.location": "Where Friends of Thai Daughters works.",
+  "pages.about.partners.ftd.description": "One sentence about Friends of Thai Daughters, written by the founders from the organisation's own website.",
+  "pages.about.partners.ftd.logoAlt": "Alt text for the organisation's logo."
 }
