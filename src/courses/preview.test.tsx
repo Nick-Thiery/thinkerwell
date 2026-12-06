@@ -30,17 +30,19 @@ describe('the courses every device shows', () => {
       '/course/digital-world',
       '/course/southeast-asia-through-time',
       '/course/art-architecture-society',
+      '/course/world-geography',
     ]);
     expect(links[0]).toHaveAttribute('aria-current', 'page');
     expect(links[1]).toHaveTextContent('Digital World');
     expect(links[3]).toHaveTextContent('Art, Architecture and Society');
+    expect(links[4]).toHaveTextContent('World Geography: People and Places');
     expect(choice).not.toHaveTextContent(/draft/i);
   });
 
   it('marks the course on screen in the choice on another course’s map', async () => {
     renderAt('/course/southeast-asia-through-time');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
-    expect(choice.querySelectorAll('a')).toHaveLength(4);
+    expect(choice.querySelectorAll('a')).toHaveLength(5);
     expect(screen.getByRole('link', { name: 'Southeast Asia Through Time' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeInTheDocument();
   });
@@ -63,6 +65,24 @@ describe('the courses every device shows', () => {
     expect(screen.getAllByText(/^Section check:/)).toHaveLength(4);
     expect(screen.queryByRole('heading', { name: 'For teachers' })).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: /Teacher guide, Lesson 3/ })).not.toBeInTheDocument();
+  });
+
+  it('says Exploring Our World is where to start and the others are focused courses (the handoff of December 2026)', async () => {
+    renderAt('/course');
+    await screen.findByRole('heading', { level: 1, name: 'Exploring Our World' });
+    expect(screen.getByText('Start here')).toBeInTheDocument();
+    expect(screen.getByText('An introduction to social studies')).toBeInTheDocument();
+    expect(screen.getByText(/^Exploring Our World is Thinkerwell's introductory social studies course/)).toBeInTheDocument();
+    expect(screen.queryByText('Focused course')).not.toBeInTheDocument();
+  });
+
+  it('shows World Geography as a focused course, with its learning-path note and its four section checks', async () => {
+    renderAt('/course/world-geography');
+    await screen.findByRole('heading', { level: 1, name: 'World Geography: People and Places' });
+    expect(screen.getByText('Focused course')).toBeInTheDocument();
+    expect(screen.queryByText('Start here')).not.toBeInTheDocument();
+    expect(screen.getByText(/^This focused course develops geographical ideas introduced in Exploring Our World/)).toBeInTheDocument();
+    expect(screen.getAllByText(/^Section check:/)).toHaveLength(4);
   });
 
   it('sends the old hidden address of a course to its map', async () => {
@@ -130,7 +150,7 @@ describe('the session', () => {
         <Probe />
       </LearnerSessionProvider>,
     );
-    const all = 'digital-world,southeast-asia-through-time,art-architecture-society';
+    const all = 'digital-world,southeast-asia-through-time,art-architecture-society,world-geography';
     expect(await screen.findByTestId('courses')).toHaveTextContent(all);
     await user.click(screen.getByRole('button', { name: 'off' }));
     expect(screen.getByTestId('courses')).toHaveTextContent(all);

@@ -1,0 +1,160 @@
+{
+  "section": "explaining-places",
+  "title": "Section check: Explaining places",
+  "intro": "6 questions about Lessons 1–3. Take your time. You can look back at the lessons and try again as often as you like.",
+  "questions": [
+    {
+      "id": "explaining-places-01",
+      "lesson": 1,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What does the legend on a map do?",
+      "options": [
+        {
+          "text": "It shows how far apart places are",
+          "correct": false,
+          "feedback": "Not quite. That is the job of the scale. The legend explains the map's symbols. Look back at Lesson 1."
+        },
+        {
+          "text": "It names the person who made the map",
+          "correct": false,
+          "feedback": "Not quite. A person who makes maps is a cartographer. The legend explains the symbols. Look back at Lesson 1."
+        },
+        {
+          "text": "It explains what the symbols mean",
+          "correct": true,
+          "feedback": "Yes. The legend tells you what each symbol on the map stands for."
+        }
+      ]
+    },
+    {
+      "id": "explaining-places-02",
+      "lesson": 1,
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up trip",
+        "body": "Mira wants to know how far she will walk from the library to the park. She has two maps of her town. One is a bus route diagram with stops spaced evenly. The other is a street map drawn to scale."
+      },
+      "question": "Which map should Mira use?",
+      "options": [
+        {
+          "text": "The street map drawn to scale",
+          "correct": true,
+          "feedback": "Yes. A scale map shows real distances. The route diagram only shows the order of stops."
+        },
+        {
+          "text": "The bus route diagram",
+          "correct": false,
+          "feedback": "Not quite. A route diagram is good for the order of stops, but its spacing does not show real distance. Look back at Lesson 1."
+        },
+        {
+          "text": "Either map, because they are the same",
+          "correct": false,
+          "feedback": "Not quite. Both maps are useful, but they answer different questions. Look back at Lesson 1."
+        }
+      ]
+    },
+    {
+      "id": "explaining-places-03",
+      "lesson": 2,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "What is a region?",
+      "options": [
+        {
+          "text": "Any country with its own government",
+          "correct": false,
+          "feedback": "Not quite. A country is a political area. A region is grouped by features people choose. Look back at Lesson 2."
+        },
+        {
+          "text": "An area grouped by chosen features",
+          "correct": true,
+          "feedback": "Yes. People can group places by climate, landforms, language or connections."
+        },
+        {
+          "text": "A group of countries that signed an agreement",
+          "correct": false,
+          "feedback": "Not quite. That describes an organisation, like ASEAN. A region is grouped by chosen features. Look back at Lesson 2."
+        }
+      ]
+    },
+    {
+      "id": "explaining-places-04",
+      "lesson": 2,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "A river basin map and a border map show the same area. Which question needs the basin map?",
+      "options": [
+        {
+          "text": "Which government looks after this town?",
+          "correct": false,
+          "feedback": "Not quite. Border maps show which government is responsible. Basin maps show where water drains. Look back at Lesson 2."
+        },
+        {
+          "text": "Where do the countries' borders meet?",
+          "correct": false,
+          "feedback": "Not quite. That is a question for a political map with borders. Look back at Lesson 2."
+        },
+        {
+          "text": "Which land drains into this river?",
+          "correct": true,
+          "feedback": "Yes. A basin map shows all the land whose water flows into one river system."
+        }
+      ]
+    },
+    {
+      "id": "explaining-places-05",
+      "lesson": 3,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What is land reclamation?",
+      "options": [
+        {
+          "text": "Making land where there was water",
+          "correct": true,
+          "feedback": "Yes. Singapore used land reclamation for places like Changi Airport and Tuas Port."
+        },
+        {
+          "text": "Taking land back from a neighbour country",
+          "correct": false,
+          "feedback": "Not quite. Reclamation is about making land from water, not taking land from others. Look back at Lesson 3."
+        },
+        {
+          "text": "Planting trees on land that was bare",
+          "correct": false,
+          "feedback": "Not quite. Planting trees is not reclamation. Reclamation makes land where water was. Look back at Lesson 3."
+        }
+      ]
+    },
+    {
+      "id": "explaining-places-06",
+      "lesson": 3,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "Two satellite images show a coast in 1973 and 2018. What can they show on their own?",
+      "options": [
+        {
+          "text": "Why each part of the coast changed",
+          "correct": false,
+          "feedback": "Not quite. To know why, you need other records, such as project records. Look back at Lesson 3."
+        },
+        {
+          "text": "That the shoreline looks different",
+          "correct": true,
+          "feedback": "Yes. The images can show a visible change. Explaining it needs other sources."
+        },
+        {
+          "text": "How every person nearby felt about it",
+          "correct": false,
+          "feedback": "Not quite. Satellite images cannot show feelings. Other kinds of evidence are needed. Look back at Lesson 3."
+        }
+      ]
+    }
+  ],
+  "results": {
+    "high": "Well done. You know how maps, regions and images help explain places.",
+    "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
+    "low": "Thank you for trying. Look back at Lessons 1–3, then try again whenever you like."
+  }
+}

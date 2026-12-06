@@ -1,0 +1,111 @@
+{
+  "title": "Vì sao con người sống ở nơi này nhiều hơn nơi khác?",
+  "essentialQuestion": "Vì sao con người sống ở nơi này nhiều hơn nơi khác?",
+  "learningGoal": "Phân biệt sự phân bố dân cư với mật độ dân số trung bình, dùng Java và Mông Cổ để giải thích vì sao một con số trung bình không mô tả được mọi nơi, và thấy đất đai cùng quyết định của con người tác động cùng nhau ra sao.",
+  "evidence": {
+    "question": "Một bức ảnh thành phố ở Mông Cổ, và một sơ đồ về hai khu vực có cùng số người. Hãy nghĩ xem một con số cho cả một quốc gia có thể che giấu điều gì.",
+    "cards": [
+      {
+        "title": "Hai hình trong bài học này",
+        "sources": [
+          {
+            "caption": "Ulaanbaatar, Mông Cổ, do Francisco Anzola chụp ngày 30 tháng 5 năm 2008",
+            "details": [
+              "Các tòa chung cư và đường phố, với đồi núi phía sau.",
+              "Bức ảnh cho thấy ở Mông Cổ có một thành phố đông đúc.",
+              "Nó không đo mật độ hay đếm số người."
+            ]
+          },
+          {
+            "caption": "Cùng một con số trung bình có thể che giấu những kiểu phân bố khác nhau: một sơ đồ của Thinkerwell",
+            "details": [
+              "Hai hình vuông bằng nhau, mỗi hình có 20 chấm, trải rộng hoặc tụm lại.",
+              "Một hình minh họa, không phải bản đồ về người thật.",
+              "Dựa trên cuộc tổng điều tra dân số năm 2020 của Indonesia, một báo cáo của UNDP và dữ liệu của Ngân hàng Thế giới."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Phân bố và mật độ",
+        "text": "Con người không sống rải đều trên khắp đất liền của Trái Đất. Một số nơi có nhiều khu dân cư nằm sát nhau. Những nơi khác có những vùng rộng lớn với khá ít cư dân thường trú. Phân bố dân cư mô tả quy luật này: con người sống ở đâu. Một bản đồ có thể giúp ta thấy những nơi tập trung đông người và những khoảng trống, nhưng tự quy luật đó không giải thích được nó đã hình thành như thế nào.\n\nMật độ dân số là số người trung bình trên một đơn vị diện tích đất, thường là một ki-lô-mét vuông. Hãy coi nó như việc chia đều dân số của một khu vực cho toàn bộ đất đai ở đó, để có thể so sánh các khu vực với nhau. Con người thực ra không sống trong những ô vuông cách đều nhau. Một con số trung bình của cả nước có thể gộp chung những khu phố đông đúc, ruộng đồng, núi non và rừng. Mật độ dân số cũng khác với cảnh chật chội bên trong một ngôi nhà hay một lớp học.",
+        "simpler": "Phân bố dân cư mô tả con người sống ở đâu. Ở một số nơi, nhiều người sống gần nhau. Ở những nơi khác, ít người sinh sống. Một bản đồ có thể cho thấy quy luật này. Nó không thể giải thích vì sao quy luật đó hình thành.\n\nMật độ dân số là một con số trung bình. Nó so sánh số người với diện tích đất. Con người thực ra không sống đều nhau trên mỗi ki-lô-mét vuông. Một con số trung bình có thể gộp cả thị trấn đông đúc, ruộng đồng và núi non."
+      },
+      {
+        "heading": "Java và Mông Cổ",
+        "text": "Indonesia là một ví dụ nổi bật về sự phân bố không đều. Cuộc tổng điều tra dân số năm 2020 của nước này cho thấy Java có 56,10% dân số cả nước, trên khoảng 7% diện tích đất. Những con số này mô tả năm 2020; chúng không phải một sự thật không bao giờ thay đổi về Indonesia. Chúng cho thấy dân cư tập trung rất đông trên một hòn đảo. Chúng không có nghĩa là mọi nơi trên đảo Java đều trông giống nhau.\n\nBây giờ hãy xem Mông Cổ. Một báo cáo năm 2024 của Chương trình Phát triển Liên Hợp Quốc mô tả một đất nước có mật độ dân số trung bình thấp, vậy mà khoảng một nửa dân số sống ở thủ đô Ulaanbaatar. Một đất nước thưa dân vẫn có thể có một thành phố đông đúc. Java là một hòn đảo còn Mông Cổ là một quốc gia, nên hai ví dụ này cho thấy những tỉ lệ không gian khác nhau, không phải một bảng xếp hạng đơn giản.\n\nĐể giải thích một quy luật phân bố dân cư, các nhà địa lí xem xét nhiều yếu tố cùng lúc. Nước, địa hình và khí hậu ảnh hưởng đến điều có thể làm được. Các tuyến giao thông, việc làm, dịch vụ công, việc định cư từ trước và các mối quan hệ của con người cũng quan trọng. Khi một nơi đã có đường sá và dịch vụ, nhiều người hơn có thể đến định cư quanh đó. Một bản đồ là điểm bắt đầu của một lời giải thích, không phải lí do để đoán rằng mọi người ở đó sống ra sao.",
+        "simpler": "Năm 2020, cuộc tổng điều tra dân số của Indonesia cho thấy hơn một nửa dân số nước này sống trên đảo Java. Java chỉ chiếm một phần nhỏ diện tích đất của cả nước. Điều này cho thấy dân cư tập trung rất đông. Nó không có nghĩa là mọi nơi trên đảo Java đều đông đúc.\n\nMột báo cáo năm 2024 của Liên Hợp Quốc cho biết Mông Cổ có mật độ dân số trung bình thấp. Nhưng khoảng một nửa dân số sống ở một thành phố là Ulaanbaatar. Vậy một nước nhìn chung ít dân vẫn có thể có một thành phố lớn. Bức ảnh thành phố giúp ta dễ thấy điều này hơn. Nó không đo dân số.\n\nNước và đất đai có thể định hình nơi con người sống. Việc làm, đường sá, dịch vụ và lịch sử cũng vậy. Một bản đồ cho thấy một quy luật. Ta cần thêm bằng chứng để giải thích nó."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "phân bố dân cư",
+        "definition": "Quy luật về việc con người sống ở đâu.",
+        "example": "Bản đồ cho thấy sự phân bố dân cư của Indonesia."
+      },
+      {
+        "word": "mật độ dân số",
+        "definition": "Số người so với diện tích của một khu vực.",
+        "example": "Mông Cổ có mật độ dân số thấp."
+      },
+      {
+        "word": "trung bình",
+        "definition": "Một con số tóm tắt cả một tập hợp hay cả một khu vực.",
+        "example": "Con số trung bình che giấu thành phố đông đúc."
+      },
+      {
+        "word": "tập trung",
+        "definition": "Nhiều người hoặc nhiều thứ dồn lại ở một nơi.",
+        "example": "Dân cư tập trung đông trên đảo Java."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Trong hai hoặc ba câu, hãy giải thích vì sao Mông Cổ có thể có mật độ dân số cả nước thấp mà vẫn có một thành phố lớn.",
+    "sentenceStarters": [
+      "Con số trung bình của cả nước có thể thấp ngay cả khi ...",
+      "Điều này là vì ..."
+    ],
+    "example": "Con số trung bình của cả nước có thể thấp ngay cả khi một thành phố rất đông đúc. Mật độ dân số của Mông Cổ được tính bằng cách chia toàn bộ dân số cho toàn bộ diện tích đất, và phần lớn đất đó có ít người ở. Điều này là vì khoảng một nửa dân số sống ở Ulaanbaatar, nên dân cư tập trung ở một nơi. Con số trung bình che giấu quy luật này. Một bản đồ dân cư sẽ cho thấy con người thực sự sống ở đâu rõ hơn một con số của cả nước."
+  },
+  "speak": {
+    "partnerTask": "Cùng một bạn học, hãy mô tả một bản đồ dân cư cho biết thêm điều gì so với tổng dân số của một nước.",
+    "independentTask": "Hãy giải thích sự khác nhau giữa phân bố và mật độ, dùng sơ đồ các chấm. Hãy nói thành tiếng hoặc gõ ra."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Một điều bản đồ dân cư có thể cho thấy là ... Một điều mình vẫn cần tìm hiểu là ..."
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 9. Bạn đã phân biệt phân bố dân cư với mật độ dân số và so sánh Java với Mông Cổ."
+  },
+  "visual": {
+    "alt": "Các tòa chung cư, đường phố và những tòa nhà khác ở Ulaanbaatar, với đồi núi phía sau.",
+    "caption": "Ulaanbaatar, chụp vào tháng 5 năm 2008. Một thành phố đông đúc có thể nằm trong một đất nước có mật độ trung bình thấp; bức ảnh không đo mật độ."
+  },
+  "secondVisual": {
+    "alt": "Hai hình vuông bằng nhau có cùng số chấm; một hình rải các chấm khắp khu vực, hình kia gom chúng lại với nhau.",
+    "caption": "Một hình minh họa của Thinkerwell, không phải bản đồ về người thật. Hai khu vực có thể có cùng mật độ trung bình trong khi con người phân bố rất khác nhau."
+  },
+  "sources": [
+    {
+      "label": "Cabinet Secretariat of Indonesia: 2020 population census results (in Indonesian) (Ban Thư kí Nội các Indonesia: kết quả tổng điều tra dân số năm 2020, bằng tiếng Indonesia)"
+    },
+    {
+      "label": "UNDP Mongolia: National Human Development Paper 2024 (UNDP Mông Cổ: Báo cáo Phát triển Con người Quốc gia 2024)"
+    },
+    {
+      "label": "World Bank: Population density indicator (Ngân hàng Thế giới: chỉ số mật độ dân số)"
+    }
+  ],
+  "educatorNotes": [
+    "Ý trả lời cho phần Viết: mật độ dân số cả nước là con số trung bình trên toàn bộ diện tích đất; dân cư có thể tập trung ở Ulaanbaatar trong khi những vùng khác có ít người ở hơn. Không cần phép tính nào.",
+    "Hãy ngăn ý nghĩ cho rằng đông dân nghĩa là quy hoạch kém còn thưa dân nghĩa là trống trải hay không được sử dụng: đất đai có thể được dùng theo những cách mà một bản đồ khu dân cư không cho thấy.",
+    "Tỉ lệ của Java (56,10% dân số trên khoảng 7% diện tích đất) lấy từ cuộc tổng điều tra dân số năm 2020, không phải một ước tính hiện nay. Đừng so sánh tổng số của một hòn đảo với mật độ của một quốc gia như thể đó là cùng một thước đo."
+  ]
+}

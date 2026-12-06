@@ -154,7 +154,7 @@ describe('a language that is not ready (Vietnamese, a hidden preview)', () => {
 describe('preview courses', () => {
   it('are recorded apart from Our World: in English, Indonesian, Malay and Vietnamese, each course on its own', async () => {
     const { courseUtterances, listenUtterances, SKIPPED_COURSES } = await import('./utterances.ts');
-    expect(SKIPPED_COURSES).toEqual([]);
+    expect(SKIPPED_COURSES).toEqual(['world-geography']);
     for (const language of listenUtterances()) {
       expect(language.sections.filter((section) => /^(dw|sat|aas)-/.test(section.key))).toEqual([]);
     }

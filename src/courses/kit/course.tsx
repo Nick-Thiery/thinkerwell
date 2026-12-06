@@ -24,6 +24,8 @@ export interface PreviewCourseConfig {
   readonly wordKeys: {
     readonly switchOnBody: MessageKey;
     readonly switchReviewNote: MessageKey;
+    /** How it builds on Exploring Our World, under its description (World Geography's), or nothing. */
+    readonly pathNote?: MessageKey;
   };
   /** Its icon in the course choice. */
   readonly icon: IconName;

@@ -2,6 +2,7 @@ import { sectionCheckPath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
 import { CourseOverview } from '../../pages/course/CourseOverview';
 import { useLessonContent } from '../../content/useContent';
+import { useI18n } from '../../i18n';
 import { usePreviewCourse } from './course';
 
 /**
@@ -13,6 +14,7 @@ import { usePreviewCourse } from './course';
  * at the bottom of this page.
  */
 export function CourseMap() {
+  const { t } = useI18n();
   const preview = usePreviewCourse();
   const content = useLessonContent();
   const course = content.getCourse();
@@ -23,6 +25,8 @@ export function CourseMap() {
       courseId={preview.id}
       title={course.course.title}
       description={course.course.description}
+      kind="focused"
+      pathNote={preview.wordKeys.pathNote ? t(preview.wordKeys.pathNote) : undefined}
       sections={sections}
       lessons={content.getLessons()}
       sectionLessons={content.getSectionLessons}

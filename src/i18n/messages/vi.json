@@ -321,6 +321,15 @@
         "resumeLesson": "Tiếp tục bài học",
         "startLesson": "Bắt đầu bài học",
         "coursesTitle": "Các khóa học của bạn",
+        "coursesLead": "Bắt đầu từ nền tảng. Tìm hiểu sâu hơn một môn học.",
+        "coursesIntro": "Khám phá thế giới của chúng ta giới thiệu những ý chính của môn khoa học xã hội. Các khóa học chuyên sâu của chúng tôi xây dựng trên nền tảng này, đi sâu hơn vào từng môn học và từng nơi chốn. Hãy bắt đầu với khóa nhập môn, hoặc chọn một môn bạn thích.",
+        "courseDescriptions": {
+          "ourWorld": "Khám phá nền tảng của lịch sử, địa lí, văn hóa và đời sống công dân qua những bài học dễ tiếp cận.",
+          "digitalWorld": "Tìm hiểu AI đến từ đâu, ai tạo ra nó, nó thay đổi cuộc sống hằng ngày ra sao và ai quyết định cách dùng nó.",
+          "southeastAsia": "Tìm hiểu quá khứ của Đông Nam Á qua những đồ vật, bản đồ, bức ảnh và lá thư có thật.",
+          "artArchitecture": "Khám phá cách các cộng đồng thể hiện niềm tin, bản sắc và quyền lực qua nghệ thuật và công trình.",
+          "worldGeography": "Hiểu sâu hơn cách các nơi vận hành qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Khám phá những trường hợp ở Đông Nam Á cùng các so sánh trên khắp thế giới."
+        },
         "courseCount": {
           "other": "{completed} trên {total} bài học"
         },
@@ -338,6 +347,10 @@
     "course": {
       "title": "Khám phá thế giới của chúng ta",
       "eyebrow": "Khóa học",
+      "introEyebrow": "Giới thiệu về môn khoa học xã hội",
+      "introBody": "Khám phá thế giới của chúng ta là khóa học khoa học xã hội nhập môn của Thinkerwell. Khóa học giới thiệu những ý tưởng và kĩ năng dùng trong lịch sử, địa lí, văn hóa và đời sống công dân. Sau đó, bạn có thể tìm hiểu sâu hơn một môn qua các khóa học chuyên sâu của chúng tôi.",
+      "startHereBadge": "Bắt đầu từ đây",
+      "focusedBadge": "Khóa học chuyên sâu",
       "description": "Tìm hiểu cách con người, địa điểm, cộng đồng và các quyết định định hình thế giới quanh ta.",
       "lessonsBadge": {
         "other": "{count} bài học"
@@ -475,6 +488,7 @@
       "setupDevice": "Thiết lập một thiết bị",
       "overview": "Xem phần giới thiệu một phút (không bắt buộc)",
       "materialsTitle": "Tài liệu giảng dạy",
+      "coursesBody": "Thinkerwell gồm một khóa học khoa học xã hội nhập môn và các khóa học chuyên sâu về từng môn. Khám phá thế giới của chúng ta xây dựng nền tảng chung, còn các khóa học chuyên sâu phát triển kiến thức qua những giải thích chi tiết hơn, ví dụ có thật và các bài học gắn kết với nhau. Mọi khóa học đều dạy theo cách dễ tiếp cận cho thanh thiếu niên khoảng 10 đến 17 tuổi.",
       "guidesTitle": "Hướng dẫn giáo viên và đáp án",
       "guidesBody": "Một hướng dẫn giáo viên cho mọi bài học của mọi khóa học, kèm kế hoạch buổi học và đáp án; mọi bài học đều sẵn sàng để in; và một bản đáp án cho từng bài ôn tập phần.",
       "guidesCta": "Mở danh sách",
@@ -491,9 +505,9 @@
       "intro": "Thinkerwell có các khóa học khoa học xã hội miễn phí và tài liệu cho nhà giáo dục, dành cho thanh thiếu niên trên khắp Đông Nam Á. Hãy dùng chúng với một nhóm trên các thiết bị dùng chung hoặc trên giấy. Khám phá các khóa học và tài liệu giảng dạy, hoặc liên hệ với chúng tôi về việc dùng Thinkerwell trong không gian học tập của bạn.",
       "honesty": "Thinkerwell là một nền tảng do học sinh dẫn dắt. Đây không phải là tổ chức từ thiện đã đăng ký, cũng không phải tổ chức phi lợi nhuận đã đăng ký.",
       "whatTitle": "Thinkerwell có gì",
-      "whatBody": "Bốn khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
+      "whatBody": "Năm khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
       "getTitle": "Bạn nhận được gì",
-      "get1": "Cả bốn khóa học, miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
+      "get1": "Cả năm khóa học, miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
       "get2": "Một hướng dẫn giáo viên cho mỗi bài học, đáp án cho các bài ôn tập phần, và mọi bài học đều sẵn sàng để in.",
       "get3": "Một danh sách kiểm tra để thiết lập từng thiết bị, thẻ mã người học và một hướng dẫn buổi học một trang cho nhân viên.",
       "get4": "Giải đáp thắc mắc của bạn, và điều chỉnh khóa học dựa trên những gì bạn cho chúng tôi biết.",
@@ -1867,6 +1881,13 @@
       "onBody": "Thiết bị này giờ hiển thị Art, Architecture and Society, một khóa học nháp về những gì nghệ thuật và công trình kiến trúc cho ta biết về các xã hội đã tạo ra, sử dụng và gìn giữ chúng, qua đồ vật, tranh, nhà cửa và đường phố có thật. Không ai khác nhìn thấy nó, và không có gì về nó được gửi đi đâu. Nó vẫn bật cho đến khi bạn tắt.",
       "reviewNote": "Khóa học chưa được xem xét. Một nhà sử học nghệ thuật vẫn cần kiểm tra các dữ kiện, và một tổ chức đối tác kiểm tra các chủ đề nhạy cảm. Đừng dùng với học sinh lúc này."
     }
+  },
+  "worldGeography": {
+    "switch": {
+      "onBody": "Thiết bị này giờ hiển thị Địa lí thế giới: Con người và nơi chốn, một khóa học nháp về cách nơi chốn, con người và môi trường gắn kết với nhau, qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Không ai khác nhìn thấy nó, và không có gì về nó được gửi đi đâu. Nó vẫn bật cho đến khi bạn tắt.",
+      "reviewNote": "Khóa học chưa được xem xét. Một giáo viên địa lí vẫn cần kiểm tra các dữ kiện, và một tổ chức đối tác cần kiểm tra các chủ đề nhạy cảm. Chưa dùng với người học."
+    },
+    "pathNote": "Khóa học chuyên sâu này phát triển những ý tưởng địa lí đã được giới thiệu trong Khám phá thế giới của chúng ta. Bạn có thể bắt đầu ngay tại đây; những đoạn ôn ngắn sẽ giải thích phần nền tảng khi bạn cần."
   },
   "privacy": {
     "title": "Quyền riêng tư & Bảo vệ trẻ em",

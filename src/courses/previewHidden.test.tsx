@@ -43,7 +43,7 @@ describe('a course that is not open', () => {
     renderAt('/course');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
     expect(choice).not.toHaveTextContent('Digital World');
-    expect(choice.querySelectorAll('a')).toHaveLength(3);
+    expect(choice.querySelectorAll('a')).toHaveLength(4);
   });
 
   it('turns on at its hidden address, saved for this device, and then shows in the choice', async () => {

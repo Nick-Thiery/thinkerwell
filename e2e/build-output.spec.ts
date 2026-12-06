@@ -84,7 +84,7 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
  * Educators page, the session guide, the consent form and information sheet, the setup checklist) and the paper
  * session record and feedback sheet (a page in the Educators chunk and its words), all in English, Indonesian and Malay.
  * Raised to 872 kB on 10 November 2026: 870.8 kB with Justin's course layout brief (+34.7 kB). 29.6 kB of it is data the
- * build makes from the courses' own files so the Teacher guides and Credits pages can list all 73 lessons offline without
+ * build makes from the courses' own files so the Teacher guides and Credits pages can list all 91 lessons offline without
  * downloading a course: every lesson's sources in three languages and every picture's credit (a chunk of 26.1 kB Brotli,
  * loaded only by Credits) and the outline of the three other courses (3.5 kB, loaded by the guides and the learner Home).
  * The rest is the pages' code and words in three languages (docs/notes/slow-internet.md).
@@ -105,8 +105,14 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
  * lessons and section checks (a 99 kB chunk), its 24 translated lesson pictures (50 kB), Sarabun's Thai letters (6 font
  * files, 51 kB, loaded only while Thai is shown) and the courses' Thai titles and credits in the build records (16 kB).
  * None of it reaches a first visit (docs/notes/slow-internet.md, "Thai on").
+ *
+ * Raised to 1,510 kB in December 2026 (measured 1,506.1 kB) for World Geography: People and Places. Its lessons,
+ * pictures and words are never precached; what grew is the build-time outline and credits records the Teacher guides,
+ * Credits and the learner Home read offline (now 9.1 kB and 52.3 kB with Brotli: its 18 lessons' titles and sources in
+ * five languages and 25 picture credits), and For organisations' copy for a fifth course in five languages
+ * (docs/notes/slow-internet.md, "World Geography").
  */
-const PRECACHE_BUDGET = 1_495_000;
+const PRECACHE_BUDGET = 1_510_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
@@ -155,8 +161,11 @@ const PRECACHE_BUDGET = 1_495_000;
  * first chunk) carried the educator and organisation copy for four courses.
  * Raised to 232.5 kB on 10 November 2026: 231.6 kB with the new learner Home (the progress over all courses, the one
  * "where to go next" card, the course rows) and the overview every course now shares. The course data itself is not in it.
+ * Raised to 233.5 kB in December 2026: 232.9 kB once en.json (in the first chunk) carried the World Geography handoff's
+ * wording for where to start (the catalogue line and paragraph, a description and badge for each course, Exploring Our
+ * World's course-page paragraph) and a fifth course's name in the build-time catalog. No course code or lesson is in it.
  */
-const FIRST_VISIT_HOME_BUDGET = 232_500;
+const FIRST_VISIT_HOME_BUDGET = 233_500;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 
@@ -235,6 +244,8 @@ const DIGITAL_WORLD = [
 const SOUTHEAST_ASIA = ['Southeast Asia Through Time is new. A historian', 'SAT01-photo'];
 // Art, Architecture and Society, the third: the same rule.
 const ART_ARCHITECTURE = ['Art, Architecture and Society is new. An art historian', 'AAS-01-A'];
+// World Geography: People and Places, the fourth: the same rule.
+const WORLD_GEOGRAPHY = ['A geography teacher still needs to check its facts', 'WG-01-A'];
 
 // Vietnamese is offered since 11 November 2026 (ready: true, docs/notes/languages.md), like Indonesian and Malay: its
 // messages, lessons and pictures are built into assets/locales/vi/ and its font into assets/fonts-vietnamese/, and
@@ -269,7 +280,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect(urls.filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of urls.filter((u) => TEXT.test(u))) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   const origin = new URL(baseURL ?? 'http://localhost').origin;
@@ -285,7 +296,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect([...firstVisit].filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of [...firstVisit].filter((u) => TEXT.test(u) || u === '/')) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   // The words are real: with the preview on, they arrive from assets/preview/.

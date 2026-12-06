@@ -17,6 +17,15 @@ export interface CourseOverviewProps {
   courseId: string;
   title: string;
   description: string;
+  /**
+   * Where the course sits on the platform (the handoff of December 2026):
+   * Exploring Our World is the introduction ("Start here"), every other
+   * course a focused course. The introduction's eyebrow and paragraph are
+   * interface words, shown instead of "The course" and its description.
+   */
+  kind: 'introduction' | 'focused';
+  /** A focused course's note on how it builds on Exploring Our World (World Geography's), or nothing. */
+  pathNote?: string;
   sections: readonly OverviewSection[];
   lessons: readonly OverviewLesson[];
   /** A section's lessons, in order. */
@@ -44,6 +53,8 @@ export function CourseOverview({
   courseId,
   title,
   description,
+  kind,
+  pathNote,
   sections,
   lessons,
   sectionLessons,
@@ -155,14 +166,28 @@ export function CourseOverview({
     <div className="tw-course-page">
       <CourseChoice current={courseId} />
       <header className="tw-course-intro">
-        <span className="eyebrow">{t('pages.course.eyebrow')}</span>
+        <span className="eyebrow">{t(kind === 'introduction' ? 'pages.course.introEyebrow' : 'pages.course.eyebrow')}</span>
         <h1 className="h1" tabIndex={-1} {...contentLang}>
           {title}
         </h1>
-        <p className="body-lg" {...contentLang}>
-          {description}
-        </p>
+        {kind === 'introduction' ? (
+          <p className="body-lg">{t('pages.course.introBody')}</p>
+        ) : (
+          <p className="body-lg" {...contentLang}>
+            {description}
+          </p>
+        )}
+        {pathNote ? <p className="tw-course-path-note">{pathNote}</p> : null}
         <div className="tw-course-badges">
+          {kind === 'introduction' ? (
+            <Badge tone="ink" icon="Sprout">
+              {t('pages.course.startHereBadge')}
+            </Badge>
+          ) : (
+            <Badge tone="outline" icon="Target">
+              {t('pages.course.focusedBadge')}
+            </Badge>
+          )}
           <Badge tone="outline" icon="BookOpen">
             {t('pages.course.lessonsBadge', { count: lessons.length })}
           </Badge>

@@ -34,6 +34,7 @@ describe('the session record and feedback sheet', () => {
       'Digital World',
       'Southeast Asia Through Time',
       'Art, Architecture and Society',
+      'World Geography: People and Places',
     ]);
     expect(within(table).getAllByRole('columnheader').map((cell) => cell.textContent)).toEqual(['Course', 'Lesson numbers used', 'Sessions']);
   });

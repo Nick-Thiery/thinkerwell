@@ -168,6 +168,7 @@ export function EducatorsPage() {
           <h2 id="materials-title" className="h3">
             {t('pages.educators.materialsTitle')}
           </h2>
+          <p>{t('pages.educators.coursesBody')}</p>
           <p className="tw-edu-card-lead">{t('pages.educators.guidesTitle')}</p>
           <p>{t('pages.educators.guidesBody')}</p>
           <Button variant="secondary" icon="GraduationCap" href={guidesPath()} className="tw-edu-card-action">

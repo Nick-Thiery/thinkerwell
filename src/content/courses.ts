@@ -94,6 +94,16 @@ export const COURSES: readonly CourseDefinition[] = [
     messages: 'artArchitecture',
     sectionIds: ['objects-making-power', 'buildings-belief-places', 'stories-lives-memory', 'museums-heritage-connections'],
   },
+  {
+    id: 'world-geography',
+    dir: 'courses/world-geography',
+    preview: true,
+    open: true,
+    icon: 'Globe',
+    lessonIdPrefix: 'wg-',
+    messages: 'worldGeography',
+    sectionIds: ['explaining-places', 'land-water-climate', 'population-movement-cities', 'resources-global-connections'],
+  },
 ];
 
 /** The courses every device shows (`open`), Our World first, then the others in order. */

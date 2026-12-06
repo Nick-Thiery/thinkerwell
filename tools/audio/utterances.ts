@@ -31,10 +31,11 @@ export const ROOT = path.resolve(import.meta.dirname, '..', '..');
 
 /**
  * Courses with no recordings yet, on purpose: Listen uses the device's voice
- * for them. Empty since 8 November 2026, when Art, Architecture and Society was
- * recorded; add a new course here until its English and translations are settled.
+ * for them. Art, Architecture and Society was recorded on 8 November 2026;
+ * World Geography: People and Places (December 2026) waits for its English and
+ * translations to be settled and for a computer that can run the voice models.
  */
-export const SKIPPED_COURSES: readonly string[] = [];
+export const SKIPPED_COURSES: readonly string[] = ['world-geography'];
 
 /** The preview courses, whose recordings are kept apart from Our World's (courseUtterances). */
 export const RECORDED_COURSES: readonly CourseDefinition[] = COURSES.filter(

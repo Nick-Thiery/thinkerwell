@@ -1,0 +1,171 @@
+{
+  "id": "wg-09-mountains-volcanoes-and-living-with-risk",
+  "oldId": null,
+  "number": 7,
+  "section": "land-water-climate",
+  "title": "Why do people live near mountains and volcanoes?",
+  "essentialQuestion": "Why do people live near mountains and volcanoes?",
+  "learningGoal": "Explain subduction simply, and tell a natural hazard apart from the social conditions that shape disaster risk.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A photo of Mount Merapi in Java, and a cross-section of what happens far below a volcano. Link what you can see with what you cannot.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "Mount Merapi, central Java, photographed by Jack Lockwood (USGS) on 6 September 1982",
+            "details": [
+              "A steep volcanic cone above wooded land.",
+              "A historical photo, not a view of a current eruption.",
+              "It cannot show what happens underground."
+            ]
+          },
+          {
+            "caption": "Subduction beneath a volcanic landscape: a Thinkerwell diagram",
+            "details": [
+              "One plate moving beneath another, and magma rising to a volcano.",
+              "Based on US Geological Survey explanations.",
+              "Simplified and not to scale: not a cross-section through Merapi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Plates, mountains and volcanoes",
+        "text": "Earth's outer rocky shell is divided into tectonic plates that move slowly. At some boundaries, one plate moves beneath another. This process is called subduction. These movements can produce earthquakes, mountain building and volcanoes. Mountains do not all form in the same way, and not every earthquake produces an eruption.\n\nJava in Indonesia lies near a subduction boundary. The US Geological Survey explains that movement beneath this region helps account for both its earthquakes and its volcanoes, including Merapi. They belong to a wider geological setting. A nearby earthquake and an eruption are not automatically directly linked.\n\nAcross the Pacific, along western South America, the Nazca Plate moves beneath the South American Plate. The Survey describes this as a driver of the rise of the Andes and of volcanoes along much of the mountain chain. Indonesia and the Andes are different places, but studying both reveals a shared kind of process. Their settlements, histories and public institutions are not the same.",
+        "simpler": "Earth's outer rocky shell is broken into big pieces called tectonic plates. They move very slowly. In some places, one plate moves under another. This is called subduction. It can lead to earthquakes, volcanoes and new mountains.\n\nJava, where Merapi is, lies near a subduction boundary. The Andes in South America are also linked to subduction. These places share one kind of process. But their land and their communities are different. Not every mountain forms in the same way."
+      },
+      {
+        "heading": "Living with risk",
+        "text": "Volcanic landscapes can have fertile soils once volcanic materials break down over time. Some also have energy resources or places that visitors come to see. They are people's homes too, with family ties, work and cultural meaning. Moving away may be difficult or costly. Living there is not proof that residents do not understand the danger.\n\nA hazard is a process or event that could cause harm. Disaster risk also depends on who and what is exposed, how vulnerable they are, and their capacity to prepare and respond. Building quality, monitoring, warnings people can use and public services can all change what happens. Physical geography helps explain where a hazard happens; social geography helps explain its consequences.",
+        "simpler": "People may live near volcanoes because of their homes, families, farms or work. The soil can be rich. Moving away can be hard. Living there does not mean people do not understand the danger.\n\nA hazard is something that could cause harm. The harm also depends on who is exposed, or in its way. It depends on buildings, warnings and services too. Capacity means the skills and resources people have to prepare and respond. So the same event can have different results in different places."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tectonic plate",
+        "forms": [
+          "tectonic plates"
+        ],
+        "definition": "A huge, slowly moving piece of Earth's rocky outer shell.",
+        "example": "Java lies near the edge of a tectonic plate."
+      },
+      {
+        "word": "subduction",
+        "definition": "When one tectonic plate moves down beneath another.",
+        "example": "Subduction helps explain the volcanoes of Java."
+      },
+      {
+        "word": "hazard",
+        "forms": [
+          "hazards"
+        ],
+        "definition": "A process or event that could cause harm.",
+        "example": "An eruption is a hazard for nearby villages."
+      },
+      {
+        "word": "exposure",
+        "forms": [
+          "exposed"
+        ],
+        "definition": "Being in a place where a hazard could affect you.",
+        "example": "Homes close to the volcano are exposed to ash."
+      },
+      {
+        "word": "capacity",
+        "definition": "The skills and resources people have to prepare and respond.",
+        "example": "Good warnings give a town more capacity to act in time."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Give one physical explanation and one social explanation that help us understand risk in a volcanic region.",
+    "sentenceStarters": [
+      "One physical explanation is ...",
+      "One social condition that matters is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "One physical explanation is subduction. In Java, one plate moves beneath another, and this helps explain why there are volcanoes such as Merapi. One social condition that matters is how well people can prepare. If there is good monitoring and warnings that everyone can understand, people have more capacity to respond in time. Strong buildings and public services can also reduce harm. So the hazard comes from the Earth, but the risk also depends on people's situations."
+  },
+  "speak": {
+    "partnerTask": "With a partner, explain one way Java and the Andes are alike and one way they are different.",
+    "independentTask": "Explain one similarity and one difference between Java and the Andes, using the diagram and the reading. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What is missing if we explain a disaster only by naming the natural hazard?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 7. You explained how subduction builds volcanic landscapes and why risk also depends on people's situations."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Jack Lockwood's photograph of Mount Merapi, central Java, 6 September 1982 (USGS, public domain).",
+    "alt": "Merapi's steep volcanic cone rises above wooded land in central Java.",
+    "src": "visuals/WG-07-A.jpg",
+    "caption": "Mount Merapi, central Java, photographed by Jack Lockwood in 1982. The diagram explains what happens far below the surface.",
+    "credit": {
+      "title": "Indonesia pays heavy price for proximity to plate boundary (Merapi)",
+      "creator": "Jack Lockwood / USGS",
+      "created": "6 September 1982",
+      "institution": null,
+      "sourceUrl": "https://www.usgs.gov/media/images/indonesia-pays-heavy-price-proximity-plate-boundary",
+      "licence": "Public domain (USGS photograph)",
+      "licenceUrl": null,
+      "changes": "Saved as a JPEG at its original size (350×229 pixels)."
+    }
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Thinkerwell diagram (brief G04): a simplified subduction boundary in cross-section. An oceanic plate bends down beneath an overriding plate; the mantle is shown solid, and magma rises from above the descending plate to a volcano. Marked not to scale.",
+    "alt": "An oceanic plate bends downward beneath another plate while magma rises through the overriding plate towards a volcano.",
+    "src": "visuals/WG-07-B.svg",
+    "caption": "A Thinkerwell diagram, simplified and not to scale. At a subduction boundary one plate moves beneath another, and magma can rise to form volcanoes.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "USGS Volcano Watch: Indonesia pays heavy price for proximity to plate boundary",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-indonesia-pays-heavy-price-proximity-plate-boundary"
+    },
+    {
+      "label": "USGS: Seismotectonics of South America (Nazca Plate region)",
+      "url": "https://www.usgs.gov/publications/seismicity-earth-1900-2013-seismotectonics-south-america-nazca-plate-region"
+    },
+    {
+      "label": "British Geological Survey: Living with volcanoes",
+      "url": "https://www.bgs.ac.uk/discovering-geology/earth-hazards/volcanoes/living-with-volcanoes/"
+    },
+    {
+      "label": "UNDRR: Disaster risk",
+      "url": "https://www.undrr.org/terminology/disaster-risk"
+    }
+  ],
+  "sensitiveNotes": [
+    "The lesson is about earthquakes, eruptions and disaster risk. Some learners may have lived through a disaster: never ask for disaster stories, let anyone pass, and follow local official safety guidance outside this lesson."
+  ],
+  "educatorNotes": [
+    "Answer points for Write: a physical explanation can name subduction; a social one can name buildings, monitoring, warnings, public services or resources. Neither means the exact time of an earthquake can be predicted.",
+    "Teach monitoring without claiming that earthquakes can be predicted precisely. Don't teach a multiplication formula for risk: hazard, exposure, vulnerability and capacity interact (UNDRR).",
+    "The 2006 USGS article is historical context: its emergency status and casualty figures are not current information. The Merapi photo is from 1982."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

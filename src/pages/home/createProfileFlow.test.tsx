@@ -44,8 +44,9 @@ describe('creating a profile', () => {
     await user.click(screen.getByRole('button', { name: 'Create profile' }));
 
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Amina' })).toBeInTheDocument();
-    expect(screen.getByText('0 of 73 lessons completed')).toBeInTheDocument();
-    expect(screen.getByText('Start here')).toBeInTheDocument();
+    expect(screen.getByText('0 of 91 lessons completed')).toBeInTheDocument();
+    // The card's eyebrow, and Exploring Our World's badge in "Your courses".
+    expect(screen.getAllByText('Start here')).toHaveLength(2);
     expect(router.state.location.pathname).toBe('/');
     expect(router.state.historyAction).not.toBe('PUSH');
 
@@ -84,6 +85,6 @@ describe('creating a profile', () => {
       </I18nProvider>,
     );
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Cleo' })).toBeInTheDocument();
-    expect(screen.getByText('0 of 73 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('0 of 91 lessons completed')).toBeInTheDocument();
   });
 });

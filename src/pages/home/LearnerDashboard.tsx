@@ -7,10 +7,19 @@ import { useCourseOutlines } from '../../content/outline';
 import { STAGES, STAGES_WITHOUT_WATCH, type StageId } from '../../content/stages';
 import { useCatalog } from '../../content/useCatalog';
 import { Badge, Button, Icon, StageDots, type IconName } from '../../components/ds';
-import { useI18n } from '../../i18n';
+import { useI18n, type MessageKey } from '../../i18n';
 import { useLearnerSession } from '../../session';
 import { stagesDoneForLesson, type Learner, type ProgressByLessonId } from '../../storage';
 import { courseCount, homeTarget, latestWriting, platformCount, type PlatformCourse } from './platformProgress';
+
+/** Each course's one-line description in "Your courses" (the handoff of December 2026). */
+const COURSE_DESCRIPTIONS: Readonly<Record<string, MessageKey>> = {
+  [DEFAULT_COURSE_ID]: 'pages.home.dashboard.courseDescriptions.ourWorld',
+  'digital-world': 'pages.home.dashboard.courseDescriptions.digitalWorld',
+  'southeast-asia-through-time': 'pages.home.dashboard.courseDescriptions.southeastAsia',
+  'art-architecture-society': 'pages.home.dashboard.courseDescriptions.artArchitecture',
+  'world-geography': 'pages.home.dashboard.courseDescriptions.worldGeography',
+};
 
 // The offline count reads what is kept on the device (the Cache API, the course list): loaded after the first paint, so a first visit doesn't download it.
 const OfflineStatus = lazy(() => import('./OfflineStatus'));
@@ -37,7 +46,7 @@ function useNamed() {
 /**
  * The learner Home once a profile is chosen (Justin's brief of 10 November
  * 2026, section 16): a greeting, one progress bar over every course, one card
- * for where to go next, the four courses, the journal and the language.
+ * for where to go next, the five courses, the journal and the language.
  * Everything is worked out from the saved progress and the build-time lesson
  * lists (./platformProgress.ts), so no course has to be loaded to show it.
  */
@@ -119,9 +128,12 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
 
       <div className="tw-dash-grid">
         <section aria-labelledby={coursesRef} className="tw-dash-sections">
+          {/* The handoff of December 2026: Exploring Our World is where to start, the others are focused courses. */}
           <h2 id={coursesRef} className="h2" tabIndex={-1}>
             {t('pages.home.dashboard.coursesTitle')}
           </h2>
+          <p className="tw-dash-courses-lead">{t('pages.home.dashboard.coursesLead')}</p>
+          <p className="tw-dash-courses-intro">{t('pages.home.dashboard.coursesIntro')}</p>
           <ul className="tw-dash-courses" role="list">
             {courses.map((course) => {
               const { completed, total } = courseCount(course, progress);
@@ -133,7 +145,13 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
                     <Icon name={(course.id === DEFAULT_COURSE_ID ? 'Globe' : (definition?.icon ?? 'BookOpen')) as IconName} size={22} />
                   </span>
                   <span className="tw-dash-course-text">
+                    <span className="tw-dash-course-badge">
+                      <Badge tone={course.id === DEFAULT_COURSE_ID ? 'ink' : 'outline'}>
+                        {t(course.id === DEFAULT_COURSE_ID ? 'pages.course.startHereBadge' : 'pages.course.focusedBadge')}
+                      </Badge>
+                    </span>
                     <span className="tw-dash-course-name">{name.node}</span>
+                    {COURSE_DESCRIPTIONS[course.id] ? <span className="small tw-dash-course-description">{t(COURSE_DESCRIPTIONS[course.id]!)}</span> : null}
                     <span className="small tw-dash-course-count">{t('pages.home.dashboard.courseCount', { completed, total })}</span>
                   </span>
                   <Button

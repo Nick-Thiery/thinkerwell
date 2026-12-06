@@ -819,12 +819,75 @@ export const artLessonSchema = lessonSchema.extend({
 });
 export type ArtLesson = z.infer<typeof artLessonSchema>;
 
+// --------------------------------------------- World Geography: People and Places
+//
+// content/courses/world-geography/: a preview course (src/content/courses.ts),
+// from Justin's handoff of December 2026. Eighteen lessons in four sections
+// (3, 5, 5, 5) about how places, people and environments are connected, most
+// of them grounded in Southeast Asia. Each lesson has two pictures: real,
+// credited photos, maps and satellite images (JPEGs from Wikimedia Commons,
+// NASA, USGS and other public sources), and original diagrams (SVGs, translated
+// like Southeast Asia Through Time's). Read teaches; it asks nothing (no
+// warm-up, no quick check). No Watch step: the handoff's written alternatives
+// are in the course's README.
+
+export const WORLD_GEOGRAPHY_SECTION_IDS = [
+  'explaining-places',
+  'land-water-climate',
+  'population-movement-cities',
+  'resources-global-connections',
+] as const;
+export type WorldGeographySectionId = (typeof WORLD_GEOGRAPHY_SECTION_IDS)[number];
+
+export const worldGeographySectionSchema = sectionSchema.extend({ id: z.enum(WORLD_GEOGRAPHY_SECTION_IDS) });
+
+export const worldGeographyCourseFileSchema = courseFileSchema.extend({
+  sections: z.array(worldGeographySectionSchema).length(4),
+});
+export type WorldGeographyCourseFile = z.infer<typeof worldGeographyCourseFileSchema>;
+
+/** A real photo, map or satellite image: a JPEG in the course's visuals/, with its caption and full credit. */
+const geographyPhotoSchema = visualSchema.extend({
+  type: z.enum(['map', 'photo']),
+  src: z.string().regex(/^visuals\/[A-Za-z0-9_-]+\.jpg$/, 'must be a path like "visuals/WG-01-A.jpg" (a JPEG in the course\'s visuals/)'),
+  caption: text,
+  lookClosely: text.optional(),
+  credit: pictureCreditSchema,
+});
+
+/** An original Thinkerwell diagram: an SVG in the course's visuals/, with its caption and no credit. */
+const geographyDiagramSchema = visualSchema.extend({
+  caption: text,
+  lookClosely: text.optional(),
+  credit: z.null(),
+});
+
+/** Either picture of a lesson: a real, credited image or an original diagram. */
+export const geographyPictureSchema = z.union([geographyPhotoSchema, geographyDiagramSchema]);
+export type GeographyPicture = z.infer<typeof geographyPictureSchema>;
+
+export const worldGeographyLessonSchema = lessonSchema.extend({
+  /** No Base44 original. */
+  oldId: z.null(),
+  section: z.enum(WORLD_GEOGRAPHY_SECTION_IDS),
+  /** Read teaches through the reading and the two pictures: no warm-up. */
+  warmUp: warmUpSchema.optional(),
+  read: previewReadSchema,
+  write: previewWriteSchema,
+  /** No Watch step until a person has screened and approved a video. */
+  watch: watchSchema.nullable(),
+  visual: geographyPictureSchema,
+  secondVisual: geographyPictureSchema,
+});
+export type WorldGeographyLesson = z.infer<typeof worldGeographyLessonSchema>;
+
 /** Each course's course.json and lesson schemas, by course id (src/content/courses.ts). */
 export const COURSE_SCHEMAS = {
   'our-world': { course: courseFileSchema, lesson: lessonSchema },
   'digital-world': { course: digitalWorldCourseFileSchema, lesson: digitalWorldLessonSchema },
   'southeast-asia-through-time': { course: southeastAsiaCourseFileSchema, lesson: southeastAsiaLessonSchema },
   'art-architecture-society': { course: artCourseFileSchema, lesson: artLessonSchema },
+  'world-geography': { course: worldGeographyCourseFileSchema, lesson: worldGeographyLessonSchema },
 } as const;
 export type CourseSchemaId = keyof typeof COURSE_SCHEMAS;
 
@@ -971,4 +1034,5 @@ export const COURSE_QUIZ_SCHEMAS = {
   'digital-world': quizFileSchema.extend({ section: z.enum(DIGITAL_WORLD_SECTION_IDS) }),
   'southeast-asia-through-time': quizFileSchema.extend({ section: z.enum(SOUTHEAST_ASIA_SECTION_IDS) }),
   'art-architecture-society': quizFileSchema.extend({ section: z.enum(ART_SECTION_IDS) }),
+  'world-geography': quizFileSchema.extend({ section: z.enum(WORLD_GEOGRAPHY_SECTION_IDS) }),
 } as const;

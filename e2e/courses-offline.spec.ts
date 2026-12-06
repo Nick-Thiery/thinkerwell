@@ -11,6 +11,7 @@ const LESSONS = {
   'digital-world': { id: 'dw-what-ai-is', last: 'dw-design-an-ai-helper' },
   'southeast-asia-through-time': { id: 'sat-01-ban-chiang-pot', last: 'sat-12-shared-history-exhibit' },
   'art-architecture-society': { id: 'aas-01-art-and-context', last: 'aas-16-evidence-and-interpretation' },
+  'world-geography': { id: 'wg-02-maps-scale-and-purpose', last: 'wg-20-explaining-connected-places' },
 } as const;
 
 async function waitUntilOfflineReady(page: Page): Promise<void> {
@@ -62,7 +63,7 @@ test('a course opened online is kept as far as it went; the rest says so when of
   await expect(page.getByRole('heading', { level: 1, name: 'Art, Architecture and Society' })).toBeVisible();
 });
 
-test('"Save the courses" in Settings keeps all three other courses: pages, lessons and pictures open offline, in every language', { tag: '@chromium-only' }, async ({
+test('"Save the courses" in Settings keeps all the other courses: pages, lessons and pictures open offline, in every language', { tag: '@chromium-only' }, async ({
   page,
   context,
 }) => {

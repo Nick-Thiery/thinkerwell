@@ -1,0 +1,162 @@
+{
+  "id": "wg-07-weather-climate-and-monsoons",
+  "oldId": null,
+  "number": 5,
+  "section": "land-water-climate",
+  "title": "Why do seasons bring different kinds of weather?",
+  "essentialQuestion": "Why do seasons bring different kinds of weather?",
+  "learningGoal": "Tell weather from climate, and explain a monsoon as a seasonal change in the winds.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "A photo of rain clouds over Singapore, and a chart of seasons in two places. Notice what one photo can show and what a pattern needs.",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The two pictures in this lesson",
+        "sources": [
+          {
+            "caption": "Rain clouds over Singapore, photographed by Koshy Koshy on 23 October 2007",
+            "details": [
+              "Dark clouds above city buildings, with a small patch of brighter sky.",
+              "It shows the weather at one moment.",
+              "It is not evidence of a particular monsoon or storm."
+            ]
+          },
+          {
+            "caption": "Two places, different seasonal patterns: a Thinkerwell chart",
+            "details": [
+              "Month bands for Singapore and for northern Australia.",
+              "Based on Meteorological Service Singapore and the Australian Bureau of Meteorology.",
+              "Patterns, not a daily forecast, and no rainfall amounts."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Weather, climate and monsoons",
+        "text": "Weather describes conditions at a particular time and place: a windy morning, an afternoon storm or a hot day. Climate describes patterns over much longer periods, including typical conditions, variation and extremes. One unusually cool day does not tell us that a region's long-term climate has changed.\n\nA monsoon is a seasonal change in the main winds. It is not simply another word for a heavy shower. Seasonal heating and large rain-bearing weather systems help change wind patterns and the supply of moist air. Different parts of Asia and nearby Australia have these changes at different times. A monsoon season can also contain wetter bursts and quieter periods.",
+        "simpler": "Weather means the conditions at one place and time, like a rainy afternoon. Climate means the usual pattern over many years. One rainy day does not tell us a place's whole climate.\n\nA monsoon is a change in the main winds with the seasons. It does not mean heavy rain every day. The winds can bring more wet air, but each day is still different."
+      },
+      {
+        "heading": "Seasons need a place name",
+        "text": "Singapore's Meteorological Service describes a warm, humid climate with rain throughout the year. Its Northeast Monsoon runs from December to early March, and its Southwest Monsoon from June to September. Rain still varies within these seasons and across the island. The Northeast Monsoon even has a wetter early phase and a drier later phase. So it would be misleading to label the whole region with a simple \"wet half\" and \"dry half\".\n\nCompare this with northern Australia. The Australian Bureau of Meteorology explains that monsoon winds bring moist air from the northwest during the northern wet season. That season usually runs from November to April. This comparison shows why a season's timing and effects need a place name.\n\nSeasonal knowledge matters for farming, transport, building and storing water. A grower may use long-term patterns to plan a planting season, then use a forecast to decide what to do this week. Climate information and weather forecasts answer different questions, and neither removes every uncertainty.",
+        "simpler": "Singapore is warm and humid, and it rains all year. Humid means the air feels damp. The Northeast Monsoon usually runs from December to early March. The Southwest Monsoon runs from June to September. The first part of the Northeast Monsoon is wetter than the later part.\n\nNorthern Australia has a different pattern. Its usual wet season runs from November to April. This is not true for all of Australia.\n\nA farmer can use climate information to plan a season. A forecast says what the weather will probably do soon. The farmer can use it to plan this week."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "weather",
+        "definition": "The conditions in the air at one place and time.",
+        "example": "The weather this morning is windy and grey."
+      },
+      {
+        "word": "climate",
+        "definition": "The usual weather patterns of a place over many years.",
+        "example": "Singapore has a warm, wet climate."
+      },
+      {
+        "word": "monsoon",
+        "forms": [
+          "monsoons"
+        ],
+        "definition": "A seasonal change in the main winds of a region.",
+        "example": "The Southwest Monsoon brings different winds from June."
+      },
+      {
+        "word": "humid",
+        "definition": "Describing air that holds a lot of water and feels damp.",
+        "example": "On a humid day, clothes take a long time to dry."
+      },
+      {
+        "word": "forecast",
+        "forms": [
+          "forecasts"
+        ],
+        "definition": "A statement of what the weather will probably do soon.",
+        "example": "The forecast says it will rain this afternoon."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why a farmer might need both climate information and a weather forecast.",
+    "sentenceStarters": [
+      "Climate information helps with ...",
+      "A forecast helps with ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Climate information helps with planning a whole season. A farmer in Singapore can use long-term patterns to decide when to plant, because the Northeast Monsoon usually starts in December. A forecast helps with decisions for the next few days, such as whether to harvest before heavy rain arrives. The monsoon does not bring rain every day, so the farmer cannot rely on the season alone. The two kinds of information answer different questions."
+  },
+  "speak": {
+    "partnerTask": "With a partner, describe one difference between Singapore's seasons and northern Australia's.",
+    "independentTask": "Describe one difference between Singapore's seasons and northern Australia's, as if you were telling a visitor. Say it aloud or type it."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What is one weather question that needs a place and a date to answer?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 5. You told weather from climate and compared monsoon seasons in Singapore and northern Australia."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Koshy Koshy's photograph of rain clouds over Singapore, 23 October 2007 (Wikimedia Commons, CC BY 2.0).",
+    "alt": "Dark rain clouds above Singapore buildings, with a small area of brighter sky.",
+    "src": "visuals/WG-05-A.jpg",
+    "caption": "Rain clouds over Singapore on 23 October 2007. A photo shows the weather at one moment; climate describes patterns over many years.",
+    "credit": {
+      "title": "Rain clouds over Singapore (1773348042).jpg",
+      "creator": "Koshy Koshy",
+      "created": "23 October 2007",
+      "institution": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rain_clouds_over_Singapore_(1773348042).jpg",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Resized from 1280×891 to 1100×766 pixels and saved as a JPEG."
+    }
+  },
+  "secondVisual": {
+    "type": "timeline",
+    "description": "Thinkerwell chart (brief G03): two month bands, Singapore above northern Australia. Singapore: Northeast Monsoon December to early March, Southwest Monsoon June to September, inter-monsoon periods between. Northern Australia: usual wet season November to April. Note: patterns, not a daily forecast.",
+    "alt": "Month bands compare Singapore's two monsoon periods with northern Australia's November-to-April wet season.",
+    "src": "visuals/WG-05-B.svg",
+    "caption": "A Thinkerwell chart. Seasonal patterns depend on the place: Singapore has rain all year, and northern Australia's usual wet season runs from November to April.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "NOAA: What is the difference between weather and climate?",
+      "url": "https://oceanservice.noaa.gov/facts/weather_climate.html"
+    },
+    {
+      "label": "Meteorological Service Singapore: Climate of Singapore",
+      "url": "https://www.weather.gov.sg/climate-climate-of-singapore/"
+    },
+    {
+      "label": "Australian Bureau of Meteorology: Monsoon",
+      "url": "https://www.bom.gov.au/resources/learn-and-explore/climate-knowledge-centre/climate-factors/monsoon"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Answer points for Write: long-term patterns support seasonal planning; a forecast helps with near-term decisions. Reject the idea that a monsoon brings rain every day.",
+    "The October photograph is not evidence of the Northeast Monsoon. The chart, not the photo, shows the long-term patterns; early March is a part month.",
+    "An India comparison could be added from exact India Meteorological Department material, but not as one June-to-September calendar for every place. The Bureau of Meteorology's \"Ask the Bureau: What is the monsoon?\" video is a possible Watch candidate; no one has screened it yet."
+  ],
+  "changes": [
+    "5 December 2026: new lesson, written from Justin's World Geography handoff (curriculum of 4 November, revised 5 December 2026). The standard and simpler readings are the handoff's, edited for plain words and shorter sentences; the cases, sources and qualifications are kept."
+  ]
+}

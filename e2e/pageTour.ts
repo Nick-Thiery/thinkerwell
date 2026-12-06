@@ -455,7 +455,7 @@ export const pageTour: TourStop[] = [
       await page.locator('.tw-edu-tools').getByRole('link', { name: ui('pages.educators.feedbackSheetCta') }).click();
       await expect(page.locator('h1')).toHaveText(ui('feedbackSheet.title'));
       // A row for Our World and each other course.
-      await expect(page.locator('.tw-fb-table tbody tr')).toHaveCount(4);
+      await expect(page.locator('.tw-fb-table tbody tr')).toHaveCount(5);
     },
   },
   {

@@ -453,6 +453,27 @@
   color: var(--ink-muted);
 }
 
+.tw-dash-course-badge {
+  margin-block-end: var(--space-1);
+}
+
+.tw-dash-course-description {
+  margin-block: var(--space-1);
+  max-inline-size: 68ch;
+}
+
+.tw-dash-courses-lead {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28px;
+}
+
+.tw-dash-courses-intro {
+  max-inline-size: 68ch;
+  margin: 0;
+}
+
 .tw-dash-offline {
   display: flex;
   flex-direction: column;

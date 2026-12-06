@@ -42,7 +42,7 @@ export function LessonRow({
   number,
   title,
   displayTitle,
-  question,
+  question: givenQuestion,
   time,
   status = 'not-started',
   done,
@@ -55,6 +55,8 @@ export function LessonRow({
   className,
 }: LessonRowProps) {
   const { t, contentLang } = useI18n();
+  // A lesson whose title is its question (World Geography's) doesn't say it twice.
+  const question = givenQuestion && givenQuestion.trim() !== title.trim() ? givenQuestion : undefined;
   const isQuiz = kind === 'quiz';
   const ctaText =
     cta ||
