@@ -25,6 +25,7 @@ export const course = createPreviewCourse(
     wordKeys: {
       switchOnBody: 'worldGeography.switch.onBody',
       switchReviewNote: 'worldGeography.switch.reviewNote',
+      pathNote: 'worldGeography.pathNote',
     },
     icon: 'Globe',
     path: COURSE_PATH,

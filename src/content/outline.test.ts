@@ -18,12 +18,11 @@ describe('the courses’ outline', () => {
     }
   });
 
-  it('says which sections have a check: every section of three courses beside Our World, none of World Geography’s yet', async () => {
+  it('says which sections have a check: every section of the four courses beside Our World', async () => {
     const outlines = await loadCourseOutlines();
-    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society']) {
+    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society', 'world-geography']) {
       expect(outlines[id]!.sections.every((section) => (section.checkQuestions ?? 0) > 0), id).toBe(true);
     }
-    expect(outlines['world-geography']!.sections.every((section) => !section.checkQuestions)).toBe(true);
   });
 
   it('gives each lesson’s credits, and a credit for every real picture', async () => {

@@ -161,8 +161,11 @@ const PRECACHE_BUDGET = 1_510_000;
  * first chunk) carried the educator and organisation copy for four courses.
  * Raised to 232.5 kB on 10 November 2026: 231.6 kB with the new learner Home (the progress over all courses, the one
  * "where to go next" card, the course rows) and the overview every course now shares. The course data itself is not in it.
+ * Raised to 233.5 kB in December 2026: 232.9 kB once en.json (in the first chunk) carried the World Geography handoff's
+ * wording for where to start (the catalogue line and paragraph, a description and badge for each course, Exploring Our
+ * World's course-page paragraph) and a fifth course's name in the build-time catalog. No course code or lesson is in it.
  */
-const FIRST_VISIT_HOME_BUDGET = 232_500;
+const FIRST_VISIT_HOME_BUDGET = 233_500;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 

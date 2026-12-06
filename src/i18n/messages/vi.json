@@ -321,6 +321,15 @@
         "resumeLesson": "Tiếp tục bài học",
         "startLesson": "Bắt đầu bài học",
         "coursesTitle": "Các khóa học của bạn",
+        "coursesLead": "Bắt đầu từ nền tảng. Tìm hiểu sâu hơn một môn học.",
+        "coursesIntro": "Khám phá thế giới của chúng ta giới thiệu những ý chính của môn khoa học xã hội. Các khóa học chuyên sâu của chúng tôi xây dựng trên nền tảng này, đi sâu hơn vào từng môn học và từng nơi chốn. Hãy bắt đầu với khóa nhập môn, hoặc chọn một môn bạn thích.",
+        "courseDescriptions": {
+          "ourWorld": "Khám phá nền tảng của lịch sử, địa lí, văn hóa và đời sống công dân qua những bài học dễ tiếp cận.",
+          "digitalWorld": "Tìm hiểu AI đến từ đâu, ai tạo ra nó, nó thay đổi cuộc sống hằng ngày ra sao và ai quyết định cách dùng nó.",
+          "southeastAsia": "Tìm hiểu quá khứ của Đông Nam Á qua những đồ vật, bản đồ, bức ảnh và lá thư có thật.",
+          "artArchitecture": "Khám phá cách các cộng đồng thể hiện niềm tin, bản sắc và quyền lực qua nghệ thuật và công trình.",
+          "worldGeography": "Hiểu sâu hơn cách các nơi vận hành qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Khám phá những trường hợp ở Đông Nam Á cùng các so sánh trên khắp thế giới."
+        },
         "courseCount": {
           "other": "{completed} trên {total} bài học"
         },
@@ -338,6 +347,10 @@
     "course": {
       "title": "Khám phá thế giới của chúng ta",
       "eyebrow": "Khóa học",
+      "introEyebrow": "Giới thiệu về môn khoa học xã hội",
+      "introBody": "Khám phá thế giới của chúng ta là khóa học khoa học xã hội nhập môn của Thinkerwell. Khóa học giới thiệu những ý tưởng và kĩ năng dùng trong lịch sử, địa lí, văn hóa và đời sống công dân. Sau đó, bạn có thể tìm hiểu sâu hơn một môn qua các khóa học chuyên sâu của chúng tôi.",
+      "startHereBadge": "Bắt đầu từ đây",
+      "focusedBadge": "Khóa học chuyên sâu",
       "description": "Tìm hiểu cách con người, địa điểm, cộng đồng và các quyết định định hình thế giới quanh ta.",
       "lessonsBadge": {
         "other": "{count} bài học"
@@ -475,6 +488,7 @@
       "setupDevice": "Thiết lập một thiết bị",
       "overview": "Xem phần giới thiệu một phút (không bắt buộc)",
       "materialsTitle": "Tài liệu giảng dạy",
+      "coursesBody": "Thinkerwell gồm một khóa học khoa học xã hội nhập môn và các khóa học chuyên sâu về từng môn. Khám phá thế giới của chúng ta xây dựng nền tảng chung, còn các khóa học chuyên sâu phát triển kiến thức qua những giải thích chi tiết hơn, ví dụ có thật và các bài học gắn kết với nhau. Mọi khóa học đều dạy theo cách dễ tiếp cận cho thanh thiếu niên khoảng 10 đến 17 tuổi.",
       "guidesTitle": "Hướng dẫn giáo viên và đáp án",
       "guidesBody": "Một hướng dẫn giáo viên cho mọi bài học của mọi khóa học, kèm kế hoạch buổi học và đáp án; mọi bài học đều sẵn sàng để in; và một bản đáp án cho từng bài ôn tập phần.",
       "guidesCta": "Mở danh sách",
@@ -1856,7 +1870,8 @@
     "switch": {
       "onBody": "Thiết bị này giờ hiển thị Địa lí thế giới: Con người và nơi chốn, một khóa học nháp về cách nơi chốn, con người và môi trường gắn kết với nhau, qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Không ai khác nhìn thấy nó, và không có gì về nó được gửi đi đâu. Nó vẫn bật cho đến khi bạn tắt.",
       "reviewNote": "Khóa học chưa được xem xét. Một giáo viên địa lí vẫn cần kiểm tra các dữ kiện, và một tổ chức đối tác cần kiểm tra các chủ đề nhạy cảm. Chưa dùng với người học."
-    }
+    },
+    "pathNote": "Khóa học chuyên sâu này phát triển những ý tưởng địa lí đã được giới thiệu trong Khám phá thế giới của chúng ta. Bạn có thể bắt đầu ngay tại đây; những đoạn ôn ngắn sẽ giải thích phần nền tảng khi bạn cần."
   },
   "privacy": {
     "title": "Quyền riêng tư & Bảo vệ trẻ em",

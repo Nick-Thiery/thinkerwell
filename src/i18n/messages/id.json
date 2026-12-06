@@ -317,6 +317,15 @@
         "resumeLesson": "Lanjutkan pelajaran",
         "startLesson": "Mulai pelajaran",
         "coursesTitle": "Kursusmu",
+        "coursesLead": "Mulai dari dasar-dasarnya. Dalami satu bidang lebih jauh.",
+        "coursesIntro": "Menjelajahi Dunia Kita memperkenalkan gagasan utama IPS. Kursus-kursus terfokus kami melanjutkan dasar-dasar ini dengan menjelajahi bidang dan tempat tertentu secara lebih mendalam. Mulailah dari pengantar, atau pilih bidang yang menarik bagimu.",
+        "courseDescriptions": {
+          "ourWorld": "Jelajahi dasar-dasar sejarah, geografi, budaya, dan kehidupan bermasyarakat lewat pelajaran yang mudah diikuti.",
+          "digitalWorld": "Jelajahi asal-usul AI, siapa yang membuatnya, bagaimana AI mengubah kehidupan sehari-hari, dan siapa yang memutuskan cara AI dipakai.",
+          "southeastAsia": "Selidiki masa lalu Asia Tenggara lewat benda, peta, foto, dan surat yang nyata.",
+          "artArchitecture": "Temukan bagaimana masyarakat mengungkapkan kepercayaan, identitas, dan kekuasaan lewat seni dan bangunan.",
+          "worldGeography": "Pahami lebih dalam cara kerja tempat-tempat lewat sungai, iklim, kota, sumber daya, dan hubungan global. Jelajahi studi kasus Asia Tenggara bersama perbandingan dari seluruh dunia."
+        },
         "courseCount": {
           "other": "{completed} dari {total} pelajaran"
         },
@@ -338,6 +347,10 @@
     "course": {
       "title": "Menjelajahi Dunia Kita",
       "eyebrow": "Kursus",
+      "introEyebrow": "Pengantar IPS",
+      "introBody": "Menjelajahi Dunia Kita adalah kursus pengantar IPS di Thinkerwell. Kursus ini memperkenalkan gagasan dan keterampilan yang dipakai dalam sejarah, geografi, budaya, dan kehidupan bermasyarakat. Setelah itu, kamu bisa mendalami satu bidang lewat kursus-kursus terfokus kami.",
+      "startHereBadge": "Mulai di sini",
+      "focusedBadge": "Kursus terfokus",
       "description": "Temukan bagaimana orang, tempat, komunitas, dan keputusan membentuk dunia di sekitar kita.",
       "lessonsBadge": {
         "other": "{count} pelajaran"
@@ -475,6 +488,7 @@
       "setupDevice": "Siapkan perangkat",
       "overview": "Tonton gambaran satu menit (tidak wajib)",
       "materialsTitle": "Bahan mengajar",
+      "coursesBody": "Thinkerwell menggabungkan satu kursus pengantar IPS dengan kursus-kursus terfokus dalam bidang tertentu. Menjelajahi Dunia Kita membangun dasar bersama, sedangkan kursus terfokus mengembangkan pengetahuan lewat penjelasan yang lebih rinci, contoh nyata, dan pelajaran yang saling terhubung. Semua kursus memakai cara mengajar yang mudah diikuti untuk remaja berusia sekitar 10 sampai 17 tahun.",
       "guidesTitle": "Panduan guru dan kunci jawaban",
       "guidesBody": "Panduan guru untuk setiap pelajaran di setiap kursus, dengan rencana sesi dan jawabannya; setiap pelajaran siap dicetak; dan kunci jawaban untuk setiap cek bagian.",
       "guidesCta": "Buka daftarnya",
@@ -1856,7 +1870,8 @@
     "switch": {
       "onBody": "Perangkat ini sekarang menampilkan Geografi Dunia: Manusia dan Tempat, sebuah kursus draf tentang bagaimana tempat, manusia, dan lingkungan saling terhubung, melalui sungai, iklim, kota, sumber daya, dan hubungan global. Tidak ada orang lain yang melihatnya, dan tidak ada apa pun tentangnya yang dikirim ke mana pun. Kursus ini tetap aktif sampai kamu mematikannya.",
       "reviewNote": "Kursus ini belum ditinjau. Seorang guru geografi masih perlu memeriksa faktanya, dan sebuah organisasi mitra memeriksa topik-topik sensitifnya. Jangan gunakan dengan pelajar dulu."
-    }
+    },
+    "pathNote": "Kursus terfokus ini mengembangkan gagasan geografi yang diperkenalkan dalam Menjelajahi Dunia Kita. Kamu bisa langsung mulai di sini; ringkasan singkat menjelaskan dasar-dasarnya saat kamu membutuhkannya."
   },
   "privacy": {
     "title": "Privasi & Perlindungan Anak",

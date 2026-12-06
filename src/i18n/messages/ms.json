@@ -317,6 +317,15 @@
         "resumeLesson": "Sambung pelajaran",
         "startLesson": "Mula pelajaran",
         "coursesTitle": "Kursus kamu",
+        "coursesLead": "Mulakan dengan asasnya. Terokai sesuatu subjek dengan lebih lanjut.",
+        "coursesIntro": "Meneroka Dunia Kita memperkenalkan idea utama kajian sosial. Kursus berfokus kami membina asas ini dengan penerokaan yang lebih mendalam tentang subjek dan tempat tertentu. Mulakan dengan kursus pengenalan atau pilih subjek yang menarik minat kamu.",
+        "courseDescriptions": {
+          "ourWorld": "Terokai asas sejarah, geografi, budaya dan kehidupan sivik melalui pelajaran yang mudah diikuti.",
+          "digitalWorld": "Terokai dari mana AI datang, siapa yang membinanya, bagaimana ia mengubah kehidupan harian dan siapa yang menentukan cara ia digunakan.",
+          "southeastAsia": "Selidiki masa lalu Asia Tenggara melalui benda, peta, foto dan surat yang sebenar.",
+          "artArchitecture": "Ketahui cara komuniti meluahkan kepercayaan, identiti dan kuasa melalui seni dan bangunan.",
+          "worldGeography": "Fahami dengan lebih mendalam cara tempat berfungsi melalui sungai, iklim, bandar, sumber dan hubungan global. Terokai kajian kes Asia Tenggara di samping perbandingan dari seluruh dunia."
+        },
         "courseCount": {
           "other": "{completed} daripada {total} pelajaran"
         },
@@ -338,6 +347,10 @@
     "course": {
       "title": "Meneroka Dunia Kita",
       "eyebrow": "Kursus",
+      "introEyebrow": "Pengenalan kepada kajian sosial",
+      "introBody": "Meneroka Dunia Kita ialah kursus pengenalan kajian sosial Thinkerwell. Kursus ini memperkenalkan idea dan kemahiran yang digunakan dalam sejarah, geografi, budaya dan kehidupan sivik. Selepas itu, kamu boleh meneroka sesuatu subjek dengan lebih mendalam melalui kursus berfokus kami.",
+      "startHereBadge": "Mula di sini",
+      "focusedBadge": "Kursus berfokus",
       "description": "Ketahui bagaimana manusia, tempat, komuniti dan keputusan membentuk dunia di sekeliling kita.",
       "lessonsBadge": {
         "other": "{count} pelajaran"
@@ -475,6 +488,7 @@
       "setupDevice": "Sediakan peranti",
       "overview": "Tonton gambaran ringkas satu minit (pilihan)",
       "materialsTitle": "Bahan pengajaran",
+      "coursesBody": "Thinkerwell menggabungkan satu kursus pengenalan kajian sosial dengan kursus berfokus dalam subjek tertentu. Meneroka Dunia Kita membina asas yang dikongsi, manakala kursus berfokus mengembangkan pengetahuan melalui penerangan yang lebih terperinci, contoh sebenar dan pelajaran yang saling berkait. Semua kursus menggunakan pengajaran yang mudah diikuti untuk belia berumur kira-kira 10 hingga 17 tahun.",
       "guidesTitle": "Panduan guru dan skema jawapan",
       "guidesBody": "Panduan guru untuk setiap pelajaran dalam setiap kursus, dengan rancangan sesi dan jawapannya; setiap pelajaran sedia untuk dicetak; dan skema jawapan untuk setiap semakan bahagian.",
       "guidesCta": "Buka senarai",
@@ -1856,7 +1870,8 @@
     "switch": {
       "onBody": "Peranti ini kini memaparkan Geografi Dunia: Manusia dan Tempat, sebuah kursus draf tentang cara tempat, manusia dan alam sekitar saling berkait, melalui sungai, iklim, bandar, sumber dan hubungan global. Tiada orang lain yang melihatnya, dan tiada apa-apa tentangnya yang dihantar ke mana-mana. Kursus ini kekal hidup sehingga kamu mematikannya.",
       "reviewNote": "Kursus ini belum disemak. Seorang guru geografi masih perlu menyemak faktanya, dan sebuah organisasi rakan kongsi menyemak topik sensitifnya. Jangan gunakannya dengan pelajar lagi."
-    }
+    },
+    "pathNote": "Kursus berfokus ini mengembangkan idea geografi yang diperkenalkan dalam Meneroka Dunia Kita. Kamu boleh terus bermula di sini; ulang kaji ringkas menerangkan asasnya apabila kamu memerlukannya."
   },
   "privacy": {
     "title": "Privasi & Perlindungan Kanak-kanak",

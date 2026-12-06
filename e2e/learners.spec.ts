@@ -204,7 +204,8 @@ test.describe('new learner flow', () => {
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole('heading', { level: 1, name: 'Hi Amina' })).toBeVisible();
     await expect(page.getByRole('progressbar', { name: 'Your progress' })).toBeVisible();
-    await expect(page.getByText('Start here')).toBeVisible();
+    // The "where to go next" card's eyebrow (Exploring Our World's badge says it too).
+    await expect(page.getByText('Start here').first()).toBeVisible();
     expect((await dumpDb(page)).progress).toHaveLength(0);
 
     // Saved with the colour picked and the class code trimmed and upper-cased.
@@ -264,7 +265,8 @@ test.describe('switching learners keeps work separate', () => {
     await learnerChip(page).click();
     await page.getByRole('button', { name: "I'm new here" }).click(); // opens the new-learner form directly
     await fillNewLearnerForm(page, 'Deng');
-    await expect(page.getByText('Start here')).toBeVisible();
+    // The "where to go next" card's eyebrow (Exploring Our World's badge says it too).
+    await expect(page.getByText('Start here').first()).toBeVisible();
 
     await page.goto('/course');
     await expect(page.getByRole('link', { name: /Lesson 1:.*Not started\./ })).toBeVisible();

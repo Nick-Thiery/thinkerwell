@@ -19,6 +19,7 @@ export function CoursePage() {
       courseId="our-world"
       title={course.course.title}
       description={course.course.description}
+      kind="introduction"
       sections={sections}
       lessons={catalog.getLessons()}
       sectionLessons={catalog.getSectionLessons}

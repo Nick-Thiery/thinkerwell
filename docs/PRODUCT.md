@@ -196,11 +196,12 @@ Details and the reasons are in `docs/notes/local-language-videos.md`. A lesson's
 
 **Built from Justin's handoff of December 2026 (it replaces the earlier geography draft) and open on every device** (`/course/world-geography`, Nick's call: open to everyone, in all five languages at once). A focused geography course: 18 lessons in four sections (Explaining places, 1–3; Land, water and climate, 4–8; Population, movement and cities, 9–13; Resources and global connections, 14–18), most grounded in Southeast Asia with comparisons from around the world. The handoff's stable lesson ids are kept (not consecutive); lessons are numbered 1–18.
 
-- **Read teaches; it asks nothing**, as the handoff asks: no warm-up, no quick check, and no section checks yet ("no extra quizzes").
+- **Read teaches; it asks nothing**, as the handoff asks: no warm-up and no quick check. **Four section checks** (36 questions, two per lesson) were added at Nick's request, although the handoff asked for no extra quizzes; like every check, they never block anything.
 - **Two pictures per lesson**: 25 real, credited photos, maps and satellite images (Wikimedia Commons, NASA, USGS, NOAA, EIA), resized and served from this site, and 11 original diagrams, translated into each language.
 - **No Watch step**: no video has been screened. The handoff's written alternatives are kept in the course README.
 - **Translated** into Indonesian, Malay, Vietnamese and Thai by AI, flagged for native-speaker review like the other courses. **Not recorded yet**: Listen uses the device's voice until the recordings are made.
-- **Still to do**: four pictures still to be downloaded (one, the coral reef, needs a new licensed photo), a geography teacher's check of the facts, and the handoff's catalogue wording ("Start here" and "Focused course" badges), which changes public copy for every course and comes as its own pull request.
+- **Still to do**: four pictures still to be downloaded (one, the coral reef, needs a new licensed photo), a geography teacher's check of the facts, and a check of Exploring Our World's readings for passages the geography lessons repeat (the handoff asks for this before publication).
+- **Where to start** (the handoff's wording, applied at Nick's request): Exploring Our World is the introductory course ("Start here", "An introduction to social studies", a new course-page paragraph) and every other course a focused course ("Focused course" badge, a one-line description on the learner Home, World Geography's learning-path note). The learner Home's course list carries the catalogue line "Start with the foundations. Explore a subject further." and its paragraph; the Educators page says how the courses fit together. The handoff's age range ("approximately 11–15") was not used: the site keeps "about 10 to 17" until the team decides.
 
 ### Art, Architecture and Society (8 November 2026)
 

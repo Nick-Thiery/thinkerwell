@@ -38,6 +38,13 @@
   color: var(--ink-muted);
 }
 
+/* A focused course's note on how it builds on Exploring Our World. */
+.tw-course-path-note {
+  padding-inline-start: var(--space-3);
+  border-inline-start: 3px solid var(--line-strong);
+  color: var(--ink-muted);
+}
+
 /* Mirrors SectionsSidebar's own "nothing is locked" note (hidden below), for
    widths where the sidebar itself is hidden in favour of the chip row. */
 .tw-course-nothing-locked-mobile {

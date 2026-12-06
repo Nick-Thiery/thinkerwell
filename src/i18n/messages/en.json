@@ -323,6 +323,15 @@
         "resumeLesson": "Resume lesson",
         "startLesson": "Start lesson",
         "coursesTitle": "Your courses",
+        "coursesLead": "Start with the foundations. Explore a subject further.",
+        "coursesIntro": "Exploring Our World introduces the main ideas of social studies. Our focused courses build on these foundations through deeper explorations of particular subjects and places. Start with the introduction or choose a subject that interests you.",
+        "courseDescriptions": {
+          "ourWorld": "Explore the foundations of history, geography, culture and civic life through accessible lessons.",
+          "digitalWorld": "Explore where AI came from, who builds it, how it changes daily life and who decides how it is used.",
+          "southeastAsia": "Investigate Southeast Asia's past through real objects, maps, photographs and letters.",
+          "artArchitecture": "Discover how communities express beliefs, identities and power through art and buildings.",
+          "worldGeography": "Build a deeper understanding of how places work through rivers, climate, cities, resources and global connections. Explore Southeast Asian case studies alongside comparisons around the world."
+        },
         "courseCount": {
           "one": "{completed} of {total} lesson",
           "other": "{completed} of {total} lessons"
@@ -342,6 +351,10 @@
     "course": {
       "title": "Exploring Our World",
       "eyebrow": "The course",
+      "introEyebrow": "An introduction to social studies",
+      "introBody": "Exploring Our World is Thinkerwell's introductory social studies course. It introduces the ideas and skills used across history, geography, culture and civic life. You can then explore a subject in greater depth through our focused courses.",
+      "startHereBadge": "Start here",
+      "focusedBadge": "Focused course",
       "description": "Discover how people, places, communities and decisions shape the world around us.",
       "lessonsBadge": {
         "one": "{count} lesson",
@@ -483,6 +496,7 @@
       "setupDevice": "Set up a device",
       "overview": "Watch a one-minute overview (optional)",
       "materialsTitle": "Teaching materials",
+      "coursesBody": "Thinkerwell combines an introductory social studies course with focused courses in particular subjects. Exploring Our World establishes shared foundations, while focused courses develop knowledge through more detailed explanations, real examples and connected lessons. All courses use accessible teaching for youth aged about 10 to 17.",
       "guidesTitle": "Teacher guides and answer keys",
       "guidesBody": "A teacher guide for every lesson in every course, with a session plan and the answers; every lesson ready to print; and an answer key for each section check.",
       "guidesCta": "Open the list",
@@ -1881,7 +1895,8 @@
     "switch": {
       "onBody": "This device now shows World Geography: People and Places, a draft course about how places, people and environments are connected, through rivers, climate, cities, resources and global connections. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
       "reviewNote": "It hasn’t been reviewed yet. A geography teacher still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet."
-    }
+    },
+    "pathNote": "This focused course develops geographical ideas introduced in Exploring Our World. You can start here directly; short recaps explain the foundations when you need them."
   },
   "privacy": {
     "title": "Privacy & Child Safeguarding",

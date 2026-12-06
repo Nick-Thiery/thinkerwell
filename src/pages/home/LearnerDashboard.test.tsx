@@ -111,7 +111,8 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(bar).toHaveAttribute('aria-valuenow', '0');
     expect(bar).toHaveAttribute('aria-valuemax', '91');
     expect(screen.getByText('0 of 91 lessons completed')).toBeInTheDocument();
-    expect(screen.getByText('Start here')).toBeInTheDocument();
+    // The card's eyebrow, and Exploring Our World's badge in "Your courses".
+    expect(screen.getAllByText('Start here')).toHaveLength(2);
     expect(screen.getByText('Choose a course to start learning.')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Choose a course' })).toBeInTheDocument();
     expect(screen.getByText('Nothing saved yet. Your writing and reflections show up here once you start.')).toBeInTheDocument();
@@ -137,6 +138,16 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(within(rows[0]!).getByRole('link')).toHaveAttribute('href', '/course');
     expect(within(rows[1]!).getByRole('link', { name: /^Open / })).toHaveAttribute('href', '/course/digital-world');
     expect(screen.getByText('1 of 91 lessons completed')).toBeInTheDocument();
+  });
+
+  it('says where to start: Exploring Our World first, the others focused courses, each with a line about it', () => {
+    renderWith(new Map());
+    expect(screen.getByText('Start with the foundations. Explore a subject further.')).toBeInTheDocument();
+    const rows = within(screen.getByRole('list', { name: '' })).getAllByRole('listitem');
+    expect(within(rows[0]!).getByText('Start here')).toBeInTheDocument();
+    expect(within(rows[0]!).getByText(/^Explore the foundations of history/)).toBeInTheDocument();
+    for (const row of rows.slice(1)) expect(within(row).getByText('Focused course')).toBeInTheDocument();
+    expect(within(rows[4]!).getByText(/^Build a deeper understanding of how places work/)).toBeInTheDocument();
   });
 
   it('resumes the lesson touched most recently, in any course, at its step', () => {

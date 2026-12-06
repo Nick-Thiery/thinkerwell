@@ -82,7 +82,8 @@ test('a new profile opens Home with no lesson activity, and the journal keeps ev
   await page.keyboard.press('Enter');
   await homeOf(page, 'Ada');
   await expect(page.getByText('0 of 91 lessons completed')).toBeVisible();
-  await expect(page.getByText('Start here')).toBeVisible();
+  // The "where to go next" card's eyebrow (Exploring Our World's badge says it too).
+    await expect(page.getByText('Start here').first()).toBeVisible();
   expect(visited.filter((p) => p.startsWith('/lesson/'))).toEqual([]);
   expect((await dumpEverything(page)).stores.progress ?? []).toHaveLength(0);
   await page.reload();

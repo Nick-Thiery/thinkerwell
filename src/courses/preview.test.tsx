@@ -67,6 +67,24 @@ describe('the courses every device shows', () => {
     expect(screen.queryByRole('link', { name: /Teacher guide, Lesson 3/ })).not.toBeInTheDocument();
   });
 
+  it('says Exploring Our World is where to start and the others are focused courses (the handoff of December 2026)', async () => {
+    renderAt('/course');
+    await screen.findByRole('heading', { level: 1, name: 'Exploring Our World' });
+    expect(screen.getByText('Start here')).toBeInTheDocument();
+    expect(screen.getByText('An introduction to social studies')).toBeInTheDocument();
+    expect(screen.getByText(/^Exploring Our World is Thinkerwell's introductory social studies course/)).toBeInTheDocument();
+    expect(screen.queryByText('Focused course')).not.toBeInTheDocument();
+  });
+
+  it('shows World Geography as a focused course, with its learning-path note and its four section checks', async () => {
+    renderAt('/course/world-geography');
+    await screen.findByRole('heading', { level: 1, name: 'World Geography: People and Places' });
+    expect(screen.getByText('Focused course')).toBeInTheDocument();
+    expect(screen.queryByText('Start here')).not.toBeInTheDocument();
+    expect(screen.getByText(/^This focused course develops geographical ideas introduced in Exploring Our World/)).toBeInTheDocument();
+    expect(screen.getAllByText(/^Section check:/)).toHaveLength(4);
+  });
+
   it('sends the old hidden address of a course to its map', async () => {
     const router = renderAt('/preview/digital-world');
     expect(await screen.findByRole('heading', { level: 1, name: 'Digital World' })).toBeInTheDocument();

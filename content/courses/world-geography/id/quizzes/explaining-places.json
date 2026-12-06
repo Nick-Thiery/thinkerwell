@@ -1,0 +1,117 @@
+{
+  "title": "Cek bagian: Menjelaskan tempat",
+  "intro": "6 pertanyaan tentang Pelajaran 1–3. Tidak perlu terburu-buru. Kamu boleh melihat lagi pelajarannya dan mencoba lagi sesering yang kamu mau.",
+  "questions": [
+    {
+      "question": "Apa fungsi legenda pada peta?",
+      "options": [
+        {
+          "text": "Menunjukkan jarak antara tempat-tempat",
+          "feedback": "Belum tepat. Itu tugas skala. Legenda menjelaskan simbol-simbol peta. Lihat lagi Pelajaran 1."
+        },
+        {
+          "text": "Menyebut nama orang yang membuat peta",
+          "feedback": "Belum tepat. Orang yang membuat peta disebut kartografer. Legenda menjelaskan simbol-simbolnya. Lihat lagi Pelajaran 1."
+        },
+        {
+          "text": "Menjelaskan arti simbol-simbolnya",
+          "feedback": "Benar. Legenda memberi tahu arti setiap simbol di peta."
+        }
+      ]
+    },
+    {
+      "question": "Peta mana yang sebaiknya dipakai Mira?",
+      "options": [
+        {
+          "text": "Peta jalan yang sesuai skala",
+          "feedback": "Benar. Peta berskala menunjukkan jarak sebenarnya. Diagram rute hanya menunjukkan urutan halte."
+        },
+        {
+          "text": "Diagram rute bus",
+          "feedback": "Belum tepat. Diagram rute bagus untuk urutan halte, tetapi jaraknya tidak menunjukkan jarak sebenarnya. Lihat lagi Pelajaran 1."
+        },
+        {
+          "text": "Peta mana saja, karena keduanya sama",
+          "feedback": "Belum tepat. Kedua peta berguna, tetapi menjawab pertanyaan yang berbeda. Lihat lagi Pelajaran 1."
+        }
+      ],
+      "stimulus": {
+        "title": "Perjalanan rekaan",
+        "body": "Mira ingin tahu seberapa jauh ia akan berjalan dari perpustakaan ke taman. Ia punya dua peta kotanya. Satu adalah diagram rute bus dengan jarak antarhalte yang sama. Yang lain adalah peta jalan yang digambar sesuai skala."
+      }
+    },
+    {
+      "question": "Apa itu kawasan?",
+      "options": [
+        {
+          "text": "Negara mana pun yang punya pemerintahannya sendiri",
+          "feedback": "Belum tepat. Negara adalah wilayah politik. Kawasan dikelompokkan menurut ciri yang dipilih orang. Lihat lagi Pelajaran 2."
+        },
+        {
+          "text": "Daerah yang dikelompokkan menurut ciri yang dipilih",
+          "feedback": "Benar. Orang bisa mengelompokkan tempat menurut iklim, bentuk lahan, bahasa, atau hubungannya."
+        },
+        {
+          "text": "Kelompok negara yang menandatangani perjanjian",
+          "feedback": "Belum tepat. Itu menggambarkan organisasi, seperti ASEAN. Kawasan dikelompokkan menurut ciri yang dipilih. Lihat lagi Pelajaran 2."
+        }
+      ]
+    },
+    {
+      "question": "Peta daerah aliran sungai dan peta perbatasan menunjukkan daerah yang sama. Pertanyaan mana yang membutuhkan peta daerah aliran sungai?",
+      "options": [
+        {
+          "text": "Pemerintah mana yang mengurus kota ini?",
+          "feedback": "Belum tepat. Peta perbatasan menunjukkan pemerintah mana yang bertanggung jawab. Peta daerah aliran sungai menunjukkan ke mana air mengalir. Lihat lagi Pelajaran 2."
+        },
+        {
+          "text": "Di mana perbatasan negara-negara itu bertemu?",
+          "feedback": "Belum tepat. Itu pertanyaan untuk peta politik yang menunjukkan perbatasan. Lihat lagi Pelajaran 2."
+        },
+        {
+          "text": "Tanah mana yang airnya mengalir ke sungai ini?",
+          "feedback": "Benar. Peta daerah aliran sungai menunjukkan semua tanah yang airnya mengalir ke satu sistem sungai."
+        }
+      ]
+    },
+    {
+      "question": "Apa itu reklamasi lahan?",
+      "options": [
+        {
+          "text": "Membuat lahan di tempat yang dulu berupa air",
+          "feedback": "Benar. Singapura memakai reklamasi lahan untuk tempat seperti Bandara Changi dan Pelabuhan Tuas."
+        },
+        {
+          "text": "Mengambil kembali tanah dari negara tetangga",
+          "feedback": "Belum tepat. Reklamasi berarti membuat lahan dari air, bukan mengambil tanah dari pihak lain. Lihat lagi Pelajaran 3."
+        },
+        {
+          "text": "Menanam pohon di tanah yang gundul",
+          "feedback": "Belum tepat. Menanam pohon bukan reklamasi. Reklamasi membuat lahan di tempat yang dulu berupa air. Lihat lagi Pelajaran 3."
+        }
+      ]
+    },
+    {
+      "question": "Dua citra satelit menunjukkan sebuah pesisir pada tahun 1973 dan 2018. Apa yang bisa ditunjukkan citra itu sendiri?",
+      "options": [
+        {
+          "text": "Mengapa setiap bagian pesisir berubah",
+          "feedback": "Belum tepat. Untuk tahu alasannya, kamu butuh catatan lain, seperti catatan proyek. Lihat lagi Pelajaran 3."
+        },
+        {
+          "text": "Bahwa garis pantainya tampak berbeda",
+          "feedback": "Benar. Citra itu bisa menunjukkan perubahan yang terlihat. Untuk menjelaskannya, dibutuhkan sumber lain."
+        },
+        {
+          "text": "Perasaan setiap orang di sekitarnya",
+          "feedback": "Belum tepat. Citra satelit tidak bisa menunjukkan perasaan. Dibutuhkan jenis bukti lain. Lihat lagi Pelajaran 3."
+        }
+      ]
+    }
+  ],
+  "results": {
+    "high": "Bagus sekali. Kamu tahu bagaimana peta, kawasan, dan citra membantu menjelaskan tempat.",
+    "middle": "Kerja bagus. Kamu ingat banyak gagasan utama. Lihat lagi pelajaran mana pun yang ingin kamu periksa.",
+    "low": "Terima kasih sudah mencoba. Lihat lagi Pelajaran 1–3, lalu coba lagi kapan pun kamu mau."
+  }
+}

@@ -21,10 +21,7 @@ const lessonModules = import.meta.glob<WorldGeographyLesson>('../../../content/c
   import: 'default',
 });
 
-/**
- * Section checks (content/courses/world-geography/quizzes/): none yet. The
- * handoff asks for no extra quizzes; a check added here would show on the map.
- */
+/** Its four section checks (content/courses/world-geography/quizzes/): the course's only quiz, since Read asks nothing (Nick's call, December 2026). */
 const quizModules = import.meta.glob<AnyQuizFile>('../../../content/courses/world-geography/quizzes/*.json', {
   eager: true,
   import: 'default',
@@ -52,8 +49,8 @@ const coursePath = (sectionId?: string) => (sectionId ? `${COURSE_PATH}#${sectio
 
 const options = {
   courseId: COURSE_ID,
-  // No section checks yet (the handoff asks for no extra quizzes) and no certificates.
-  hasSectionChecks: false,
+  // Its section checks (no certificates).
+  hasSectionChecks: true,
   sectionLook: (sectionId: string) => SECTION_LOOKS[sectionId as WorldGeographySectionId] ?? SECTION_LOOKS['explaining-places'],
   // No Educators page for a preview course: a teacher guide goes back to the course map.
   coursePath,

@@ -60,10 +60,9 @@ describe('the other courses’ teacher guides', () => {
     const sat = screen.getByRole('region', { name: 'Southeast Asia Through Time' });
     expect(within(sat).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
     expect(within(screen.getByRole('region', { name: 'Art, Architecture and Society' })).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
-    // World Geography has no section checks yet, so no answer keys.
     const wg = screen.getByRole('region', { name: 'World Geography: People and Places' });
     expect(wg).toHaveTextContent('18 lessons');
-    expect(within(wg).queryAllByRole('link', { name: /^Answer key/ })).toHaveLength(0);
+    expect(within(wg).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
   });
 
   it('has a jump list to each course', async () => {
