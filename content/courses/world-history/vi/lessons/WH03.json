@@ -1,0 +1,108 @@
+{
+  "title": "Ai trông coi kho ngũ cốc bên sông Nin?",
+  "essentialQuestion": "Làm sao để ngũ cốc thu được vẫn nuôi sống con người nhiều tháng sau?",
+  "learningGoal": "Dựa vào mô hình trong lăng mộ Ai Cập để lần theo các công đoạn vận chuyển, bảo quản và đong đếm ngũ cốc.",
+  "evidence": {
+    "question": "Từ vị trí và dáng của các tượng nhỏ, bạn nhận ra được những công việc nào?",
+    "cards": [
+      {
+        "title": "Mô hình kho ngũ cốc trong lăng mộ Meketre",
+        "sources": [
+          {
+            "caption": "Mô hình kho ngũ cốc trong lăng mộ Meketre",
+            "details": [
+              "Trong cùng một tòa nhà có chỗ chứa ngũ cốc và chỗ ngồi ghi sổ.",
+              "Mô hình được tìm thấy trong lăng mộ của một viên quan triều đình."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một vụ thu hoạch phải nuôi cả năm",
+        "text": "Ở Ai Cập cổ đại, nước sông Nin dâng lên rồi rút đi, bồi đắp phù sa cho đồng ruộng. Mực nước mỗi năm một khác nên lượng ngũ cốc thu được cũng thay đổi. Người ta chỉ gặt vào một thời điểm trong năm, nhưng ngày nào cũng cần ăn. Kho ngũ cốc giúp giải quyết việc đó. Người làm công mang bao từ ruộng về, đong hạt rồi cất vào kho. Có người giữ cho hạt khô, tránh sâu mọt và trộm cắp. Một thư lại ghi chép số lượng. Sau đó, người ta có thể lấy hạt để ăn, làm giống vụ sau hoặc trả công. Điều gì sẽ xảy ra nếu thiếu đi một trong những người này?",
+        "simpler": "Sông Nin đưa nước vào ruộng ở Ai Cập. Có năm được mùa, có năm mất mùa. Người làm công vác từng bao hạt về kho. Hạt phải được giữ khô và bảo vệ khỏi sâu mọt. Một thư lại ghi lượng hạt trong kho. Nhờ vậy, nhiều tháng sau người ta vẫn còn lương thực để ăn và còn hạt giống để gieo vụ mới."
+      },
+      {
+        "heading": "Một kho ngũ cốc thu nhỏ trong lăng mộ",
+        "text": "Khoảng năm 1980 trước Công nguyên, các nghệ nhân làm một mô hình kho ngũ cốc cho lăng mộ của viên quan Ai Cập Meketre. Bên trong tường kho, một số tượng nhỏ vác bao, số khác ngồi thành nhóm để đong hoặc ghi sổ. Hãy nhìn đồ vật họ cầm và vị trí họ đứng. Những chi tiết đó gợi cho em hiểu công việc được phân chia ra sao. Meketre là một quan lớn, có thể thuê nghệ nhân giỏi và mong có đủ lương thực ở thế giới bên kia. Mô hình cho ta thấy điều ông coi trọng. Đếm số tượng trong lăng mộ này sẽ không cho biết một thị trấn Ai Cập có bao nhiêu người làm ở kho.",
+        "simpler": "Mô hình là một vật được làm thu nhỏ. Mô hình này nằm trong lăng mộ của một vị quan giàu có. Các tượng nhỏ đang vác bao hoặc ghi sổ. Em có thể dựa vào dụng cụ họ cầm để đoán công việc của họ. Người làm mô hình đã chọn cảnh để thể hiện. Vì thế, ta hiểu thêm về công việc trong kho nhưng chưa thể đếm được số người làm việc trong thị trấn."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "vụ thu hoạch",
+        "definition": "Việc thu gom nông sản hoặc lượng nông sản thu được.",
+        "example": "Người ta chỉ gặt vào một thời điểm trong năm, nhưng ngày nào cũng cần ăn.",
+        "forms": [
+          "thu hoạch",
+          "được mùa",
+          "gặt"
+        ]
+      },
+      {
+        "word": "kho ngũ cốc",
+        "definition": "Công trình để trữ ngũ cốc sau vụ gặt.",
+        "example": "Người làm công mang bao từ ruộng về, đong hạt rồi cất vào kho.",
+        "forms": [
+          "kho lương",
+          "kho",
+          "nhà kho"
+        ]
+      },
+      {
+        "word": "thư lại",
+        "definition": "Người có công việc viết và lưu giữ sổ sách.",
+        "example": "Một thư lại ghi lượng hạt trong kho.",
+        "forms": [
+          "người ghi lại",
+          "người ghi sổ"
+        ]
+      },
+      {
+        "word": "mô hình",
+        "definition": "Vật thể hiện một đồ vật hay một nơi, thường ở kích thước nhỏ hơn.",
+        "example": "Mô hình này nằm trong lăng mộ của một vị quan giàu có.",
+        "forms": []
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Chọn hai công việc ở kho ngũ cốc và giải thích vì sao việc này phụ thuộc vào việc kia.",
+    "sentenceStarters": [
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
+    ],
+    "example": "Người khuân vác mang các bao hạt vào kho. Người ghi sổ cần biết mỗi chuyến mang đến bao nhiêu. Hai kho trông đều đầy có thể chứa lượng hạt khác nhau. Khi có con số ghi lại, người quản kho dễ quyết định lượng có thể đem phát và lượng phải giữ cho những tháng sau."
+  },
+  "speak": {
+    "partnerTask": "Dẫn người nghe qua mô hình kho, từ cửa vào đến chỗ ngồi của thư lại. Hãy hỏi bạn cùng học xem bạn ấy sẽ dùng chi tiết nào.",
+    "independentTask": "Dẫn người nghe qua mô hình kho, từ cửa vào đến chỗ ngồi của thư lại. Bạn có thể trình bày bằng lời, bằng ngôn ngữ ký hiệu hoặc bằng cách viết ra."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Câu hỏi nào nên tìm trong lời kể của người từng làm việc ở kho hơn là trong mô hình?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 4."
+  },
+  "visual": {
+    "alt": "Những hình người nhỏ được tô màu đang mang bao và ghi sổ trong mô hình gỗ có tường bao.",
+    "caption": "Mô hình từ một ngôi mộ Ai Cập cho thấy việc trữ ngũ cốc cần nhiều người. Có người vận chuyển, có người đong hoặc ghi số lượng."
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art — Mô hình kho ngũ cốc và người chép sổ"
+    },
+    {
+      "label": "OpenStax — Ai Cập cổ đại"
+    }
+  ],
+  "educatorNotes": [
+    "Giao cho mỗi nhóm tìm hiểu một hình người. Trước khi cùng bàn về cả kho, hãy yêu cầu chỉ một chi tiết nhìn thấy cho biết người ấy làm việc gì."
+  ]
+}

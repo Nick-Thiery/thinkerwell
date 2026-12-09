@@ -1,0 +1,128 @@
+{
+  "id": "wh-32",
+  "oldId": null,
+  "number": 25,
+  "section": "land-and-sea",
+  "title": "Counting with cords in the Andes",
+  "essentialQuestion": "How could a bundle of cords hold information for an empire?",
+  "learningGoal": "Explain how the pattern of knots stored numbers and why context matters when reading them.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How could the same number describe different things?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "An Inka khipu, about 1400–1532",
+        "sources": [
+          {
+            "caption": "An Inka khipu, about 1400–1532",
+            "details": [
+              "Many cords attach to a larger cord.",
+              "Their different knots survive even though the original keeper is no longer here to explain them."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A record you can feel",
+        "text": "In the Andes of South America, Inka officials kept records using cords. A khipu, also written quipu, often has a main cord with other cords tied to it. Smaller cords can branch from these in turn. A trained keeper could use knots to record a count. On many khipus, their positions show units, tens and hundreds. A count of twenty is different from a count of two even though both use the number two. The position tells the reader which place to use. The colours, twists and ways of attaching the cords can also carry information. Looking at a single knot on its own loses much of the record.",
+        "simpler": "An Inka record keeper used a khipu. Small cords hang from a main cord. Knots can stand for numbers. Some knots stand for units. Others stand for tens or hundreds. Two tens and two ones are different amounts. Colour and the way cords are tied on can also matter. To read a knot, the keeper had to look at the cords around it too."
+      },
+      {
+        "heading": "What were the keepers counting?",
+        "text": "Think about one storehouse, then compare it with another. A count alone would tell you little if one held sacks of maize and the other held lengths of cloth. Officials needed both the numbers and a way to know what they described. Specialists called khipukamayuq kept track of information such as goods and work owed to the state. In the example pictured here, groups of cords with different shades and knots still hang together. The arrangement survives even when the keeper’s own explanation is lost. Researchers can recognise numerical patterns on many khipus. Deciding exactly what a surviving record counted often requires evidence about the place where it was used, or a separate account that can be matched to it.",
+        "simpler": "A storehouse could hold cloth or maize. A number alone does not tell us which item was counted. People trained to read khipus knew what the records meant for their community. Many cords and knots survive today. We can see some number patterns. What was counted? A list from that storehouse might help us check."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "cord",
+        "definition": "A length of fibre twisted or woven together.",
+        "example": "Several thinner cords hang from the main cord."
+      },
+      {
+        "word": "khipu",
+        "definition": "An Andean device that records information with cords and knots.",
+        "example": "A keeper used a khipu to record goods."
+      },
+      {
+        "word": "units",
+        "definition": "The ones place in a number.",
+        "example": "In the number twenty-three, three is in the units place."
+      },
+      {
+        "word": "storehouse",
+        "definition": "A building where supplies are kept.",
+        "example": "Cloth and food might be kept in different storehouses."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "What can the place of a knot tell us? Why would we want a list from the same storehouse?",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The position of a knot can show whether to count ones, tens or hundreds. That helps a reader recover a number. Knowing the number would still leave a question. It could refer to sacks of food or pieces of cloth. If another record linked the cords to a storehouse for cloth, that would give me a way to test what the number counted."
+  },
+  "speak": {
+    "partnerTask": "Explain to a partner how cord records could help officials compare what two storehouses held. Ask your partner which detail they would use.",
+    "independentTask": "Explain to a partner how cord records could help officials compare what two storehouses held. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What clue could tell us which goods a keeper counted?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 25."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Inka Khipu (Fiber Recording Device) (About 1400–1532). Many brown and cream cords hang from a thicker cord, with knots at intervals along their lengths.",
+    "alt": "Many brown and cream cords hang from a thicker cord, with knots at intervals along their lengths.",
+    "caption": "This Inka khipu holds information in fibre. The positions and types of knots can preserve numbers, even when the goods being counted are unknown.",
+    "src": "visuals/WH32.jpg",
+    "credit": {
+      "title": "Inka Khipu (Fiber Recording Device)",
+      "creator": "Inka cord keeper or maker unidentified",
+      "created": "About 1400–1532",
+      "institution": "Cleveland Museum of Art, 1940.469",
+      "sourceUrl": "https://www.clevelandart.org/art/1940.469",
+      "licence": "CC0 1.0 (Cleveland Museum of Art Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "Cleveland Museum of Art, Inka Khipu",
+      "url": "https://www.clevelandart.org/art/1940.469"
+    },
+    {
+      "label": "National Institute of Standards and Technology, Standardizing an Empire",
+      "url": "https://www.nist.gov/nist-museum/standardizing-empire"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Draw two simple groups to model place value. Identify your classroom model as invented. Some khipus may record other kinds of information, and the meanings of many surviving examples remain uncertain."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

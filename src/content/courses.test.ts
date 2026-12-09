@@ -32,9 +32,9 @@ const lessonFile = (name: string) => structuredClone(dwLessons[`${DW}/lessons/${
 const retiredFile = (name: string) => structuredClone(read(DW, 'retired', name)) as DigitalWorldLesson;
 
 describe('the course list', () => {
-  it('has Our World first, as the default, then the four preview courses', () => {
+  it('has Our World first, as the default, then the five preview courses', () => {
     expect(COURSES[0]).toMatchObject({ id: DEFAULT_COURSE_ID, dir: '', preview: false });
-    expect(PREVIEW_COURSES.map((course) => course.id)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography']);
+    expect(PREVIEW_COURSES.map((course) => course.id)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history']);
     expect(findPreviewCourse('digital-world')?.lessonIdPrefix).toBe('dw-');
     expect(findPreviewCourse('southeast-asia-through-time')?.lessonIdPrefix).toBe('sat-');
     expect(findPreviewCourse('art-architecture-society')?.lessonIdPrefix).toBe('aas-');
@@ -305,5 +305,23 @@ describe('activityProblems', () => {
     if (plan.type !== 'design-plan') throw new Error('DW17 plans');
     delete plan.steps[1]!.options;
     expect(problems(plan)).toEqual(['here: step "should-ai" is a choice with no options']);
+  });
+});
+
+describe('visual sources for World Geography and World History', () => {
+  it.each(['world-geography', 'world-history'])('credits every photograph used by %s', (id) => {
+    const dir = `content/courses/${id}`;
+    const files = new Set(readdirSync(path.join(ROOT, dir, 'visuals')).map((name) => `visuals/${name}`));
+    for (const raw of Object.values(readLessons(`${dir}/lessons`))) {
+      type Visual = { src: string; credit?: { licence: string; sourceUrl: string } | null };
+      const lesson = raw as { id: string; visual: Visual; secondVisual?: Visual };
+      for (const image of [lesson.visual, lesson.secondVisual]) {
+        if (!image) continue;
+        expect(files.has(image.src), lesson.id).toBe(true);
+        if (image.src.endsWith('.svg')) continue;
+        expect(image.credit?.licence, image.src).toBeTruthy();
+        expect(image.credit?.sourceUrl, image.src).toMatch(/^https?:/);
+      }
+    }
   });
 });

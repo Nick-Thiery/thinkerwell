@@ -111,7 +111,8 @@ export async function englishOnPage(page: Page, allowed: readonly string[], lang
         if (!/[A-Za-z]{2}/.test(rest)) return false;
         if (messages.some((message) => message.test(rest))) return true;
         if (MONTHS.test(rest)) return true;
-        const words = rest.toLowerCase().match(/[a-z']+/g) ?? [];
+        // Keep accents with their words: Vietnamese “toàn” must not contribute the English word “to”.
+        const words = rest.toLowerCase().match(/[\p{L}\p{M}']+/gu) ?? [];
         if (words.length === 1 && LONE.has(words[0])) return true;
         return words.filter((word) => STOP.has(word)).length >= 2;
       };

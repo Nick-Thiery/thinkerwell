@@ -47,6 +47,7 @@ READING_LIMITS = {
     "digital-world": {"text": (220, 400), "grade": (5.0, 6.5, 7.0), "simpler": (130, 270), "simpler_grade": (3.5, 4.0)},
     "southeast-asia-through-time": {"text": (220, 320), "grade": (5.0, 6.5, 7.0), "simpler": (130, 220), "simpler_grade": (3.5, 4.0)},
     "art-architecture-society": {"text": (450, 780), "grade": (6.0, 8.5, 9.5), "simpler": (250, 480), "simpler_grade": (4.0, 4.8)},
+    "world-history": {"text": (200, 360), "grade": (5.0, 8.5, 9.0), "simpler": (115, 230), "simpler_grade": (4.5, 5.8)},
     # World Geography: Justin's handoff readings (5 December 2026), for ages 11 to 15.
     "world-geography": {"text": (260, 480), "grade": (6.5, 9.0, 10.0), "simpler": (140, 300), "simpler_grade": (4.5, 5.5)},
 }
@@ -480,7 +481,7 @@ def check(path):
     # satellite image or published map) or a Thinkerwell diagram, and its
     # Read asks nothing either (Justin's handoff of 5 December 2026).
     mixed = course == "world-geography"
-    caption_only = photo_first or mixed
+    caption_only = photo_first or mixed or course == "world-history"
     if vi is not None:
         if vi.get("type") not in VISUAL_TYPES | ({"photo"} if caption_only else set()):
             errs.append(f"visual.type must be one of {sorted(VISUAL_TYPES)}")
@@ -497,10 +498,11 @@ def check(path):
             for k in ("caption",) + (() if caption_only else ("lookClosely",)):
                 if not v.get(k):
                     errs.append(f"{key} needs {k}")
-    if mixed:
-        for key, v in (("visual", vi), ("secondVisual", sv)):
+    if mixed or course == "world-history":
+        required_pictures = (("visual", vi), ("secondVisual", sv)) if mixed else (("visual", vi),)
+        for key, v in required_pictures:
             if not isinstance(v, dict):
-                errs.append(f"{key}: World Geography lessons have two pictures")
+                errs.append(f"{key}: missing required course picture")
                 continue
             real = str(v.get("src", "")).endswith(".jpg")
             if real and not isinstance(v.get("credit"), dict):

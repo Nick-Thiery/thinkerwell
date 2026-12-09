@@ -1,0 +1,119 @@
+{
+  "id": "wh-06",
+  "oldId": null,
+  "number": 8,
+  "section": "early-states",
+  "title": "A message across the Persian Empire",
+  "essentialQuestion": "How could a message travel farther than one rider could?",
+  "learningGoal": "Explain how a relay worked and how it supported Achaemenid government.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "What does a fresh horse change about the journey of a message?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Modern explanation of a Persian relay",
+        "sources": [
+          {
+            "caption": "Modern explanation of a Persian relay",
+            "details": [
+              "A message can move on while a horse rests.",
+              "The diagram represents a system, not a map to scale."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A chain of short rides",
+        "text": "In the sixth and fifth centuries BCE, Achaemenid kings governed lands stretching from Egypt to parts of South Asia. Orders could take weeks to reach a distant governor. A road alone could not solve that problem. A tired horse had to rest, and a rider needed food and a safe place to stop. Along royal routes, stations supported official journeys. In a relay, a message could pass from one rider or horse to the next. Each covered a shorter stretch while the message kept going. An important route linked Susa, in present-day Iran, with Sardis, in present-day Türkiye. It formed part of a wider network.",
+        "simpler": "Persian kings ruled a vast area. A governor might live far from the king. A road helped, but a tired horse still had to rest. A station could supply food and a fresh horse. A relay passed a message from one part of the route to the next. The message went on even when a horse stopped. One road linked the cities of Susa and Sardis."
+      },
+      {
+        "heading": "What a road needed",
+        "text": "The kings divided their lands into provinces. A governor managed a province on the king’s behalf. Officials collected tribute, a payment in goods or money, and sent reports. A reliable message system could help a ruler learn that supplies were late, then send instructions back. It depended on people who fed the horses, mended roads and carried messages through heat or cold. Travellers did not all have the same right to demand fresh horses. The diagram follows a message between stations. It explains how the system worked rather than giving an exact map. Terrain, weather and a lack of supplies could still slow a courier, even if the road ahead was clear.",
+        "simpler": "A province was part of the empire. A governor ran it for the king. The king could ask for tribute. This was a payment in goods or money. A report might say the goods were late. The king could send an answer. People had to feed horses and mend roads. Rain or a lack of food could still delay a rider. The diagram shows the idea of a relay."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "relay",
+        "definition": "A system in which people pass a task or an item along.",
+        "example": "The relay carried a message beyond one horse’s range."
+      },
+      {
+        "word": "governor",
+        "definition": "A person chosen to run a region.",
+        "example": "The governor sent a report."
+      },
+      {
+        "word": "province",
+        "definition": "A region governed as part of a larger state.",
+        "example": "The province sent supplies to the king."
+      },
+      {
+        "word": "tribute",
+        "definition": "Goods or money paid to a ruler or more powerful state.",
+        "example": "An official kept track of tribute."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why a road, stations and staff each mattered to the king.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A road marked a path a rider could follow. Stations made it easier to get food, rest and change horses. Staff could keep each stage ready before a message arrived. Together these things helped the king receive news from governors. A road without horses or people could not carry a report on its own."
+  },
+  "speak": {
+    "partnerTask": "Follow one report from a province towards the king. Ask your partner which detail they would use.",
+    "independentTask": "Follow one report from a province towards the king. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which link in the relay would you investigate to explain a delay?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 8."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Successive couriers carry the same message between three relay stations.",
+    "alt": "Successive couriers carry the same message between three relay stations.",
+    "src": "visuals/WH06.svg",
+    "caption": "Thinkerwell diagram. Fresh riders and horses helped Persian officials send news faster than one rider could travel. The stations stand for a system, not a particular journey.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "OpenStax: The Persian Empire",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire"
+    },
+    {
+      "label": "Encyclopaedia Iranica: Achaemenid royal communication",
+      "url": "https://www.iranicaonline.org/articles/achaemenid-royal-communication/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Run a paper-message relay across desks, then remove one station. Ask about the difference between the distance a message travels and the distance one person travels."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

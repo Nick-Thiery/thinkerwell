@@ -26,7 +26,12 @@
  * /preview/<id> (a device setting, `previewCourses`).
  */
 
+export const COURSE_DISCIPLINES = ['foundations', 'history', 'geography', 'artsCulture', 'technology'] as const;
+export type CourseDiscipline = (typeof COURSE_DISCIPLINES)[number];
+
 export interface CourseDefinition {
+  /** The field shown on the course map and used to group the course lists. */
+  readonly discipline: CourseDiscipline;
   /** Stable id: 'our-world', 'digital-world'. A preview course's map is /course/<id>. */
   readonly id: string;
   /** Its folder under content/ ('' for Our World, whose files sit in content/ itself). */
@@ -63,9 +68,10 @@ export interface CourseDefinition {
 export const DEFAULT_COURSE_ID = 'our-world';
 
 export const COURSES: readonly CourseDefinition[] = [
-  { id: DEFAULT_COURSE_ID, dir: '', preview: false, lessonIdPrefix: '' },
+  { id: DEFAULT_COURSE_ID, discipline: 'foundations', dir: '', preview: false, lessonIdPrefix: '' },
   {
     id: 'digital-world',
+    discipline: 'technology',
     dir: 'courses/digital-world',
     preview: true,
     open: true,
@@ -76,6 +82,7 @@ export const COURSES: readonly CourseDefinition[] = [
   },
   {
     id: 'southeast-asia-through-time',
+    discipline: 'history',
     dir: 'courses/southeast-asia-through-time',
     preview: true,
     open: true,
@@ -86,6 +93,7 @@ export const COURSES: readonly CourseDefinition[] = [
   },
   {
     id: 'art-architecture-society',
+    discipline: 'artsCulture',
     dir: 'courses/art-architecture-society',
     preview: true,
     open: true,
@@ -96,6 +104,7 @@ export const COURSES: readonly CourseDefinition[] = [
   },
   {
     id: 'world-geography',
+    discipline: 'geography',
     dir: 'courses/world-geography',
     preview: true,
     open: true,
@@ -103,6 +112,17 @@ export const COURSES: readonly CourseDefinition[] = [
     lessonIdPrefix: 'wg-',
     messages: 'worldGeography',
     sectionIds: ['explaining-places', 'land-water-climate', 'population-movement-cities', 'resources-global-connections'],
+  },
+  {
+    id: 'world-history',
+    dir: 'courses/world-history',
+    discipline: 'history',
+    preview: true,
+    open: true,
+    icon: 'Landmark',
+    lessonIdPrefix: 'wh-',
+    messages: 'worldHistory',
+    sectionIds: ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'war-and-independence-world'],
   },
 ];
 

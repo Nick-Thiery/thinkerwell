@@ -1,0 +1,120 @@
+{
+  "id": "wh-40",
+  "oldId": null,
+  "number": 40,
+  "section": "war-and-independence-world",
+  "title": "How a steel box changed world trade",
+  "essentialQuestion": "How could the same box change work in ports around the world?",
+  "learningGoal": "Trace a shipment and explain how standard containers changed loading work.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Where does the box change vehicles, and where do the goods leave the box?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Two ways of moving goods",
+        "sources": [
+          {
+            "caption": "Two ways of moving goods",
+            "details": [
+              "Loose cargo may be handled in separate loads.",
+              "A standard box can move from one vehicle to another with its goods inside.",
+              "Ports still need workers, equipment and space."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A box that travels with the goods",
+        "text": "Imagine unloading a ship by hand, box by box, before a truck can leave the dock. Until the middle of the last century, crews often packed sacks, barrels and crates into ships one load at a time. Dock workers used skill to place the cargo so it would stay put at sea. Loading and unloading could take days. A standard container changed the job. Goods could be packed into a steel box inland. At a port, a crane could lift the loaded box onto a ship. Another crane could lift it onto a train or truck at the next port. Since the box fitted the equipment at each stop, workers could move it without unpacking and packing each crate again.",
+        "simpler": "A ship can carry cargo, or goods, from far away. Crews once loaded sacks and small crates one load at a time. A container is a big box that can travel on a ship, train or truck. Goods go inside. A crane lifts the whole box. The same box goes on the next part of the trip. People still have to pack the goods. The change is where and how they load them."
+      },
+      {
+        "heading": "What changed on the waterfront?",
+        "text": "Singapore’s Tanjong Pagar terminal welcomed its first container ship in 1972. Moving containers called for new cranes, large spaces to stack boxes, and road links that could carry heavy loads. The switch brought different results for different people. Goods could spend less time at the dock. Some workers learned to run cranes or track shipments. Many ports needed fewer workers to load each ship. Older wharves with little space could lose trade. A diagram can help you trace the box and see where a crane comes in. To learn how people experienced the change, you would also want workers’ accounts and port records. Long before containers, merchants already traded across oceans. What changed was the time, cost and work involved in moving their cargo between vehicles.",
+        "simpler": "A port in Singapore received its first container ship in 1972. It needed room to stack the boxes. The work changed too. Some jobs at the dock went away. New jobs used cranes and records to track each load. People had shared goods by sea for a long time. What changed was how fast ships could be loaded and which jobs the port needed."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "cargo",
+        "definition": "Goods carried by a ship, plane, train or truck.",
+        "example": "A ship carried cargo between ports."
+      },
+      {
+        "word": "container",
+        "definition": "A large standard box for moving goods between vehicles.",
+        "example": "A loaded container can travel by both train and ship."
+      },
+      {
+        "word": "crane",
+        "definition": "A machine that lifts and moves heavy loads.",
+        "example": "A crane lifts a box onto the ship."
+      },
+      {
+        "word": "dock",
+        "definition": "A place where a ship is loaded or unloaded.",
+        "example": "Workers moved goods across the dock."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Compare moving loose crates with using a standard container. Describe one change in the work people do at a port.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A crane can move a packed box from a train to a ship in one lift. Dock workers do not have to unpack each small crate to load it again. Someone still has to pack each box at the start of its trip. Ports also need people who can run the cranes and keep track of where each box goes."
+  },
+  "speak": {
+    "partnerTask": "Follow one shipment from an inland seller to a buyer across the sea. Name one point where the work changed. Ask your partner which detail they would use.",
+    "independentTask": "Follow one shipment from an inland seller to a buyer across the sea. Name one point where the work changed. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you ask a dock worker before and after containers came into use?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 40."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "The same container is loaded at a factory, then moved by ship and land transport.",
+    "alt": "The same container is loaded at a factory, then moved by ship and land transport.",
+    "src": "visuals/WH40.svg",
+    "caption": "Thinkerwell diagram. A standard container can travel between different kinds of transport while its contents stay packed. This is one possible journey.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Smithsonian National Museum of American History, Transforming the Waterfront",
+      "url": "https://americanhistory.si.edu/explore/exhibitions/america-on-the-move/online/transforming-waterfront"
+    },
+    {
+      "label": "Maritime and Port Authority of Singapore, Singapore Nautilus",
+      "url": "https://www.mpa.gov.sg/docs/mpalibraries/mpa-documents-files/comms-and-community/singapore-nautilus/sn20_web.pdf"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Students can trace the same imagined cargo at each step with paper labels. Discuss who gained new jobs and whose work disappeared."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

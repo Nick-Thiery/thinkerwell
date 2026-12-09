@@ -1,10 +1,10 @@
 # Thinkerwell: product notes
 
-Last updated 20 November 2026.
+Last updated 9 December 2026.
 
 ## What it is
 
-A free social studies platform for refugee, displaced and under-served youth: five courses, 91 lessons, open on every device since 9 November 2026 (see "The whole-platform pilot" below). The first course, "Exploring Our World", is a rebuild of an earlier version made on Base44 (thinkerwell-app.base44.app). Its lesson content has been rewritten (version 2) and the site redesigned; this repository is the new build. The other three are Digital World (17 lessons), Southeast Asia Through Time (12) and Art, Architecture and Society (20).
+Thinkerwell offers 131 lessons across six free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12) and World History: People and Power (40). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.

@@ -1,0 +1,128 @@
+{
+  "id": "wh-28",
+  "oldId": null,
+  "number": 18,
+  "section": "knowledge-and-cities",
+  "title": "Making a page that can travel",
+  "essentialQuestion": "How did printing change the work of making and sharing books?",
+  "learningGoal": "Use a Song printed page to explain the work that changes when a page can be repeated.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which marks may come from different moments in the life of this page?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Printed page of the Book of Changes",
+        "sources": [
+          {
+            "caption": "Printed page of the Book of Changes",
+            "details": [
+              "Text fills columns across the page.",
+              "The red seals provide clues about people who had the copy later."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Cut once and print many times",
+        "text": "To make one copy of a long text by hand, a scribe had to write every line. To make a second copy, the scribe had to do that work again. Printers in China used a different method. They cut a page in reverse on a woodblock so that the lines stood above the spaces. A worker spread ink over the raised surface, pressed paper onto it and lifted off an impression. Each impression gave another copy of the page. Cutting a block took time and skill. Once the block was ready, a workshop could make many copies without carving a new block for each one. Damage to the block or a mistake in a character might appear again on later sheets.",
+        "simpler": "A scribe could copy a book by hand. A printer cut the writing into a woodblock. The letters faced backwards. The worker put ink on its raised lines, then pressed paper against them. An impression is the mark left on the paper. The printer could use that woodblock again. It gave another impression. If a cut was wrong, many pages could share the mistake."
+      },
+      {
+        "heading": "Whose hands made a book?",
+        "text": "During the Song dynasty, printers produced religious works, classics for study and other texts. The page in this lesson comes from a printing of the Book of Changes, a Chinese classic. A dynasty is a line of rulers. The Song dynasty lasted from 960 to 1279. Look at the columns of characters before you look at the red seals. A seal is a mark added with a stamp. Seals can tell us about the later life of a copy, including the people who collected it. Printing could put the same text in front of many students. Its reach still depended on who could afford paper or books and who could read. A page made in a workshop becomes evidence of more than its first day of printing.",
+        "simpler": "A dynasty is a line of rulers. Printers in the Song dynasty made books for different readers. This page is from an old Chinese book. Look at the columns of dark writing and the red marks. A seal is a mark made with a stamp. A collector could add a seal long after the page was printed. The page gives clues about its makers and later owners."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "woodblock",
+        "definition": "A carved block of wood used to print an image or text.",
+        "example": "Ink sticks to the raised part of a woodblock."
+      },
+      {
+        "word": "impression",
+        "definition": "The mark left when a surface is pressed onto another.",
+        "example": "The impression appears on paper."
+      },
+      {
+        "word": "dynasty",
+        "definition": "A line of rulers from one family.",
+        "example": "The Song dynasty lasted several centuries."
+      },
+      {
+        "word": "seal",
+        "definition": "A mark made with a stamp.",
+        "example": "A collector added a seal to the book."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how a printer could repeat an error and how a historian could tell two copies apart.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A wrong cut on a woodblock could put the same wrong character on every sheet. I could compare two copies to see whether the mark appeared in the same place. Then I would look for marks added later. One owner might stamp a seal on just one copy. That seal could tell the copies apart even if they had been printed from the same block."
+  },
+  "speak": {
+    "partnerTask": "Describe the difference between making the first woodblock and making the next printed copy. Ask your partner which detail they would use.",
+    "independentTask": "Describe the difference between making the first woodblock and making the next printed copy. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you compare across two copies of the same page?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 18."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Page from a Song printing of the Book of Changes (Song dynasty, 960–1279). Vertical columns of Chinese characters share the printed page with red collection seals.",
+    "alt": "Vertical columns of Chinese characters share the printed page with red collection seals.",
+    "caption": "A Song printer produced this page of the Book of Changes. A prepared printing surface made it possible to repeat a page for many readers.",
+    "src": "visuals/WH28.jpg",
+    "credit": {
+      "title": "Page from a Song printing of the Book of Changes",
+      "creator": "Song-era printer unidentified",
+      "created": "Song dynasty, 960–1279",
+      "institution": "National Central Library, Taipei",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_Ching_Song_Dynasty_print.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "National Central Library, Song printing of the Book of Changes",
+      "url": "https://commons.wikimedia.org/wiki/File:I_Ching_Song_Dynasty_print.jpg"
+    },
+    {
+      "label": "Columbia University, The Song Dynasty in China",
+      "url": "https://afe.easia.columbia.edu/songdynasty-module/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "For a paper activity, use a safe prepared stamp. Ask learners to distinguish multiple impressions from the same stamp and one mark added afterwards."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

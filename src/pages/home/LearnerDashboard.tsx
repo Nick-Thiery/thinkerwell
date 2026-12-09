@@ -1,4 +1,5 @@
 import { lazy, Suspense, useId, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
+import { CourseGroups } from '../../app/CourseGroups';
 import { LanguageChoice, useHasLanguageChoice } from '../../app/LanguageChoice';
 import { lessonPath } from '../../app/lessonUrls';
 import { courseSummaries } from '../../content/catalog';
@@ -19,6 +20,7 @@ const COURSE_DESCRIPTIONS: Readonly<Record<string, MessageKey>> = {
   'southeast-asia-through-time': 'pages.home.dashboard.courseDescriptions.southeastAsia',
   'art-architecture-society': 'pages.home.dashboard.courseDescriptions.artArchitecture',
   'world-geography': 'pages.home.dashboard.courseDescriptions.worldGeography',
+  'world-history': 'pages.home.dashboard.courseDescriptions.worldHistory',
 };
 
 // The offline count reads what is kept on the device (the Cache API, the course list): loaded after the first paint, so a first visit doesn't download it.
@@ -46,7 +48,7 @@ function useNamed() {
 /**
  * The learner Home once a profile is chosen (Justin's brief of 10 November
  * 2026, section 16): a greeting, one progress bar over every course, one card
- * for where to go next, the five courses, the journal and the language.
+ * for where to go next, the available courses, the journal and the language.
  * Everything is worked out from the saved progress and the build-time lesson
  * lists (./platformProgress.ts), so no course has to be loaded to show it.
  */
@@ -60,14 +62,13 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
 
   const ourWorldTitle = catalog.getCourse().course.title;
   const ourWorldLessons = catalog.getLessons();
-  const courses: PlatformCourse[] = useMemo(
-    () => [
-      { id: DEFAULT_COURSE_ID, lessonIds: ourWorldLessons.map((lesson) => lesson.id) },
-      ...COURSES.filter((course) => course.id !== DEFAULT_COURSE_ID && previewCourses.includes(course.id) && courseSummaries[course.id]).map((course) => ({
-        id: course.id,
-        lessonIds: courseSummaries[course.id]!.lessonIds,
+  const courses = useMemo(
+    () => COURSES
+      .filter((course) => course.id === DEFAULT_COURSE_ID || (previewCourses.includes(course.id) && courseSummaries[course.id]))
+      .map((course) => ({
+        ...course,
+        lessonIds: course.id === DEFAULT_COURSE_ID ? ourWorldLessons.map((lesson) => lesson.id) : courseSummaries[course.id]!.lessonIds,
       })),
-    ],
     [ourWorldLessons, previewCourses],
   );
 
@@ -134,15 +135,14 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
           </h2>
           <p className="tw-dash-courses-lead">{t('pages.home.dashboard.coursesLead')}</p>
           <p className="tw-dash-courses-intro">{t('pages.home.dashboard.coursesIntro')}</p>
-          <ul className="tw-dash-courses" role="list">
-            {courses.map((course) => {
+          <CourseGroups courses={courses} listClassName="tw-dash-courses" heading="h3">
+            {(course) => {
               const { completed, total } = courseCount(course, progress);
               const name = courseName(course.id);
-              const definition = COURSES.find((c) => c.id === course.id);
               return (
                 <li key={course.id} className="tw-dash-course">
                   <span className="tw-dash-course-icon">
-                    <Icon name={(course.id === DEFAULT_COURSE_ID ? 'Globe' : (definition?.icon ?? 'BookOpen')) as IconName} size={22} />
+                    <Icon name={(course.id === DEFAULT_COURSE_ID ? 'Globe' : (course.icon ?? 'BookOpen')) as IconName} size={22} />
                   </span>
                   <span className="tw-dash-course-text">
                     <span className="tw-dash-course-badge">
@@ -163,8 +163,8 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
                   </Button>
                 </li>
               );
-            })}
-          </ul>
+            }}
+          </CourseGroups>
         </section>
         <aside className="tw-dash-aside">
           <JournalPreview courses={courses} progress={progress} courseName={courseName} />

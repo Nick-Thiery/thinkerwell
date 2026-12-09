@@ -1,0 +1,121 @@
+{
+  "id": "wh-14",
+  "oldId": null,
+  "number": 27,
+  "section": "atlantic-and-asian-worlds",
+  "title": "Living things cross the Atlantic",
+  "essentialQuestion": "What did an ocean crossing change for people who stayed on land?",
+  "learningGoal": "Trace one living thing across the Atlantic and explain a consequence of its arrival.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Why do arrows of the same size need a careful explanation?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Modern diagram of living things crossing the Atlantic",
+        "sources": [
+          {
+            "caption": "Modern diagram of living things crossing the Atlantic",
+            "details": [
+              "Potatoes and maize travelled from the Americas to other places.",
+              "Livestock and some diseases travelled to the Americas."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What crossed the ocean after 1492?",
+        "text": "Imagine a market in Europe before a potato from the Andes had ever reached it. Farmers in the Americas had developed this crop over many generations. After 1492, regular voyages began to connect the Americas with Europe, Africa and, through other routes, Asia. A potato could be planted, harvested and planted again far from its first field. Maize and cassava also travelled. Horses and cattle crossed in the other direction. Historians call this movement of living things the Columbian Exchange. The word exchange describes movement in both directions. It does not tell us whether the people involved chose what happened or gained equally from it. A farmer choosing a new food and a community losing land to grazing cattle had very different experiences.",
+        "simpler": "A crop is a plant that people grow and use. Farmers in the Andes grew potatoes long before potatoes reached Europe. After 1492, ships carried this crop across the ocean. Maize also spread from the Americas. Horses and cattle travelled to the Americas. Historians call this exchange of plants, animals and other living things the Columbian Exchange. Its effects were different in different places."
+      },
+      {
+        "heading": "Two arrows can hide very different experiences",
+        "text": "Some things travelled without anyone planning to carry them. Smallpox crossed the Atlantic and caused terrible losses in Indigenous communities. An epidemic is a sudden spread of disease among many people. Earlier exposure to some diseases had differed on the two sides of the ocean. The effects of illness also depended on what was happening on the ground. Conquest, the taking of control by force, disrupted supplies of food and the care that people could give one another. Forced work and displacement made conditions worse in many places. The diagram separates two directions of travel so that the examples are easy to follow. To understand what those arrows meant, choose one place, one group of people and one change they experienced.",
+        "simpler": "Disease also crossed the ocean. Many Indigenous people died when smallpox spread. An epidemic is the spread of a disease to many people in a short time. Conquest means taking control by force. During conquest, people could lose land, food and shelter. That made it harder to care for sick people. The arrows show what moved. We also need to ask what happened to the people where it arrived."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "crop",
+        "definition": "A plant people grow to eat or use.",
+        "example": "A potato crop can grow from pieces of other potatoes."
+      },
+      {
+        "word": "exchange",
+        "definition": "Movement or transfer between places or groups.",
+        "example": "The exchange of plants changed what people could grow."
+      },
+      {
+        "word": "epidemic",
+        "definition": "A rapid spread of disease among many people in a place.",
+        "example": "An epidemic could interrupt food production as many people grew ill."
+      },
+      {
+        "word": "conquest",
+        "definition": "Taking power over a place or people by force.",
+        "example": "Conquest could drive people off their land."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Choose a crop or animal and explain how its arrival could affect people where it went.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Potatoes from the Andes reached farmers across the ocean. People could grow new crops from the potatoes they received, so the change lasted longer than one voyage. Farmers in the Andes had already spent generations developing the crop. Its arrival in European fields depended on that earlier work as well as on ships."
+  },
+  "speak": {
+    "partnerTask": "Follow one example on the diagram and explain a change on land. Ask your partner which detail they would use.",
+    "independentTask": "Follow one example on the diagram and explain a change on land. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which human choice is easy to miss when you look only at arrows?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 27."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Opposing arrows show maize and potatoes leaving the Americas and horses and cattle arriving there.",
+    "alt": "Opposing arrows show maize and potatoes leaving the Americas and horses and cattle arriving there.",
+    "src": "visuals/WH14.svg",
+    "caption": "Thinkerwell diagram. After 1492, plants and animals crossed the Atlantic in both directions. An arrow shows movement. Its size cannot tell us the effects on the people who lived at either end.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "OpenStax: Crossing the Atlantic",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic"
+    },
+    {
+      "label": "OpenStax: European colonisation in the Americas",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/6-1-european-colonization-in-the-americas"
+    }
+  ],
+  "sensitiveNotes": [
+    "Discuss loss of life and displacement through historical evidence. Learners may respond in writing or listen without sharing personal experiences."
+  ],
+  "educatorNotes": [
+    "Differentiate intentional crop transfers from disease transmission. Ask learners how disruption of food or shelter could worsen illness."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

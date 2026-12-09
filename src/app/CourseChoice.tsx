@@ -5,6 +5,7 @@ import { courseSummaries } from '../content/catalog';
 import { useCatalog } from '../content/useCatalog';
 import { useI18n } from '../i18n';
 import { useLearnerSession } from '../session';
+import { CourseGroups } from './CourseGroups';
 import './CourseChoice.css';
 
 /**
@@ -21,34 +22,31 @@ export function CourseChoice({ current }: { current?: string }) {
   const { t, contentLang, contentLocale } = useI18n();
   const { previewCourses } = useLearnerSession();
   const ourWorld = useCatalog().getCourse().course.title;
-  const others = COURSES.filter((course) => course.id !== DEFAULT_COURSE_ID && previewCourses.includes(course.id) && courseSummaries[course.id]);
-  if (others.length === 0) return null;
+  const courses = COURSES.filter((course) => course.id === DEFAULT_COURSE_ID || (previewCourses.includes(course.id) && courseSummaries[course.id]));
+  if (courses.length < 2) return null;
   const labelId = `tw-course-choice-${current ?? 'home'}`;
   return (
     <nav className="tw-course-choice tw-no-print" aria-labelledby={labelId}>
       <span id={labelId} className="eyebrow tw-course-choice-label">
         {t('courseChoice.label')}
       </span>
-      <ul className="tw-course-choice-list" role="list">
-        <li>
-          <Link to="/course" className="tw-course-choice-link" aria-current={current === DEFAULT_COURSE_ID ? 'page' : undefined}>
-            <Icon name="Globe" size={20} />
-            <span {...contentLang}>{ourWorld}</span>
-          </Link>
-        </li>
-        {others.map((course) => {
-          const titles = courseSummaries[course.id]!.titles;
-          const translated = titles[contentLocale.code];
-          return (
-            <li key={course.id}>
-              <Link to={`/course/${course.id}`} className="tw-course-choice-link" aria-current={current === course.id ? 'page' : undefined}>
-                <Icon name={(course.icon ?? 'BookOpen') as IconName} size={20} />
-                <span {...(translated ? contentLang : {})}>{translated ?? titles.en}</span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
+      <div className="tw-course-choice-groups">
+        <CourseGroups courses={courses} listClassName="tw-course-choice-list">
+          {(course) => {
+            const isIntro = course.id === DEFAULT_COURSE_ID;
+            const titles = courseSummaries[course.id]?.titles;
+            const translated = isIntro ? ourWorld : titles?.[contentLocale.code];
+            return (
+              <li key={course.id}>
+                <Link to={isIntro ? '/course' : `/course/${course.id}`} className="tw-course-choice-link" aria-current={current === course.id ? 'page' : undefined}>
+                  <Icon name={(isIntro ? 'Globe' : (course.icon ?? 'BookOpen')) as IconName} size={20} />
+                  <span {...(translated ? contentLang : { lang: 'en' })}>{translated ?? titles?.en}</span>
+                </Link>
+              </li>
+            );
+          }}
+        </CourseGroups>
+      </div>
     </nav>
   );
 }

@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router';
+import { CourseDisciplineBadge } from '../../app/CourseGroups';
+import { COURSES } from '../../content/courses';
 import { CourseChoice } from '../../app/CourseChoice';
 import { Badge, Icon } from '../../components/ds';
 import type { StageId } from '../../content/stages';
@@ -161,6 +163,7 @@ export function CourseOverview({
   }
 
   if (loading) return null;
+  const discipline = COURSES.find((course) => course.id === courseId)?.discipline;
 
   return (
     <div className="tw-course-page">
@@ -188,6 +191,7 @@ export function CourseOverview({
               {t('pages.course.focusedBadge')}
             </Badge>
           )}
+          {discipline ? <CourseDisciplineBadge discipline={discipline} /> : null}
           <Badge tone="outline" icon="BookOpen">
             {t('pages.course.lessonsBadge', { count: lessons.length })}
           </Badge>

@@ -58,8 +58,8 @@ describe('LearnerDashboard: offline badge', () => {
   it('counts the lessons that work offline once the site is on the device', async () => {
     const disconnect = await connect(true);
     renderDashboard();
-    // Here nothing else is kept on the device, so only Our World's 24 of all 91 are ready.
-    expect(await screen.findByText('24 of 91 lessons ready offline')).toBeInTheDocument();
+    // Here nothing else is kept on the device, so only Our World's 24 of all 131 are ready.
+    expect(await screen.findByText('24 of 131 lessons ready offline')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Save all courses for offline use' })).toHaveAttribute('href', '/settings#course-files');
     expect(screen.getByText(/Save all courses in Settings first\. Videos need internet/)).toBeInTheDocument();
     expect(screen.getByText('Saved on this device')).toBeInTheDocument();
@@ -104,13 +104,13 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     );
   }
 
-  it('starts a new learner with a progress bar over all 91 lessons and a "Choose a course" card', async () => {
+  it('starts a new learner with a progress bar over all 131 lessons and a "Choose a course" card', async () => {
     renderWith(new Map());
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Amina' })).toBeInTheDocument();
     const bar = screen.getByRole('progressbar', { name: 'Your progress' });
     expect(bar).toHaveAttribute('aria-valuenow', '0');
-    expect(bar).toHaveAttribute('aria-valuemax', '91');
-    expect(screen.getByText('0 of 91 lessons completed')).toBeInTheDocument();
+    expect(bar).toHaveAttribute('aria-valuemax', '131');
+    expect(screen.getByText('0 of 131 lessons completed')).toBeInTheDocument();
     // The card's eyebrow, and Exploring Our World's badge in "Your courses".
     expect(screen.getAllByText('Start here')).toHaveLength(2);
     expect(screen.getByText('Choose a course to start learning.')).toBeInTheDocument();
@@ -126,28 +126,37 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(mascot).toHaveAttribute('alt', '');
   });
 
-  it('lists the five courses with their own counts and a named Open course link', () => {
+  it('groups available courses by subject and keeps progress and links attached to the right course', () => {
     renderWith(new Map([[ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
-    const rows = within(screen.getByRole('list', { name: '' })).getAllByRole('listitem');
-    expect(rows).toHaveLength(5);
-    expect(within(rows[0]!).getByText('1 of 24 lessons')).toBeInTheDocument();
-    expect(within(rows[1]!).getByText('0 of 17 lessons')).toBeInTheDocument();
-    expect(within(rows[2]!).getByText('0 of 12 lessons')).toBeInTheDocument();
-    expect(within(rows[3]!).getByText('0 of 20 lessons')).toBeInTheDocument();
-    expect(within(rows[4]!).getByText('0 of 18 lessons')).toBeInTheDocument();
-    expect(within(rows[0]!).getByRole('link')).toHaveAttribute('href', '/course');
-    expect(within(rows[1]!).getByRole('link', { name: /^Open / })).toHaveAttribute('href', '/course/digital-world');
-    expect(screen.getByText('1 of 91 lessons completed')).toBeInTheDocument();
+    const subjects = [
+      ['Social studies foundations', [['/course', '1 of 24 lessons']]],
+      ['History', [['/course/southeast-asia-through-time', '0 of 12 lessons'], ['/course/world-history', '0 of 40 lessons']]],
+      ['Geography', [['/course/world-geography', '0 of 18 lessons']]],
+      ['Arts and culture', [['/course/art-architecture-society', '0 of 20 lessons']]],
+      ['Technology and society', [['/course/digital-world', '0 of 17 lessons']]],
+    ] as const;
+    for (const [name, courses] of subjects) {
+      const rows = within(screen.getByRole('list', { name })).getAllByRole('listitem');
+      expect(rows).toHaveLength(courses.length);
+      for (const [index, [href, count]] of courses.entries()) {
+        const row = within(rows[index]!);
+        expect(row.getByRole('link', { name: /^Open / })).toHaveAttribute('href', href);
+        expect(row.getByText(count)).toBeInTheDocument();
+      }
+    }
+    expect(screen.getByText('1 of 131 lessons completed')).toBeInTheDocument();
   });
 
-  it('says where to start: Exploring Our World first, the others focused courses, each with a line about it', () => {
+  it('identifies the introductory course and shows the focused courses with descriptions', () => {
     renderWith(new Map());
     expect(screen.getByText('Start with the foundations. Explore a subject further.')).toBeInTheDocument();
-    const rows = within(screen.getByRole('list', { name: '' })).getAllByRole('listitem');
-    expect(within(rows[0]!).getByText('Start here')).toBeInTheDocument();
-    expect(within(rows[0]!).getByText(/^Explore the foundations of history/)).toBeInTheDocument();
-    for (const row of rows.slice(1)) expect(within(row).getByText('Focused course')).toBeInTheDocument();
-    expect(within(rows[4]!).getByText(/^Build a deeper understanding of how places work/)).toBeInTheDocument();
+    const intro = within(screen.getByRole('list', { name: 'Social studies foundations' }));
+    expect(intro.getByText('Start here')).toBeInTheDocument();
+    expect(intro.getByText(/^Explore the foundations of history/)).toBeInTheDocument();
+    const history = within(screen.getByRole('list', { name: 'History' }));
+    expect(history.getAllByText('Focused course')).toHaveLength(2);
+    const geography = within(screen.getByRole('list', { name: 'Geography' }));
+    expect(geography.getByText(/^Build a deeper understanding of how places work/)).toBeInTheDocument();
   });
 
   it('resumes the lesson touched most recently, in any course, at its step', () => {
@@ -172,10 +181,10 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(screen.getByText('17 of 17 lessons')).toBeInTheDocument();
   });
 
-  it('says "Keep exploring" once all 91 lessons are finished', () => {
+  it('says "Keep exploring" once all 131 lessons are finished', () => {
     const every = [...ourWorld.map((l) => l.id), ...Object.values(courseSummaries).flatMap((c) => [...c.lessonIds])];
     renderWith(new Map(every.map((id) => [id, done(id, '2026-09-02T00:00:00.000Z')])));
-    expect(screen.getByText('91 of 91 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('131 of 131 lessons completed')).toBeInTheDocument();
     expect(screen.getByText('Keep exploring')).toBeInTheDocument();
     expect(screen.queryByText('Resume here')).not.toBeInTheDocument();
   });

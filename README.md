@@ -1,6 +1,6 @@
 # Thinkerwell
 
-A free social studies platform for refugee, displaced and under-served youth: four courses ("Exploring Our World", "Digital World", "Southeast Asia Through Time" and "Art, Architecture and Society", 73 lessons), in English, Bahasa Indonesia, Bahasa Melayu and Tiếng Việt. Exploring Our World works offline after the first visit, and the other courses once saved in Settings. It has no accounts and keeps every learner's work on the device; the only learner data that ever leaves it is the progress of a learner who joins an online class (`docs/notes/online-classes.md`). Background: `docs/PRODUCT.md`; rules for working here: `CLAUDE.md`.
+A free social studies platform for refugee, displaced and under-served youth: six courses with 131 lessons in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt and Thai. The [World History course map](content/courses/world-history/README.md) lists all 40 lessons and their eight units. Exploring Our World works offline after the first visit, and the other courses once saved in Settings. It has no accounts and keeps every learner's work on the device; the only learner data that ever leaves it is the progress of a learner who joins an online class (`docs/notes/online-classes.md`). Background: `docs/PRODUCT.md`; rules for working here: `CLAUDE.md`.
 
 - Project rules (privacy, offline, accessibility, copy): `CLAUDE.md`
 - Who it's for and decisions so far: `docs/PRODUCT.md`

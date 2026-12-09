@@ -217,6 +217,13 @@
       "openJournal": "Buka jurnalku"
     }
   },
+  "courseDisciplines": {
+    "foundations": "Dasar-dasar ilmu sosial",
+    "history": "Sejarah",
+    "geography": "Geografi",
+    "artsCulture": "Seni dan budaya",
+    "technology": "Teknologi dan masyarakat"
+  },
   "courseChoice": {
     "label": "Kursus"
   },
@@ -324,7 +331,8 @@
           "digitalWorld": "Jelajahi asal-usul AI, siapa yang membuatnya, bagaimana AI mengubah kehidupan sehari-hari, dan siapa yang memutuskan cara AI dipakai.",
           "southeastAsia": "Selidiki masa lalu Asia Tenggara lewat benda, peta, foto, dan surat yang nyata.",
           "artArchitecture": "Temukan bagaimana masyarakat mengungkapkan kepercayaan, identitas, dan kekuasaan lewat seni dan bangunan.",
-          "worldGeography": "Pahami lebih dalam cara kerja tempat-tempat lewat sungai, iklim, kota, sumber daya, dan hubungan global. Jelajahi studi kasus Asia Tenggara bersama perbandingan dari seluruh dunia."
+          "worldGeography": "Pahami lebih dalam cara kerja tempat-tempat lewat sungai, iklim, kota, sumber daya, dan hubungan global. Jelajahi studi kasus Asia Tenggara bersama perbandingan dari seluruh dunia.",
+          "worldHistory": "Telusuri perkembangan kota, penyebaran gagasan, dan perjuangan kemerdekaan melalui bukti sejarah dari berbagai belahan dunia."
         },
         "courseCount": {
           "other": "{completed} dari {total} pelajaran"
@@ -505,9 +513,9 @@
       "intro": "Thinkerwell menyediakan kursus IPS gratis dan bahan untuk pendidik, bagi remaja di seluruh Asia Tenggara. Pakai bersama kelompok di perangkat yang dipakai bergantian, atau dalam bentuk cetak. Lihat kursus dan bahan mengajarnya, atau hubungi kami tentang memakai Thinkerwell di tempat belajar Anda.",
       "honesty": "Thinkerwell adalah platform yang dipimpin oleh pelajar. Thinkerwell bukan lembaga amal atau organisasi nirlaba yang terdaftar.",
       "whatTitle": "Yang ditawarkan Thinkerwell",
-      "whatBody": "Lima kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara dari Masa ke Masa: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, dan ภาษาไทย). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, atau ภาษาไทย. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet.",
+      "whatBody": "Enam kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara dari Masa ke Masa: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, dan ภาษาไทย). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, atau ภาษาไทย. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global.",
       "getTitle": "Yang Anda dapatkan",
-      "get1": "Kelima kursus, gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
+      "get1": "Semua kursus gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
       "get2": "Panduan guru untuk setiap pelajaran, kunci jawaban untuk cek bagian, dan setiap pelajaran siap dicetak.",
       "get3": "Daftar periksa untuk menyiapkan setiap perangkat, kartu kode pelajar, dan panduan sesi satu halaman untuk staf.",
       "get4": "Jawaban atas pertanyaan Anda, dan perubahan pada kursus berdasarkan masukan Anda.",
@@ -2242,5 +2250,12 @@
       "privacy": "Hanya angka: tanpa nama, nama panggilan, tulisan, atau jawaban. Pelajar yang berhenti berbagi, atau dikeluarkan dari kelas, tidak dihitung: angkanya sudah dihapus.",
       "made": "Dibuat pada {date}."
     }
+  },
+  "worldHistory": {
+    "switch": {
+      "onBody": "Sejarah Dunia menelusuri kehidupan manusia dan kekuasaan dari perpindahan manusia purba hingga perdagangan global.",
+      "reviewNote": "Setiap pelajaran menyertakan sumber yang dapat kamu telusuri."
+    },
+    "pathNote": "Pilih satu zaman atau mulailah dari perpindahan manusia purba. Di setiap pelajaran, amati benda bersejarah, dokumen, foto, atau diagram, lalu gunakan bukti itu untuk menjawab pertanyaan."
   }
 }

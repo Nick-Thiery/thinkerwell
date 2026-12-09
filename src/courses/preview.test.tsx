@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { afterEach, describe, expect, it } from 'vitest';
@@ -24,25 +24,26 @@ describe('the courses every device shows', () => {
   it('shows the course choice on the course map with no setting turned on, Our World first, with no "draft"', async () => {
     renderAt('/course');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
-    const links = choice.querySelectorAll('a');
-    expect([...links].map((link) => link.getAttribute('href'))).toEqual([
-      '/course',
-      '/course/digital-world',
-      '/course/southeast-asia-through-time',
-      '/course/art-architecture-society',
-      '/course/world-geography',
-    ]);
-    expect(links[0]).toHaveAttribute('aria-current', 'page');
-    expect(links[1]).toHaveTextContent('Digital World');
-    expect(links[3]).toHaveTextContent('Art, Architecture and Society');
-    expect(links[4]).toHaveTextContent('World Geography: People and Places');
+    const nav = within(choice);
+    expect(nav.getAllByRole('link')[0]).toHaveAttribute('aria-current', 'page');
+    const fields = [
+      ['Social studies foundations', ['/course']],
+      ['History', ['/course/southeast-asia-through-time', '/course/world-history']],
+      ['Geography', ['/course/world-geography']],
+      ['Arts and culture', ['/course/art-architecture-society']],
+      ['Technology and society', ['/course/digital-world']],
+    ] as const;
+    for (const [field, paths] of fields) {
+      const list = nav.getByRole('list', { name: field });
+      expect(within(list).getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual(paths);
+    }
     expect(choice).not.toHaveTextContent(/draft/i);
   });
 
   it('marks the course on screen in the choice on another course’s map', async () => {
     renderAt('/course/southeast-asia-through-time');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
-    expect(choice.querySelectorAll('a')).toHaveLength(5);
+    expect(within(choice).getAllByRole('link')).toHaveLength(6);
     expect(screen.getByRole('link', { name: 'Southeast Asia Through Time' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeInTheDocument();
   });
@@ -150,7 +151,7 @@ describe('the session', () => {
         <Probe />
       </LearnerSessionProvider>,
     );
-    const all = 'digital-world,southeast-asia-through-time,art-architecture-society,world-geography';
+    const all = 'digital-world,southeast-asia-through-time,art-architecture-society,world-geography,world-history';
     expect(await screen.findByTestId('courses')).toHaveTextContent(all);
     await user.click(screen.getByRole('button', { name: 'off' }));
     expect(screen.getByTestId('courses')).toHaveTextContent(all);

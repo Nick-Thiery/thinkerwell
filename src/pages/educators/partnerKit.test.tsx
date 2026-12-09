@@ -25,7 +25,7 @@ describe('For organisations', () => {
     expect(screen.getByRole('link', { name: 'Browse the courses' })).toHaveAttribute('href', '/course');
     const who = screen.getByRole('region', { name: 'Who runs Thinkerwell?' });
     expect(within(who).getByText(/It is not a registered charity or nonprofit/)).toBeInTheDocument();
-    expect(screen.getByText(/Five courses for learners aged about 10 to 17\. Exploring Our World: 24 lessons/)).toBeInTheDocument();
+    expect(screen.getByText(/Six courses for learners aged about 10 to 17\. Exploring Our World: 24 lessons/)).toBeInTheDocument();
     // The platform isn't presented as a pilot: the one mention is the sentence about the initial pilot with selected partners.
     expect(document.body.textContent.match(/pilot/gi)).toHaveLength(2);
   });

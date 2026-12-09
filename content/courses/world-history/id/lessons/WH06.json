@@ -1,0 +1,101 @@
+{
+  "title": "Sebuah pesan melintasi Kekaisaran Persia",
+  "essentialQuestion": "Bagaimana sebuah pesan bisa menempuh jarak lebih jauh daripada satu kuda?",
+  "learningGoal": "Jelaskan cara kerja sistem pergantian utusan dan perannya dalam pemerintahan Akhemeniyah.",
+  "evidence": {
+    "question": "Bagaimana mengganti kuda yang lelah memengaruhi perjalanan sebuah pesan?",
+    "cards": [
+      {
+        "title": "Diagram modern tentang pengiriman pesan Persia",
+        "sources": [
+          {
+            "caption": "Diagram modern tentang pengiriman pesan Persia",
+            "details": [
+              "Pesan dapat diteruskan sementara kuda yang lelah beristirahat.",
+              "Diagram menjelaskan cara kerja sistem pengiriman; jaraknya tidak digambar sesuai skala."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Perjalanan pendek yang saling menyambung",
+        "text": "Pada abad keenam dan kelima SM, raja-raja Persia dari Dinasti Akhemeniyah memerintah wilayah dari Mesir hingga sebagian Asia Selatan. Perintah untuk gubernur yang jauh bisa menempuh perjalanan berminggu-minggu. Selain jalan, pengiriman pesan memerlukan makanan, tempat aman, dan kuda yang cukup beristirahat. Di jalur kerajaan terdapat pos persinggahan untuk perjalanan resmi. Pesan dapat diteruskan kepada penunggang berikutnya atau dibawa dengan kuda pengganti. Salah satu jalur menghubungkan Susa di wilayah Iran sekarang dengan Sardis di wilayah Turki sekarang.",
+        "simpler": "Kekaisaran Persia sangat luas. Pesan dari raja harus menempuh perjalanan jauh. Di sepanjang jalan ada pos untuk beristirahat atau mengganti kuda. Pesan terus bergerak walau satu kuda berhenti. Salah satu jalur menghubungkan kota Susa dan Sardis."
+      },
+      {
+        "heading": "Siapa yang menjaga jalan tetap berfungsi?",
+        "text": "Raja membagi wilayahnya menjadi provinsi, masing-masing dipimpin gubernur. Pejabat memungut upeti berupa barang atau uang dan mengirim laporan. Jika persediaan terlambat, raja bisa mengetahuinya lewat pesan dan mengirim perintah balik. Sistem itu bergantung pada orang yang memberi makan kuda, memperbaiki jalan, dan membawa pesan dalam segala cuaca. Tidak semua pelancong berhak meminta kuda pengganti. Diagram menunjukkan cara pesan berpindah antarpos. Medan, cuaca, dan kurangnya persediaan tetap bisa memperlambat kurir.",
+        "simpler": "Gubernur mengurus provinsi untuk raja. Pejabat mengirim laporan tentang persediaan dan upeti. Pekerja menyiapkan pakan kuda dan merawat jalan. Kurir membawa balasan raja. Tidak semua orang boleh meminta kuda baru. Meski ada jalan, hujan atau kekurangan pakan bisa menghambat perjalanan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sistem estafet",
+        "definition": "Pengiriman pesan secara bertahap melalui pergantian pembawa pesan atau kuda.",
+        "example": "Pos persinggahan membantu sistem estafet tetap berjalan.",
+        "forms": [
+          "pos pergantian",
+          "mengganti kuda",
+          "kuda pengganti"
+        ]
+      },
+      {
+        "word": "gubernur",
+        "definition": "Pejabat yang memimpin suatu wilayah atas nama penguasa.",
+        "example": "Gubernur mengirim laporan kepada raja.",
+        "forms": []
+      },
+      {
+        "word": "provinsi",
+        "definition": "Bagian wilayah suatu negara atau kerajaan yang memiliki pemerintahan daerah.",
+        "example": "Raja menunjuk gubernur untuk mengurus provinsi.",
+        "forms": []
+      },
+      {
+        "word": "upeti",
+        "definition": "Barang atau pembayaran yang diwajibkan penguasa kepada masyarakat di bawah kekuasaannya.",
+        "example": "Pejabat provinsi mengirim upeti kepada raja.",
+        "forms": []
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan mengapa raja membutuhkan jalan, pos, dan petugas untuk mengirim pesan.",
+    "sentenceStarters": [
+      "Satu rincian yang mendukung jawabanku adalah ...",
+      "Hal itu penting karena ..."
+    ],
+    "example": "Jalan menunjukkan jalur bagi penunggang. Di pos ia dapat memperoleh makanan dan mengganti kuda. Petugas menyiapkan persediaan sebelum utusan tiba. Inilah yang memungkinkan kabar dari gubernur sampai kepada raja. Jalan saja tidak bisa membawa laporan."
+  },
+  "speak": {
+    "partnerTask": "Ceritakan perjalanan sebuah laporan dari provinsi menuju raja. Tanyakan kepada temanmu rincian mana yang akan ia gunakan.",
+    "independentTask": "Ceritakan perjalanan sebuah laporan dari provinsi menuju raja. Kamu boleh menjawab dengan berbicara, bahasa isyarat, atau tulisan."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bagian mana dari sistem pengiriman yang akan kamu periksa untuk mencari penyebab keterlambatan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 8."
+  },
+  "visual": {
+    "alt": "Para pembawa pesan meneruskan pesan yang sama melalui tiga pos.",
+    "caption": "Diagram Thinkerwell. Pergantian penunggang dan kuda mempercepat penyampaian berita di Persia. Pos-pos ini menggambarkan sistem pengiriman secara umum."
+  },
+  "sources": [
+    {
+      "label": "OpenStax — Kekaisaran Persia"
+    },
+    {
+      "label": "Encyclopaedia Iranica — Komunikasi kerajaan Akhemeniyah"
+    }
+  ],
+  "educatorNotes": [
+    "Coba meneruskan pesan kertas dari meja ke meja, lalu hilangkan satu pos. Bandingkan jarak seluruh perjalanan pesan dengan jarak yang ditempuh setiap pembawanya."
+  ]
+}

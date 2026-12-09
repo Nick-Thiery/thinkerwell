@@ -881,12 +881,28 @@ export const worldGeographyLessonSchema = lessonSchema.extend({
 });
 export type WorldGeographyLesson = z.infer<typeof worldGeographyLessonSchema>;
 
+export const WORLD_HISTORY_SECTION_IDS = ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'war-and-independence-world'] as const;
+export type WorldHistorySectionId = (typeof WORLD_HISTORY_SECTION_IDS)[number];
+const worldHistorySection = z.enum(WORLD_HISTORY_SECTION_IDS);
+
+export const worldHistoryCourseFileSchema = courseFileSchema.extend({
+  sections: z.array(sectionSchema.extend({ id: worldHistorySection })).length(WORLD_HISTORY_SECTION_IDS.length),
+});
+export type WorldHistoryCourseFile = z.infer<typeof worldHistoryCourseFileSchema>;
+
+// A lesson studies a single historical source or an explicitly labelled teaching diagram.
+export const worldHistoryLessonSchema = worldGeographyLessonSchema.omit({ secondVisual: true }).extend({
+  section: worldHistorySection,
+});
+export type WorldHistoryLesson = z.infer<typeof worldHistoryLessonSchema>;
+
 /** Each course's course.json and lesson schemas, by course id (src/content/courses.ts). */
 export const COURSE_SCHEMAS = {
   'our-world': { course: courseFileSchema, lesson: lessonSchema },
   'digital-world': { course: digitalWorldCourseFileSchema, lesson: digitalWorldLessonSchema },
   'southeast-asia-through-time': { course: southeastAsiaCourseFileSchema, lesson: southeastAsiaLessonSchema },
   'art-architecture-society': { course: artCourseFileSchema, lesson: artLessonSchema },
+  'world-history': { course: worldHistoryCourseFileSchema, lesson: worldHistoryLessonSchema },
   'world-geography': { course: worldGeographyCourseFileSchema, lesson: worldGeographyLessonSchema },
 } as const;
 export type CourseSchemaId = keyof typeof COURSE_SCHEMAS;
@@ -1034,5 +1050,6 @@ export const COURSE_QUIZ_SCHEMAS = {
   'digital-world': quizFileSchema.extend({ section: z.enum(DIGITAL_WORLD_SECTION_IDS) }),
   'southeast-asia-through-time': quizFileSchema.extend({ section: z.enum(SOUTHEAST_ASIA_SECTION_IDS) }),
   'art-architecture-society': quizFileSchema.extend({ section: z.enum(ART_SECTION_IDS) }),
+  'world-history': quizFileSchema.extend({ section: worldHistorySection }),
   'world-geography': quizFileSchema.extend({ section: z.enum(WORLD_GEOGRAPHY_SECTION_IDS) }),
 } as const;
