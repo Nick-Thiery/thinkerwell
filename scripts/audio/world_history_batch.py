@@ -3,10 +3,11 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import sys
-from pathlib import Path
 
 import generate
+import numpy as np
 
 
 def record_quarter(lang: str, quarter: int) -> None:
@@ -43,5 +44,39 @@ def record_quarter(lang: str, quarter: int) -> None:
     print(f'{lang} quarter {quarter + 1} recorded {len(paths)} pieces across {len(selected)} lessons.')
 
 
+def verify_recordings() -> None:
+    manifest = json.loads(generate.MANIFEST.read_text('utf-8'))['courses']['world-history']
+    if set(manifest) != set(generate.VOICES):
+        raise ValueError('World History is missing one or more course languages.')
+    lessons = generate.ROOT / 'content/courses/world-history/lessons'
+    expected = set()
+    for lesson_file in lessons.glob('WH*.json'):
+        lesson = json.loads(lesson_file.read_text('utf-8'))
+        for part in range(1, len(lesson['read']['sections']) + 1):
+            for level in ('standard', 'simpler'):
+                expected.add(f"{lesson['id']}/{level}/{part}")
+    for lang, entry in manifest.items():
+        if set(entry['sections']) != expected:
+            raise ValueError(f'{lang} has missing or unexpected Read recordings.')
+        root = generate.PUBLIC / lang / 'world-history'
+        for key, section in entry['sections'].items():
+            audio = root / section['file']
+            output = subprocess.run(
+                ['ffmpeg', '-nostdin', '-v', 'error', '-xerror', '-i', str(audio), '-map', '0:a:0',
+                 '-ac', '1', '-ar', '16000', '-f', 'f32le', 'pipe:1'],
+                check=True, stdout=subprocess.PIPE,
+            )
+            samples = np.frombuffer(output.stdout, dtype='<f4')
+            seconds = len(samples) / 16000
+            if not samples.size or not np.all(np.isfinite(samples)) or np.max(np.abs(samples)) < 0.01:
+                raise ValueError(f'{lang}/{key} is silent or could not be decoded.')
+            if abs(seconds - section['seconds']) > 0.2:
+                raise ValueError(f'{lang}/{key} duration differs from its reading timings.')
+        print(f'{lang}: decoded and checked {len(expected)} Read recordings.')
+
+
 if __name__ == '__main__':
-    record_quarter(sys.argv[1], int(sys.argv[2]))
+    if sys.argv[1:] == ['--verify']:
+        verify_recordings()
+    else:
+        record_quarter(sys.argv[1], int(sys.argv[2]))

@@ -102,6 +102,7 @@ jobs:
           rm -r .audio-cache/parts
           npm run audio:generate -- --course world-history --lang en --lang id --lang ms --lang th --lang vi
           npm run check:audio
+          python scripts/audio/world_history_batch.py --verify
       - name: Commit the verified recordings to the render branch
         run: |
           git add -- 'public/audio/*/world-history' src/audio/courseRecordings.json tools/audio/manifest.json
