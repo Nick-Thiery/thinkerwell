@@ -22,9 +22,14 @@ function renderAt(path: string) {
 
 describe('the courses every device shows', () => {
   it('shows the course choice on the course map with no setting turned on, Our World first, with no "draft"', async () => {
+    const user = userEvent.setup();
     renderAt('/course');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
     const nav = within(choice);
+    const change = nav.getByRole('button', { name: 'Change course', expanded: false });
+    expect(nav.queryAllByRole('link')).toHaveLength(0);
+    await user.click(change);
+    expect(change).toHaveAttribute('aria-expanded', 'true');
     expect(nav.getAllByRole('link')[0]).toHaveAttribute('aria-current', 'page');
     const fields = [
       ['Social studies foundations', ['/course']],
@@ -38,14 +43,34 @@ describe('the courses every device shows', () => {
       expect(within(list).getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual(paths);
     }
     expect(choice).not.toHaveTextContent(/draft/i);
+    await user.click(change);
+    expect(change).toHaveAttribute('aria-expanded', 'false');
+    expect(nav.queryByRole('list', { name: 'History' })).not.toBeInTheDocument();
   });
 
   it('marks the course on screen in the choice on another course’s map', async () => {
+    const user = userEvent.setup();
     renderAt('/course/southeast-asia-through-time');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
+    await user.click(within(choice).getByRole('button', { name: 'Change course', expanded: false }));
     expect(within(choice).getAllByRole('link')).toHaveLength(6);
     expect(screen.getByRole('link', { name: 'Southeast Asia Through Time' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeInTheDocument();
+  });
+
+  it('lets guests browse courses without marking a course as current on Home', async () => {
+    const user = userEvent.setup();
+    const router = renderAt('/');
+    await user.click(await screen.findByRole('button', { name: /Just look around/ }));
+    const nav = within(await screen.findByRole('navigation', { name: 'Courses' }));
+    expect(nav.queryAllByRole('link')).toHaveLength(0);
+    await user.click(nav.getByRole('button', { name: 'Browse courses', expanded: false }));
+    expect(nav.queryByRole('link', { current: 'page' })).not.toBeInTheDocument();
+    const history = within(nav.getByRole('list', { name: 'History' }));
+    await user.click(history.getByRole('link', { name: 'World History: People and Power' }));
+    expect(await screen.findByRole('heading', { level: 1, name: 'World History: People and Power' })).toBeInTheDocument();
+    expect(router.state.location.pathname).toBe('/course/world-history');
+    expect(screen.getByRole('button', { name: 'Change course', expanded: false })).toBeInTheDocument();
   });
 
   it('shows Digital World’s map in Our World’s layout: its four sections, each with its section check, and no overview-only notices or teacher directory', async () => {

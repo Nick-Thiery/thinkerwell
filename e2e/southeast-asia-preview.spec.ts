@@ -19,11 +19,12 @@ async function turnOn(page: Page) {
 
 test('on a device that has never visited it, none of its files are downloaded until it is opened', async ({ page }) => {
   const urls = recordRequests(page);
-  for (const path of ['/course']) {
-    await page.goto(path);
-    await expect(page.locator('h1')).toBeVisible();
-    await expect(page.getByRole('navigation', { name: 'Courses' }).getByRole('link', { name: /Southeast Asia Through Time/ })).toBeVisible();
-  }
+  await page.goto('/course');
+  const choice = page.getByRole('navigation', { name: 'Courses' });
+  const toggle = choice.getByRole('button', { name: 'Change course' });
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  await toggle.click();
+  await expect(choice.getByRole('link', { name: /Southeast Asia Through Time/ })).toBeVisible();
   expect(urls.filter((url) => FILES.test(url))).toEqual([]);
   await page.goto(`/lesson/${LESSON}/read`);
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -35,6 +36,7 @@ test.describe('with the course open', () => {
     const errors = watchErrors(page);
     await page.goto('/course');
     const choice = page.getByRole('navigation', { name: 'Courses' });
+    await choice.getByRole('button', { name: 'Change course' }).click();
     await choice.getByRole('link', { name: /Southeast Asia Through Time/ }).click();
     await expect(page).toHaveURL(/\/course\/southeast-asia-through-time$/);
     await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeVisible();

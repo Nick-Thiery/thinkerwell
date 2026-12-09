@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { addLearnerViaUi, horizontalOverflow, watchErrors } from './lessonHelpers';
+import { uiText } from './uiText';
 
 // Justin's course layout and resource organisation brief (10 November 2026): the
 // course overviews (six including World History) share Exploring Our World's layout, the Teacher guides and Credits
@@ -44,6 +45,53 @@ test.describe('the overviews share one layout', () => {
     await expect(page.locator('#who-builds-ai .tw-course-section-body')).toBeVisible();
     await page.goto('/course/southeast-asia-through-time');
     await expect(page.locator('#who-builds-ai')).toHaveCount(0);
+  });
+});
+
+test.describe('course switcher at 320px', { tag: '@own-size' }, () => {
+  test.use({ viewport: { width: 320, height: 740 }, hasTouch: true, isMobile: true });
+
+  test('opens by keyboard, keeps history courses grouped and closes on Escape, outside click or selection', async ({ page }) => {
+    const ui = uiText('en');
+    await page.goto('/course/world-history');
+    const nav = page.getByRole('navigation', { name: ui('courseChoice.label') });
+    const change = nav.getByRole('button', { name: ui('courseChoice.change') });
+    const links = nav.getByRole('link');
+    await expect(change).toHaveAttribute('aria-expanded', 'false');
+    await expect(links).toHaveCount(0);
+
+    await change.focus();
+    await page.keyboard.press('Enter');
+    await expect(change).toHaveAttribute('aria-expanded', 'true');
+    await expect(change).toBeFocused();
+    await page.keyboard.press('Tab');
+    await expect(links.first()).toBeFocused();
+
+    const history = nav.getByRole('list', { name: 'History' });
+    await expect(history.getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History: People and Power']);
+    await expect(history.getByRole('link', { name: 'World History: People and Power' })).toHaveAttribute('aria-current', 'page');
+    expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
+    const axe = await new AxeBuilder({ page }).include('main').analyze();
+    expect(axe.violations.map((violation) => violation.id)).toEqual([]);
+
+    await page.keyboard.press('Escape');
+    await expect(change).toBeFocused();
+    await expect(change).toHaveAttribute('aria-expanded', 'false');
+    await expect(links).toHaveCount(0);
+    await change.click();
+    await links.last().focus();
+    await page.keyboard.press('Tab');
+    await expect(change).toHaveAttribute('aria-expanded', 'false');
+    await expect(change).not.toBeFocused();
+    await change.click();
+    await page.getByRole('banner').click({ position: { x: 2, y: 2 } });
+    await expect(change).toHaveAttribute('aria-expanded', 'false');
+
+    await change.click();
+    await history.getByRole('link', { name: 'Southeast Asia Through Time' }).click();
+    await expect(page).toHaveURL(/\/course\/southeast-asia-through-time$/);
+    await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeVisible();
+    await expect(change).toHaveAttribute('aria-expanded', 'false');
   });
 });
 

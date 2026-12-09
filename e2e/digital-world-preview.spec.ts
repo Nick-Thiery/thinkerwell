@@ -48,11 +48,12 @@ async function cutOff(page: Page): Promise<string[]> {
 test.describe('on a device that has never visited it', () => {
   test('The course map lists it, and none of its files are downloaded until it is opened', async ({ page, request }) => {
     const urls = recordRequests(page);
-    for (const path of ['/course']) {
-      await page.goto(path);
-      await expect(page.locator('h1')).toBeVisible();
-      await expect(page.getByRole('navigation', { name: 'Courses' }).getByRole('link', { name: /Digital World/ })).toBeVisible();
-    }
+    await page.goto('/course');
+    const choice = page.getByRole('navigation', { name: 'Courses' });
+    const toggle = choice.getByRole('button', { name: 'Change course' });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await toggle.click();
+    await expect(choice.getByRole('link', { name: /Digital World/ })).toBeVisible();
     expect(urls.filter((url) => DW_FILES.test(url))).toEqual([]);
     await page.goto('/course/digital-world');
     await expect(page.getByRole('heading', { level: 1, name: 'Digital World' })).toBeVisible();
@@ -74,6 +75,7 @@ test.describe('with the course open', () => {
   test('shows a course choice, Our World first, with no draft marking', async ({ page }) => {
     await page.goto('/course');
     const choice = page.getByRole('navigation', { name: 'Courses' });
+    await choice.getByRole('button', { name: 'Change course' }).click();
     await expect(choice.getByRole('link').first()).toHaveText('Exploring Our World');
     await expect(choice.getByRole('list', { name: 'History' }).getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History: People and Power']);
     await expect(choice.getByRole('list', { name: 'Technology and society' }).getByRole('link')).toHaveText('Digital World');
@@ -84,6 +86,7 @@ test.describe('with the course open', () => {
 
     await choice.getByRole('link', { name: /Digital World/ }).click();
     await expect(page).toHaveURL(/\/course\/digital-world$/);
+    await expect(choice.getByRole('button', { name: 'Change course' })).toHaveAttribute('aria-expanded', 'false');
     await expect(page.getByRole('heading', { level: 1, name: 'Digital World' })).toBeVisible();
     await expect(banner(page)).toHaveCount(0);
     await expect(page.getByText(/Digital World is new/)).toHaveCount(0);
