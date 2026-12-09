@@ -86,6 +86,6 @@ Who could shape the rules of a more connected world?
 
 ## Using the visuals
 
-Thirty-four lessons examine a photograph or scan of a period object, document, artwork or scene. Each includes a source record, licence and accessible description. Six lessons use an original diagram that helps explain a process or comparison. Diagrams are identified in the caption, with labels in the selected language.
+Thirty-four lessons open with a photograph or scan of a period object, document, artwork or scene. Six open with an original diagram, with labels in the selected language. The Persian relay lesson also includes a photograph of a chariot relief at Persepolis. Each photograph has a source record, licence and accessible description.
 
 Read offers a standard and a simpler reading for each of two subsections. Discussion, writing, reflection and an educator note accompany the evidence. Lessons and section checks are available through the course map and the lessons can be printed.

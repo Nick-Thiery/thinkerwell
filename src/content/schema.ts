@@ -890,9 +890,10 @@ export const worldHistoryCourseFileSchema = courseFileSchema.extend({
 });
 export type WorldHistoryCourseFile = z.infer<typeof worldHistoryCourseFileSchema>;
 
-// A lesson studies a single historical source or an explicitly labelled teaching diagram.
-export const worldHistoryLessonSchema = worldGeographyLessonSchema.omit({ secondVisual: true }).extend({
+// A lesson may pair its main source or teaching diagram with a comparison image.
+export const worldHistoryLessonSchema = worldGeographyLessonSchema.extend({
   section: worldHistorySection,
+  secondVisual: geographyPictureSchema.optional(),
 });
 export type WorldHistoryLesson = z.infer<typeof worldHistoryLessonSchema>;
 

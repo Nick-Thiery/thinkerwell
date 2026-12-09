@@ -3,6 +3,7 @@ import { STAGES_WITHOUT_WATCH } from '../../content/stages';
 import { digitalWorld, digitalWorldIn } from '../digital-world/content';
 import { artArchitecture, artArchitectureIn } from '../art-architecture-society/content';
 import { southeastAsia, southeastAsiaIn } from '../southeast-asia-through-time/content';
+import { worldHistory, worldHistoryIn } from '../world-history/content';
 
 // The preview courses in Indonesian and Malay (content/courses/<id>/<code>/,
 // AI drafts flagged for native-speaker review): laid over the English as Our
@@ -75,6 +76,24 @@ describe('Art, Architecture and Society in Indonesian and Malay', () => {
         expect((other?.[key] as { credit?: unknown }).credit, lesson.id).toEqual((picture as { credit?: unknown }).credit);
       }
       expect(other?.read.checks, lesson.id).toEqual([]);
+    }
+  });
+});
+
+describe('the Persian relay lesson’s comparison image', () => {
+  it.each(['id', 'ms', 'vi', 'th'])('keeps the photo and credit but localises its caption and alt text in %s', (code) => {
+    const english = worldHistory.getLesson('wh-06')?.secondVisual;
+    const content = worldHistoryIn(code);
+    const translated = content?.getLesson('wh-06')?.secondVisual;
+    if (!english || !content || !translated) throw new Error(`Missing comparison image for ${code}`);
+    expect(english.src).toMatch(/\.jpg$/);
+    const url = worldHistory.getVisualUrl(english.src);
+    expect(url).toBeTruthy();
+    expect(content.getVisualUrl(translated.src)).toBe(url);
+    expect(translated.credit).toEqual(english.credit);
+    for (const key of ['alt', 'caption'] as const) {
+      expect(translated[key]).toBeTruthy();
+      expect(translated[key]).not.toBe(english[key]);
     }
   });
 });
