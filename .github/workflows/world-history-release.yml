@@ -1,0 +1,67 @@
+name: Publish verified World History audio
+
+on:
+  push:
+    branches: [audio/world-history-release]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: world-history-release-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 48269326757
+          pattern: world-history-*
+          path: .audio-cache/parts
+          merge-multiple: true
+      - name: Assemble and verify all five languages
+        env:
+          AUDIO_PYTHON: python
+        run: |
+          npm ci --ignore-scripts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy==2.4.4' 'soundfile==0.14.0'
+          test "$(find .audio-cache/parts -maxdepth 1 -name '*.tar' | wc -l)" -eq 20
+          for part in .audio-cache/parts/*.tar; do tar -C .audio-cache -xf "$part"; done
+          rm -r .audio-cache/parts
+          npm run audio:generate -- --course world-history --lang en --lang id --lang ms --lang th --lang vi
+          npm run check:audio
+          python scripts/audio/world_history_batch.py --verify
+      - name: Keep the verified release files
+        run: tar -cf world-history-recordings.tar public/audio/en/world-history public/audio/id/world-history public/audio/ms/world-history public/audio/th/world-history public/audio/vi/world-history src/audio/courseRecordings.json tools/audio/manifest.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: world-history-release-files
+          path: world-history-recordings.tar
+          compression-level: 1
+          retention-days: 2
+      - name: Commit the verified recordings to the render branch
+        run: |
+          git add -- public/audio/en/world-history public/audio/id/world-history public/audio/ms/world-history public/audio/th/world-history public/audio/vi/world-history src/audio/courseRecordings.json tools/audio/manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add verified World History recordings in five languages'
+          git push origin HEAD:refs/heads/audio/world-history-release
