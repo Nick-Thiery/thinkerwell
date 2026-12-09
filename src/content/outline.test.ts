@@ -35,8 +35,9 @@ describe('the courses’ outline', () => {
     expect(credits['digital-world']!.every((lesson) => lesson.pictures.length === 0)).toBe(true);
     const geography = credits['world-geography']!;
     expect(geography).toHaveLength(18);
-    expect(geography.every((lesson) => lesson.pictures.length > 0)).toBe(true);
-    expect(geography.flatMap((lesson) => lesson.pictures).some((picture) => picture.credit?.licence)).toBe(true);
+    for (const lesson of geography) {
+      expect(lesson.pictures.some((picture) => picture.credit?.licence), lesson.id).toBe(true);
+    }
 
     const history = credits['world-history']!;
     expect(history).toHaveLength(40);
