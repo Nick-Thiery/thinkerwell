@@ -27,11 +27,23 @@ function CourseSwitcher({ current }: { current?: string }) {
 
   useEffect(() => {
     if (!open) return;
-    function dismissOutside(event: PointerEvent) {
+    function dismissOnEscape(event: KeyboardEvent) {
+      if (event.key !== 'Escape') return;
+      event.preventDefault();
+      setOpen(false);
+      trigger.current?.focus();
+    }
+    function dismissOutside(event: Event) {
       if (event.target instanceof Node && !nav.current?.contains(event.target)) setOpen(false);
     }
+    document.addEventListener('keydown', dismissOnEscape);
     document.addEventListener('pointerdown', dismissOutside);
-    return () => document.removeEventListener('pointerdown', dismissOutside);
+    document.addEventListener('focusin', dismissOutside);
+    return () => {
+      document.removeEventListener('keydown', dismissOnEscape);
+      document.removeEventListener('pointerdown', dismissOutside);
+      document.removeEventListener('focusin', dismissOutside);
+    };
   }, [open]);
 
   const courses = COURSES
@@ -53,21 +65,7 @@ function CourseSwitcher({ current }: { current?: string }) {
   const selected = courses.find((course) => course.id === current);
 
   return (
-    <nav
-      ref={nav}
-      className="tw-course-choice tw-no-print"
-      aria-label={t('courseChoice.label')}
-      onKeyDown={(event) => {
-        if (event.key === 'Escape' && open) {
-          event.preventDefault();
-          setOpen(false);
-          trigger.current?.focus();
-        }
-      }}
-      onBlur={(event) => {
-        if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
-      }}
-    >
+    <nav ref={nav} className="tw-course-choice tw-no-print" aria-label={t('courseChoice.label')}>
       {selected && (
         <div className="tw-course-choice-current">
           <Icon name={selected.icon} size={20} />

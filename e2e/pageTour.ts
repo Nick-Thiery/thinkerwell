@@ -126,6 +126,14 @@ export const pageTour: TourStop[] = [
     go: (page) => openPath(page, '/course', 'Exploring Our World'),
   },
   {
+    name: 'course switcher open',
+    go: async (page, { ui }) => {
+      const nav = page.getByRole('navigation', { name: ui('courseChoice.label') });
+      await nav.getByRole('button', { name: ui('courseChoice.change'), expanded: false }).click();
+      await expect(nav.locator('a[aria-current="page"]')).toBeVisible();
+    },
+  },
+  {
     name: 'phone menu open (where there is one)',
     go: async (page, text) => {
       if (!(await hasMenuButton(page, text))) return;
