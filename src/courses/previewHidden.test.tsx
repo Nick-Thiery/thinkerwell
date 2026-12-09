@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from '@testing-library/react';
+import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { afterEach, describe, expect, it, vi } from 'vitest';
@@ -40,10 +40,13 @@ describe('a course that is not open', () => {
   });
 
   it('is left out of the course choice', async () => {
+    const user = userEvent.setup();
     renderAt('/course');
     const choice = await screen.findByRole('navigation', { name: 'Courses' });
-    expect(choice).not.toHaveTextContent('Digital World');
-    expect(choice.querySelectorAll('a')).toHaveLength(5);
+    const nav = within(choice);
+    await user.click(nav.getByRole('button', { name: 'Change course' }));
+    expect(nav.queryByRole('link', { name: 'Digital World' })).not.toBeInTheDocument();
+    expect(nav.getAllByRole('link')).toHaveLength(5);
   });
 
   it('turns on at its hidden address, saved for this device, and then shows in the choice', async () => {
@@ -53,6 +56,8 @@ describe('a course that is not open', () => {
     await waitFor(async () => expect((await (await getStore()).getSettings()).previewCourses).toEqual(['digital-world']));
     await user.click(screen.getByRole('link', { name: /Open Digital World/ }));
     expect(await screen.findByRole('heading', { level: 1, name: 'Digital World' })).toBeInTheDocument();
-    expect(await screen.findByRole('navigation', { name: 'Courses' })).toHaveTextContent('Digital World');
+    const nav = within(await screen.findByRole('navigation', { name: 'Courses' }));
+    await user.click(nav.getByRole('button', { name: 'Change course' }));
+    expect(nav.getByRole('link', { name: 'Digital World', current: 'page' })).toBeInTheDocument();
   });
 });

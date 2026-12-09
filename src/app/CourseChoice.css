@@ -1,61 +1,134 @@
-/* The course choice (src/app/CourseChoice.tsx): one link per course, the course on screen marked. */
 .tw-course-choice {
+  position: relative;
   display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-inline-size: 0;
+  padding-block-end: var(--space-3);
+  border-block-end: 1px solid var(--line);
 }
 
-/* On the home page it sits above the greeting. */
 .tw-home-root > .tw-course-choice {
   margin-block-end: var(--space-6);
 }
 
-.tw-course-choice-label {
+.tw-course-choice-current {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-inline-size: 0;
   color: var(--ink-muted);
+  font: 600 16px/1.4 var(--font-body);
+}
+
+.tw-course-choice-current span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tw-course-choice-trigger {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: var(--target-min);
+  max-inline-size: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+  color: var(--ink);
+  font: 700 16px/1.25 var(--font-body);
+  cursor: pointer;
+}
+
+.tw-course-choice-trigger:hover,
+.tw-course-choice-trigger[aria-expanded='true'] {
+  border-color: var(--ink-muted);
+  background: var(--lavender-wash);
+}
+
+.tw-course-choice-trigger[aria-expanded='true'] .tw-course-choice-chevron {
+  transform: rotate(180deg);
+}
+
+.tw-course-switch-panel {
+  position: absolute;
+  z-index: 10;
+  inset-block-start: calc(100% - var(--space-1));
+  inset-inline-end: 0;
+  display: grid;
+  gap: var(--space-2);
+  inline-size: min(100%, 24rem);
+  max-block-size: min(65dvh, 32rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  box-shadow: var(--shadow-pop);
+}
+
+.tw-home-root > .tw-course-choice .tw-course-switch-panel {
+  inset-inline: 0 auto;
+}
+
+.tw-course-switch-panel .tw-course-group {
+  gap: 0;
+}
+
+.tw-course-switch-panel .tw-course-group-label {
+  padding-inline: var(--space-2);
+}
+
+.tw-course-switch-panel .tw-badge {
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+  white-space: normal;
+}
+
+.tw-course-switch-panel .tw-badge::before {
+  content: '';
+  flex: none;
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 .tw-course-choice-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .tw-course-choice-link {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: var(--space-2);
   min-block-size: var(--target-min);
-  max-inline-size: 100%;
-  overflow-wrap: anywhere;
-  padding-block: var(--space-2);
-  padding-inline: var(--space-3) var(--space-4);
-  border: 2px solid var(--line-strong);
-  border-radius: var(--radius-pill);
-  background: var(--paper);
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
   color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 22px;
+  font: 600 16px/1.35 var(--font-body);
   text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.tw-course-choice-link span {
+  flex: 1;
 }
 
 .tw-course-choice-link:hover {
-  border-color: var(--ink);
+  background: var(--canvas);
 }
 
 .tw-course-choice-link[aria-current='page'] {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: var(--on-ink);
-}
-
-.tw-course-choice-groups {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  gap: var(--space-4) var(--space-6);
+  background: var(--lavender-soft);
+  color: var(--ink);
 }

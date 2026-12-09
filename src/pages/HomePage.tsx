@@ -1,16 +1,20 @@
-import { useEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router';
 import { CourseChoice } from '../app/CourseChoice';
 import { useFullPageTitle } from '../app/usePageTitle';
 import { useCatalog } from '../content/useCatalog';
 import { useI18n } from '../i18n';
 import { GuestHome } from './home/GuestHome';
-import { LearnerDashboard } from './home/LearnerDashboard';
 import { NoStoragePanel } from './home/NoStoragePanel';
 import { WhoIsLearningPicker } from './home/WhoIsLearningPicker';
 import { claimWorkToSave, dropWorkToSave, peekWorkToSave } from '../lesson/guestMemory';
 import './HomePage.css';
 import { useLearnerProgress, useLearnerSession } from '../session';
+
+// The profile picker and guest Home do not need the learner's catalogue, progress or journal.
+const LearnerDashboard = lazy(() =>
+  import('./home/LearnerDashboard').then(({ LearnerDashboard }) => ({ default: LearnerDashboard })),
+);
 
 type Branch = 'loading' | 'noStorage' | 'guest' | 'dashboard' | 'picker';
 
@@ -26,6 +30,14 @@ type Branch = 'loading' | 'noStorage' | 'guest' | 'dashboard' | 'picker';
  * then swaps to a different one would break that contract.
  */
 export function HomePage() {
+  return (
+    <Suspense fallback={null}>
+      <HomeContent />
+    </Suspense>
+  );
+}
+
+function HomeContent() {
   const { t } = useI18n();
   const session = useLearnerSession();
   const progressLearnerId = session.status === 'ready' ? (session.activeLearner?.id ?? null) : null;
