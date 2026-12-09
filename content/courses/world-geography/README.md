@@ -66,7 +66,6 @@ Every real picture was resized and saved as a JPEG on this site; nothing is load
 ### Still to check
 
 - **Small images**: `WG-07-A.jpg` (Mount Merapi, USGS: the original is only 350×229) and `WG-15-B.jpg` (solar array, EIA: 400×267) are shown at their original size. Replace them if a larger copy with the same rights turns up.
-- **Waiting for the file**: `WG-06-B.jpg` (a coral reef), `WG-08-A.jpg` (the Mekong Delta), `WG-15-A.jpg` (the geothermal plant near Berastagi) and `WG-18-A.jpg` (Marina Barrage). Wikimedia Commons refused the download from the build machine, and the NOAA reef photo's page does not allow downloading; the coral reef needs a different licensed photo. Until a file is in `visuals/`, its lesson shows no picture in that slot and Credits leaves it out.
 - **A geography teacher** should check the facts, and a partner organisation the sensitive topics flagged in `sensitiveNotes` (disaster risk in Lesson 7, climate change in Lesson 8, migration in Lesson 10, Balinese water temples in Lesson 17).
 
 ## Written Watch alternatives (from the handoff)
