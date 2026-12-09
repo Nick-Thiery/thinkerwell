@@ -499,8 +499,8 @@ def check(path):
                 if not v.get(k):
                     errs.append(f"{key} needs {k}")
     if mixed or course == "world-history":
-        required_pictures = (("visual", vi), ("secondVisual", sv)) if mixed else (("visual", vi),)
-        for key, v in required_pictures:
+        pictures = (("visual", vi), ("secondVisual", sv)) if mixed or sv is not None else (("visual", vi),)
+        for key, v in pictures:
             if not isinstance(v, dict):
                 errs.append(f"{key}: missing required course picture")
                 continue

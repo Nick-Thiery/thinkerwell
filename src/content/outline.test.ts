@@ -41,9 +41,14 @@ describe('the courses’ outline', () => {
 
     const history = credits['world-history']!;
     expect(history).toHaveLength(40);
-    expect(history.every((lesson) => lesson.pictures.length === 1)).toBe(true);
+    expect(history.every((lesson) => lesson.pictures[0]?.slot === 'visual')).toBe(true);
     expect(history.filter((lesson) => lesson.pictures[0]?.credit?.sourceUrl)).toHaveLength(34);
     expect(history.filter((lesson) => lesson.pictures[0]?.credit === null)).toHaveLength(6);
+    const persia = history.find((lesson) => lesson.id === 'wh-06');
+    expect(persia?.pictures.map((picture) => picture.slot)).toEqual(['visual', 'secondVisual']);
+    expect(persia?.pictures[0]?.credit).toBeNull();
+    expect(persia?.pictures[1]?.credit?.sourceUrl).toMatch(/^https:/);
+    expect(persia?.pictures[1]?.credit?.licence).toBeTruthy();
   });
 });
 
