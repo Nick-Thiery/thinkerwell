@@ -1,0 +1,119 @@
+{
+  "id": "wh-36",
+  "oldId": null,
+  "number": 20,
+  "section": "knowledge-and-cities",
+  "title": "Finding islands across the Pacific",
+  "essentialQuestion": "How did navigators combine signs from the sky and sea when land was out of sight?",
+  "learningGoal": "Explain how several clues could guide a voyage and connect voyaging knowledge to settlement.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "What happens to the strength of a clue when you add another observation?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Modern teaching diagram of three voyaging clues",
+        "sources": [
+          {
+            "caption": "Modern teaching diagram of three voyaging clues",
+            "details": [
+              "Rising and setting stars can help a skilled navigator keep a direction.",
+              "Swells and the flight of certain birds provide other clues under particular conditions."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A sea with paths people learned",
+        "text": "East Polynesian crews reached Aotearoa New Zealand around the late thirteenth century CE. Long ocean voyages depended on more than one person watching the sky. Crews built and cared for canoes, carried food and water, and planned for changes in weather. A skilled navigator learned to recognise stars rising and setting at particular places on the horizon. Those points helped a crew hold a direction. As one star rose too high to use, another could take its place. A star seen on a clear night might be hidden the next night. Knowing how the sea felt under the canoe gave the navigator another source of information.",
+        "simpler": "A crew travelled by canoe across the Pacific. A navigator helped the crew keep its course. A star rises near a point on the horizon. A trained navigator knew which stars to use. Later in the night a new star could guide the canoe. Clouds might hide the stars. The crew also watched and felt the sea."
+      },
+      {
+        "heading": "How clues work together",
+        "text": "A swell is a train of waves travelling across the sea. Experienced navigators learned to recognise swell patterns even when nearby wind pushed smaller waves in another direction. Near some islands, the flights of certain seabirds could provide a further clue. A bird feeding at sea by day might fly back towards land in the evening. Other birds spend long periods far from land. Time of day and the kind of bird therefore matter. The diagram brings these clues together as a teaching aid. It does not record a specific ancient voyage. Living navigators teach through practice, and traditions vary across the Pacific. To date a particular settlement, historians also look at evidence from early camps, including the ages of material left by people.",
+        "simpler": "A swell is a series of waves moving across the sea. The crew could feel it beneath the canoe. Near land, some birds fly home in the evening. Other birds can stay far out at sea. One bird gives only a clue. Add the time, the kind of bird and the other signs. Today people still learn these skills. Early camp sites help us date a settlement."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "canoe",
+        "definition": "A boat that can be paddled or sailed.",
+        "example": "A voyaging canoe carried a crew and its supplies."
+      },
+      {
+        "word": "navigator",
+        "definition": "A person who works out a route and position during travel.",
+        "example": "The navigator watched the stars rise."
+      },
+      {
+        "word": "horizon",
+        "definition": "The line where sky and sea appear to meet.",
+        "example": "The star rose at a point on the horizon."
+      },
+      {
+        "word": "swell",
+        "definition": "A series of waves travelling across the water.",
+        "example": "The crew felt a swell under the hull."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how two clues could work together, and why a bird by itself would leave a question open.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A navigator could use rising stars to keep a direction and learn how a swell felt along that course. If cloud then hid the stars, the swell could still help. Seeing a bird would be another clue only if the crew knew its habits. Some birds spend a long time far from land."
+  },
+  "speak": {
+    "partnerTask": "Describe which cues a navigator might turn to when the night becomes cloudy. Ask your partner which detail they would use.",
+    "independentTask": "Describe which cues a navigator might turn to when the night becomes cloudy. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could an early camp tell us about settlement that a navigation diagram cannot?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 20."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Three panels show stars, swells and birds as signs used by navigators.",
+    "alt": "Three panels show stars, swells and birds as signs used by navigators.",
+    "src": "visuals/WH36.svg",
+    "caption": "Thinkerwell diagram. Pacific navigators learned which signs to trust in particular waters. Stars help with direction, swells with orientation, and some birds suggest nearby land.",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Polynesian Voyaging Society: Polynesian Wayfinding",
+      "url": "https://worldwidevoyage.hokulea.com/education-at-sea/polynesian-navigation/polynesian-non-instrument-wayfinding/"
+    },
+    {
+      "label": "Te Ara Encyclopedia of New Zealand: Māori arrival and settlement",
+      "url": "https://teara.govt.nz/en/history/page-1"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Distinguish evidence from living navigators, a modern explanatory graphic and archaeological dating. A classroom diagram cannot teach safe navigation at sea."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

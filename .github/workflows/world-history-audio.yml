@@ -1,0 +1,112 @@
+name: Record World History readings
+
+on:
+  push:
+    branches: [audio/world-history-render]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: world-history-recording-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [en, id, ms, th, vi]
+        quarter: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set up the course and the existing voice models
+        env:
+          LANGUAGE: ${{ matrix.language }}
+        run: |
+          npm ci --ignore-scripts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy==2.4.4' 'soundfile==0.14.0'
+          case "$LANGUAGE" in
+            en|id|ms)
+              python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.14.1'
+              python -m pip install 'transformers==5.18.0'
+              if [ "$LANGUAGE" = en ]; then
+                python -m pip install 'kokoro==0.9.4' 'misaki[en]==0.9.4'
+                python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+              fi
+              ;;
+            th) python -m pip install 'pythaitts==1.0.0' pythainlp 'onnxruntime==1.31.0' huggingface_hub ;;
+            vi) python -m pip install 'vieneu==3.8.3' 'sea-g2p==0.10.0' 'onnxruntime==1.31.0' soxr huggingface_hub ;;
+          esac
+      - name: Record this part of the course
+        env:
+          LANGUAGE: ${{ matrix.language }}
+          QUARTER: ${{ matrix.quarter }}
+          AUDIO_THREADS: 2
+          OMP_NUM_THREADS: 2
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          npm run audio:export -- .audio-cache/export.json
+          python scripts/audio/world_history_batch.py "$LANGUAGE" "$QUARTER"
+          tar -C .audio-cache/world-history-part -cf "reading-${LANGUAGE}-${QUARTER}.tar" "$LANGUAGE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: world-history-${{ matrix.language }}-${{ matrix.quarter }}
+          path: reading-${{ matrix.language }}-${{ matrix.quarter }}.tar
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 2
+
+  assemble:
+    needs: record
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: world-history-*
+          path: .audio-cache/parts
+          merge-multiple: true
+      - name: Assemble and verify all five languages
+        env:
+          AUDIO_PYTHON: python
+        run: |
+          npm ci --ignore-scripts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy==2.4.4' 'soundfile==0.14.0'
+          for part in .audio-cache/parts/*.tar; do tar -C .audio-cache -xf "$part"; done
+          rm -r .audio-cache/parts
+          npm run audio:generate -- --course world-history --lang en --lang id --lang ms --lang th --lang vi
+          npm run check:audio
+      - name: Commit the verified recordings to the render branch
+        run: |
+          git add -- 'public/audio/*/world-history' src/audio/courseRecordings.json tools/audio/manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Add verified World History recordings in five languages'
+          git push origin HEAD:refs/heads/audio/world-history-render

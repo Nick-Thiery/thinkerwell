@@ -3,8 +3,8 @@ import { expect, test, type Page } from '@playwright/test';
 import { addLearnerViaUi, horizontalOverflow, watchErrors } from './lessonHelpers';
 
 // Justin's course layout and resource organisation brief (10 November 2026): the
-// course overviews (five since World Geography, December 2026) share Exploring Our World's layout, the Teacher guides and Credits
-// pages list all 91 lessons by course, and the learner Home shows one progress over
+// course overviews (six including World History) share Exploring Our World's layout, the Teacher guides and Credits
+// pages list all 131 lessons by course, and the learner Home shows one progress over
 // every course. Runs at all three sizes.
 
 test.describe.configure({ timeout: 60_000 });
@@ -15,15 +15,16 @@ const COURSES = [
   { id: 'southeast-asia-through-time', path: '/course/southeast-asia-through-time', title: 'Southeast Asia Through Time', section: 'trade-and-power', lessons: 12 },
   { id: 'art-architecture-society', path: '/course/art-architecture-society', title: 'Art, Architecture and Society', section: 'buildings-belief-places', lessons: 20 },
   { id: 'world-geography', path: '/course/world-geography', title: 'World Geography: People and Places', section: 'land-water-climate', lessons: 18 },
+  { id: 'world-history', path: '/course/world-history', title: 'World History: People and Power', section: 'empires-and-frontiers', lessons: 40 },
 ];
 
 test.describe('the overviews share one layout', () => {
   for (const course of COURSES) {
-    test(`${course.title}: four sections, the "nothing is locked" note, no teacher directory, and a #section link opens its section`, async ({ page }) => {
+    test(`${course.title}: its sections, the "nothing is locked" note, no teacher directory, and a #section link opens its section`, async ({ page }) => {
       const errors = watchErrors(page);
       await page.goto(course.path);
       await expect(page.getByRole('heading', { level: 1, name: course.title })).toBeVisible();
-      await expect(page.locator('.tw-course-section')).toHaveCount(4);
+      await expect(page.locator('.tw-course-section')).toHaveCount(course.id === 'world-history' ? 8 : 4);
       await expect(page.locator('.tw-course-section .tw-row:not(.tw-row-quiz)')).toHaveCount(course.lessons);
       await expect(page.getByText('Nothing is locked. Start any lesson, in any order.').locator('visible=true').first()).toBeVisible();
       await expect(page.getByRole('heading', { name: 'For teachers' })).toHaveCount(0);
@@ -47,13 +48,13 @@ test.describe('the overviews share one layout', () => {
 });
 
 test.describe('Teacher guides and Credits list every course', () => {
-  test('/educators/guides has a teacher guide and a print link for each of the 91 lessons, and answer keys only where checks exist', async ({ page }) => {
+  test('/educators/guides has a teacher guide and a print link for each of the 131 lessons, and answer keys only where checks exist', async ({ page }) => {
     await page.goto('/educators/guides');
     await expect(page.getByRole('heading', { level: 2, name: 'Art, Architecture and Society' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2 })).toHaveText(COURSES.map((course) => course.title));
-    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(91);
-    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(91);
-    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(20);
+    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(131);
+    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(131);
+    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(28);
     for (const course of COURSES.slice(1)) {
       await expect(page.locator(`a[href="/course/${course.id}/print"]`)).toHaveCount(1);
     }
@@ -110,16 +111,18 @@ async function seed(page: Page, learnerId: string, lessonId: string, record: { s
 }
 
 test.describe('the learner Home counts every course', () => {
-  test('a new learner sees 0 of 91, four course rows, and "Choose a course" moves to the list', async ({ page }) => {
+  test('a new learner sees 0 of 131, six course rows grouped by field, and "Choose a course" moves to the list', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('/');
     await addLearnerViaUi(page, 'Amina');
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1, name: 'Hi Amina' })).toBeVisible();
-    await expect(page.getByText('0 of 91 lessons completed')).toBeVisible();
-    await expect(page.getByRole('progressbar', { name: 'Your progress' })).toHaveAttribute('aria-valuemax', '91');
+    await expect(page.getByText('0 of 131 lessons completed')).toBeVisible();
+    await expect(page.getByRole('progressbar', { name: 'Your progress' })).toHaveAttribute('aria-valuemax', '131');
     await expect(page.getByRole('navigation', { name: 'Courses' })).toHaveCount(0); // no duplicate course pills
-    await expect(page.getByRole('link', { name: /^Open (Exploring|Digital|Southeast|Art)/ })).toHaveCount(4);
+    const catalog = page.getByRole('region', { name: 'Your courses' });
+    await expect(catalog.getByRole('link', { name: /^Open / })).toHaveCount(6);
+    await expect(catalog.getByRole('list', { name: 'History' }).getByRole('link')).toHaveCount(2);
     await expect(page.getByText('Nothing saved yet. Your writing and reflections show up here once you start.')).toBeVisible();
     await page.getByRole('button', { name: 'Choose a course' }).click();
     await expect(page.getByRole('heading', { level: 2, name: 'Your courses' })).toBeFocused();
@@ -145,7 +148,7 @@ test.describe('the learner Home counts every course', () => {
     await seed(page, db.id, 'dw-what-ai-is', { stagesDone: ['read', 'write', 'speak', 'reflect'], currentStage: 'reflect', completed: true });
     await seed(page, db.id, 'dw-how-ai-learns', { stagesDone: ['read'], currentStage: 'write' });
     await page.goto('/');
-    await expect(page.getByText('1 of 91 lessons completed')).toBeVisible();
+    await expect(page.getByText('1 of 131 lessons completed')).toBeVisible();
     await expect(page.getByText('Resume here')).toBeVisible();
     await expect(page.getByRole('link', { name: /Resume lesson/ })).toHaveAttribute('href', '/lesson/dw-how-ai-learns/write');
     await expect(page.getByText('1 of 17 lessons')).toBeVisible();

@@ -217,6 +217,13 @@
       "openJournal": "Mở nhật ký của mình"
     }
   },
+  "courseDisciplines": {
+    "foundations": "Nền tảng khoa học xã hội",
+    "history": "Lịch sử",
+    "geography": "Địa lí",
+    "artsCulture": "Nghệ thuật và văn hóa",
+    "technology": "Công nghệ và xã hội"
+  },
   "courseChoice": {
     "label": "Các khóa học"
   },
@@ -328,7 +335,8 @@
           "digitalWorld": "Tìm hiểu AI đến từ đâu, ai tạo ra nó, nó thay đổi cuộc sống hằng ngày ra sao và ai quyết định cách dùng nó.",
           "southeastAsia": "Tìm hiểu quá khứ của Đông Nam Á qua những đồ vật, bản đồ, bức ảnh và lá thư có thật.",
           "artArchitecture": "Khám phá cách các cộng đồng thể hiện niềm tin, bản sắc và quyền lực qua nghệ thuật và công trình.",
-          "worldGeography": "Hiểu sâu hơn cách các nơi vận hành qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Khám phá những trường hợp ở Đông Nam Á cùng các so sánh trên khắp thế giới."
+          "worldGeography": "Hiểu sâu hơn cách các nơi vận hành qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Khám phá những trường hợp ở Đông Nam Á cùng các so sánh trên khắp thế giới.",
+          "worldHistory": "Tìm hiểu sự hình thành các thành phố, sự lan truyền của các tư tưởng và những cuộc đấu tranh giành độc lập qua sử liệu từ khắp thế giới."
         },
         "courseCount": {
           "other": "{completed} trên {total} bài học"
@@ -505,9 +513,9 @@
       "intro": "Thinkerwell có các khóa học khoa học xã hội miễn phí và tài liệu cho nhà giáo dục, dành cho thanh thiếu niên trên khắp Đông Nam Á. Hãy dùng chúng với một nhóm trên các thiết bị dùng chung hoặc trên giấy. Khám phá các khóa học và tài liệu giảng dạy, hoặc liên hệ với chúng tôi về việc dùng Thinkerwell trong không gian học tập của bạn.",
       "honesty": "Thinkerwell là một nền tảng do học sinh dẫn dắt. Đây không phải là tổ chức từ thiện đã đăng ký, cũng không phải tổ chức phi lợi nhuận đã đăng ký.",
       "whatTitle": "Thinkerwell có gì",
-      "whatBody": "Năm khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
+      "whatBody": "Sáu khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Lịch sử thế giới gồm {worldHistory} bài, từ những cuộc di cư đầu tiên của loài người đến thương mại toàn cầu. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
       "getTitle": "Bạn nhận được gì",
-      "get1": "Cả năm khóa học, miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
+      "get1": "Tất cả các khóa học đều miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
       "get2": "Một hướng dẫn giáo viên cho mỗi bài học, đáp án cho các bài ôn tập phần, và mọi bài học đều sẵn sàng để in.",
       "get3": "Một danh sách kiểm tra để thiết lập từng thiết bị, thẻ mã người học và một hướng dẫn buổi học một trang cho nhân viên.",
       "get4": "Giải đáp thắc mắc của bạn, và điều chỉnh khóa học dựa trên những gì bạn cho chúng tôi biết.",
@@ -2242,5 +2250,12 @@
       "privacy": "Chỉ có số liệu: không có tên, biệt danh, bài viết hay câu trả lời. Người học đã ngừng chia sẻ, hoặc bị đưa ra khỏi lớp, không được tính: số liệu của họ đã bị xóa.",
       "made": "Tạo ngày {date}."
     }
+  },
+  "worldHistory": {
+    "switch": {
+      "onBody": "Lịch sử thế giới tìm hiểu đời sống con người và quyền lực từ những cuộc di cư đầu tiên đến thương mại toàn cầu.",
+      "reviewNote": "Mỗi bài đều dẫn nguồn để em tìm hiểu thêm."
+    },
+    "pathNote": "Em có thể chọn một thời kỳ hoặc bắt đầu từ những cuộc di cư đầu tiên của loài người. Trong mỗi bài, hãy quan sát một hiện vật, tài liệu, bức ảnh hoặc sơ đồ rồi dùng bằng chứng để trả lời câu hỏi."
   }
 }

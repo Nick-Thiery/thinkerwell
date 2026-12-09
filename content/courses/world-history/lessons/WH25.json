@@ -1,0 +1,132 @@
+{
+  "id": "wh-25",
+  "oldId": null,
+  "number": 11,
+  "section": "empires-and-frontiers",
+  "title": "How Han officials kept track of grain",
+  "essentialQuestion": "How did people govern distant places when messages travelled on foot or horseback?",
+  "learningGoal": "Compare a Han pottery model with written records to explain how information supported government.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which questions need a real account as well as the model?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Han pottery model of a granary",
+        "sources": [
+          {
+            "caption": "Han pottery model of a granary",
+            "details": [
+              "The museum records its height as 23.8 centimetres.",
+              "It dates to the first or second century CE."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A building small enough to lift",
+        "text": "How much grain could you fit in a building less than twenty-four centimetres tall? The small green object in the photograph is a pottery model of a granary, a building used to store grain. Someone made it in China in the first or second century CE, during the Han dynasty. Its scale matters. A village needed room to keep enough grain after a harvest to feed many people. This object allows us to see how someone imagined a storehouse, while a full-size building had to survive rain, pests and repeated use. We can ask what a roof might protect or how people could get grain out. To estimate a harvest, however, we would need the size of a real store or a written account of what entered it.",
+        "simpler": "A granary is a place for storing grain. This green pottery model comes from the Han dynasty in China. It is less than twenty-four centimetres high. A real store could hold food for many people. Its roof helped keep grain dry. The model shows the shape of a building. How big was the harvest? Who ate the grain? The model cannot answer those questions."
+      },
+      {
+        "heading": "A storehouse and a notebook",
+        "text": "Han emperors ruled a territory too large for one person to inspect every field or store. Officials had to know what was available in distant places. A clerk wrote on strips of wood or bamboo. Surviving records from northwestern frontier stations include accounts and administrative reports. A grain account could help an official compare supplies received with each ration given out. Imagine one record saying grain had been sent and another saying it had arrived. If the amounts differed, someone could investigate where the difference arose. The records also had limits. A neatly written total might hide a counting error or say little about whether a particular person received enough to eat. Questions about government need different kinds of evidence, from everyday accounts to the buildings where supplies were kept.",
+        "simpler": "The Han empire covered a large area. Officials needed news from far away. A clerk wrote accounts on strips of wood or bamboo. Some of these records survive. An account might list a ration of grain. A ration is a measured share. Did the amount sent match the amount received? Staff could check the records. The numbers help us track food. They cannot tell us who actually ate it."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "dynasty",
+        "definition": "A succession of rulers from the same ruling family.",
+        "example": "The Han dynasty governed much of ancient China."
+      },
+      {
+        "word": "granary",
+        "definition": "A building for storing grain.",
+        "example": "A granary kept grain after harvest."
+      },
+      {
+        "word": "clerk",
+        "definition": "A person whose work includes keeping written records.",
+        "example": "A clerk recorded a delivery of grain."
+      },
+      {
+        "word": "ration",
+        "definition": "A measured share of a supply.",
+        "example": "An account might record the grain given out in rations."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "An official wants to check a report that grain reached a frontier post. Name two records to compare and explain a limit to the comparison.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The official could compare the amount recorded at departure with the amount recorded at arrival. If they differ, the official could ask the people who counted the grain. Matching totals alone would still leave open how the grain was shared later. To answer that question, I would look for a second record of the shares people took from the store that day."
+  },
+  "speak": {
+    "partnerTask": "Tell a partner how a clerk at one store could help someone make a decision far away. Ask your partner which detail they would use.",
+    "independentTask": "Tell a partner how a clerk at one store could help someone make a decision far away. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which question answered by the model would be hard to answer from a list of numbers?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 11."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Model of a granary (1st–2nd century). A ceramic model has a cylindrical body, a sloping roof and raised feet.",
+    "alt": "A ceramic model has a cylindrical body, a sloping roof and raised feet.",
+    "caption": "This green-glazed model from Han China shows how someone pictured a granary. It preserves the building’s shape but cannot reveal the size of a harvest.",
+    "src": "visuals/WH25.jpg",
+    "credit": {
+      "title": "Model of a granary",
+      "creator": "Han ceramic workshop",
+      "created": "1st–2nd century",
+      "institution": "The Metropolitan Museum of Art, 93.1.247 (Gift of Mr. and Mrs. Samuel Colman, 1893)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/51229",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art: Model of a granary",
+      "url": "https://www.metmuseum.org/art/collection/search/51229"
+    },
+    {
+      "label": "Academia Sinica: Han administrative documents and account records",
+      "url": "https://www1.ihp.sinica.edu.tw/en/Publications/Bulletin/26/Article/186"
+    },
+    {
+      "label": "The Chinese University of Hong Kong: Han grain ration accounts",
+      "url": "https://www.cuhk.edu.hk/ics/journal/articles/v46p037.pdf"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use two imaginary delivery slips and allow several explanations for different totals. Ask which additional record would distinguish a counting problem from grain lost during transport."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

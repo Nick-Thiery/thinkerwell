@@ -33,4 +33,14 @@ export const COURSE_SECTION_LOOKS = {
     'population-movement-cities': { tone: 'culture', icon: 'Users' },
     'resources-global-connections': { tone: 'civics', icon: 'Package' },
   },
+  'world-history': {
+    'first-communities': { tone: 'history', icon: 'Sprout' },
+    'early-states': { tone: 'geography', icon: 'Landmark' },
+    'empires-and-frontiers': { tone: 'culture', icon: 'Map' },
+    'knowledge-and-cities': { tone: 'civics', icon: 'BookOpen' },
+    'land-and-sea': { tone: 'history', icon: 'Globe' },
+    'atlantic-and-asian-worlds': { tone: 'geography', icon: 'Package' },
+    'revolutions-and-industry': { tone: 'culture', icon: 'Users' },
+    'war-and-independence-world': { tone: 'civics', icon: 'Scale' },
+  },
 } as const;

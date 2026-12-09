@@ -1,0 +1,128 @@
+{
+  "id": "wh-02",
+  "oldId": null,
+  "number": 3,
+  "section": "first-communities",
+  "title": "When grain became a written record",
+  "essentialQuestion": "Why did people press marks into clay in early cities?",
+  "learningGoal": "Explain how a grain account could help people run a city and what it leaves out.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How much can a set of numbers tell you about an event?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Clay account from southern Mesopotamia",
+        "sources": [
+          {
+            "caption": "Clay account from southern Mesopotamia",
+            "details": [
+              "Signs for things sit beside marks for counts.",
+              "The museum dates the tablet to about 3100–2900 BCE."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Grain changes hands",
+        "text": "Near the rivers of southern Mesopotamia, in what is now Iraq, some villages grew into cities. One of them was Uruk. Farmers supplied grain that people could eat or give in payment for work. Grain might pass through many hands before it reached a household. Imagine trying to remember how much had come in last month, how much had gone out and what was still owed. Two people might remember the same delivery differently. A lasting record allowed someone else to check the count later. This helps explain why many of the earliest surviving pieces of writing in this region concern goods and numbers.",
+        "simpler": "Uruk was an early city in what is now Iraq. Farmers brought in grain. Some grain could pay people for work. It passed from one person to the next. A person might forget the amount from last month. A record kept the count after people went home. Someone else could check it later. Many early records from this area are about goods."
+      },
+      {
+        "heading": "What marks can say",
+        "text": "A small clay tablet made around 3100 to 2900 BCE shows how that worked. A writer drew signs for things and pressed marks for numbers beside them. Museum researchers think this tablet records grain such as barley and a kind of wheat. Early signs like these developed over time into cuneiform, a script named for the wedge shapes made by pressing a cut reed into clay. Not every mark on an early tablet works like a word in a modern sentence. There is no clear verb here to settle exactly what happened to the grain. A list may preserve a quantity very well while leaving us unsure whether someone received it or handed it out to workers that day.",
+        "simpler": "A tablet is a small, flat slab. This one was made of clay. Someone drew signs on it and made number marks. Experts think the signs refer to grain. One kind was barley. The marks do not say clearly what anyone did with it. Was it brought in or sent out? A count can last even when part of the story is lost. Over time the signs used in this area changed shape."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "grain",
+        "definition": "Small seeds of crops such as wheat or barley.",
+        "example": "Workers could receive grain as pay."
+      },
+      {
+        "word": "record",
+        "definition": "Information kept so someone can check it later.",
+        "example": "A count pressed into clay made a lasting record."
+      },
+      {
+        "word": "tablet",
+        "definition": "A flat object used as a writing surface.",
+        "example": "A writer could hold this clay tablet in one hand."
+      },
+      {
+        "word": "barley",
+        "definition": "A crop grown for its edible seeds.",
+        "example": "A store could hold both barley and wheat."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why a store of grain might need a written account. What might still be missing?",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A worker could write down a delivery so another worker could check the grain later. The count could settle a disagreement about how much there was. But it might leave out who grew it or where it went next. We would need more records to answer those questions."
+  },
+  "speak": {
+    "partnerTask": "Describe the difference between knowing a quantity and knowing a whole story. Ask your partner which detail they would use.",
+    "independentTask": "Describe the difference between knowing a quantity and knowing a whole story. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which question about the people behind the account remains open?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 3."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Cuneiform tablet: administrative account concerning the distribution of barley and emmer (ca. 3100–2900 BCE). A small clay tablet bears groups of round impressions and signs drawn with lines.",
+    "alt": "A small clay tablet bears groups of round impressions and signs drawn with lines.",
+    "caption": "An early writer in southern Mesopotamia pressed numbers and signs into clay. The marks probably record grain deliveries or distributions.",
+    "src": "visuals/WH02.jpg",
+    "credit": {
+      "title": "Cuneiform tablet: administrative account concerning the distribution of barley and emmer",
+      "creator": "Sumerian scribe",
+      "created": "ca. 3100–2900 BCE",
+      "institution": "The Metropolitan Museum of Art, 1988.433.2 (Purchase, Raymond and Beverly Sackler Gift, 1988)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/327384",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art: Grain account on clay",
+      "url": "https://www.metmuseum.org/art/collection/search/327384"
+    },
+    {
+      "label": "OpenStax: Ancient Mesopotamia",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Point to a number mark and an object sign. Treat the proposed grain reading as an interpretation, and avoid assigning exact values to the marks."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

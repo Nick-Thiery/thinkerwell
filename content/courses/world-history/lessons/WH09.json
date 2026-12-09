@@ -1,0 +1,128 @@
+{
+  "id": "wh-09",
+  "oldId": null,
+  "number": 15,
+  "section": "empires-and-frontiers",
+  "title": "Many roads for silk",
+  "essentialQuestion": "How could a piece of silk move farther than the trader who sold it?",
+  "learningGoal": "Trace goods through a network of exchanges and explain the limits of a model camel.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "What would you need to trace the journey of one load?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Tang earthenware camel",
+        "sources": [
+          {
+            "caption": "Tang earthenware camel",
+            "details": [
+              "A Chinese maker represented a two-humped pack animal.",
+              "A clay figure has no record of one particular journey."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A route made of many journeys",
+        "text": "The Silk Roads linked places in East Asia, Central Asia, South Asia and farther west. The name can make them sound like a single paved road. In fact, people used many routes at different times. Some ran along the edges of deserts. An oasis supplied water and could support a town. A caravan carrying silk could stop there to rest, buy supplies and exchange goods. A new owner could carry the same cloth towards the next town. The cloth might cross several borders without any one person travelling from end to end. Travellers also carried languages, music and religious teachings. Sharing an idea required people to translate and explain it.",
+        "simpler": "The Silk Roads were many paths that linked towns. Some ran along deserts. An oasis was a place with water. A caravan could stop there to get food. A trader might sell silk in one town. A new owner could carry it on. The silk travelled much farther than some of its owners. Travellers could also share songs, words and ideas."
+      },
+      {
+        "heading": "A camel made from clay",
+        "text": "A maker in Tang China shaped a two-humped camel from clay in the seventh or eighth century CE. Pack animals made it possible to take heavy loads over dry stretches of land. A real caravan also needed guides who knew when and where water was available. The figure shows that this animal was familiar enough to be represented in Tang material culture. It gives a clear look at its shape. It cannot identify the route or cargo of a particular caravan. To trace a specific journey, historians might compare letters naming towns with finds of goods made in one place and discovered in another. Two clues together can support a claim that neither could settle alone.",
+        "simpler": "The picture shows a camel made from clay. The maker worked in China long ago. The two humps can be seen on its back. Real pack animals could carry a cargo of goods. A guide knew where to find water. The clay camel has no letter naming one route or cargo. To trace a trip, look for a record that names the places people passed."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "oasis",
+        "definition": "A place in a dry region with a source of water.",
+        "example": "An oasis helped support a trading town."
+      },
+      {
+        "word": "caravan",
+        "definition": "Travellers who move together, often with animals and goods.",
+        "example": "The caravan stopped for water."
+      },
+      {
+        "word": "clay",
+        "definition": "Soft earth that can be shaped and hardened.",
+        "example": "The maker shaped clay into a camel."
+      },
+      {
+        "word": "cargo",
+        "definition": "Goods carried from one place to another.",
+        "example": "Silk was part of the cargo."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Follow a piece of silk through two sales. Explain why no trader has to travel the whole route.",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A trader can take the cloth to an oasis town and sell it there. A second owner buys supplies and carries the cloth in a caravan to another market. A third person could then take it farther west. The whole journey belongs to the cloth, even though each person makes a shorter trip."
+  },
+  "speak": {
+    "partnerTask": "Retell the journey from the viewpoint of the cloth and name two places where it changes hands. Ask your partner which detail they would use.",
+    "independentTask": "Retell the journey from the viewpoint of the cloth and name two places where it changes hands. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What evidence would help distinguish a possible route from a real journey?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 15."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Camel (7th–8th century). A small clay camel stands on four legs with its head raised and bands moulded across its body.",
+    "alt": "A small clay camel stands on four legs with its head raised and bands moulded across its body.",
+    "caption": "This clay camel from Tang China stands only 8.3 centimetres tall. It shows how an artist depicted an animal that merchants used to carry goods.",
+    "src": "visuals/WH09.jpg",
+    "credit": {
+      "title": "Camel",
+      "creator": "Tang ceramic workshop",
+      "created": "7th–8th century",
+      "institution": "The Metropolitan Museum of Art, 30.76.71 (Rogers Fund, 1930)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/52578",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art: Tang earthenware camel",
+      "url": "https://www.metmuseum.org/art/collection/search/52578"
+    },
+    {
+      "label": "UNESCO: About the Silk Roads",
+      "url": "https://en.unesco.org/silkroad/about-silk-roads"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use one paper token to trace goods while different learners mark stages. Remind learners that the source is a model animal, not a record of a particular shipment."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

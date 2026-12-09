@@ -1,0 +1,128 @@
+{
+  "id": "wh-04",
+  "oldId": null,
+  "number": 5,
+  "section": "first-communities",
+  "title": "What an Indus seal can tell us",
+  "essentialQuestion": "How much can we learn about a city whose script we cannot yet read?",
+  "learningGoal": "Combine evidence from a seal and a street to explain how an Indus city worked.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which object is ancient, and which helps us see its design?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Indus seal and modern impression",
+        "sources": [
+          {
+            "caption": "Indus seal and modern impression",
+            "details": [
+              "The stone shows cut lines.",
+              "The modern clay impression shows the reversed design."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A message pressed into clay",
+        "text": "Nearly four and a half thousand years ago, a craft worker cut signs and an animal into a tiny stone square. Pressing this seal into soft clay left an impression. The sunken lines stood up in the clay, and the image appeared the other way round. The photograph brings together an ancient seal and a modern impression so we can compare them. In large towns of the Indus region, in what is now Pakistan and India, archaeologists have found many seals. These marks may have helped identify people or goods. Today there is no agreed reading of the short script on the seal. Calling a mark a merchant’s name would go beyond the evidence.",
+        "simpler": "A seal can press a mark into soft clay. A worker cut signs and an animal into this stone. A print in clay is called an impression. It shows the lines the other way round. The seal comes from the Indus region long ago. The clay print beside it was made much later. We can see the signs. We do not know exactly what they say."
+      },
+      {
+        "heading": "The evidence underfoot",
+        "text": "A street tells us about a different kind of agreement. At Mohenjo-daro, builders used baked bricks for walls and drains. A drain from a house could join a larger channel along a street. Water flowing away from one building might therefore pass in front of several others. A network like this needed shared plans, room for flow and people to look after it. Standard weights and similar brick proportions across Indus settlements give other clues to shared ways of working. Did a king order all these things, or did several groups coordinate them? The buildings and tools show that people worked together. They give much less certain answers about who gave the orders.",
+        "simpler": "Builders laid drains by the streets of Mohenjo-daro. A drain could carry water out of a house. It could then join a larger channel in the street. This took a plan. People had to keep the way clear. Similar bricks and weights give more clues to shared work. These finds can show us what happened in a city. They cannot yet name the people who led it."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "seal",
+        "definition": "An object pressed into a soft surface to leave a mark.",
+        "example": "The seal left an image of an animal."
+      },
+      {
+        "word": "impression",
+        "definition": "The mark left when one surface is pressed into another.",
+        "example": "The clay impression reverses the cut design."
+      },
+      {
+        "word": "drain",
+        "definition": "A channel or pipe carrying water away.",
+        "example": "A small drain joined the channel along the street."
+      },
+      {
+        "word": "channel",
+        "definition": "A path along which water flows.",
+        "example": "The channel crossed the front of several homes."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "What can a seal and a street drain each tell us about people working together?",
+    "sentenceStarters": [
+      "One detail that supports my answer is ...",
+      "That matters because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Seals could leave repeated marks on goods or their coverings. They may have helped people recognise the source of an item. A street drain gives another clue. Builders had to make separate drains meet so water could flow. Both finds suggest shared practices, even though neither gives us the name of the person in charge."
+  },
+  "speak": {
+    "partnerTask": "Explain how to make an impression and what changes when the design is printed. Ask your partner which detail they would use.",
+    "independentTask": "Explain how to make an impression and what changes when the design is printed. Speak aloud, sign or write your explanation."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which question about an Indus city can you answer without reading its script?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 5."
+  },
+  "visual": {
+    "type": "photo",
+    "description": "Stamp seal and modern impression: unicorn and incense burner (?) (ca. 2600–1900 BCE). An engraved square seal sits beside an impression with signs above a one-horned animal.",
+    "alt": "An engraved square seal sits beside an impression with signs above a one-horned animal.",
+    "caption": "The ancient Indus seal is on the left. The modern impression on the right shows the image it makes in soft material. Scholars still cannot read the script.",
+    "src": "visuals/WH04.jpg",
+    "credit": {
+      "title": "Stamp seal and modern impression: unicorn and incense burner (?)",
+      "creator": "Indus seal maker",
+      "created": "ca. 2600–1900 BCE",
+      "institution": "The Metropolitan Museum of Art, 49.40.1 (Dodge Fund, 1949)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/324062",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art: Stamp seal and modern impression",
+      "url": "https://www.metmuseum.org/art/collection/search/324062"
+    },
+    {
+      "label": "OpenStax: The Indus Valley",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/3-4-the-indus-valley-civilization"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Point out the modern impression. Avoid treating a proposed decipherment as settled or assuming all Indus cities were governed in one particular way."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026."
+  ]
+}

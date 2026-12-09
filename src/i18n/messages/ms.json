@@ -217,6 +217,13 @@
       "openJournal": "Buka jurnal saya"
     }
   },
+  "courseDisciplines": {
+    "foundations": "Asas pengajian sosial",
+    "history": "Sejarah",
+    "geography": "Geografi",
+    "artsCulture": "Seni dan budaya",
+    "technology": "Teknologi dan masyarakat"
+  },
   "courseChoice": {
     "label": "Kursus"
   },
@@ -324,7 +331,8 @@
           "digitalWorld": "Terokai dari mana AI datang, siapa yang membinanya, bagaimana ia mengubah kehidupan harian dan siapa yang menentukan cara ia digunakan.",
           "southeastAsia": "Selidiki masa lalu Asia Tenggara melalui benda, peta, foto dan surat yang sebenar.",
           "artArchitecture": "Ketahui cara komuniti meluahkan kepercayaan, identiti dan kuasa melalui seni dan bangunan.",
-          "worldGeography": "Fahami dengan lebih mendalam cara tempat berfungsi melalui sungai, iklim, bandar, sumber dan hubungan global. Terokai kajian kes Asia Tenggara di samping perbandingan dari seluruh dunia."
+          "worldGeography": "Fahami dengan lebih mendalam cara tempat berfungsi melalui sungai, iklim, bandar, sumber dan hubungan global. Terokai kajian kes Asia Tenggara di samping perbandingan dari seluruh dunia.",
+          "worldHistory": "Terokai perkembangan bandar, penyebaran idea dan perjuangan untuk kemerdekaan melalui bukti sejarah dari seluruh dunia."
         },
         "courseCount": {
           "other": "{completed} daripada {total} pelajaran"
@@ -505,9 +513,9 @@
       "intro": "Thinkerwell menawarkan kursus kajian sosial percuma dan sumber untuk pendidik, bagi belia di seluruh Asia Tenggara. Gunakannya bersama kumpulan pada peranti yang dikongsi atau dalam bentuk cetakan. Terokai kursus dan bahan pengajaran, atau hubungi kami tentang penggunaan Thinkerwell di tempat pembelajaran anda.",
       "honesty": "Thinkerwell ialah platform yang diterajui pelajar. Ia bukan badan amal atau pertubuhan bukan berasaskan keuntungan yang berdaftar.",
       "whatTitle": "Apa yang ditawarkan Thinkerwell",
-      "whatBody": "Lima kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun. Meneroka Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya dan kehidupan sivik. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara Merentasi Zaman: {southeastAsia} pelajaran tentang masa lalu rantau ini, daripada benda, peta dan surat yang sebenar. Seni, Seni Bina dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari seluruh dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang cara tempat, manusia dan alam sekitar saling berkait. Kebanyakan pelajaran mempunyai lima langkah: baca, tulis, cakap, tonton dan refleksi (empat jika pelajaran tiada video, seperti semua pelajaran dalam bahasa Indonesia, bahasa Melayu, Tiếng Việt dan ภาษาไทย). Semuanya berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu atau Tiếng Việt. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet.",
+      "whatBody": "Enam kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun. Meneroka Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya dan kehidupan sivik. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara Merentasi Zaman: {southeastAsia} pelajaran tentang masa lalu rantau ini, daripada benda, peta dan surat yang sebenar. Seni, Seni Bina dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari seluruh dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang cara tempat, manusia dan alam sekitar saling berkait. Sejarah Dunia mengandungi {worldHistory} pelajaran daripada penghijrahan manusia awal hingga perdagangan global. Kebanyakan pelajaran mempunyai lima langkah: baca, tulis, cakap, tonton dan refleksi (empat jika pelajaran tiada video, seperti semua pelajaran dalam bahasa Indonesia, bahasa Melayu, Tiếng Việt dan ภาษาไทย). Semuanya berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu atau Tiếng Việt. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet.",
       "getTitle": "Apa yang anda dapat",
-      "get1": "Kelima-lima kursus, percuma. Tiada akaun, tiada iklan dan tiada apa-apa yang dikunci.",
+      "get1": "Semua kursus percuma. Tiada akaun, tiada iklan dan tiada apa-apa yang dikunci.",
       "get2": "Panduan guru untuk setiap pelajaran, skema jawapan untuk semakan bahagian, dan setiap pelajaran sedia untuk dicetak.",
       "get3": "Senarai semak untuk menyediakan setiap peranti, kad kod pelajar dan panduan sesi satu halaman untuk kakitangan.",
       "get4": "Jawapan kepada soalan anda, dan perubahan pada kursus berdasarkan maklum balas anda.",
@@ -2242,5 +2250,12 @@
       "privacy": "Angka sahaja: tiada nama, nama panggilan, tulisan atau jawapan. Pelajar yang berhenti berkongsi, atau dikeluarkan daripada kelas, tidak dikira: angkanya telah dipadam.",
       "made": "Dibuat pada {date}."
     }
+  },
+  "worldHistory": {
+    "switch": {
+      "onBody": "Sejarah Dunia menelusuri kehidupan manusia dan kuasa dari zaman penghijrahan awal hingga perdagangan global.",
+      "reviewNote": "Setiap pelajaran menyertakan sumber yang boleh kamu terokai."
+    },
+    "pathNote": "Pilih satu zaman atau mulakan dengan penghijrahan manusia awal. Dalam setiap pelajaran, teliti artifak, dokumen, foto atau rajah dan gunakan bukti itu untuk menjawab soalan."
   }
 }

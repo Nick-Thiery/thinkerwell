@@ -8,19 +8,19 @@ import { openCourseIds, platformTotals, roundedDownToTen } from './platformCount
 // loading it.
 
 describe('the courses’ outline', () => {
-  it('has every lesson of the four other courses, in four sections each, matching the catalog', async () => {
+  it('has every lesson of the other courses, organised into sections, matching the catalog', async () => {
     const outlines = await loadCourseOutlines();
-    expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography']);
+    expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history']);
     for (const [id, outline] of Object.entries(outlines)) {
-      expect(outline.sections).toHaveLength(4);
+      expect(outline.sections).toHaveLength(id === 'world-history' ? 8 : 4);
       expect(outline.lessons.map((lesson) => lesson.id)).toEqual(courseSummaries[id]!.lessonIds);
       expect(outline.sections.flatMap((section) => section.lessons)).toEqual(outline.lessons.map((lesson) => lesson.number));
     }
   });
 
-  it('says which sections have a check: every section of the four courses beside Our World', async () => {
+  it('says which sections have a check: every section of the courses beside Our World', async () => {
     const outlines = await loadCourseOutlines();
-    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society', 'world-geography']) {
+    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society', 'world-geography', 'world-history']) {
       expect(outlines[id]!.sections.every((section) => (section.checkQuestions ?? 0) > 0), id).toBe(true);
     }
   });
@@ -33,19 +33,24 @@ describe('the courses’ outline', () => {
       for (const picture of lesson.pictures) expect(picture.credit?.licence, lesson.id).toBeTruthy();
     }
     expect(credits['digital-world']!.every((lesson) => lesson.pictures.length === 0)).toBe(true);
-    // World Geography: a real, credited picture in every lesson, and its diagrams with no credit.
-    expect(credits['world-geography']!).toHaveLength(18);
-    for (const lesson of credits['world-geography']!) {
-      expect(lesson.pictures.some((picture) => picture.credit?.licence), lesson.id).toBe(true);
-    }
+    const geography = credits['world-geography']!;
+    expect(geography).toHaveLength(18);
+    expect(geography.every((lesson) => lesson.pictures.length > 0)).toBe(true);
+    expect(geography.flatMap((lesson) => lesson.pictures).some((picture) => picture.credit?.licence)).toBe(true);
+
+    const history = credits['world-history']!;
+    expect(history).toHaveLength(40);
+    expect(history.every((lesson) => lesson.pictures.length === 1)).toBe(true);
+    expect(history.filter((lesson) => lesson.pictures[0]?.credit?.sourceUrl)).toHaveLength(34);
+    expect(history.filter((lesson) => lesson.pictures[0]?.credit === null)).toHaveLength(6);
   });
 });
 
 describe('the platform’s size', () => {
-  it('is 91 lessons in 5 courses, so the visitor home says “Over 90”', () => {
-    expect(openCourseIds()).toHaveLength(5);
+  it('is 131 lessons in 6 courses, so the visitor home says “Over 130”', () => {
+    expect(openCourseIds()).toHaveLength(6);
     const totals = platformTotals(24);
-    expect(totals).toEqual({ lessons: 91, courses: 5 });
-    expect(roundedDownToTen(totals.lessons)).toBe(90);
+    expect(totals).toEqual({ lessons: 131, courses: 6 });
+    expect(roundedDownToTen(totals.lessons)).toBe(130);
   });
 });

@@ -74,7 +74,10 @@ test.describe('with the course open', () => {
   test('shows a course choice, Our World first, with no draft marking', async ({ page }) => {
     await page.goto('/course');
     const choice = page.getByRole('navigation', { name: 'Courses' });
-    await expect(choice.getByRole('link')).toHaveText(['Exploring Our World', 'Digital World', 'Southeast Asia Through Time', 'Art, Architecture and Society', 'World Geography: People and Places']);
+    await expect(choice.getByRole('link').first()).toHaveText('Exploring Our World');
+    await expect(choice.getByRole('list', { name: 'History' }).getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History: People and Power']);
+    await expect(choice.getByRole('list', { name: 'Technology and society' }).getByRole('link')).toHaveText('Digital World');
+    await expect(choice.getByRole('link')).toHaveCount(6);
     await expect(choice.getByRole('link', { name: 'Exploring Our World' })).toHaveAttribute('aria-current', 'page');
     // Our World's map is as it was, under the choice.
     await expect(page.getByRole('heading', { level: 1, name: 'Exploring Our World' })).toBeVisible();

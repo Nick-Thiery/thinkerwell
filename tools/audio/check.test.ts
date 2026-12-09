@@ -152,34 +152,39 @@ describe('a language that is not ready (Vietnamese, a hidden preview)', () => {
 });
 
 describe('preview courses', () => {
-  it('are recorded apart from Our World: in English, Indonesian, Malay and Vietnamese, each course on its own', async () => {
+  it('keep each course and all five narration languages apart from Our World', async () => {
     const { courseUtterances, listenUtterances, SKIPPED_COURSES } = await import('./utterances.ts');
     expect(SKIPPED_COURSES).toEqual(['world-geography']);
     for (const language of listenUtterances()) {
-      expect(language.sections.filter((section) => /^(dw|sat|aas)-/.test(section.key))).toEqual([]);
+      expect(language.sections.filter((section) => /^(dw|sat|aas|wh)-/.test(section.key))).toEqual([]);
     }
     const tracks = courseUtterances();
     expect(tracks.map((track) => `${track.lang}/${track.course}`).sort()).toEqual([
       'en/art-architecture-society',
       'en/digital-world',
       'en/southeast-asia-through-time',
+      'en/world-history',
       'id/art-architecture-society',
       'id/digital-world',
       'id/southeast-asia-through-time',
+      'id/world-history',
       'ms/art-architecture-society',
       'ms/digital-world',
       'ms/southeast-asia-through-time',
+      'ms/world-history',
       'th/art-architecture-society',
       'th/digital-world',
       'th/southeast-asia-through-time',
+      'th/world-history',
       'vi/art-architecture-society',
       'vi/digital-world',
       'vi/southeast-asia-through-time',
+      'vi/world-history',
     ]);
     // Every ready language has recordings (Vietnamese since 18 November 2026), so every track is checked.
     expect(tracks.every((track) => track.ready === true)).toBe(true);
     for (const track of tracks) {
-      const prefixes: Record<string, string> = { 'digital-world': 'dw-', 'southeast-asia-through-time': 'sat-', 'art-architecture-society': 'aas-' };
+      const prefixes: Record<string, string> = { 'digital-world': 'dw-', 'southeast-asia-through-time': 'sat-', 'art-architecture-society': 'aas-', 'world-history': 'wh-' };
       const prefix = prefixes[track.course];
       expect(prefix).toBeDefined();
       expect(track.sections.every((section) => section.key.startsWith(prefix!))).toBe(true);
