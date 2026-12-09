@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { expect, type Page } from '@playwright/test';
+import { COURSES } from '../src/content/courses';
 import { FAKE_KEY, standInForClasses } from './classesFake';
 import { finishLessonViaReflect, L10, nextButton } from './lessonHelpers';
 import { uiPattern, uiText, type TestLocale, type UiParams, type UiText } from './uiText';
@@ -455,7 +456,7 @@ export const pageTour: TourStop[] = [
       await page.locator('.tw-edu-tools').getByRole('link', { name: ui('pages.educators.feedbackSheetCta') }).click();
       await expect(page.locator('h1')).toHaveText(ui('feedbackSheet.title'));
       // A row for Our World and each other course.
-      await expect(page.locator('.tw-fb-table tbody tr')).toHaveCount(5);
+      await expect(page.locator('.tw-fb-table tbody tr')).toHaveCount(COURSES.length);
     },
   },
   {
