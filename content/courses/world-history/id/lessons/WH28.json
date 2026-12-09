@@ -1,0 +1,104 @@
+{
+  "title": "Halaman cetak yang dapat beredar luas",
+  "essentialQuestion": "Apa yang berubah saat satu cetakan kayu dapat dipakai berkali-kali?",
+  "learningGoal": "Gunakan buku Lagu untuk menjelaskan pekerjaan yang berubah ketika sebuah halaman dapat diulang.",
+  "evidence": {
+    "question": "Tanda mana yang mungkin berasal dari masa berbeda dalam riwayat halaman ini?",
+    "cards": [
+      {
+        "title": "Halaman cetak dari Buku Perubahan",
+        "sources": [
+          {
+            "caption": "Halaman cetak dari Buku Perubahan",
+            "details": [
+              "Teks mengisi kolom di seluruh halaman.",
+              "Segel merah memberikan petunjuk tentang orang-orang yang memiliki salinan kemudian."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Sekali mengukir, berkali-kali mencetak",
+        "text": "Untuk menyalin naskah dengan tangan, juru tulis harus menulis setiap baris. Untuk salinan berikutnya, ia mengulang pekerjaan itu. Di Tiongkok, para pencetak menggunakan cara lain. Mereka mengukir satu halaman secara terbalik pada balok kayu sehingga bagian hurufnya timbul. Pekerja mengoleskan tinta pada permukaan timbul, menekan kertas di atasnya, lalu mengangkat kertas yang sudah tercetak. Mengukir balok memerlukan waktu dan keterampilan. Setelah balok siap, bengkel dapat menghasilkan banyak salinan tanpa mengukir ulang. Jika satu aksara salah atau baloknya rusak, kekeliruan yang sama dapat muncul pada banyak lembar.",
+        "simpler": "Pencetak mengukir aksara secara terbalik pada kayu. Mereka mengoleskan tinta, menekan kertas di atas kayu, lalu mengangkatnya. Satu balok bisa mencetak banyak halaman yang sama. Kesalahan pada balok juga dapat muncul berulang kali."
+      },
+      {
+        "heading": "Siapa saja yang ikut membuat sebuah buku?",
+        "text": "Pada masa Dinasti Song, pencetak menghasilkan naskah keagamaan, karya klasik untuk dipelajari, dan berbagai bacaan lain. Halaman dalam pelajaran ini berasal dari edisi cetak Kitab Perubahan, salah satu karya klasik Tiongkok. Dinasti adalah rangkaian penguasa. Dinasti Song berkuasa dari 960 hingga 1279. Amati kolom aksara, kemudian cap merahnya. Cap dapat memberi petunjuk tentang riwayat sebuah buku setelah dicetak, misalnya siapa yang pernah mengoleksinya. Pencetakan memungkinkan banyak pelajar membaca teks yang sama. Jangkauan buku tetap bergantung pada kemampuan membaca serta biaya kertas dan buku.",
+        "simpler": "Pada masa Dinasti Song, orang mencetak naskah keagamaan dan buku pelajaran. Halaman Kitab Perubahan ini juga memuat cap merah. Cap bisa menunjukkan siapa yang kemudian memiliki buku itu. Tidak semua orang mampu membeli atau membacanya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "balok kayu",
+        "definition": "Keping kayu dengan tulisan atau gambar timbul yang digunakan untuk mencetak.",
+        "example": "Tinta dioleskan pada balok kayu sebelum kertas ditekan di atasnya.",
+        "forms": [
+          "balok",
+          "kayu"
+        ]
+      },
+      {
+        "word": "hasil cetakan",
+        "definition": "Hasil pemindahan tinta atau bentuk dari satu permukaan ke permukaan lain.",
+        "example": "Satu hasil cetakan dapat dibandingkan dengan cetakan berikutnya.",
+        "forms": [
+          "cetakan",
+          "tercetak",
+          "mencetak"
+        ]
+      },
+      {
+        "word": "dinasti",
+        "definition": "Rangkaian penguasa dari satu keluarga atau garis kekuasaan.",
+        "example": "Banyak buku dicetak pada masa Dinasti Song.",
+        "forms": []
+      },
+      {
+        "word": "cap",
+        "definition": "Tanda yang dibuat dengan menekan stempel pada permukaan.",
+        "example": "Cap merah dapat memberi informasi tentang pemilik buku yang belakangan.",
+        "forms": []
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bagaimana cara cetak dapat mengulang sebuah kesalahan? Bagaimana sejarawan bisa membedakan dua salinan?",
+    "sentenceStarters": [
+      "Satu rincian yang mendukung jawabanku adalah ...",
+      "Hal itu penting karena ..."
+    ],
+    "example": "Potongan yang salah pada blok kayu bisa membuat karakter yang salah pada setiap lembaran. Saya bisa membandingkan dua salinan untuk melihat apakah tanda muncul di tempat yang sama. Kemudian aku akan mencari tanda-tanda ditambahkan nanti. Satu pemilik mungkin menempel segel hanya pada satu salinan. Segel itu bisa membedakan salinan-salinan itu, bahkan jika mereka dicetak dari blok yang sama."
+  },
+  "speak": {
+    "partnerTask": "Bandingkan pekerjaan mengukir balok untuk pertama kali dengan pekerjaan mencetak lembar berikutnya. Tanyakan kepada temanmu rincian mana yang akan ia gunakan.",
+    "independentTask": "Bandingkan pekerjaan mengukir balok untuk pertama kali dengan pekerjaan mencetak lembar berikutnya. Kamu boleh menjawab dengan berbicara, bahasa isyarat, atau tulisan."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang akan kamu bandingkan pada dua salinan dari halaman yang sama?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 18."
+  },
+  "visual": {
+    "alt": "Pada halaman cetak, aksara Tionghoa tersusun dalam kolom tegak di antara cap merah para kolektor.",
+    "caption": "Seorang pencetak masa Song menghasilkan halaman Kitab Perubahan ini. Permukaan cetak yang disiapkan sebelumnya memungkinkan halaman itu diperbanyak untuk banyak pembaca."
+  },
+  "sources": [
+    {
+      "label": "National Central Library — Cetakan Kitab Perubahan masa Song"
+    },
+    {
+      "label": "Columbia University — Dinasti Song di Tiongkok"
+    }
+  ],
+  "educatorNotes": [
+    "Untuk kegiatan kertas, gunakan cap yang siap aman. Mintalah siswa untuk membedakan beberapa kesan dari cap yang sama dan satu tanda ditambahkan kemudian."
+  ]
+}

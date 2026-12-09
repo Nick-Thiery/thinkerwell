@@ -112,7 +112,10 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
  * five languages and 25 picture credits), and For organisations' copy for a fifth course in five languages
  * (docs/notes/slow-internet.md, "World Geography").
  */
-const PRECACHE_BUDGET = 1_510_000;
+// World History adds 40 titles and their source credits in five languages to the offline
+// guides and Credits page. The measured precache is about 1,531 kB. Course text, images
+// and recordings still load separately when selected.
+const PRECACHE_BUDGET = 1_536_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
