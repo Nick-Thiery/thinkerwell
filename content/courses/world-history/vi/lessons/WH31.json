@@ -11,8 +11,8 @@
           {
             "caption": "Tờ 20r của bản thảo Codex Mendoza",
             "details": [
-              "Các dấu hiệu được sơn nhiều lần và chữ Tây Ban Nha xuất hiện trên cùng một tấm.",
-              "Bản thảo được làm sau khi Tenochtitlan sụp đổ."
+              "Trên cùng một tờ có những ký hiệu hình vẽ lặp lại và phần chú giải tiếng Tây Ban Nha.",
+              "Bản thảo được làm sau khi Tenochtitlan thất thủ."
             ]
           }
         ]
@@ -43,7 +43,7 @@
       },
       {
         "word": "bản thảo",
-        "definition": "Một cuốn sách được làm từ các trang.",
+        "definition": "Quyển sách gồm nhiều trang.",
         "example": "Cuốn Codex Mendoza ra đời sau khi Tenochtitlan bị đánh bại khoảng hai mươi năm.",
         "forms": [
           "cuốn sách",
@@ -53,7 +53,7 @@
       },
       {
         "word": "tờ bản thảo",
-        "definition": "Một lá của một cuốn sách hoặc bản thảo.",
+        "definition": "Một tờ trong quyển sách hoặc bản thảo.",
         "example": "Trang sách cho ta biết chính quyền trước đây đòi những cống phẩm gì.",
         "forms": [
           "tờ 20r",
@@ -62,7 +62,7 @@
       },
       {
         "word": "chuyến giao hàng",
-        "definition": "Hàng hóa được đưa đến một nơi cụ thể.",
+        "definition": "Hàng được đưa đến một nơi cụ thể.",
         "example": "Bản kê nối từng địa danh với mặt hàng và số lượng sẽ giúp kiểm tra chuyến giao hàng.",
         "forms": [
           "giao hàng",
@@ -74,8 +74,8 @@
   "write": {
     "prompt": "Chọn một câu hỏi mà trang này giúp trả lời và một câu còn bỏ ngỏ. Giải thích mục đích của trang tài liệu ảnh hưởng thế nào đến lựa chọn của bạn.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Hình các vật nộp cống xếp thành hàng giúp mình biết chính quyền mong nhận những gì. Trang sách ít cho biết công sức để làm từng món. Nếu muốn biết người thợ dệt cần bao lâu để hoàn thành một tấm vải, mình sẽ tìm ghi chép về nghề dệt tại cùng địa phương trong cùng thời kỳ."
   },

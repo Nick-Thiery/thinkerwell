@@ -11,8 +11,8 @@
           {
             "caption": "Hai hướng gió theo mùa trên biển Ả Rập",
             "details": [
-              "Các mũi tên cho thấy hướng rộng điển hình trong hai mùa.",
-              "Thời gian của một chuyến đi cũng phụ thuộc vào điều kiện địa phương."
+              "Mũi tên biểu thị hướng gió chính thường gặp trong hai mùa.",
+              "Ngày đi của từng chuyến tàu còn tùy điều kiện thực tế ở địa phương."
             ]
           }
         ]
@@ -35,13 +35,13 @@
     "glossary": [
       {
         "word": "gió mùa",
-        "definition": "Một mô hình gió theo mùa.",
+        "definition": "Kiểu gió đổi theo mùa.",
         "example": "Gió mùa là chế độ gió thay đổi theo mùa.",
         "forms": []
       },
       {
         "word": "cảng",
-        "definition": "Một nơi mà tàu có thể dừng lại và di chuyển hàng hóa hoặc người.",
+        "definition": "Nơi tàu dừng để bốc dỡ hàng hóa hoặc đưa đón người.",
         "example": "Mạng lưới ấy dựa vào cả cư dân sống quanh năm ở cảng và các đoàn thủy thủ ghé qua.",
         "forms": []
       },
@@ -58,7 +58,7 @@
       },
       {
         "word": "thương nhân",
-        "definition": "Ai đó mua và bán hàng hóa.",
+        "definition": "Người mua và bán hàng hóa.",
         "example": "Tại cảng, cần có người dỡ và giữ hàng, tìm người mua, giúp thương nhân mới đến hiểu cách đo đếm và trả tiền.",
         "forms": [
           "người buôn",
@@ -70,8 +70,8 @@
   "write": {
     "prompt": "Giải thích vì sao một thương nhân có thể ở lại cảng sau khi bán hết hàng trên tàu.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Bán hết hàng mới xong một phần chuyến đi. Thủy thủ còn cần đợi gió thuận để về nhà. Trong lúc chờ, thương nhân có thể tìm hàng cho chuyến về và làm quen bạn hàng địa phương. Gió mùa giải thích một lần lưu lại dài, nhưng ngày rời cảng cụ thể còn tùy thời tiết tại chỗ."
   },

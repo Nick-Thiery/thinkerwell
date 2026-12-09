@@ -6,16 +6,16 @@ Use **bạn** to address the learner and **Mình** in first-person learning prom
 
 | English term | Tiếng Việt | Lesson identifier |
 |---|---|---|
-| sickle | cái hái | WH01 |
+| sickle | liềm | WH01 |
 | granary | kho ngũ cốc | WH03 |
 | seal | con dấu | WH04 |
 | bronze | đồng thanh | WH05 |
-| relay | chuyển tiếp qua từng trạm | WH06 |
+| relay | chuyển tin theo trạm | WH06 |
 | republic | nền cộng hòa | WH07 |
-| glyph | ký tự | WH13 |
-| abolition | việc bãi bỏ chế độ nô lệ | WH15 |
+| glyph | ký hiệu chữ viết | WH13 |
+| abolition | bãi bỏ | WH15 |
 | factory | nhà máy | WH17 |
-| ostrakon | mảnh gốm dùng để bỏ phiếu | WH23 |
-| paiza | thẻ bài paiza | WH30 |
-| khipu | bộ dây thắt nút khipu | WH32 |
+| ostrakon | ostrakon | WH23 |
+| paiza | thẻ paiza | WH30 |
+| khipu | khipu | WH32 |
 | civil disobedience | bất tuân dân sự | WH38 |

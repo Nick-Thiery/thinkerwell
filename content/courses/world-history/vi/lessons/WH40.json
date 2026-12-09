@@ -11,9 +11,9 @@
           {
             "caption": "Hai cách vận chuyển hàng hóa",
             "details": [
-              "Hàng xách có thể được xử lý trong các tải riêng biệt.",
-              "Một hộp chuẩn có thể di chuyển từ một chiếc xe đến một chiếc khác với hàng hóa của nó bên trong.",
-              "Các cảng vẫn cần nhân viên, thiết bị và không gian."
+              "Hàng rời có thể phải bốc dỡ nhiều lượt, từng kiện một.",
+              "Công-ten-nơ tiêu chuẩn được chuyển nguyên từ phương tiện này sang phương tiện khác, hàng vẫn nằm bên trong.",
+              "Cảng vẫn cần công nhân, thiết bị và diện tích để xếp hàng."
             ]
           }
         ]
@@ -47,19 +47,19 @@
       },
       {
         "word": "công-ten-nơ",
-        "definition": "Một hộp chuẩn lớn để di chuyển hàng hóa giữa các phương tiện.",
+        "definition": "Thùng lớn có kích thước tiêu chuẩn để chuyển hàng giữa các phương tiện.",
         "example": "Với công-ten-nơ, người ta đóng hàng vào thùng thép trước khi tới cảng.",
         "forms": []
       },
       {
         "word": "cần cẩu",
-        "definition": "Máy nâng và di chuyển tải trọng nặng.",
+        "definition": "Máy dùng để nâng và di chuyển vật nặng.",
         "example": "Cần cẩu chuyển nguyên thùng từ xe sang tàu và từ tàu trở lại xe.",
         "forms": []
       },
       {
         "word": "bến cảng",
-        "definition": "Một nơi tàu được tải hoặc thả.",
+        "definition": "Nơi hàng hóa được bốc lên hay dỡ xuống tàu.",
         "example": "Với công-ten-nơ, người ta đóng hàng vào thùng thép trước khi tới cảng.",
         "forms": [
           "cảng",
@@ -71,8 +71,8 @@
   "write": {
     "prompt": "So sánh việc bốc từng thùng hàng riêng lẻ với việc dùng công-ten-nơ tiêu chuẩn. Nêu một thay đổi trong công việc ở cảng.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Cần cẩu có thể chuyển nguyên thùng đã đóng hàng từ xe lửa lên tàu biển trong một lần nhấc. Công nhân không phải dỡ từng kiện nhỏ ra rồi đóng lại. Vẫn cần người xếp hàng vào thùng lúc bắt đầu hành trình. Cảng cũng cần người điều khiển cần cẩu và theo dõi vị trí từng thùng."
   },

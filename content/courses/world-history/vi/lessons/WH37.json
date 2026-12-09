@@ -11,8 +11,8 @@
           {
             "caption": "Người lao động trong Chiến tranh thế giới thứ nhất",
             "details": [
-              "Phụ nữ đã làm việc trong các nhà máy đạn dược của Anh.",
-              "Quân đoàn lao động Trung Quốc làm việc về vận tải và cung cấp ở châu Âu."
+              "Phụ nữ đảm nhiệm nhiều công việc trong các nhà máy sản xuất đạn dược ở Anh.",
+              "Đội lao công Trung Quốc làm công việc vận chuyển và tiếp tế tại châu Âu."
             ]
           }
         ]
@@ -35,7 +35,7 @@
     "glossary": [
       {
         "word": "mặt trận",
-        "definition": "Một khu vực mà các đội quân đối lập đối mặt với nhau.",
+        "definition": "Khu vực nơi các lực lượng đối địch đối mặt với nhau.",
         "example": "Quân đội ngoài mặt trận cần được tiếp tế hằng ngày.",
         "forms": [
           "chiến tuyến"
@@ -43,7 +43,7 @@
       },
       {
         "word": "đạn dược",
-        "definition": "Các vật liệu quân sự như đạn dược.",
+        "definition": "Vật tư quân sự, chẳng hạn đạn dược.",
         "example": "Có nhà máy sản xuất đạn dược, có nơi làm giày, chăn hoặc thực phẩm.",
         "forms": [
           "quân nhu"
@@ -51,13 +51,13 @@
       },
       {
         "word": "nhà máy",
-        "definition": "Một tòa nhà nơi người và máy tạo ra hàng hóa.",
+        "definition": "Tòa nhà nơi con người và máy móc làm ra sản phẩm.",
         "example": "Có nhà máy sản xuất đạn dược, có nơi làm giày, chăn hoặc thực phẩm.",
         "forms": []
       },
       {
         "word": "bến cảng",
-        "definition": "Một nơi mà tàu tải hoặc thả hàng hóa.",
+        "definition": "Nơi hàng hóa được bốc lên hay dỡ xuống tàu.",
         "example": "Sổ ở bến cảng có thể cho biết chuyến hàng đến lúc nào.",
         "forms": [
           "cảng",
@@ -69,8 +69,8 @@
   "write": {
     "prompt": "Lần theo hành trình của một loại hàng tiếp tế. Kể tên người lao động ở hai chặng. Nguồn nào giúp bạn tìm hiểu một trong hai nhóm?",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Một kiện hàng có thể rời xưởng sau khi được kiểm tra. Công nhân ở cảng tiếp tục bốc và dỡ kiện ấy. Bản kê của tàu có thể ghi lúc lô hàng rời cảng. Muốn hiểu cảm giác làm công việc đó khi ở xa nhà, mình còn muốn đọc thư của công nhân."
   },

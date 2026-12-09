@@ -11,8 +11,8 @@
           {
             "caption": "Trang in từ Kinh Dịch",
             "details": [
-              "Văn bản chứa các cột trên toàn trang.",
-              "Những con dấu đỏ cung cấp manh mối về những người có bản sao sau đó."
+              "Chữ in xếp thành các cột trên trang.",
+              "Những dấu triện đỏ gợi ý về người đã sở hữu bản sách về sau."
             ]
           }
         ]
@@ -35,7 +35,7 @@
     "glossary": [
       {
         "word": "ván khắc gỗ",
-        "definition": "Một khối gỗ được khắc để in hình ảnh hoặc văn bản.",
+        "definition": "Tấm gỗ được khắc để in hình hoặc chữ.",
         "example": "Với bản khắc gỗ, thợ khắc chữ ngược trên ván, chừa nét chữ nổi lên.",
         "forms": [
           "ván khắc",
@@ -56,7 +56,7 @@
       },
       {
         "word": "triều đại",
-        "definition": "Một dòng người cai trị từ một gia đình.",
+        "definition": "Dòng các người cai trị thuộc cùng một gia đình.",
         "example": "Thời Tống, người ta in nhiều sách, trong đó có Kinh Dịch.",
         "forms": [
           "triều Hán",
@@ -78,8 +78,8 @@
   "write": {
     "prompt": "Giải thích vì sao người thợ in có thể lặp lại một lỗi và nhà sử học có thể phân biệt hai bản in bằng cách nào.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Nếu khắc sai một chữ, những bản in sau có thể lặp lại cùng lỗi. Mình sẽ dò hai bản xem vết sai có ở cùng chỗ không. Sau đó mình tìm những dấu thêm về sau. Một người sưu tập có thể chỉ đóng triện lên một bản. Dấu ấy giúp phân biệt hai tờ dù chúng được in từ cùng một ván."
   },

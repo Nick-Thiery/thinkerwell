@@ -11,9 +11,9 @@
           {
             "caption": "Bandung, tháng 4 năm 1955",
             "details": [
-              "Một bức ảnh cho thấy những người xếp hàng tại buổi họp mở cửa.",
-              "Tuyên bố cuối cùng ủng hộ giải quyết hòa bình các tranh chấp.",
-              "Nó kêu gọi hợp tác trong thương mại và văn hóa."
+              "Ảnh chụp các đại biểu ngồi thành hàng trong buổi khai mạc.",
+              "Tuyên bố cuối cùng ủng hộ giải quyết tranh chấp bằng biện pháp hòa bình.",
+              "Văn bản cũng kêu gọi hợp tác trong thương mại và văn hóa."
             ]
           }
         ]
@@ -36,13 +36,13 @@
     "glossary": [
       {
         "word": "đại biểu",
-        "definition": "Một người được chọn để nói hoặc hành động cho một nhóm.",
+        "definition": "Người được chọn để phát biểu hoặc hành động thay mặt một nhóm.",
         "example": "Năm 1955, đại biểu của 29 chính phủ gặp nhau ở thành phố Bandung.",
         "forms": []
       },
       {
         "word": "ách thuộc địa",
-        "definition": "Kiểm soát một lãnh thổ bởi một sức mạnh từ bên ngoài nó.",
+        "definition": "Việc một thế lực từ bên ngoài cai trị một lãnh thổ.",
         "example": "Nhiều nước vừa thoát khỏi ách thuộc địa và giành lại độc lập.",
         "forms": [
           "chế độ thuộc địa",
@@ -51,7 +51,7 @@
       },
       {
         "word": "thỏa thuận",
-        "definition": "Một quyết định hoặc lời hứa chung.",
+        "definition": "Quyết định hoặc lời hứa mà các bên cùng chấp thuận.",
         "example": "Để biết họ nhất trí điều gì, ta có thể đọc tuyên bố ngày 24 tháng 4.",
         "forms": [
           "tuyên bố chung",
@@ -60,7 +60,7 @@
       },
       {
         "word": "độc lập",
-        "definition": "Quyền quản lý các vấn đề của một quốc gia.",
+        "definition": "Quyền một nước tự điều hành công việc của mình.",
         "example": "Văn bản kêu gọi tôn trọng độc lập và giải quyết tranh chấp bằng hòa bình.",
         "forms": []
       }
@@ -69,8 +69,8 @@
   "write": {
     "prompt": "Chọn một mục tiêu của hội nghị. Dùng một chi tiết trong thỏa thuận bằng văn bản để giải thích. Bức ảnh bổ sung điều gì?",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Một mục tiêu tại Bandung là giải quyết tranh chấp bằng con đường hòa bình. Tuyên bố kêu gọi các chính phủ tôn trọng quyền tự quyết của nước khác. Ảnh chụp cho thấy quy mô cuộc họp và những người tập trung trong hội trường. Ảnh không thể thay cho lời văn khi ta muốn biết chính xác nguyên tắc các đại biểu tán thành."
   },

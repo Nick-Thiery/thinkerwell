@@ -11,8 +11,8 @@
           {
             "caption": "Bộ dây khipu Inca, khoảng năm 1400–1532",
             "details": [
-              "Nhiều sợi dây gắn vào một sợi dây lớn hơn.",
-              "Các nút khác nhau của chúng tồn tại mặc dù người bảo vệ ban đầu không còn ở đây để giải thích chúng."
+              "Nhiều dây nhỏ được buộc vào một dây lớn hơn.",
+              "Các nút thắt khác nhau vẫn còn dù người từng giữ bộ dây không còn ở đây để giải thích."
             ]
           }
         ]
@@ -35,7 +35,7 @@
     "glossary": [
       {
         "word": "sợi dây",
-        "definition": "Một chiều dài của sợi được xoắn hoặc dệt cùng nhau.",
+        "definition": "Đoạn dây bằng sợi xoắn hoặc bện lại với nhau.",
         "example": "Màu sắc, chiều xoắn và cách buộc dây cũng có thể mang thông tin.",
         "forms": [
           "dây"
@@ -43,7 +43,7 @@
       },
       {
         "word": "khipu",
-        "definition": "Một thiết bị Andean ghi lại thông tin bằng dây và nút.",
+        "definition": "Dụng cụ vùng Andes dùng dây và nút thắt để ghi thông tin.",
         "example": "Người Inca dùng một bộ dây gọi là khipu để ghi thông tin.",
         "forms": [
           "quipu"
@@ -51,7 +51,7 @@
       },
       {
         "word": "hàng đơn vị",
-        "definition": "Những người đặt trong một số.",
+        "definition": "Hàng đơn vị trong một số.",
         "example": "Trên nhiều bộ dây, vị trí của nút thể hiện hàng đơn vị, chục hoặc trăm.",
         "forms": [
           "đơn vị"
@@ -59,7 +59,7 @@
       },
       {
         "word": "nhà kho",
-        "definition": "Một tòa nhà nơi lưu trữ hàng.",
+        "definition": "Công trình dùng để cất giữ vật tư.",
         "example": "Hãy so sánh hai kho: một nơi chứa bao ngô, nơi kia chứa những tấm vải.",
         "forms": [
           "kho hàng",
@@ -72,8 +72,8 @@
   "write": {
     "prompt": "Vị trí của một nút thắt có thể cho biết gì? Vì sao ta muốn đối chiếu với danh sách từ cùng nhà kho?",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Vị trí của nút gợi hàng đơn vị, chục hoặc trăm, giúp ta đọc ra một con số. Nhưng số ấy có thể chỉ bao lương thực hoặc tấm vải. Nếu một tài liệu khác nối bộ dây với kho chuyên chứa vải, mình sẽ có thêm căn cứ để kiểm tra xem con số ấy đếm gì."
   },

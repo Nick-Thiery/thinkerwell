@@ -11,8 +11,8 @@
           {
             "caption": "Mô hình kho ngũ cốc bằng gốm thời Hán",
             "details": [
-              "Bảo tàng ghi lại chiều cao của nó là 23,8 cm.",
-              "Nó có niên đại từ thế kỷ thứ nhất hoặc thứ hai sau Công nguyên."
+              "Theo số đo của bảo tàng, mô hình cao 23,8 xăng-ti-mét.",
+              "Hiện vật có từ thế kỷ I hoặc II sau Công nguyên."
             ]
           }
         ]
@@ -35,7 +35,7 @@
     "glossary": [
       {
         "word": "triều đại",
-        "definition": "Một sự kế tiếp của các nhà cai trị từ cùng một gia đình cai trị.",
+        "definition": "Dòng các người cai trị thuộc cùng một gia đình.",
         "example": "Nó được làm ở Trung Quốc vào thế kỷ I hoặc II, dưới triều Hán.",
         "forms": [
           "triều Hán",
@@ -56,7 +56,7 @@
       },
       {
         "word": "thư lại",
-        "definition": "Một người có công việc bao gồm giữ hồ sơ bằng văn bản.",
+        "definition": "Người có nhiệm vụ lập và giữ sổ sách bằng văn bản.",
         "example": "Thư lại ghi số liệu trên các thẻ gỗ hoặc tre.",
         "forms": [
           "người ghi sổ"
@@ -64,7 +64,7 @@
       },
       {
         "word": "khẩu phần",
-        "definition": "Một tỷ lệ đo lường của một nguồn cung.",
+        "definition": "Phần dự trữ được chia ra theo lượng nhất định.",
         "example": "Quan lại có thể đối chiếu số ngũ cốc nhận vào với từng khẩu phần phát ra.",
         "forms": []
       }
@@ -73,8 +73,8 @@
   "write": {
     "prompt": "Một viên quan muốn kiểm tra tin ngũ cốc đã đến đồn biên giới. Nêu hai loại sổ có thể đối chiếu và một hạn chế của việc so sánh ấy.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Viên quan có thể đối chiếu lượng ghi khi xuất kho với lượng ghi lúc nhận. Nếu số liệu khác nhau, quan có thể hỏi những người đã đong hạt. Ngay cả khi hai con số khớp, ta vẫn chưa biết hàng được chia thế nào sau đó. Sổ phát khẩu phần trong ngày sẽ giúp kiểm tra câu hỏi ấy."
   },

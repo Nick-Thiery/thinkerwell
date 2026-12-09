@@ -11,8 +11,8 @@
           {
             "caption": "Mảnh gốm bỏ phiếu mang tên Themistocles",
             "details": [
-              "Một cái tên đã được xước vào một mảnh gốm đã sử dụng.",
-              "Phần này không đưa ra một lập luận bằng văn bản cho việc bỏ phiếu."
+              "Một cái tên được khắc lên mảnh gốm đã qua sử dụng.",
+              "Mảnh gốm không ghi lời giải thích vì sao người bỏ phiếu chọn tên đó."
             ]
           }
         ]
@@ -35,7 +35,7 @@
     "glossary": [
       {
         "word": "ostrakon",
-        "definition": "Một mảnh gốm vỡ được sử dụng như một phiếu bầu trong một cuộc bỏ phiếu ostracism Athens.",
+        "definition": "Mảnh gốm dùng làm phiếu trong thủ tục bỏ phiếu lưu đày ở Athens.",
         "example": "Khi có khắc tên, nó có thể trở thành lá phiếu gọi là ostrakon.",
         "forms": [
           "mảnh gốm dùng làm phiếu"
@@ -43,7 +43,7 @@
       },
       {
         "word": "hội nghị công dân",
-        "definition": "Một cuộc họp nơi công dân tranh luận và quyết định các vấn đề công cộng.",
+        "definition": "Cuộc họp để công dân tranh luận và quyết định việc chung.",
         "example": "Ở Athens, công dân nam họp để tranh luận và bỏ phiếu.",
         "forms": [
           "hội nghị",
@@ -52,13 +52,13 @@
       },
       {
         "word": "công dân",
-        "definition": "Một thành viên được công nhận của một cộng đồng chính trị với quyền được xác định bởi các quy tắc của nó.",
+        "definition": "Thành viên được công nhận trong một cộng đồng chính trị, có quyền theo quy định của cộng đồng đó.",
         "example": "Công dân có thể dùng nó để đề nghị lưu đày một người đàn ông trong mười năm.",
         "forms": []
       },
       {
         "word": "bỏ phiếu lưu đày",
-        "definition": "Một cuộc bỏ phiếu ở Athens có thể trục xuất một người trong 10 năm.",
+        "definition": "Thủ tục bỏ phiếu ở Athens có thể khiến một người phải rời thành mười năm.",
         "example": "Tên khắc trên mảnh này là tên người bị đề nghị lưu đày.",
         "forms": [
           "lưu đày"
@@ -69,8 +69,8 @@
   "write": {
     "prompt": "Viết nhãn giới thiệu hiện vật, giải thích nó cho ta biết gì về sự tham gia chính trị ở Athens. Nêu một nhóm mà lá phiếu không thể đại diện.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Mảnh gốm vỡ có thể từng được dùng như một lá phiếu đề nghị Themistocles rời Athens. Nó chứng minh một số công dân có thể trực tiếp tham gia quyết định việc chung. Nó không đại diện cho mọi người sống ở đó, chẳng hạn phụ nữ không được bỏ phiếu. Mình đọc được tên người trên phiếu nhưng chưa biết ai đã bỏ phiếu và vì sao."
   },

@@ -11,8 +11,8 @@
           {
             "caption": "Mô hình kho ngũ cốc trong lăng mộ Meketre",
             "details": [
-              "Một khu vực lưu trữ và một khu vực lưu giữ hồ sơ chia sẻ trong tòa nhà.",
-              "Mô hình được lấy từ ngôi mộ của một quan chức hoàng gia."
+              "Trong cùng một tòa nhà có chỗ chứa ngũ cốc và chỗ ngồi ghi sổ.",
+              "Mô hình được tìm thấy trong lăng mộ của một viên quan triều đình."
             ]
           }
         ]
@@ -73,8 +73,8 @@
   "write": {
     "prompt": "Chọn hai công việc ở kho ngũ cốc và giải thích vì sao việc này phụ thuộc vào việc kia.",
     "sentenceStarters": [
-      "Một chi tiết giúp mình giải thích câu trả lời là…",
-      "Chi tiết ấy có ý nghĩa vì…"
+      "Một chi tiết giúp mình giải thích câu trả lời là ...",
+      "Chi tiết ấy có ý nghĩa vì ..."
     ],
     "example": "Người khuân vác mang các bao hạt vào kho. Người ghi sổ cần biết mỗi chuyến mang đến bao nhiêu. Hai kho trông đều đầy có thể chứa lượng hạt khác nhau. Khi có con số ghi lại, người quản kho dễ quyết định lượng có thể đem phát và lượng phải giữ cho những tháng sau."
   },
