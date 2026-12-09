@@ -63,6 +63,13 @@ async function expectAllVietnamese(page: Page, where: string): Promise<void> {
   expect.soft(await englishOnPage(page, [], 'vi'), `${where}: English on a Vietnamese page`).toEqual([]);
 }
 
+test('the English scan recognises Vietnamese words and flags mixed-language copy @own-size', async ({ page }) => {
+  const vietnamese = 'Các em có chỗ ở an toàn.';
+  const mixed = 'Các em có thể share with your class.';
+  await page.setContent(`<p>${vietnamese}</p><p>${vietnamese.normalize('NFD')}</p><p>${mixed}</p>`);
+  expect(await englishOnPage(page, [], 'vi')).toEqual([{ where: 'p', text: mixed }]);
+});
+
 test.describe('the language switch offers Vietnamese', () => {
   test('the first page changes at once, both ways, in Be Vietnam Pro, and the switch names each language in its own', async ({ page }) => {
     await page.goto('/');
