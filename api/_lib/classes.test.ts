@@ -111,7 +111,7 @@ describe('/api/classes', () => {
     await ensureClassesSchema(pgliteRunner(fresh));
     await ensureClassesSchema(pgliteRunner(fresh));
     const tables = await fresh.query<{ tablename: string }>(`select tablename from pg_tables where tablename like 'cv_%' order by 1`);
-    expect(tables.rows.map((r) => r.tablename)).toEqual(['cv_active_days', 'cv_checks', 'cv_classes', 'cv_learners', 'cv_orgs', 'cv_progress', 'cv_removed']);
+    expect(tables.rows.map((r) => r.tablename)).toEqual(['cv_active_days', 'cv_checks', 'cv_classes', 'cv_learners', 'cv_orgs', 'cv_pilot_changes', 'cv_pilots', 'cv_progress', 'cv_removed', 'cv_sessions']);
   });
 
   it('answers 503 until the database and the admin key are both set', async () => {

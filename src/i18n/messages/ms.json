@@ -1946,7 +1946,7 @@
       "classes": {
         "name": "Kelas dalam talian Thinkerwell (hanya jika organisasi anda menggunakannya)",
         "purpose": "Membolehkan guru dan organisasinya melihat sejauh mana setiap pelajar dalam kelasnya telah belajar. Ia dimatikan kecuali organisasi telah bersetuju dengan Thinkerwell, dan pelajar hanya menyertai dengan memasukkan kod kelasnya dan mengetik Sertai kelas ini.",
-        "gets": "Bagi setiap pelajar yang menyertai: nama yang mereka gunakan pada peranti (boleh jadi nama panggilan), bahasa dan tahap bacaan mereka, pelajaran dan langkah yang telah mereka selesaikan dan bila, berapa kali mereka mencuba setiap semakan bahagian, dan hari-hari mereka belajar. Tidak sekali-kali tulisan, jawapan, markah atau rakaman mereka. Paparan Thinkerwell sendiri menunjukkan angka ini tanpa nama, begitu juga ringkasan impak bulanan yang boleh dicetak oleh Thinkerwell dan organisasi: angka sahaja, seperti berapa ramai pelajar yang aktif serta kursus dan bahasa yang digunakan. Berhenti berkongsi, atau guru mengeluarkan pelajar daripada kelas, akan memadamnya.",
+        "gets": "Bagi setiap pelajar yang menyertai: nama yang mereka gunakan pada peranti (boleh jadi nama panggilan), bahasa dan tahap bacaan mereka, pelajaran dan langkah yang telah mereka selesaikan dan bila, berapa kali mereka mencuba setiap semakan bahagian, dan hari-hari mereka belajar. Tidak sekali-kali tulisan, jawapan, markah atau rakaman mereka. Paparan Thinkerwell sendiri menunjukkan angka ini tanpa nama, begitu juga ringkasan impak bulanan yang boleh dicetak oleh Thinkerwell dan organisasi: angka sahaja, seperti berapa ramai pelajar yang aktif serta kursus dan bahasa yang digunakan. Berhenti berkongsi, atau guru mengeluarkan pelajar daripada kelas, akan memadamnya. Guru juga boleh mencatat sesi mereka di sana: tarikh, berapa orang pelajar yang datang, pelajaran yang digunakan, dan catatan ringkas tentang apa yang berjalan baik dan apa yang menghalang, untuk organisasi mereka dan Thinkerwell. Borangnya meminta guru tidak menulis nama pelajar. Thinkerwell mencatat rancangan perintis yang dipersetujui dengan organisasi dan apa yang diubah untuk mereka, dan organisasi melihat angka untuk kelas-kelasnya sendiri serta boleh mencetak laporan perintis.",
         "where": "Disimpan dalam pangkalan data Neon di Singapura, yang digunakan Thinkerwell melalui pengehosan tapak webnya.",
         "link": "Dasar privasi Neon"
       },
@@ -2251,6 +2251,97 @@
       "none": "Tiada apa-apa bulan ini.",
       "privacy": "Angka sahaja: tiada nama, nama panggilan, tulisan atau jawapan. Pelajar yang berhenti berkongsi, atau dikeluarkan daripada kelas, tidak dikira: angkanya telah dipadam.",
       "made": "Dibuat pada {date}."
+    },
+    "pilot": {
+      "title": "Perintis",
+      "yourPilot": "Perintis anda",
+      "status": {
+        "planned": "Dirancang",
+        "running": "Sedang berjalan",
+        "finished": "Selesai"
+      },
+      "noPilot": "Belum ada perintis",
+      "open": "Perintis",
+      "openLabel": "Perintis: {name}",
+      "dates": "{start} hingga {end}",
+      "startsOn": "Mulai {start}",
+      "noDates": "Tarikh belum ditetapkan",
+      "noGoal": "Matlamat yang dipersetujui Thinkerwell dengan organisasi akan dipaparkan di sini.",
+      "sessions": "Sesi",
+      "activeLearners": "Pelajar yang menyertai",
+      "lessonsFinished": "Pelajaran selesai",
+      "ofTarget": "{done} daripada {target}",
+      "countedNote": "Dikira dari hari pertama perintis hingga hari terakhirnya, atau hingga hari ini. Pelajar dalam kelas sekarang: {learners} · Kelas: {classes}",
+      "editTitle": "Ubah rancangan",
+      "editHelp": "Organisasi melihat rancangan ini di halamannya dan dalam laporan perintisnya.",
+      "statusLabel": "Status",
+      "startLabel": "Hari pertama",
+      "endLabel": "Hari terakhir",
+      "goalLabel": "Matlamat",
+      "goalHelp": "Apa yang dipersetujui, dalam satu atau dua ayat. Tanpa nama pelajar.",
+      "targetSessions": "Sesi yang dirancang",
+      "targetLearners": "Pelajar yang dijangka",
+      "targetLessons": "Pelajaran untuk diselesaikan",
+      "save": "Simpan rancangan",
+      "saved": "Rancangan disimpan.",
+      "invalid": "Semak tarikh dan nombornya. Hari terakhir tidak boleh sebelum hari pertama."
+    },
+    "sessions": {
+      "title": "Sesi",
+      "intro": "Selepas setiap sesi, tulis apa yang anda lakukan. Organisasi anda dan pasukan Thinkerwell membacanya, dan ia membantu kami membaiki apa yang menghalang.",
+      "programIntro": "Apa yang ditulis guru anda selepas setiap sesi. Anda boleh memadamnya.",
+      "adminNote": "Ditulis oleh guru. Hanya organisasi atau gurunya yang boleh memadamnya.",
+      "logged": "Sesi yang anda catat",
+      "formHelp": "Jangan tulis nama pelajar.",
+      "date": "Tarikh",
+      "cameLabel": "Berapa orang pelajar yang datang",
+      "cameHelp": "Satu nombor. Biarkan kosong jika anda tidak mengira.",
+      "lessonsLabel": "Pelajaran yang digunakan",
+      "chooseLesson": "Pilih pelajaran",
+      "lessonOption": "Pelajaran {number}: {title}",
+      "addLesson": "Tambah pelajaran",
+      "removeLesson": "Buang",
+      "removeLessonLabel": "Buang {title}",
+      "wentWellLabel": "Apa yang berjalan baik",
+      "problemsLabel": "Apa yang menghalang",
+      "wentWell": "Berjalan baik:",
+      "problems": "Menghalang:",
+      "save": "Simpan sesi",
+      "saving": "Menyimpan…",
+      "saved": "Sesi pada {date} disimpan.",
+      "invalid": "Semak tarikh dan nombornya. Tarikh tidak boleh pada masa hadapan.",
+      "none": "Belum ada sesi yang dicatat.",
+      "attended": {
+        "other": "{count} orang pelajar datang"
+      },
+      "attendedUnknown": "Bilangan pelajar tidak diisi",
+      "remove": "Padam sesi",
+      "removeQuestion": "Padam sesi pada {date}? Ini tidak boleh dibatalkan."
+    },
+    "changes": {
+      "title": "Apa yang diubah Thinkerwell",
+      "adminTitle": "Apa yang kami ubah untuk mereka",
+      "date": "Tarikh",
+      "noteLabel": "Apa yang berubah",
+      "noteHelp": "Organisasi melihat ini. Contoh: bacaan Pelajaran 3 lebih pendek.",
+      "add": "Tambah perubahan",
+      "invalid": "Tulis apa yang berubah dan pilih tarikh.",
+      "none": "Belum ada.",
+      "remove": "Padam",
+      "removeQuestion": "Padam perubahan ini daripada senarai?"
+    },
+    "report": {
+      "open": "Laporan perintis",
+      "eyebrow": "Thinkerwell · Laporan perintis",
+      "title": "{name}: laporan perintis",
+      "goal": "Matlamat:",
+      "print": "Cetak",
+      "privacy": "Nombor, dan catatan yang ditulis guru. Bukan tulisan, jawapan, markah atau rakaman pelajar."
+    },
+    "usage": {
+      "programTitle": "Cara pelajar anda menggunakan Thinkerwell",
+      "adminTitle": "Cara pelajar mereka menggunakan Thinkerwell",
+      "intro": "Hanya nombor untuk kelas-kelas ini, tanpa nama. Pelajar yang berhenti berkongsi tidak dikira."
     }
   },
   "worldHistory": {

@@ -593,6 +593,208 @@
   border-block-start: 1px solid var(--line);
 }
 
+/* Pilots and sessions (December 2026). Status tags use borders and words, never colour alone, and no red. */
+.tw-cv-status {
+  display: inline-flex;
+  align-items: center;
+  padding-block: 2px;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+  font-weight: 700;
+}
+
+.tw-cv-status.is-running {
+  border-color: var(--correct);
+  background: var(--correct-soft);
+  color: var(--correct);
+}
+
+.tw-cv-status.is-finished {
+  border-color: var(--lavender);
+  background: var(--lavender-wash);
+}
+
+.tw-cv-pilot-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.tw-cv-goal {
+  max-inline-size: 68ch;
+  white-space: pre-line;
+}
+
+.tw-cv-progress {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-cv-progress > li {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+}
+
+.tw-cv-progress-label {
+  font-weight: 700;
+}
+
+.tw-cv-pilot-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-inline-size: 48rem;
+}
+
+.tw-cv-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
+}
+
+.tw-cv-field {
+  flex: 1 1 12rem;
+  min-inline-size: 0;
+}
+
+.tw-cv-pilot-form > .tw-cv-field {
+  flex: none;
+}
+
+.tw-cv-input {
+  min-block-size: var(--target-min);
+  inline-size: 100%;
+  padding-block: var(--space-2);
+  padding-inline: var(--space-3);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  font: inherit;
+}
+
+textarea.tw-cv-input {
+  resize: vertical;
+}
+
+.tw-cv-fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.tw-cv-fieldset legend {
+  padding-inline: var(--space-1);
+  font-weight: 700;
+}
+
+.tw-cv-chosen,
+.tw-cv-sessions,
+.tw-cv-changes,
+.tw-cv-session-lessons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-cv-chosen > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.tw-cv-session {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+}
+
+.tw-cv-session p,
+.tw-cv-session-lessons {
+  max-inline-size: 68ch;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.tw-cv-sessions {
+  gap: var(--space-3);
+}
+
+.tw-cv-changes > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  padding-block-end: var(--space-2);
+  border-block-end: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+.tw-cv-change-date {
+  font-weight: 700;
+}
+
+.tw-cv-saved {
+  color: var(--correct);
+  font-weight: 700;
+}
+
+/* A form that couldn't be saved: ink words beside a burnt-orange edge (never red). */
+.tw-cv-form-problem {
+  padding-inline-start: var(--space-3);
+  border-inline-start: 4px solid var(--retry);
+  font-weight: 700;
+}
+
+.tw-cv-report-sessions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-cv-report-sessions > li {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-block-end: var(--space-3);
+  border-block-end: 1px solid var(--line);
+  break-inside: avoid;
+}
+
+.tw-cv-report-sessions p {
+  margin: 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
 @media print {
   /* One page, black on white, nothing below 14px (10.5pt). */
   .tw-cv-page:has(.tw-cv-snapshot) {

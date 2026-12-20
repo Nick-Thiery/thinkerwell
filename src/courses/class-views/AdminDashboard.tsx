@@ -1,12 +1,13 @@
-import { useId, useState, type FormEvent, type ReactNode } from 'react';
+import { useId, useState, type FormEvent } from 'react';
 import { ApiError, postWithKey } from '../../classes/client';
-import type { AdminStats, ClassDetail, ProgramOverview } from '../../classes/protocol';
+import type { AdminStats, ClassDetail, PilotReport, ProgramOverview } from '../../classes/protocol';
 import { Button, TextField } from '../../components/ds';
 import type { I18nContextValue } from '../../i18n';
-import { findLocale } from '../../i18n/locales';
 import { ClassView, CopyLink, ProblemNote, Typed } from './ClassView';
 import { ConfirmAction } from './ConfirmAction';
 import { SnapshotPage, SnapshotPicker } from './ImpactSnapshot';
+import { ChangeForm, ChangeList, PilotEditor, PilotReportPage, PilotSummary, SessionList, StatusTag } from './Pilot';
+import { UsageCharts, UsageSection } from './UsageCharts';
 import { useFlatCourses, type FlatCourses } from './courses';
 import { linkFor, useApi } from './useApi';
 
@@ -14,7 +15,9 @@ type View =
   | { kind: 'home' }
   | { kind: 'org'; id: string; name: string }
   | { kind: 'class'; id: string; orgId: string; orgName: string }
-  | { kind: 'snapshot'; month: string; orgId: string | null };
+  | { kind: 'snapshot'; month: string; orgId: string | null }
+  | { kind: 'pilot'; id: string; name: string }
+  | { kind: 'pilotReport'; id: string; name: string };
 
 /**
  * The admin dashboard's body: how Thinkerwell's online classes are used,
@@ -50,6 +53,29 @@ export function AdminDashboard({ adminKey, i18n }: { adminKey: string; i18n: I18
       />
     );
 
+  if (view.kind === 'pilot')
+    return (
+      <AdminPilot
+        adminKey={adminKey}
+        org={view}
+        courses={courses}
+        onBack={() => setView({ kind: 'home' })}
+        onReport={() => setView({ kind: 'pilotReport', id: view.id, name: view.name })}
+        i18n={i18n}
+      />
+    );
+  if (view.kind === 'pilotReport' && courses)
+    return (
+      <PilotReportPage
+        action="admin.pilot"
+        linkKey={adminKey}
+        orgId={view.id}
+        courses={courses}
+        backLabel={i18n.tx('classViews.program.back', { name: <Typed>{view.name}</Typed> })}
+        onBack={() => setView({ kind: 'pilot', id: view.id, name: view.name })}
+        i18n={i18n}
+      />
+    );
   if (view.kind === 'snapshot' && courses)
     return (
       <SnapshotPage
@@ -77,311 +103,17 @@ export function AdminDashboard({ adminKey, i18n }: { adminKey: string; i18n: I18
           {t('classViews.common.refresh')}
         </Button>
       </div>
-      <Totals stats={stats} i18n={i18n} />
-      <Weeks stats={stats} i18n={i18n} />
-      <div className="tw-cv-admin-grid">
-        <CourseTable stats={stats} courses={courses} i18n={i18n} />
-        <Stages stats={stats} i18n={i18n} />
-        <Bars
-          title={t('classViews.admin.languagesTitle')}
-          rows={stats.languages.map((row) => ({
-            key: row.language,
-            label: <span lang={row.language}>{findLocale(row.language)?.endonym ?? row.language}</span>,
-            value: row.learners,
-          }))}
-          i18n={i18n}
-        />
-        <Bars
-          title={t('classViews.admin.levelsTitle')}
-          rows={stats.readingLevels.map((row) => ({ key: row.level, label: t(`classViews.levels.${row.level === 'simpler' ? 'simpler' : 'standard'}`), value: row.learners }))}
-          i18n={i18n}
-        />
-        <Bars
-          title={t('classViews.admin.bandsTitle')}
-          rows={stats.finishedBands.map((row) => ({ key: row.band, label: t('classViews.admin.band', { band: row.band }), value: row.learners }))}
-          i18n={i18n}
-        />
-        <Retention stats={stats} i18n={i18n} />
-      </div>
-      <DropOff stats={stats} courses={courses} i18n={i18n} />
-      <Orgs stats={stats} adminKey={adminKey} onChanged={reload} onOpen={(id, name) => setView({ kind: 'org', id, name })} i18n={i18n} />
+      <UsageCharts stats={stats} courses={courses} scope="all" i18n={i18n} />
+      <Orgs
+        stats={stats}
+        adminKey={adminKey}
+        onChanged={reload}
+        onOpen={(id, name) => setView({ kind: 'org', id, name })}
+        onPilot={(id, name) => setView({ kind: 'pilot', id, name })}
+        i18n={i18n}
+      />
       {stats.orgs.length > 0 ? <SnapshotPicker orgs={stats.orgs} onOpen={(choice) => setView({ kind: 'snapshot', ...choice })} i18n={i18n} /> : null}
     </div>
-  );
-}
-
-function percent(part: number, whole: number, i18n: I18nContextValue): string {
-  return whole > 0 ? i18n.formatNumber(part / whole, { style: 'percent', maximumFractionDigits: 0 }) : '–';
-}
-
-function Totals({ stats, i18n }: { stats: AdminStats; i18n: I18nContextValue }) {
-  const { t, formatNumber } = i18n;
-  const s = stats.totals;
-  const tiles: Array<[string, string]> = [
-    [t('classViews.admin.totals.learners'), formatNumber(s.learners)],
-    [t('classViews.admin.totals.active7'), formatNumber(s.active7)],
-    [t('classViews.admin.totals.active30'), formatNumber(s.active30)],
-    [t('classViews.admin.totals.orgs'), formatNumber(s.orgs)],
-    [t('classViews.admin.totals.classes'), formatNumber(s.classes)],
-    [t('classViews.admin.totals.started'), formatNumber(s.lessonsStarted)],
-    [t('classViews.admin.totals.finished'), formatNumber(s.lessonsFinished)],
-    [t('classViews.admin.totals.rate'), percent(s.lessonsFinished, s.lessonsStarted, i18n)],
-    [t('classViews.admin.totals.perLearner'), s.learners ? formatNumber(s.lessonsFinished / s.learners, { maximumFractionDigits: 1 }) : '–'],
-    [t('classViews.admin.totals.stages'), formatNumber(s.stagesDone)],
-    [t('classViews.admin.totals.checks'), formatNumber(s.checksTried)],
-  ];
-  return (
-    <ul className="tw-cv-tiles" role="list" aria-label={t('classViews.admin.totalsTitle')}>
-      {tiles.map(([label, value]) => (
-        <li key={label} className="tw-cv-tile">
-          <span className="tw-cv-tile-value">{value}</span>
-          <span className="small">{label}</span>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-function Weeks({ stats, i18n }: { stats: AdminStats; i18n: I18nContextValue }) {
-  const { t, formatDate, formatNumber } = i18n;
-  const titleId = useId();
-  const max = Math.max(1, ...stats.weeks.map((w) => Math.max(w.activeLearners, w.newLearners, w.lessonsFinished)));
-  const series = [
-    { key: 'active', label: t('classViews.admin.weeks.active'), get: (w: AdminStats['weeks'][number]) => w.activeLearners },
-    { key: 'new', label: t('classViews.admin.weeks.newLearners'), get: (w: AdminStats['weeks'][number]) => w.newLearners },
-    { key: 'finished', label: t('classViews.admin.weeks.finished'), get: (w: AdminStats['weeks'][number]) => w.lessonsFinished },
-  ] as const;
-  return (
-    <section className="tw-cv-section" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h2">
-        {t('classViews.admin.weeksTitle')}
-      </h2>
-      <ul className="tw-cv-legend" role="list" aria-hidden="true">
-        {series.map((s) => (
-          <li key={s.key}>
-            <span className={`tw-cv-swatch is-${s.key}`} />
-            {s.label}
-          </li>
-        ))}
-      </ul>
-      <div className="tw-cv-weeks" aria-hidden="true">
-        {stats.weeks.map((week) => (
-          <div key={week.week} className="tw-cv-week">
-            <div className="tw-cv-week-bars">
-              {series.map((s) => (
-                <span key={s.key} className={`is-${s.key}`} style={{ blockSize: `${(s.get(week) / max) * 100}%` }} />
-              ))}
-            </div>
-            <span className="tw-cv-week-label">{formatDate(`${week.week}T00:00:00Z`, { day: 'numeric', month: 'short', timeZone: 'UTC' })}</span>
-          </div>
-        ))}
-      </div>
-      <details className="tw-cv-details">
-        <summary>{t('classViews.admin.weeksTable')}</summary>
-        <div
-          className="tw-cv-table-box"
-          role="group"
-          aria-labelledby={titleId}
-          // A scrolling table must be reachable by keyboard.
-          // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-          tabIndex={0}
-        >
-          <table className="tw-cv-table">
-            <thead>
-              <tr>
-                <th scope="col">{t('classViews.admin.weeks.week')}</th>
-                {series.map((s) => (
-                  <th key={s.key} scope="col">
-                    {s.label}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {stats.weeks.map((week) => (
-                <tr key={week.week}>
-                  <th scope="row">{formatDate(`${week.week}T00:00:00Z`, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</th>
-                  {series.map((s) => (
-                    <td key={s.key}>{formatNumber(s.get(week))}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </details>
-    </section>
-  );
-}
-
-function CourseTable({ stats, courses, i18n }: { stats: AdminStats; courses: FlatCourses; i18n: I18nContextValue }) {
-  const { t, formatNumber } = i18n;
-  const titleId = useId();
-  return (
-    <section className="tw-cv-section tw-cv-wide" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h3">
-        {t('classViews.admin.coursesTitle')}
-      </h2>
-      {stats.courses.length === 0 ? (
-        <p className="small">{t('classViews.admin.nothingYet')}</p>
-      ) : (
-        <div
-          className="tw-cv-table-box"
-          role="group"
-          aria-labelledby={titleId}
-          // A scrolling table must be reachable by keyboard.
-          // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-          tabIndex={0}
-        >
-          <table className="tw-cv-table">
-            <thead>
-              <tr>
-                <th scope="col">{t('classViews.admin.course')}</th>
-                <th scope="col">{t('classViews.admin.totals.learners')}</th>
-                <th scope="col">{t('classViews.admin.totals.started')}</th>
-                <th scope="col">{t('classViews.admin.totals.finished')}</th>
-                <th scope="col">{t('classViews.admin.totals.rate')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {stats.courses.map((row) => (
-                <tr key={row.courseId}>
-                  <th scope="row" {...i18n.contentLang}>
-                    {courses.courses.find((c) => c.id === row.courseId)?.title ?? row.courseId}
-                  </th>
-                  <td>{formatNumber(row.learners)}</td>
-                  <td>{formatNumber(row.lessonsStarted)}</td>
-                  <td>{formatNumber(row.lessonsFinished)}</td>
-                  <td>{percent(row.lessonsFinished, row.lessonsStarted, i18n)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      )}
-    </section>
-  );
-}
-
-function Bars({ title, help, rows, i18n }: { title: string; help?: string; rows: Array<{ key: string; label: ReactNode; value: number }>; i18n: I18nContextValue }) {
-  const titleId = useId();
-  const max = Math.max(1, ...rows.map((row) => row.value));
-  return (
-    <section className="tw-cv-section" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h3">
-        {title}
-      </h2>
-      {help ? <p className="small">{help}</p> : null}
-      {rows.length === 0 ? (
-        <p className="small">{i18n.t('classViews.admin.nothingYet')}</p>
-      ) : (
-        <ul className="tw-cv-hbars" role="list">
-          {rows.map((row) => (
-            <li key={row.key}>
-              <span className="tw-cv-hbar-label">{row.label}</span>
-              <span className="tw-cv-hbar" aria-hidden="true">
-                <span style={{ inlineSize: `${(row.value / max) * 100}%` }} />
-              </span>
-              <span className="tw-cv-hbar-value">{i18n.formatNumber(row.value)}</span>
-            </li>
-          ))}
-        </ul>
-      )}
-    </section>
-  );
-}
-
-function Stages({ stats, i18n }: { stats: AdminStats; i18n: I18nContextValue }) {
-  const { t } = i18n;
-  return (
-    <Bars
-      title={t('classViews.admin.stagesTitle')}
-      help={t('classViews.admin.stagesHelp')}
-      rows={[
-        { key: 'opened', label: t('classViews.admin.opened'), value: stats.totals.lessonsStarted },
-        ...stats.stages.map((row) => ({ key: row.stage, label: t(`stages.${row.stage}`), value: row.lessons })),
-      ]}
-      i18n={i18n}
-    />
-  );
-}
-
-function Retention({ stats, i18n }: { stats: AdminStats; i18n: I18nContextValue }) {
-  const { t } = i18n;
-  const titleId = useId();
-  const { cohort, returned } = stats.retention;
-  return (
-    <section className="tw-cv-section" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h3">
-        {t('classViews.admin.retentionTitle')}
-      </h2>
-      {cohort === 0 ? (
-        <p className="small">{t('classViews.admin.retentionEmpty')}</p>
-      ) : (
-        <>
-          <p className="tw-cv-tile-value">{percent(returned, cohort, i18n)}</p>
-          <p className="small">{t('classViews.admin.retention', { returned, count: cohort })}</p>
-        </>
-      )}
-    </section>
-  );
-}
-
-function DropOff({ stats, courses, i18n }: { stats: AdminStats; courses: FlatCourses; i18n: I18nContextValue }) {
-  const { t, formatNumber } = i18n;
-  const titleId = useId();
-  return (
-    <section className="tw-cv-section" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h2">
-        {t('classViews.admin.dropTitle')}
-      </h2>
-      <p className="small">{t('classViews.admin.dropHelp')}</p>
-      {stats.dropOff.length === 0 ? (
-        <p className="small">{t('classViews.admin.dropEmpty')}</p>
-      ) : (
-        <div
-          className="tw-cv-table-box"
-          role="group"
-          aria-labelledby={titleId}
-          // A scrolling table must be reachable by keyboard.
-          // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex
-          tabIndex={0}
-        >
-          <table className="tw-cv-table">
-            <thead>
-              <tr>
-                <th scope="col">{t('classViews.admin.lesson')}</th>
-                <th scope="col">{t('classViews.admin.totals.started')}</th>
-                <th scope="col">{t('classViews.admin.totals.finished')}</th>
-                <th scope="col">{t('classViews.admin.notFinished')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {stats.dropOff.map((row) => {
-                const lesson = courses.lessons.get(row.lessonId);
-                const course = courses.courses.find((c) => c.id === row.courseId);
-                return (
-                  <tr key={row.lessonId}>
-                    <th scope="row">
-                      {lesson
-                        ? i18n.tx('classViews.admin.lessonName', {
-                            course: <span {...i18n.contentLang}>{course?.title ?? row.courseId}</span>,
-                            number: i18n.formatNumber(lesson.number),
-                            title: <span {...i18n.contentLang}>{lesson.title}</span>,
-                          })
-                        : row.lessonId}
-                    </th>
-                    <td>{formatNumber(row.started)}</td>
-                    <td>{formatNumber(row.finished)}</td>
-                    <td>{percent(row.started - row.finished, row.started, i18n)}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-      )}
-    </section>
   );
 }
 
@@ -390,12 +122,14 @@ function Orgs({
   adminKey,
   onChanged,
   onOpen,
+  onPilot,
   i18n,
 }: {
   stats: AdminStats;
   adminKey: string;
   onChanged: () => void;
   onOpen: (id: string, name: string) => void;
+  onPilot: (id: string, name: string) => void;
   i18n: I18nContextValue;
 }) {
   const { t } = i18n;
@@ -446,11 +180,15 @@ function Orgs({
                   <Typed>{org.name}</Typed>
                 </span>
                 {org.enabled ? null : <span className="small">{t('classViews.admin.switchedOff')}</span>}
+                <span className="small">{org.pilotStatus ? <StatusTag status={org.pilotStatus} i18n={i18n} /> : t('classViews.pilot.noPilot')}</span>
                 <span className="small">
                   {t('classViews.admin.orgStats', { classes: org.classes, learners: org.learners, active: org.activeThisWeek, finished: org.lessonsFinished })}
                 </span>
               </div>
               <div className="tw-cv-actions">
+                <Button variant="secondary" onClick={() => onPilot(org.id, org.name)} aria-label={t('classViews.pilot.openLabel', { name: org.name })}>
+                  {t('classViews.pilot.open')}
+                </Button>
                 <Button variant="secondary" onClick={() => onOpen(org.id, org.name)}>
                   {t('classViews.admin.viewClasses')}
                 </Button>
@@ -600,6 +338,79 @@ function AdminClass({
           <ClassView detail={state.data} courses={courses} i18n={i18n} />
         </>
       )}
+    </div>
+  );
+}
+
+/** One organisation's pilot on the admin dashboard: its plan to edit, what we changed, its sessions and its own numbers. */
+function AdminPilot({
+  adminKey,
+  org,
+  courses,
+  onBack,
+  onReport,
+  i18n,
+}: {
+  adminKey: string;
+  org: { id: string; name: string };
+  courses: FlatCourses | null;
+  onBack: () => void;
+  onReport: () => void;
+  i18n: I18nContextValue;
+}) {
+  const { t } = i18n;
+  const [state, reload] = useApi<PilotReport>('admin.pilot', adminKey, { id: org.id });
+  const back = (
+    <Button variant="ghost" icon="ArrowLeft" onClick={onBack}>
+      {t('classViews.admin.backToDashboard')}
+    </Button>
+  );
+  if (state.status !== 'ready' || !courses) {
+    return (
+      <div className="tw-cv-admin">
+        {back}
+        {state.status === 'error' ? <ProblemNote problem={state.problem} i18n={i18n} onRetry={reload} /> : <p>{t('classViews.common.loading')}</p>}
+      </div>
+    );
+  }
+  const report = state.data;
+  return (
+    <div className="tw-cv-admin">
+      {back}
+      <h2 className="h1">
+        <Typed>{org.name}</Typed>
+      </h2>
+      <PilotSummary report={report} title={t('classViews.pilot.title')} i18n={i18n} />
+      <div className="tw-cv-actions">
+        <Button variant="secondary" icon="FileText" onClick={onReport}>
+          {t('classViews.report.open')}
+        </Button>
+      </div>
+      <section className="tw-cv-section" aria-labelledby="tw-cv-pilot-edit">
+        <h2 id="tw-cv-pilot-edit" className="h2">
+          {t('classViews.pilot.editTitle')}
+        </h2>
+        <PilotEditor key={org.id} orgId={org.id} plan={report.plan} adminKey={adminKey} onSaved={reload} i18n={i18n} />
+      </section>
+      <section className="tw-cv-section" aria-labelledby="tw-cv-pilot-changes">
+        <h2 id="tw-cv-pilot-changes" className="h2">
+          {t('classViews.changes.adminTitle')}
+        </h2>
+        <ChangeForm orgId={org.id} adminKey={adminKey} onAdded={reload} i18n={i18n} />
+        <ChangeList
+          changes={report.changes}
+          onRemove={(change) => postWithKey('admin.removeChange', adminKey, { orgId: org.id, changeId: change.id }).then(reload)}
+          i18n={i18n}
+        />
+      </section>
+      <section className="tw-cv-section" aria-labelledby="tw-cv-pilot-sessions">
+        <h2 id="tw-cv-pilot-sessions" className="h2">
+          {t('classViews.sessions.title')}
+        </h2>
+        <p className="small">{t('classViews.sessions.adminNote')}</p>
+        <SessionList sessions={report.sessions} courses={courses} showClass i18n={i18n} />
+      </section>
+      <UsageSection action="admin.usage" linkKey={adminKey} orgId={org.id} courses={courses} title={t('classViews.usage.adminTitle')} i18n={i18n} />
     </div>
   );
 }

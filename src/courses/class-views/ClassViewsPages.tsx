@@ -2,13 +2,16 @@ import { useId, useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import words from 'virtual:thinkerwell/messages/classViews';
 import { usePageTitle } from '../../app/usePageTitle';
 import { ApiError, postWithKey } from '../../classes/client';
-import type { ClassDetail, ProgramOverview, ViewLearner } from '../../classes/protocol';
+import type { ClassDetail, ClassSession, PilotReport, ProgramOverview, ViewLearner } from '../../classes/protocol';
 import { Button, TextField } from '../../components/ds';
 import { useI18n, withWords, type I18nContextValue } from '../../i18n';
 import { AdminDashboard } from './AdminDashboard';
 import { ClassView, CopyLink, ProblemNote, Typed } from './ClassView';
 import { ConfirmAction } from './ConfirmAction';
 import { SnapshotPage, SnapshotPicker, type SnapshotChoice } from './ImpactSnapshot';
+import { ChangeList, PilotReportPage, PilotSummary, SessionForm, SessionList } from './Pilot';
+import { UsageSection } from './UsageCharts';
+import type { FlatCourses } from './courses';
 import { useFlatCourses } from './courses';
 import './stylesheet';
 import { linkFor, useApi, useLinkKey } from './useApi';
@@ -69,9 +72,78 @@ export function TeacherPage() {
     <Frame eyebrow={<Typed>{detail.orgName}</Typed>} title={<Typed>{detail.name}</Typed>} intro={<ClassCodeNote code={detail.code} archived={detail.archived} i18n={i18n} />}>
       <RefreshRow onRefresh={reload} i18n={i18n} />
       <ClassView detail={detail} courses={courses} i18n={i18n} onRemove={remove} />
+      <TeacherSessions classKey={key} courses={courses} i18n={i18n} />
       <p className="small tw-cv-note">{t('classViews.common.whatYouSee')}</p>
       <p className="small tw-cv-note">{t('classViews.common.keepPrivate')}</p>
     </Frame>
+  );
+}
+
+/** The teacher's session log (December 2026): what they did in each session, for their organisation and Thinkerwell. */
+function TeacherSessions({ classKey, courses, i18n }: { classKey: string; courses: FlatCourses; i18n: I18nContextValue }) {
+  const { t } = i18n;
+  const [state, reload] = useApi<{ sessions: ClassSession[] }>('class.sessions', classKey);
+  return (
+    <section className="tw-cv-section" aria-labelledby="tw-cv-sessions">
+      <h2 id="tw-cv-sessions" className="h2">
+        {t('classViews.sessions.title')}
+      </h2>
+      <p>{t('classViews.sessions.intro')}</p>
+      <SessionForm classKey={classKey} courses={courses} onSaved={reload} i18n={i18n} />
+      <h3 className="h3">{t('classViews.sessions.logged')}</h3>
+      {state.status === 'ready' ? (
+        <SessionList
+          sessions={state.data.sessions}
+          courses={courses}
+          showClass={false}
+          onRemove={(session) => postWithKey('class.removeSession', classKey, { sessionId: session.id }).then(reload)}
+          i18n={i18n}
+        />
+      ) : state.status === 'error' ? (
+        <ProblemNote problem={state.problem} i18n={i18n} onRetry={reload} />
+      ) : (
+        <p>{t('classViews.common.loading')}</p>
+      )}
+    </section>
+  );
+}
+
+/** An organisation's pilot, read-only, with its sessions (which it may delete) and what Thinkerwell changed. */
+function ProgramPilot({ orgKey, courses, onReport, i18n }: { orgKey: string; courses: FlatCourses; onReport: () => void; i18n: I18nContextValue }) {
+  const { t } = i18n;
+  const [state, reload] = useApi<PilotReport>('program.pilot', orgKey);
+  if (state.status !== 'ready') {
+    return state.status === 'error' ? <ProblemNote problem={state.problem} i18n={i18n} onRetry={reload} /> : <p>{t('classViews.common.loading')}</p>;
+  }
+  const report = state.data;
+  return (
+    <>
+      <PilotSummary report={report} title={t('classViews.pilot.yourPilot')} i18n={i18n} />
+      <div className="tw-cv-actions">
+        <Button variant="secondary" icon="FileText" onClick={onReport}>
+          {t('classViews.report.open')}
+        </Button>
+      </div>
+      <section className="tw-cv-section" aria-labelledby="tw-cv-program-sessions">
+        <h2 id="tw-cv-program-sessions" className="h2">
+          {t('classViews.sessions.title')}
+        </h2>
+        <p>{t('classViews.sessions.programIntro')}</p>
+        <SessionList
+          sessions={report.sessions}
+          courses={courses}
+          showClass
+          onRemove={(session) => postWithKey('program.removeSession', orgKey, { sessionId: session.id }).then(reload)}
+          i18n={i18n}
+        />
+      </section>
+      <section className="tw-cv-section" aria-labelledby="tw-cv-program-changes">
+        <h2 id="tw-cv-program-changes" className="h2">
+          {t('classViews.changes.title')}
+        </h2>
+        <ChangeList changes={report.changes} i18n={i18n} />
+      </section>
+    </>
   );
 }
 
@@ -113,6 +185,7 @@ export function ProgramPage() {
   const [state, reload] = useApi<ProgramOverview>('program', key);
   const [openClass, setOpenClass] = useState<string | null>(null);
   const [snapshot, setSnapshot] = useState<SnapshotChoice | null>(null);
+  const [report, setReport] = useState(false);
   usePageTitle(state.status === 'ready' ? state.data.name : t('classViews.program.pageTitle'));
 
   if (!key) {
@@ -140,6 +213,18 @@ export function ProgramPage() {
         courses={courses}
         backLabel={t('classViews.program.back', { name: program.name })}
         onBack={() => setSnapshot(null)}
+        i18n={i18n}
+      />
+    );
+  }
+  if (report) {
+    return (
+      <PilotReportPage
+        action="program.pilot"
+        linkKey={key}
+        courses={courses}
+        backLabel={i18n.tx('classViews.program.back', { name: <Typed>{program.name}</Typed> })}
+        onBack={() => setReport(false)}
         i18n={i18n}
       />
     );
@@ -200,6 +285,8 @@ export function ProgramPage() {
         )}
       </section>
       <AddClass orgKey={key} onAdded={reload} i18n={i18n} />
+      <ProgramPilot orgKey={key} courses={courses} onReport={() => setReport(true)} i18n={i18n} />
+      {program.classes.length > 0 ? <UsageSection action="program.usage" linkKey={key} courses={courses} title={t('classViews.usage.programTitle')} i18n={i18n} /> : null}
       {program.classes.length > 0 ? <SnapshotPicker onOpen={setSnapshot} i18n={i18n} /> : null}
       <p className="small tw-cv-note">{t('classViews.common.whatYouSee')}</p>
       <p className="small tw-cv-note">{t('classViews.common.keepPrivate')}</p>

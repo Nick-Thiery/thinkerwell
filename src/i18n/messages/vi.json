@@ -1946,7 +1946,7 @@
       "classes": {
         "name": "Lớp học trực tuyến của Thinkerwell (chỉ khi tổ chức của bạn sử dụng)",
         "purpose": "Giúp giáo viên và tổ chức của họ thấy từng người học trong lớp đã học đến đâu. Tính năng này tắt trừ khi tổ chức đã thỏa thuận với Thinkerwell, và người học chỉ tham gia bằng cách nhập mã lớp rồi chạm Tham gia lớp này.",
-        "gets": "Với mỗi người học tham gia: tên họ dùng trên thiết bị (có thể là biệt danh), ngôn ngữ và mức đọc, những bài học và bước học đã hoàn thành và khi nào, số lần làm mỗi bài kiểm tra phần, và những ngày họ học. Không bao giờ có bài viết, câu trả lời, điểm hay bản ghi âm của họ. Trang riêng của Thinkerwell chỉ hiện các con số này, không có tên, và bản tóm tắt tác động hằng tháng mà Thinkerwell và tổ chức có thể in cũng vậy: chỉ có số liệu, như bao nhiêu người học tích cực và những khóa học, ngôn ngữ nào đã được dùng. Ngừng chia sẻ, hoặc giáo viên đưa người học ra khỏi lớp, sẽ xóa các dữ liệu này.",
+        "gets": "Với mỗi người học tham gia: tên họ dùng trên thiết bị (có thể là biệt danh), ngôn ngữ và mức đọc, những bài học và bước học đã hoàn thành và khi nào, số lần làm mỗi bài kiểm tra phần, và những ngày họ học. Không bao giờ có bài viết, câu trả lời, điểm hay bản ghi âm của họ. Trang riêng của Thinkerwell chỉ hiện các con số này, không có tên, và bản tóm tắt tác động hằng tháng mà Thinkerwell và tổ chức có thể in cũng vậy: chỉ có số liệu, như bao nhiêu người học tích cực và những khóa học, ngôn ngữ nào đã được dùng. Ngừng chia sẻ, hoặc giáo viên đưa người học ra khỏi lớp, sẽ xóa các dữ liệu này. Giáo viên cũng có thể ghi lại các buổi học ở đó: ngày, số người học đến, bài học đã dùng, và ghi chú ngắn về điều gì diễn ra tốt và điều gì gây trở ngại, cho tổ chức của họ và Thinkerwell. Biểu mẫu nhắc giáo viên không ghi tên người học. Thinkerwell ghi lại kế hoạch thí điểm đã thống nhất với tổ chức và những gì đã thay đổi cho họ, còn tổ chức thấy số liệu cho các lớp của mình và có thể in báo cáo thí điểm.",
         "where": "Lưu trong một cơ sở dữ liệu Neon ở Singapore, mà Thinkerwell dùng qua dịch vụ lưu trữ trang web của mình.",
         "link": "Chính sách quyền riêng tư của Neon"
       },
@@ -2251,6 +2251,97 @@
       "none": "Không có gì trong tháng này.",
       "privacy": "Chỉ có số liệu: không có tên, biệt danh, bài viết hay câu trả lời. Người học đã ngừng chia sẻ, hoặc bị đưa ra khỏi lớp, không được tính: số liệu của họ đã bị xóa.",
       "made": "Tạo ngày {date}."
+    },
+    "pilot": {
+      "title": "Thí điểm",
+      "yourPilot": "Chương trình thí điểm của bạn",
+      "status": {
+        "planned": "Đã lên kế hoạch",
+        "running": "Đang diễn ra",
+        "finished": "Đã kết thúc"
+      },
+      "noPilot": "Chưa có thí điểm",
+      "open": "Thí điểm",
+      "openLabel": "Thí điểm: {name}",
+      "dates": "{start} đến {end}",
+      "startsOn": "Từ {start}",
+      "noDates": "Chưa đặt ngày",
+      "noGoal": "Các mục tiêu mà Thinkerwell đã thống nhất với tổ chức sẽ hiện ở đây.",
+      "sessions": "Buổi học",
+      "activeLearners": "Người học đã tham gia",
+      "lessonsFinished": "Bài học đã hoàn thành",
+      "ofTarget": "{done} trên {target}",
+      "countedNote": "Tính từ ngày đầu tiên của thí điểm đến ngày cuối cùng, hoặc đến hôm nay. Người học trong các lớp hiện nay: {learners} · Lớp: {classes}",
+      "editTitle": "Sửa kế hoạch",
+      "editHelp": "Tổ chức thấy kế hoạch này trên trang của họ và trong báo cáo thí điểm.",
+      "statusLabel": "Trạng thái",
+      "startLabel": "Ngày đầu tiên",
+      "endLabel": "Ngày cuối cùng",
+      "goalLabel": "Mục tiêu",
+      "goalHelp": "Những gì đã thống nhất, trong một hai câu. Không ghi tên người học.",
+      "targetSessions": "Số buổi dự kiến",
+      "targetLearners": "Số người học dự kiến",
+      "targetLessons": "Số bài học cần hoàn thành",
+      "save": "Lưu kế hoạch",
+      "saved": "Đã lưu kế hoạch.",
+      "invalid": "Hãy kiểm tra ngày và các con số. Ngày cuối cùng không thể trước ngày đầu tiên."
+    },
+    "sessions": {
+      "title": "Buổi học",
+      "intro": "Sau mỗi buổi học, hãy ghi lại những gì bạn đã làm. Tổ chức của bạn và nhóm Thinkerwell sẽ đọc, và điều đó giúp chúng tôi sửa những gì gây trở ngại.",
+      "programIntro": "Những gì giáo viên của bạn đã ghi sau mỗi buổi học. Bạn có thể xóa một mục.",
+      "adminNote": "Do giáo viên viết. Chỉ tổ chức hoặc giáo viên của họ mới xóa được.",
+      "logged": "Các buổi bạn đã ghi",
+      "formHelp": "Đừng ghi tên người học.",
+      "date": "Ngày",
+      "cameLabel": "Có bao nhiêu người học đến",
+      "cameHelp": "Một con số. Để trống nếu bạn không đếm.",
+      "lessonsLabel": "Bài học đã dùng",
+      "chooseLesson": "Chọn một bài học",
+      "lessonOption": "Bài {number}: {title}",
+      "addLesson": "Thêm bài học",
+      "removeLesson": "Bỏ",
+      "removeLessonLabel": "Bỏ {title}",
+      "wentWellLabel": "Điều gì diễn ra tốt",
+      "problemsLabel": "Điều gì gây trở ngại",
+      "wentWell": "Diễn ra tốt:",
+      "problems": "Gây trở ngại:",
+      "save": "Lưu buổi học",
+      "saving": "Đang lưu…",
+      "saved": "Đã lưu buổi học ngày {date}.",
+      "invalid": "Hãy kiểm tra ngày và con số. Ngày không thể ở tương lai.",
+      "none": "Chưa ghi buổi học nào.",
+      "attended": {
+        "other": "{count} người học đã đến"
+      },
+      "attendedUnknown": "Không ghi số người học",
+      "remove": "Xóa buổi học",
+      "removeQuestion": "Xóa buổi học ngày {date}? Việc này không thể hoàn tác."
+    },
+    "changes": {
+      "title": "Những gì Thinkerwell đã thay đổi",
+      "adminTitle": "Những gì chúng ta đã thay đổi cho họ",
+      "date": "Ngày",
+      "noteLabel": "Điều gì đã thay đổi",
+      "noteHelp": "Tổ chức sẽ thấy nội dung này. Ví dụ: bài đọc của Bài 3 ngắn hơn.",
+      "add": "Thêm thay đổi",
+      "invalid": "Hãy ghi điều gì đã thay đổi và chọn ngày.",
+      "none": "Chưa có gì.",
+      "remove": "Xóa",
+      "removeQuestion": "Xóa thay đổi này khỏi danh sách?"
+    },
+    "report": {
+      "open": "Báo cáo thí điểm",
+      "eyebrow": "Thinkerwell · Báo cáo thí điểm",
+      "title": "{name}: báo cáo thí điểm",
+      "goal": "Mục tiêu:",
+      "print": "In",
+      "privacy": "Các con số, và ghi chú do giáo viên viết. Không có bài viết, câu trả lời, điểm hay bản ghi âm của người học."
+    },
+    "usage": {
+      "programTitle": "Người học của bạn dùng Thinkerwell như thế nào",
+      "adminTitle": "Người học của họ dùng Thinkerwell như thế nào",
+      "intro": "Chỉ là con số cho các lớp này, không bao giờ có tên. Người học đã ngừng chia sẻ không được tính."
     }
   },
   "worldHistory": {

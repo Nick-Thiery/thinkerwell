@@ -19,9 +19,11 @@ learner's device                         /api/classes (Vercel function)         
   runner: every 2 min while on screen,
   when back online, as the page hides ──sync──▶ checks every field, saves    ──▶ cv_learners, cv_progress,
                                                                                 cv_checks, cv_active_days
-teacher  /teach#key   ──GET class──────▶  names and progress                 ◀─
-org      /program#key ──GET program─────▶ classes; add, rename, close, new teacher link
-admin    /admin#key   ──GET admin───────▶ numbers, organisations; classes with numbers, not names
+teacher  /teach#key   ──GET class──────▶  names and progress; log sessions    ◀─
+org      /program#key ──GET program─────▶ classes; add, rename, close, new teacher link;
+                                          its pilot, sessions, own numbers, pilot report
+admin    /admin#key   ──GET admin───────▶ numbers, organisations; classes with numbers, not names;
+                                          each pilot's plan, changes, sessions, report
 ```
 
 - **On the device** (`src/classes/`): `ClassCard.tsx` on the learner Home (loaded after the first paint, with its own words, the `classJoin` group); `links.ts` (join, leave, what is sent); `runner.ts` (when it is sent: only what changed, nothing when offline, a failed send changes nothing); `ClassSyncGate.tsx` in `AppLayout`, which loads the runner only on a device where someone joined a class or a removal is waiting. The state is two optional device settings, `classLinks` (per learner: a random id and secret for the server, the class's code and names, when it was last sent) and `classRemovals` (learners who stopped sharing or were removed from the device, still to tell the server), changed only in one transaction (`store.changeSettings`). They are not in the work file.
@@ -96,9 +98,35 @@ What it counts, all in UTC like the rest (`snapshot` in `api/_lib/classesDb.ts`,
 
 Never names, nicknames, writing, answers, a learner's id or anything about one learner: the server sends only the counts. It counts only learners still sharing: a learner who stops sharing or is taken out of a class is deleted, with their numbers, so a month's snapshot can go down later. "Worked on" uses a lesson's last change, so a lesson started in October and finished in December counts in neither month's "Courses used" for November. The Privacy page says the snapshot exists, in its online-classes entry (`privacy.services.classes.gets`). The month is checked on the server (`snapshotMonth`): November 2026 to the current month, nothing else.
 
+## Pilots (December 2026)
+
+Nick's brief of 20 December 2026: dashboards for Thinkerwell and for organisations, ready for every pilot. Four parts, all on the pages that already exist, all behind the same secret links:
+
+- **The pilot plan (admin).** On `/admin`, each organisation's row shows its pilot's status (Planned, Running, Finished, or "No pilot set up") and a **Pilot** button. The pilot page has the plan to edit (status, first and last day, goals in a sentence or two, and targets: sessions planned, learners expected, lessons to finish), **What we changed for them** (a dated log: "Lesson 3's reading is shorter"), the sessions teachers logged (read-only here), the organisation's own numbers, and **Pilot report**. Tables `cv_pilots` (one row per organisation) and `cv_pilot_changes`; actions `GET admin.pilot`, `POST admin.setPilot`, `admin.addChange`, `admin.removeChange`.
+- **Sessions (teachers).** On `/teach`, under the class, **Sessions**: a teacher logs each session (date, how many learners came, the lessons used, what went well, what got in the way) and sees, and can delete, the ones they logged. The form says "Don't write learners' names", and the admin page reminds us they are teachers' words. A session may not be dated more than a day ahead (time zones). Table `cv_sessions`; actions `GET class.sessions`, `POST class.addSession`, `class.removeSession`, and `POST program.removeSession` for the organisation. Checked field by field by `checkSession` in `src/classes/protocol.ts`, shared with the page.
+- **The organisation's dashboard.** On `/program`, under the classes: **Your pilot** (status, dates, goals, the three targets with how far it has got, read-only), its sessions (from all its classes; it can delete one), **What Thinkerwell changed**, and **How your learners use Thinkerwell**: the admin dashboard's charts and tables (totals, the last twelve weeks, courses, steps reached, languages, reading levels, lessons finished per learner, who came back, where learners stop) for its own learners only (`GET program.usage`, the same queries as the admin's, `usage(orgId, …)` in `api/_lib/classesDb.ts`, scoped by organisation; tested). Counts only, as on the admin page, though its own teachers already see names.
+- **The pilot report.** From `/program` and from the pilot page on `/admin`: one printable page (portrait, A4 or Letter; long pilots run to more pages) with the status, dates, goals, sessions, learners who took part and lessons finished against the targets, courses used, every session with its notes, and what Thinkerwell changed. No learner's name, writing, answers, scores or recordings.
+
+How the numbers are counted (`pilotReport` in `api/_lib/classesDb.ts`): from the pilot's first day (or the beginning, if none is set) to its last day (or today, whichever is earlier). **Sessions**: sessions logged with a date in that range. **Learners who took part**: learners with an active day in it. **Lessons finished**: lessons whose `completed_at` falls in it. "Learners in the classes now" is everyone in the organisation's classes today. Like the snapshot, it counts only learners still sharing.
+
+What is new on the server, for the Privacy page (section 3, `privacy.services.classes.gets`, updated in all five languages and dated 20 December 2026): teachers' session notes (free text, with the warning about names), the pilot plan and the change log (written by Thinkerwell). **Justin approves this change to the Privacy page before it is merged.** None of it is about one learner, none of it comes from a learner's device, and none of it is ever sent to anyone but the class's teacher, its organisation and Thinkerwell.
+
+### Setting up a pilot (Friends of Thai Daughters, once they agree)
+
+Only after FTD has agreed in writing to use online classes and to what its teachers will see (the list in "Making HELP's organisation link", above). Make sure anything sent to them about the dashboard matches that list: it never shows answers, writing, scores or recordings.
+
+1. Open the admin link (password manager). Under **Organisations**, type `Friends of Thai Daughters`, tap **Add organisation**, and copy the link shown once. Send it to FTD's lead the way you agreed.
+2. On FTD's row, tap **Pilot**. Under **Edit the plan**: status **Planned**, first day (about Monday 4 January 2027), last day (4 to 6 weeks later), goals in one or two sentences (for example "Four learners use Exploring Our World three times a week, mainly in English, in Thai where it helps"), and targets (about 12 to 18 sessions, 4 learners, the lessons you agreed). Tap **Save plan**. FTD sees it on its page.
+3. FTD's lead adds one class (for example "Chiang Rai group") and sends its teacher link to the volunteers who teach. The learners join on their own Home with the class code, after seeing what their teacher will see.
+4. On the first day, set the status to **Running**. After each session the teacher logs it on their page (Sessions). Each time we change something for FTD (a translation fixed, a lesson made shorter), add it under **What we changed for them**.
+5. At the end, set **Finished**, open **Pilot report**, print it to PDF and send it to FTD with the monthly snapshot if wanted.
+
+The same steps work for HELP for Refugees and every later pilot.
+
 ## Not done yet
 
 - Native-speaker review of the Indonesian, Malay and Vietnamese words (AI-drafted, like the rest of the interface).
 - No export or download of a class's data (on purpose, for now).
 - Nothing about online classes on the Educators page, the setup checklist or the session guide: an organisation learns about it from Thinkerwell when it agrees to use it.
 - No way to delete an organisation or a class from the pages (only switch off or close).
+- A pilot's plan can't be deleted, only changed; its sessions and changes go when the organisation would (there is no delete for that either).

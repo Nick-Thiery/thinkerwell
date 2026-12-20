@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { FAKE_CLASS, FAKE_CODE, FAKE_KEY, FAKE_ORG, standInForClasses } from './classesFake';
+import { FAKE_CHANGE, FAKE_CLASS, FAKE_CODE, FAKE_GOAL, FAKE_KEY, FAKE_ORG, FAKE_PROBLEM, FAKE_WENT_WELL, standInForClasses } from './classesFake';
 import { L10, pdfPageOrientations } from './lessonHelpers';
 
 // Online classes (docs/notes/online-classes.md), against a stand-in for
@@ -219,4 +219,88 @@ test('the admin opens the snapshot of every organisation, or one', async ({ page
   const reads = seen.filter((r) => new URL(r.url()).searchParams.get('action') === 'admin.snapshot').map((r) => new URL(r.url()).searchParams.get('org'));
   expect(reads[0]).toBeNull();
   expect(reads[1]).toMatch(/^[0-9a-f-]{36}$/);
+});
+
+// Pilots (December 2026): a teacher logs sessions, an organisation reads its
+// pilot and its own numbers, Thinkerwell keeps the plan and what it changed.
+
+test('a teacher logs a session: a date, how many came, lessons and two notes, never names', async ({ page }) => {
+  const seen = await standInForClasses(page);
+  await page.goto(`/teach#key=${FAKE_KEY}`);
+  const part = page.getByRole('region', { name: 'Sessions' });
+  await expect(part.getByText("Don't write learners' names.")).toBeVisible();
+  await expect(part.getByText(FAKE_WENT_WELL)).toBeVisible();
+  await expect(part.getByText('4 learners came')).toBeVisible();
+
+  await part.getByLabel('Date').fill('2026-12-15');
+  await part.getByLabel('How many learners came').fill('5');
+  await part.getByLabel('Lesson', { exact: true }).selectOption({ label: `Lesson 10: ${L10.title}` });
+  await part.getByRole('button', { name: 'Add lesson' }).click();
+  await expect(part.getByRole('button', { name: `Remove ${L10.title}` })).toBeVisible();
+  await part.getByLabel('What went well').fill('Pairs read aloud.');
+  await part.getByLabel('What got in the way').fill('The internet dropped.');
+  const posted = page.waitForRequest((r) => r.method() === 'POST' && (r.postDataJSON() as { action: string }).action === 'class.addSession');
+  await part.getByRole('button', { name: 'Save session' }).click();
+  expect((await posted).postDataJSON()).toEqual({
+    action: 'class.addSession',
+    heldOn: '2026-12-15',
+    attended: 5,
+    lessonIds: [L10.id],
+    wentWell: 'Pairs read aloud.',
+    problems: 'The internet dropped.',
+  });
+  await expect(part.getByText(/^Session on .*2026 saved\.$/)).toBeVisible();
+  expect(seen.some((r) => new URL(r.url()).searchParams.get('action') === 'class.sessions')).toBe(true);
+});
+
+test('an organisation sees its pilot, its sessions, what changed and its own numbers, and opens the pilot report', { tag: '@chromium-only' }, async ({ page }) => {
+  await standInForClasses(page);
+  await page.goto(`/program#key=${FAKE_KEY}`);
+  const pilot = page.getByRole('region', { name: 'Your pilot' });
+  await expect(pilot.getByText('Running', { exact: true })).toBeVisible();
+  await expect(pilot.getByText(FAKE_GOAL)).toBeVisible();
+  await expect(pilot.getByText('1 of 18', { exact: true })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'What Thinkerwell changed' }).getByText(FAKE_CHANGE)).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Sessions' }).getByText(FAKE_PROBLEM)).toBeVisible();
+  const usage = page.getByRole('region', { name: 'How your learners use Thinkerwell' });
+  await expect(usage.getByRole('heading', { name: 'Lessons most often left unfinished' })).toBeVisible();
+  await expect(usage).not.toContainText('Organisations');
+
+  await page.getByRole('button', { name: 'Pilot report' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: `${FAKE_ORG}: pilot report` })).toBeVisible();
+  const sheet = page.getByRole('article');
+  await expect(sheet.getByText(FAKE_WENT_WELL)).toBeVisible();
+  await expect(sheet.getByText(FAKE_CHANGE)).toBeVisible();
+  await expect(sheet).not.toContainText(/Mohammed|Amira/);
+  await page.emulateMedia({ media: 'print' });
+  await expect(page.getByRole('button', { name: 'Print' })).toBeHidden();
+  expect(pdfPageOrientations(await page.pdf({ format: 'A4' })).every((o) => o === 'portrait')).toBe(true);
+  await page.emulateMedia({ media: 'screen' });
+  await page.getByRole('button', { name: `Back to ${FAKE_ORG}` }).click();
+  await expect(page.getByRole('heading', { level: 1, name: FAKE_ORG })).toBeVisible();
+});
+
+test('the admin sets a pilot plan and writes down what we changed', async ({ page }) => {
+  const seen = await standInForClasses(page);
+  const posted = () => seen.filter((r) => r.method() === 'POST').map((r) => r.postDataJSON() as Record<string, unknown>);
+  await page.goto(`/admin#key=${FAKE_KEY}`);
+  await expect(page.getByText('Running', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: `Pilot: ${FAKE_ORG}` }).click();
+  await expect(page.getByRole('heading', { level: 2, name: FAKE_ORG })).toBeVisible();
+
+  const plan = page.getByRole('region', { name: 'Edit the plan' });
+  await expect(plan.getByLabel('Goals')).toHaveValue(FAKE_GOAL);
+  await plan.getByLabel('Status').selectOption('finished');
+  await plan.getByLabel('Lessons to finish').fill('40');
+  await plan.getByRole('button', { name: 'Save plan' }).click();
+  await expect(plan.getByText('Plan saved.')).toBeVisible();
+  expect(posted()[0]).toMatchObject({ action: 'admin.setPilot', orgId: expect.stringMatching(/^[0-9a-f-]{36}$/), status: 'finished', goal: FAKE_GOAL, targetLessons: 40, targetSessions: 18 });
+
+  const changes = page.getByRole('region', { name: 'What we changed for them' });
+  await changes.getByLabel('What changed').fill('Thai captions added to the setup video.');
+  await changes.getByRole('button', { name: 'Add change' }).click();
+  await expect.poll(() => posted()[1]).toMatchObject({ action: 'admin.addChange', note: 'Thai captions added to the setup video.' });
+  // Sessions are read-only here.
+  await expect(page.getByRole('region', { name: 'Sessions' }).getByRole('button', { name: 'Delete session' })).toHaveCount(0);
+  await expect(page.getByRole('region', { name: 'How their learners use Thinkerwell' })).toBeVisible();
 });
