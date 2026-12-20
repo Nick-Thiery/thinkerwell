@@ -6,7 +6,25 @@
  */
 import postgres from 'postgres';
 import { CLASSES_SCHEMA } from './classesSchema.js';
-import type { AdminStats, ClassDetail, ImpactSnapshot, ClassSummary, OrgSummary, ProgramOverview, SyncLearner, SyncStage, ViewLearner } from '../../src/classes/protocol.js';
+import {
+  emptyPilotPlan,
+  type AdminStats,
+  type ClassDetail,
+  type ClassSession,
+  type ClassSummary,
+  type ImpactSnapshot,
+  type OrgSummary,
+  type PilotChange,
+  type PilotPlan,
+  type PilotReport,
+  type PilotStatus,
+  type ProgramOverview,
+  type SessionInput,
+  type SyncLearner,
+  type SyncStage,
+  type UsageStats,
+  type ViewLearner,
+} from '../../src/classes/protocol.js';
 
 export interface Runner {
   query<T = Record<string, unknown>>(text: string, params?: readonly unknown[]): Promise<T[]>;
@@ -95,12 +113,50 @@ export interface ClassesDb {
   setOrgEnabled(orgId: string, enabled: boolean): Promise<boolean>;
   /** A month's anonymous counts, for one organisation or (null) every one. `month` is "YYYY-MM", checked by the caller. */
   snapshot(orgId: string | null, month: string, now: Date): Promise<ImpactSnapshot>;
+  /** How online classes are used: every organisation (null) or one. Counts only. */
+  usage(orgId: string | null, now: Date): Promise<UsageStats>;
   adminStats(now: Date): Promise<AdminStats>;
+
+  /** An organisation's pilot with its sessions, changes and numbers; null if there is no such organisation. */
+  pilotReport(orgId: string, now: Date): Promise<PilotReport | null>;
+  setPilot(orgId: string, plan: Omit<PilotPlan, 'updatedAt'>, now: Date): Promise<boolean>;
+  addPilotChange(orgId: string, change: { happenedOn: string; note: string }): Promise<PilotChange | null>;
+  removePilotChange(orgId: string, changeId: string): Promise<boolean>;
+  /** A class's logged sessions, newest first. */
+  sessions(classId: string): Promise<ClassSession[]>;
+  addSession(classId: string, session: SessionInput): Promise<ClassSession | null>;
+  /** Deletes a session, if it is in this class, or (orgId) in one of this organisation's classes. */
+  removeSession(scope: { classId: string } | { orgId: string }, sessionId: string): Promise<boolean>;
 }
 
 const n = (value: unknown): number => Number(value ?? 0);
 const iso = (value: unknown): string | null => (value === null || value === undefined ? null : new Date(value as string).toISOString());
 const day = (value: unknown): string => (value instanceof Date ? value.toISOString() : String(value)).slice(0, 10);
+const dayOrNull = (value: unknown): string | null => (value === null || value === undefined ? null : day(value));
+const countOrNull = (value: unknown): number | null => (value === null || value === undefined ? null : Number(value));
+
+/**
+ * Learners in scope: every organisation's when $1 is null, else one
+ * organisation's. Each usage query takes the organisation as $1 (and the
+ * time as $2 where it needs one), so every parameter is always used.
+ */
+const SCOPED_LEARNERS = `(select l.* from cv_learners l join cv_classes c on c.id = l.class_id where ($1::uuid is null or c.org_id = $1::uuid))`;
+
+function sessionFrom(row: Record<string, unknown>): ClassSession {
+  return {
+    id: String(row.id),
+    classId: String(row.class_id),
+    className: String(row.class_name),
+    heldOn: day(row.held_on),
+    attended: countOrNull(row.attended),
+    lessonIds: (row.lesson_ids as string[] | null) ?? [],
+    wentWell: (row.went_well as string | null) ?? '',
+    problems: (row.problems as string | null) ?? '',
+    createdAt: iso(row.created_at)!,
+  };
+}
+
+const SESSION_COLUMNS = `s.id::text as id, s.class_id::text as class_id, c.name as class_name, s.held_on, s.attended, s.lesson_ids, s.went_well, s.problems, s.created_at`;
 
 export function classesDb(db: Runner): ClassesDb {
   async function summaries(orgId: string, now: Date): Promise<ClassSummary[]> {
@@ -126,7 +182,7 @@ export function classesDb(db: Runner): ClassesDb {
     }));
   }
 
-  return {
+  const api: ClassesDb = {
     async openClass(code) {
       const rows = await db.query<{
         id: string;
@@ -396,78 +452,80 @@ export function classesDb(db: Runner): ClassesDb {
       };
     },
 
-    async adminStats(now) {
+    async usage(orgId, now) {
       const at = now.toISOString();
+      const L = SCOPED_LEARNERS;
       const [totals] = await db.query<Record<string, unknown>>(
         `select
-           (select count(*) from cv_orgs) as orgs,
-           (select count(*) from cv_classes) as classes,
-           (select count(*) from cv_learners) as learners,
-           (select count(distinct learner_id) from cv_active_days where day > ($1::timestamptz - interval '7 days')::date) as active7,
-           (select count(distinct learner_id) from cv_active_days where day > ($1::timestamptz - interval '30 days')::date) as active30,
-           (select count(*) from cv_progress) as started,
-           (select count(*) from cv_progress where completed_at is not null) as finished,
-           (select coalesce(sum(cardinality(stages_done)), 0) from cv_progress) as stages,
-           (select coalesce(sum(attempts), 0) from cv_checks) as checks`,
-        [at],
+           (select count(*) from cv_orgs where $1::uuid is null or id = $1::uuid) as orgs,
+           (select count(*) from cv_classes where $1::uuid is null or org_id = $1::uuid) as classes,
+           (select count(*) from ${L} l) as learners,
+           (select count(distinct d.learner_id) from cv_active_days d join ${L} l on l.id = d.learner_id
+              where d.day > ($2::timestamptz - interval '7 days')::date) as active7,
+           (select count(distinct d.learner_id) from cv_active_days d join ${L} l on l.id = d.learner_id
+              where d.day > ($2::timestamptz - interval '30 days')::date) as active30,
+           (select count(*) from cv_progress p join ${L} l on l.id = p.learner_id) as started,
+           (select count(*) from cv_progress p join ${L} l on l.id = p.learner_id where p.completed_at is not null) as finished,
+           (select coalesce(sum(cardinality(p.stages_done)), 0) from cv_progress p join ${L} l on l.id = p.learner_id) as stages,
+           (select coalesce(sum(k.attempts), 0) from cv_checks k join ${L} l on l.id = k.learner_id) as checks`,
+        [orgId, at],
       );
       const weeks = await db.query<Record<string, unknown>>(
         `with w as (
-           select generate_series(date_trunc('week', $1::timestamptz) - interval '11 weeks', date_trunc('week', $1::timestamptz), interval '1 week') as start
-         )
+           select generate_series(date_trunc('week', $2::timestamptz) - interval '11 weeks', date_trunc('week', $2::timestamptz), interval '1 week') as start
+         ), sl as ${L}
          select w.start::date as week,
-           (select count(*) from cv_learners l where l.joined_at >= w.start and l.joined_at < w.start + interval '1 week') as new_learners,
-           (select count(distinct d.learner_id) from cv_active_days d where d.day >= w.start::date and d.day < (w.start + interval '1 week')::date) as active,
-           (select count(*) from cv_progress p where p.completed_at >= w.start and p.completed_at < w.start + interval '1 week') as finished
+           (select count(*) from sl where sl.joined_at >= w.start and sl.joined_at < w.start + interval '1 week') as new_learners,
+           (select count(distinct d.learner_id) from cv_active_days d join sl on sl.id = d.learner_id
+              where d.day >= w.start::date and d.day < (w.start + interval '1 week')::date) as active,
+           (select count(*) from cv_progress p join sl on sl.id = p.learner_id
+              where p.completed_at >= w.start and p.completed_at < w.start + interval '1 week') as finished
          from w order by w.start`,
-        [at],
+        [orgId, at],
       );
       const courses = await db.query<Record<string, unknown>>(
-        `select course_id, count(distinct learner_id) as learners, count(*) as started, count(completed_at) as finished
-         from cv_progress group by course_id order by count(*) desc`,
+        `select p.course_id, count(distinct p.learner_id) as learners, count(*) as started, count(p.completed_at) as finished
+         from cv_progress p join ${L} l on l.id = p.learner_id group by p.course_id order by count(*) desc, p.course_id`,
+        [orgId],
       );
-      const languages = await db.query<Record<string, unknown>>(`select coalesce(language, 'en') as language, count(*) as learners from cv_learners group by 1 order by 2 desc`);
+      const languages = await db.query<Record<string, unknown>>(
+        `select coalesce(l.language, 'en') as language, count(*) as learners from ${L} l group by 1 order by 2 desc, 1`,
+        [orgId],
+      );
       const levels = await db.query<Record<string, unknown>>(
-        `select coalesce(reading_level, 'standard') as level, count(*) as learners from cv_learners group by 1 order by 2 desc`,
+        `select coalesce(l.reading_level, 'standard') as level, count(*) as learners from ${L} l group by 1 order by 2 desc, 1`,
+        [orgId],
       );
       const stages = await db.query<Record<string, unknown>>(
-        `select s.stage, count(p.*) as lessons
+        `select s.stage, count(p.learner_id) as lessons
          from unnest(array['read','write','speak','watch','reflect']) with ordinality as s(stage, i)
-         left join cv_progress p on s.stage = any(p.stages_done)
+         left join (select p.* from cv_progress p join ${L} l on l.id = p.learner_id) p on s.stage = any(p.stages_done)
          group by s.stage, s.i order by s.i`,
+        [orgId],
       );
       const dropOff = await db.query<Record<string, unknown>>(
-        `select lesson_id, min(course_id) as course_id, count(*) as started, count(completed_at) as finished
-         from cv_progress group by lesson_id having count(*) >= 3
-         order by (count(*) - count(completed_at))::float / count(*) desc, count(*) desc limit 10`,
+        `select p.lesson_id, min(p.course_id) as course_id, count(*) as started, count(p.completed_at) as finished
+         from cv_progress p join ${L} l on l.id = p.learner_id group by p.lesson_id having count(*) >= 3
+         order by (count(*) - count(p.completed_at))::float / count(*) desc, count(*) desc, p.lesson_id limit 10`,
+        [orgId],
       );
       const [retention] = await db.query<Record<string, unknown>>(
         `select count(*) as cohort,
            count(*) filter (where exists (
              select 1 from cv_active_days d where d.learner_id = l.id and d.day >= (l.joined_at + interval '7 days')::date)) as returned
-         from cv_learners l
-         where l.joined_at <= $1::timestamptz - interval '14 days' and l.joined_at > $1::timestamptz - interval '90 days'`,
-        [at],
+         from ${L} l
+         where l.joined_at <= $2::timestamptz - interval '14 days' and l.joined_at > $2::timestamptz - interval '90 days'`,
+        [orgId, at],
       );
       const bands = await db.query<Record<string, unknown>>(
         `with f as (
-           select l.id, count(p.completed_at) as finished from cv_learners l left join cv_progress p on p.learner_id = l.id group by l.id
+           select l.id, count(p.completed_at) as finished from ${L} l left join cv_progress p on p.learner_id = l.id group by l.id
          )
          select b.band, count(f.id) as learners
          from (values ('0', 0, 0, 1), ('1–2', 1, 2, 2), ('3–5', 3, 5, 3), ('6–10', 6, 10, 4), ('11–24', 11, 24, 5), ('25+', 25, 100000, 6)) as b(band, lo, hi, i)
          left join f on f.finished between b.lo and b.hi
          group by b.band, b.i order by b.i`,
-      );
-      const orgs = await db.query<Record<string, unknown>>(
-        `select o.id::text as id, o.name, o.enabled, o.created_at,
-           (select count(*) from cv_classes c where c.org_id = o.id) as classes,
-           (select count(*) from cv_learners l join cv_classes c on c.id = l.class_id where c.org_id = o.id) as learners,
-           (select count(distinct d.learner_id) from cv_active_days d join cv_learners l on l.id = d.learner_id join cv_classes c on c.id = l.class_id
-              where c.org_id = o.id and d.day > ($1::timestamptz - interval '7 days')::date) as active,
-           (select count(*) from cv_progress p join cv_learners l on l.id = p.learner_id join cv_classes c on c.id = l.class_id
-              where c.org_id = o.id and p.completed_at is not null) as finished
-         from cv_orgs o order by o.created_at`,
-        [at],
+        [orgId],
       );
       return {
         generatedAt: at,
@@ -520,11 +578,31 @@ export function classesDb(db: Runner): ClassesDb {
           band: String(row.band),
           learners: n(row.learners),
         })),
+      };
+    },
+
+    async adminStats(now) {
+      const at = now.toISOString();
+      const usage = await api.usage(null, now);
+      const orgs = await db.query<Record<string, unknown>>(
+        `select o.id::text as id, o.name, o.enabled, o.created_at, pl.status as pilot_status,
+           (select count(*) from cv_classes c where c.org_id = o.id) as classes,
+           (select count(*) from cv_learners l join cv_classes c on c.id = l.class_id where c.org_id = o.id) as learners,
+           (select count(distinct d.learner_id) from cv_active_days d join cv_learners l on l.id = d.learner_id join cv_classes c on c.id = l.class_id
+              where c.org_id = o.id and d.day > ($1::timestamptz - interval '7 days')::date) as active,
+           (select count(*) from cv_progress p join cv_learners l on l.id = p.learner_id join cv_classes c on c.id = l.class_id
+              where c.org_id = o.id and p.completed_at is not null) as finished
+         from cv_orgs o left join cv_pilots pl on pl.org_id = o.id order by o.created_at`,
+        [at],
+      );
+      return {
+        ...usage,
         orgs: orgs.map((row): OrgSummary => ({
           id: String(row.id),
           name: String(row.name),
           enabled: Boolean(row.enabled),
           createdAt: iso(row.created_at)!,
+          pilotStatus: (row.pilot_status as PilotStatus | null) ?? null,
           classes: n(row.classes),
           learners: n(row.learners),
           activeThisWeek: n(row.active),
@@ -532,5 +610,140 @@ export function classesDb(db: Runner): ClassesDb {
         })),
       };
     },
+
+    async pilotReport(orgId, now) {
+      const orgs = await db.query<Record<string, unknown>>(
+        `select o.id::text as id, o.name, p.status, p.starts_on, p.ends_on, p.goal, p.target_sessions, p.target_learners, p.target_lessons, p.updated_at
+         from cv_orgs o left join cv_pilots p on p.org_id = o.id where o.id = $1`,
+        [orgId],
+      );
+      const org = orgs[0];
+      if (!org) return null;
+      const plan: PilotPlan = org.status
+        ? {
+            status: org.status as PilotStatus,
+            startsOn: dayOrNull(org.starts_on),
+            endsOn: dayOrNull(org.ends_on),
+            goal: (org.goal as string | null) ?? '',
+            targetSessions: countOrNull(org.target_sessions),
+            targetLearners: countOrNull(org.target_learners),
+            targetLessons: countOrNull(org.target_lessons),
+            updatedAt: iso(org.updated_at),
+          }
+        : emptyPilotPlan();
+      const changes = await db.query<Record<string, unknown>>(
+        `select id::text as id, happened_on, note from cv_pilot_changes where org_id = $1 order by happened_on desc, created_at desc`,
+        [orgId],
+      );
+      const sessions = await db.query<Record<string, unknown>>(
+        `select ${SESSION_COLUMNS} from cv_sessions s join cv_classes c on c.id = s.class_id
+         where c.org_id = $1 order by s.held_on desc, s.created_at desc`,
+        [orgId],
+      );
+      // The pilot's dates, as far as they are set: from its start (or the beginning) to its end (or now).
+      const from = plan.startsOn ?? '2026-01-01';
+      const today = now.toISOString().slice(0, 10);
+      const to = plan.endsOn && plan.endsOn < today ? plan.endsOn : today;
+      const window = [orgId, from, to];
+      const scope = `join cv_learners l on l.id = x.learner_id join cv_classes c on c.id = l.class_id where c.org_id = $1::uuid`;
+      const [counts] = await db.query<Record<string, unknown>>(
+        `select
+           (select count(*) from cv_sessions s join cv_classes c on c.id = s.class_id
+              where c.org_id = $1::uuid and s.held_on between $2::date and $3::date) as sessions,
+           (select count(*) from cv_learners l join cv_classes c on c.id = l.class_id where c.org_id = $1::uuid) as learners,
+           (select count(*) from cv_classes c where c.org_id = $1::uuid) as classes,
+           (select count(distinct x.learner_id) from cv_active_days x ${scope} and x.day between $2::date and $3::date) as active,
+           (select count(*) from cv_progress x ${scope}
+              and x.completed_at >= $2::date and x.completed_at < $3::date + 1) as finished`,
+        window,
+      );
+      const courses = await db.query<Record<string, unknown>>(
+        `select x.course_id, count(distinct x.learner_id) as learners,
+           count(*) filter (where x.completed_at >= $2::date and x.completed_at < $3::date + 1) as finished
+         from cv_progress x ${scope}
+           and coalesce(x.updated_at, x.completed_at, x.started_at) >= $2::date
+           and coalesce(x.started_at, x.updated_at, x.completed_at) < $3::date + 1
+         group by x.course_id order by count(distinct x.learner_id) desc, x.course_id`,
+        window,
+      );
+      return {
+        orgId: String(org.id),
+        orgName: String(org.name),
+        generatedAt: now.toISOString(),
+        plan,
+        changes: changes.map((row) => ({ id: String(row.id), happenedOn: day(row.happened_on), note: String(row.note) })),
+        sessions: sessions.map(sessionFrom),
+        progress: {
+          sessions: n(counts?.sessions),
+          learners: n(counts?.learners),
+          activeLearners: n(counts?.active),
+          lessonsFinished: n(counts?.finished),
+          classes: n(counts?.classes),
+        },
+        courses: courses.map((row) => ({ courseId: String(row.course_id), learners: n(row.learners), lessonsFinished: n(row.finished) })),
+      };
+    },
+
+    async setPilot(orgId, plan, now) {
+      const rows = await db.query(
+        `insert into cv_pilots (org_id, status, starts_on, ends_on, goal, target_sessions, target_learners, target_lessons, updated_at)
+         select o.id, $2, $3::date, $4::date, $5, $6::integer, $7::integer, $8::integer, $9::timestamptz from cv_orgs o where o.id = $1
+         on conflict (org_id) do update set status = excluded.status, starts_on = excluded.starts_on, ends_on = excluded.ends_on,
+           goal = excluded.goal, target_sessions = excluded.target_sessions, target_learners = excluded.target_learners,
+           target_lessons = excluded.target_lessons, updated_at = excluded.updated_at
+         returning org_id`,
+        [orgId, plan.status, plan.startsOn, plan.endsOn, plan.goal, plan.targetSessions, plan.targetLearners, plan.targetLessons, now.toISOString()],
+      );
+      return rows.length > 0;
+    },
+
+    async addPilotChange(orgId, change) {
+      const rows = await db.query<Record<string, unknown>>(
+        `insert into cv_pilot_changes (org_id, happened_on, note) select o.id, $2::date, $3 from cv_orgs o where o.id = $1
+         returning id::text as id, happened_on, note`,
+        [orgId, change.happenedOn, change.note],
+      );
+      const row = rows[0];
+      return row ? { id: String(row.id), happenedOn: day(row.happened_on), note: String(row.note) } : null;
+    },
+
+    async removePilotChange(orgId, changeId) {
+      return (await db.query(`delete from cv_pilot_changes where id = $1 and org_id = $2 returning id`, [changeId, orgId])).length > 0;
+    },
+
+    async sessions(classId) {
+      const rows = await db.query<Record<string, unknown>>(
+        `select ${SESSION_COLUMNS} from cv_sessions s join cv_classes c on c.id = s.class_id
+         where s.class_id = $1 order by s.held_on desc, s.created_at desc`,
+        [classId],
+      );
+      return rows.map(sessionFrom);
+    },
+
+    async addSession(classId, session) {
+      // The lesson ids go as JSON, like a learner's steps (both drivers send an array to jsonb themselves).
+      const rows = await db.query<Record<string, unknown>>(
+        `with s as (
+           insert into cv_sessions (class_id, held_on, attended, lesson_ids, went_well, problems)
+           values ($1, $2::date, $3::integer, array(select jsonb_array_elements_text($4::jsonb)), $5, $6)
+           returning *
+         )
+         select ${SESSION_COLUMNS} from s join cv_classes c on c.id = s.class_id`,
+        [classId, session.heldOn, session.attended, session.lessonIds, session.wentWell, session.problems],
+      );
+      return rows[0] ? sessionFrom(rows[0]) : null;
+    },
+
+    async removeSession(scope, sessionId) {
+      const rows =
+        'classId' in scope
+          ? await db.query(`delete from cv_sessions where id = $1 and class_id = $2 returning id`, [sessionId, scope.classId])
+          : await db.query(
+              `delete from cv_sessions s using cv_classes c where s.id = $1 and c.id = s.class_id and c.org_id = $2 returning s.id`,
+              [sessionId, scope.orgId],
+            );
+      return rows.length > 0;
+    },
   };
+  return api;
 }

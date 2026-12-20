@@ -157,6 +157,8 @@ export interface OrgSummary {
   name: string;
   enabled: boolean;
   createdAt: string;
+  /** Its pilot's status, or null if Thinkerwell hasn't set one up. */
+  pilotStatus: PilotStatus | null;
   classes: number;
   learners: number;
   activeThisWeek: number;
@@ -200,7 +202,12 @@ export interface ImpactSnapshot {
   cameBack: { returned: number; counted: number; tooRecent: number };
 }
 
-export interface AdminStats {
+/**
+ * How online classes are used, for every organisation (the admin dashboard)
+ * or one (its own page, December 2026). Counts only; nothing about one
+ * learner. A learner who stops sharing is deleted with their numbers.
+ */
+export interface UsageStats {
   generatedAt: string;
   totals: {
     orgs: number;
@@ -235,7 +242,165 @@ export interface AdminStats {
   retention: { cohort: number; returned: number };
   /** How many lessons each learner has finished, in bands. */
   finishedBands: Array<{ band: string; learners: number }>;
+}
+
+export interface AdminStats extends UsageStats {
   orgs: OrgSummary[];
+}
+
+// ---------------------------------------------------------------------------
+// Pilots (December 2026): what Thinkerwell agreed with an organisation, what
+// it changed for them, and the sessions teachers logged.
+
+export const PILOT_STATUSES = ['planned', 'running', 'finished'] as const;
+export type PilotStatus = (typeof PILOT_STATUSES)[number];
+
+export const MAX_PILOT_GOAL = 600;
+export const MAX_CHANGE_NOTE = 600;
+export const MAX_SESSION_NOTE = 1000;
+export const MAX_SESSION_LESSONS = 20;
+export const MAX_ATTENDED = 500;
+
+export interface PilotPlan {
+  status: PilotStatus;
+  /** "YYYY-MM-DD", or null until agreed. */
+  startsOn: string | null;
+  endsOn: string | null;
+  goal: string;
+  targetSessions: number | null;
+  targetLearners: number | null;
+  targetLessons: number | null;
+  /** When Thinkerwell last saved it; null if it never has. */
+  updatedAt: string | null;
+}
+
+export interface PilotChange {
+  id: string;
+  happenedOn: string;
+  note: string;
+}
+
+/** A session a teacher logged. No names: how many came, the lessons, two short notes. */
+export interface ClassSession {
+  id: string;
+  classId: string;
+  className: string;
+  heldOn: string;
+  attended: number | null;
+  lessonIds: string[];
+  wentWell: string;
+  problems: string;
+  createdAt: string;
+}
+
+/** An organisation's pilot: the plan, the sessions and changes, and its numbers so far. Counts only. */
+export interface PilotReport {
+  orgId: string;
+  orgName: string;
+  generatedAt: string;
+  plan: PilotPlan;
+  changes: PilotChange[];
+  sessions: ClassSession[];
+  progress: {
+    /** Sessions logged in the pilot's dates (all of them, if it has none yet). */
+    sessions: number;
+    /** Learners in the organisation's classes now. */
+    learners: number;
+    /** Learners who worked on at least one day in the pilot's dates. */
+    activeLearners: number;
+    /** Lessons finished in the pilot's dates. */
+    lessonsFinished: number;
+    classes: number;
+  };
+  /** Per course, in the pilot's dates: learners who worked on it, lessons finished. */
+  courses: Array<{ courseId: string; learners: number; lessonsFinished: number }>;
+}
+
+/** A plan with nothing agreed yet. */
+export function emptyPilotPlan(): PilotPlan {
+  return { status: 'planned', startsOn: null, endsOn: null, goal: '', targetSessions: null, targetLearners: null, targetLessons: null, updatedAt: null };
+}
+
+/** A calendar date someone chose: "YYYY-MM-DD", real, from 2026 to 2030. */
+export function checkDay(value: unknown): string | null {
+  if (typeof value !== 'string' || !DAY.test(value)) return null;
+  const ms = Date.parse(`${value}T00:00:00Z`);
+  if (Number.isNaN(ms) || new Date(ms).toISOString().slice(0, 10) !== value) return null;
+  return value >= '2026-01-01' && value <= '2030-12-31' ? value : null;
+}
+
+/** Text someone wrote: trimmed, at most `max` characters. Undefined if it isn't text or is too long. */
+function cleanText(value: unknown, max: number): string | undefined {
+  if (value === undefined || value === null) return '';
+  if (typeof value !== 'string') return undefined;
+  const text = value.trim().replace(/\r\n?/g, '\n');
+  return text.length <= max ? text : undefined;
+}
+
+/** A whole number from 0 to `max`, or null when left empty. Undefined if wrong. */
+function countOrNull(value: unknown, max: number): number | null | undefined {
+  if (value === undefined || value === null || value === '') return null;
+  return typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= max ? value : undefined;
+}
+
+/** A pilot plan from the admin dashboard, checked field by field; null if anything is wrong. */
+export function checkPilotPlan(value: unknown): Omit<PilotPlan, 'updatedAt'> | null {
+  if (!value || typeof value !== 'object') return null;
+  const v = value as Record<string, unknown>;
+  if (!PILOT_STATUSES.includes(v.status as PilotStatus)) return null;
+  const startsOn = v.startsOn === null || v.startsOn === undefined || v.startsOn === '' ? null : checkDay(v.startsOn);
+  const endsOn = v.endsOn === null || v.endsOn === undefined || v.endsOn === '' ? null : checkDay(v.endsOn);
+  if ((v.startsOn && !startsOn) || (v.endsOn && !endsOn)) return null;
+  if (startsOn && endsOn && endsOn < startsOn) return null;
+  const goal = cleanText(v.goal, MAX_PILOT_GOAL);
+  const targetSessions = countOrNull(v.targetSessions, 1000);
+  const targetLearners = countOrNull(v.targetLearners, 10_000);
+  const targetLessons = countOrNull(v.targetLessons, 100_000);
+  if (goal === undefined || targetSessions === undefined || targetLearners === undefined || targetLessons === undefined) return null;
+  return { status: v.status as PilotStatus, startsOn, endsOn, goal, targetSessions, targetLearners, targetLessons };
+}
+
+/** A change Thinkerwell made for an organisation; null if anything is wrong. */
+export function checkPilotChange(value: unknown): { happenedOn: string; note: string } | null {
+  if (!value || typeof value !== 'object') return null;
+  const v = value as Record<string, unknown>;
+  const happenedOn = checkDay(v.happenedOn);
+  const note = cleanText(v.note, MAX_CHANGE_NOTE);
+  return happenedOn && note ? { happenedOn, note } : null;
+}
+
+export interface SessionInput {
+  heldOn: string;
+  attended: number | null;
+  lessonIds: string[];
+  wentWell: string;
+  problems: string;
+}
+
+/**
+ * A session a teacher logged, checked field by field; null if anything is
+ * wrong. Its date may not be more than a day ahead of `today` (time zones).
+ */
+export function checkSession(value: unknown, today: string): SessionInput | null {
+  if (!value || typeof value !== 'object') return null;
+  const v = value as Record<string, unknown>;
+  const heldOn = checkDay(v.heldOn);
+  if (!heldOn) return null;
+  const latest = new Date(Date.parse(`${today}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10);
+  if (heldOn > latest) return null;
+  const attended = countOrNull(v.attended, MAX_ATTENDED);
+  if (attended === undefined) return null;
+  const idsIn = v.lessonIds ?? [];
+  if (!Array.isArray(idsIn) || idsIn.length > MAX_SESSION_LESSONS) return null;
+  const lessonIds: string[] = [];
+  for (const id of idsIn) {
+    if (!isString(id, 64) || !SLUG.test(id)) return null;
+    if (!lessonIds.includes(id)) lessonIds.push(id);
+  }
+  const wentWell = cleanText(v.wentWell, MAX_SESSION_NOTE);
+  const problems = cleanText(v.problems, MAX_SESSION_NOTE);
+  if (wentWell === undefined || problems === undefined) return null;
+  return { heldOn, attended, lessonIds, wentWell, problems };
 }
 
 // ---------------------------------------------------------------------------

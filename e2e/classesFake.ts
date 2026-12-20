@@ -1,5 +1,5 @@
 import type { Page, Request } from '@playwright/test';
-import type { AdminStats, ClassDetail, ProgramOverview } from '../src/classes/protocol';
+import type { AdminStats, ClassDetail, ClassSession, PilotReport, ProgramOverview, UsageStats } from '../src/classes/protocol';
 
 // A stand-in for /api/classes (docs/notes/online-classes.md), so the class
 // views and joining a class can be walked without a database.
@@ -10,7 +10,11 @@ export const FAKE_CLASS = 'Morning group';
 export const FAKE_ORG = 'Harbour Learning Centre';
 export const FAKE_NICKNAMES = ['Mohammed Abdirahman', 'Amira'];
 /** Everything the stand-in shows that someone typed: names and the code (for the language checks). */
-export const FAKE_TYPED = [FAKE_CLASS, FAKE_ORG, FAKE_CODE, ...FAKE_NICKNAMES, 'Afternoon group'];
+export const FAKE_GOAL = 'Four learners use Our World three times a week.';
+export const FAKE_CHANGE = 'Lesson 3 reading made shorter.';
+export const FAKE_WENT_WELL = 'They liked the river map.';
+export const FAKE_PROBLEM = 'One laptop had no sound.';
+export const FAKE_TYPED = [FAKE_CLASS, FAKE_ORG, FAKE_CODE, ...FAKE_NICKNAMES, 'Afternoon group', FAKE_GOAL, FAKE_CHANGE, FAKE_WENT_WELL, FAKE_PROBLEM];
 
 const ago = (days: number) => new Date(Date.now() - days * 86_400_000).toISOString();
 
@@ -167,12 +171,59 @@ export function fakeStats(): AdminStats {
         name: FAKE_ORG,
         enabled: true,
         createdAt: ago(30),
+        pilotStatus: 'running',
         classes: 2,
         learners: 2,
         activeThisWeek: 1,
         lessonsFinished: 2,
       },
     ],
+  };
+}
+
+/** One organisation's own numbers: the admin's, without the list of organisations. */
+export function fakeUsage(): UsageStats {
+  const usage: Partial<AdminStats> = fakeStats();
+  delete usage.orgs;
+  return usage as UsageStats;
+}
+
+export function fakeSessions(): ClassSession[] {
+  return [
+    {
+      id: '5d9a3f1e-7b2c-4e8d-9a0f-1c2d3e4f5a6b',
+      classId: fakeClass().id,
+      className: FAKE_CLASS,
+      heldOn: ago(2).slice(0, 10),
+      attended: 4,
+      lessonIds: ['finding-out-about-the-past', 'towns-near-rivers'],
+      wentWell: FAKE_WENT_WELL,
+      problems: FAKE_PROBLEM,
+      createdAt: ago(2),
+    },
+  ];
+}
+
+/** An organisation's pilot: the plan, its numbers, a session and a change. Counts and notes only. */
+export function fakePilot(): PilotReport {
+  return {
+    orgId: fakeProgram().id,
+    orgName: FAKE_ORG,
+    generatedAt: new Date().toISOString(),
+    plan: {
+      status: 'running',
+      startsOn: ago(20).slice(0, 10),
+      endsOn: new Date(Date.now() + 20 * 86_400_000).toISOString().slice(0, 10),
+      goal: FAKE_GOAL,
+      targetSessions: 18,
+      targetLearners: 4,
+      targetLessons: 30,
+      updatedAt: ago(20),
+    },
+    changes: [{ id: '6e0b4a2f-8c3d-4f9e-8b1a-2d3e4f5a6b7c', happenedOn: ago(5).slice(0, 10), note: FAKE_CHANGE }],
+    sessions: fakeSessions(),
+    progress: { sessions: 1, learners: 2, activeLearners: 2, lessonsFinished: 2, classes: 2 },
+    courses: [{ courseId: 'our-world', learners: 2, lessonsFinished: 2 }],
   };
 }
 
@@ -241,6 +292,16 @@ export async function standInForClasses(page: Page): Promise<Request[]> {
         return json(200, fakeSnapshot(FAKE_ORG, url.searchParams.get('month')));
       case 'admin.snapshot':
         return json(200, fakeSnapshot(url.searchParams.get('org') ? FAKE_ORG : null, url.searchParams.get('month')));
+      case 'class.sessions':
+        return json(200, { sessions: fakeSessions() });
+      case 'class.addSession':
+        return json(200, { ...fakeSessions()[0], id: 'c3c3c3c3-d4d4-4e5e-8f6f-a7a7a7a7a7a7', heldOn: body.heldOn });
+      case 'program.pilot':
+      case 'admin.pilot':
+        return json(200, fakePilot());
+      case 'program.usage':
+      case 'admin.usage':
+        return json(200, fakeUsage());
       case 'program.newTeacherLink':
         return json(200, { teacherKey: 'n'.repeat(43) });
       case 'admin.newOrgLink':

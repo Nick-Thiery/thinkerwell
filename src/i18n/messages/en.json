@@ -1971,7 +1971,7 @@
       "classes": {
         "name": "Thinkerwell’s online classes (only if your organisation uses them)",
         "purpose": "Lets a teacher and their organisation see how far each learner in their class has got. It is off unless an organisation has agreed it with Thinkerwell, and a learner joins only by entering their class code and tapping Join this class.",
-        "gets": "For each learner who joins: the name they use on the device (it can be a nickname), their language and reading level, which lessons and steps they finished and when, how many times they tried each section check, and the days they worked. Never their writing, answers, scores or recordings. Thinkerwell’s own view shows these numbers without names, and so does the monthly impact snapshot that Thinkerwell and the organisation can print: counts only, such as how many learners were active and which courses and languages were used. Stopping sharing, or a teacher taking a learner out of the class, deletes it.",
+        "gets": "For each learner who joins: the name they use on the device (it can be a nickname), their language and reading level, which lessons and steps they finished and when, how many times they tried each section check, and the days they worked. Never their writing, answers, scores or recordings. Thinkerwell’s own view shows these numbers without names, and so does the monthly impact snapshot that Thinkerwell and the organisation can print: counts only, such as how many learners were active and which courses and languages were used. Stopping sharing, or a teacher taking a learner out of the class, deletes it. Teachers can also log their sessions there: the date, how many learners came, the lessons used, and short notes on what went well and what got in the way, for their organisation and Thinkerwell. The form asks them not to write learners’ names. Thinkerwell writes down the pilot plan agreed with the organisation and what it changed for them, and the organisation sees counts for its own classes and can print a pilot report.",
         "where": "Kept in a Neon database in Singapore, which Thinkerwell uses through its website hosting.",
         "link": "Neon privacy policy"
       },
@@ -2283,6 +2283,98 @@
       "none": "Nothing this month.",
       "privacy": "Counts only: no names, nicknames, writing or answers. A learner who stopped sharing, or was taken out of a class, isn't counted: their numbers were deleted.",
       "made": "Made on {date}."
+    },
+    "pilot": {
+      "title": "Pilot",
+      "yourPilot": "Your pilot",
+      "status": {
+        "planned": "Planned",
+        "running": "Running",
+        "finished": "Finished"
+      },
+      "noPilot": "No pilot set up",
+      "open": "Pilot",
+      "openLabel": "Pilot: {name}",
+      "dates": "{start} to {end}",
+      "startsOn": "From {start}",
+      "noDates": "Dates not set yet",
+      "noGoal": "The goals Thinkerwell agreed with the organisation go here.",
+      "sessions": "Sessions",
+      "activeLearners": "Learners who took part",
+      "lessonsFinished": "Lessons finished",
+      "ofTarget": "{done} of {target}",
+      "countedNote": "Counted from the pilot's first day to its last, or to today. Learners in the classes now: {learners} · Classes: {classes}",
+      "editTitle": "Edit the plan",
+      "editHelp": "The organisation sees this plan on its page and in its pilot report.",
+      "statusLabel": "Status",
+      "startLabel": "First day",
+      "endLabel": "Last day",
+      "goalLabel": "Goals",
+      "goalHelp": "What you agreed, in a sentence or two. No learners' names.",
+      "targetSessions": "Sessions planned",
+      "targetLearners": "Learners expected",
+      "targetLessons": "Lessons to finish",
+      "save": "Save plan",
+      "saved": "Plan saved.",
+      "invalid": "Check the dates and numbers. The last day can't be before the first."
+    },
+    "sessions": {
+      "title": "Sessions",
+      "intro": "After each session, write down what you did. Your organisation and the Thinkerwell team read it, and it helps us fix what got in the way.",
+      "programIntro": "What your teachers wrote after each session. You can delete one.",
+      "adminNote": "Written by teachers. Only the organisation or its teachers can delete one.",
+      "logged": "Sessions you logged",
+      "formHelp": "Don't write learners' names.",
+      "date": "Date",
+      "cameLabel": "How many learners came",
+      "cameHelp": "A number. Leave it empty if you didn't count.",
+      "lessonsLabel": "Lessons used",
+      "chooseLesson": "Choose a lesson",
+      "lessonOption": "Lesson {number}: {title}",
+      "addLesson": "Add lesson",
+      "removeLesson": "Remove",
+      "removeLessonLabel": "Remove {title}",
+      "wentWellLabel": "What went well",
+      "problemsLabel": "What got in the way",
+      "wentWell": "Went well:",
+      "problems": "Got in the way:",
+      "save": "Save session",
+      "saving": "Saving…",
+      "saved": "Session on {date} saved.",
+      "invalid": "Check the date and the number. The date can't be in the future.",
+      "none": "No sessions logged yet.",
+      "attended": {
+        "one": "{count} learner came",
+        "other": "{count} learners came"
+      },
+      "attendedUnknown": "Number of learners not given",
+      "remove": "Delete session",
+      "removeQuestion": "Delete the session on {date}? This can't be undone."
+    },
+    "changes": {
+      "title": "What Thinkerwell changed",
+      "adminTitle": "What we changed for them",
+      "date": "Date",
+      "noteLabel": "What changed",
+      "noteHelp": "The organisation sees this. For example: Lesson 3's reading is shorter.",
+      "add": "Add change",
+      "invalid": "Write what changed and choose a date.",
+      "none": "Nothing yet.",
+      "remove": "Delete",
+      "removeQuestion": "Delete this change from the list?"
+    },
+    "report": {
+      "open": "Pilot report",
+      "eyebrow": "Thinkerwell · Pilot report",
+      "title": "{name}: pilot report",
+      "goal": "Goals:",
+      "print": "Print",
+      "privacy": "Counts, and notes teachers wrote. No learner's writing, answers, scores or recordings."
+    },
+    "usage": {
+      "programTitle": "How your learners use Thinkerwell",
+      "adminTitle": "How their learners use Thinkerwell",
+      "intro": "Counts for these classes only, never names. A learner who stopped sharing isn't counted."
     }
   },
   "worldHistory": {

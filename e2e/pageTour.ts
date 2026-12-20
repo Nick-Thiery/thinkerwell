@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { expect, type Page } from '@playwright/test';
 import { COURSES } from '../src/content/courses';
-import { FAKE_KEY, standInForClasses } from './classesFake';
+import { FAKE_KEY, FAKE_ORG, standInForClasses } from './classesFake';
 import { finishLessonViaReflect, L10, nextButton } from './lessonHelpers';
 import { uiPattern, uiText, type TestLocale, type UiParams, type UiText } from './uiText';
 import { fakeVoices } from './voiceFake';
@@ -442,6 +442,21 @@ export const pageTour: TourStop[] = [
     go: async (page, { ui }) => {
       await page.goto(`/admin#key=${FAKE_KEY}`);
       await expect(page.getByRole('heading', { name: ui('classViews.admin.orgsTitle') })).toBeVisible();
+    },
+  },
+  {
+    // An organisation's pilot on the admin dashboard: the plan to edit, what we changed, its sessions and numbers.
+    name: 'class view: a pilot on the admin dashboard',
+    go: async (page, { ui }) => {
+      await page.getByRole('button', { name: ui('classViews.pilot.openLabel', { name: FAKE_ORG }) }).click();
+      await expect(page.getByRole('heading', { name: ui('classViews.pilot.editTitle') })).toBeVisible();
+    },
+  },
+  {
+    name: 'class view: a pilot report',
+    go: async (page, { ui }) => {
+      await page.getByRole('button', { name: ui('classViews.report.open') }).click();
+      await expect(page.getByRole('heading', { level: 1, name: ui('classViews.report.title', { name: FAKE_ORG }) })).toBeVisible();
     },
   },
   {

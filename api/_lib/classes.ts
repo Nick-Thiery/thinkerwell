@@ -8,11 +8,16 @@
  *
  * With a secret link's key as `Authorization: Bearer <key>`:
  *
- *   teacher (a class's key)       GET ?action=class; POST class.removeLearner
- *   organisation (its key)        GET ?action=program, ?action=program.class&id=; POST program.createClass,
- *                                 program.newTeacherLink, program.renameClass, program.archiveClass, program.removeLearner
- *   Thinkerwell (CLASSES_ADMIN_TOKEN)  GET ?action=admin, ?action=admin.org&id=, ?action=admin.class&id= (no names);
- *                                 POST admin.createOrg, admin.newOrgLink, admin.setOrgEnabled
+ *   teacher (a class's key)       GET ?action=class, ?action=class.sessions; POST class.removeLearner,
+ *                                 class.addSession, class.removeSession
+ *   organisation (its key)        GET ?action=program, ?action=program.class&id=, ?action=program.pilot,
+ *                                 ?action=program.usage, ?action=program.snapshot; POST program.createClass,
+ *                                 program.newTeacherLink, program.renameClass, program.archiveClass, program.removeLearner,
+ *                                 program.removeSession
+ *   Thinkerwell (CLASSES_ADMIN_TOKEN)  GET ?action=admin, ?action=admin.org&id=, ?action=admin.class&id= (no names),
+ *                                 ?action=admin.pilot&id=, ?action=admin.usage&id=, ?action=admin.snapshot;
+ *                                 POST admin.createOrg, admin.newOrgLink, admin.setOrgEnabled, admin.setPilot,
+ *                                 admin.addChange, admin.removeChange
  *
  * Answers 503 until DATABASE_URL and CLASSES_ADMIN_TOKEN are both set, and
  * nothing is kept about anyone until Thinkerwell makes an organisation, it
@@ -21,7 +26,17 @@
  * memory, only to count its requests.
  */
 import { createHash, randomBytes, randomInt, timingSafeEqual } from 'node:crypto';
-import { CLASS_CODE_ALPHABET, CLASS_CODE_PATTERN, MAX_SYNC_BYTES, checkSyncRequest, cleanName, type SyncOutcome } from '../../src/classes/protocol.js';
+import {
+  CLASS_CODE_ALPHABET,
+  CLASS_CODE_PATTERN,
+  MAX_SYNC_BYTES,
+  checkPilotChange,
+  checkPilotPlan,
+  checkSession,
+  checkSyncRequest,
+  cleanName,
+  type SyncOutcome,
+} from '../../src/classes/protocol.js';
 import type { ClassesDb } from './classesDb.js';
 import { isCrossSite, json, readLimitedText } from './http.js';
 
@@ -244,6 +259,24 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       return learnerId && (await db.removeFromClass(who.classId, learnerId)) ? json(200, { removed: true }) : notFound();
     }
 
+    case 'GET class.sessions': {
+      if (who.kind !== 'teacher') break;
+      return json(200, { sessions: await db.sessions(who.classId) });
+    }
+    case 'POST class.addSession': {
+      // A session the teacher logged: a date, a number, lessons and two short notes; never learners' names (the form asks).
+      if (who.kind !== 'teacher') break;
+      const session = checkSession(body, now.toISOString().slice(0, 10));
+      if (!session) return json(400, { error: 'invalid' });
+      const saved = await db.addSession(who.classId, session);
+      return saved ? json(200, saved) : notFound();
+    }
+    case 'POST class.removeSession': {
+      if (who.kind !== 'teacher') break;
+      const sessionId = id(body.sessionId);
+      return sessionId && (await db.removeSession({ classId: who.classId }, sessionId)) ? json(200, { removed: true }) : notFound();
+    }
+
     case 'GET program': {
       if (who.kind !== 'program') break;
       return json(200, await db.program(who.orgId, now));
@@ -253,6 +286,21 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       if (who.kind !== 'program') break;
       const month = snapshotMonth(url.searchParams.get('month'), now);
       return month ? json(200, await db.snapshot(who.orgId, month, now)) : notFound();
+    }
+    case 'GET program.pilot': {
+      if (who.kind !== 'program') break;
+      const report = await db.pilotReport(who.orgId, now);
+      return report ? json(200, report) : notFound();
+    }
+    case 'GET program.usage': {
+      // The organisation's own learners only; counts, never names.
+      if (who.kind !== 'program') break;
+      return json(200, await db.usage(who.orgId, now));
+    }
+    case 'POST program.removeSession': {
+      if (who.kind !== 'program') break;
+      const sessionId = id(body.sessionId);
+      return sessionId && (await db.removeSession({ orgId: who.orgId }, sessionId)) ? json(200, { removed: true }) : notFound();
     }
     case 'GET program.class': {
       const classId = await theirClass(url.searchParams.get('id'));
@@ -323,6 +371,41 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       // No names, ever, on the admin dashboard.
       const detail = classId ? await db.classDetail(classId, false) : null;
       return detail ? json(200, detail) : notFound();
+    }
+    case 'GET admin.pilot': {
+      if (who.kind !== 'admin') break;
+      const orgId = id(url.searchParams.get('id'));
+      const report = orgId ? await db.pilotReport(orgId, now) : null;
+      return report ? json(200, report) : notFound();
+    }
+    case 'GET admin.usage': {
+      if (who.kind !== 'admin') break;
+      const orgId = id(url.searchParams.get('id'));
+      if (!orgId || !(await db.program(orgId, now))) return notFound();
+      return json(200, await db.usage(orgId, now));
+    }
+    case 'POST admin.setPilot': {
+      if (who.kind !== 'admin') break;
+      const orgId = id(body.orgId);
+      const plan = checkPilotPlan(body);
+      if (!orgId) return notFound();
+      if (!plan) return json(400, { error: 'invalid' });
+      return (await db.setPilot(orgId, plan, now)) ? json(200, { saved: true }) : notFound();
+    }
+    case 'POST admin.addChange': {
+      if (who.kind !== 'admin') break;
+      const orgId = id(body.orgId);
+      const change = checkPilotChange(body);
+      if (!orgId) return notFound();
+      if (!change) return json(400, { error: 'invalid' });
+      const saved = await db.addPilotChange(orgId, change);
+      return saved ? json(200, saved) : notFound();
+    }
+    case 'POST admin.removeChange': {
+      if (who.kind !== 'admin') break;
+      const orgId = id(body.orgId);
+      const changeId = id(body.changeId);
+      return orgId && changeId && (await db.removePilotChange(orgId, changeId)) ? json(200, { removed: true }) : notFound();
     }
     case 'POST admin.createOrg': {
       if (who.kind !== 'admin') break;

@@ -97,4 +97,48 @@ create table if not exists cv_removed (
   id          uuid primary key,
   removed_at  timestamptz not null default now()
 );
+
+-- Pilots (December 2026): what Thinkerwell agreed with an organisation, kept
+-- by Thinkerwell on the admin dashboard and shown read-only to the
+-- organisation. Nothing about a learner.
+create table if not exists cv_pilots (
+  org_id           uuid primary key references cv_orgs (id) on delete cascade,
+  status           text not null default 'planned' check (status in ('planned', 'running', 'finished')),
+  starts_on        date,
+  ends_on          date,
+  goal             text not null default '' check (char_length(goal) <= 600),
+  target_sessions  integer check (target_sessions between 0 and 1000),
+  target_learners  integer check (target_learners between 0 and 10000),
+  target_lessons   integer check (target_lessons between 0 and 100000),
+  updated_at       timestamptz not null default now()
+);
+
+-- What Thinkerwell changed for an organisation during its pilot (a lesson
+-- made shorter, a translation fixed): written by Thinkerwell, shown to the
+-- organisation and in its pilot report.
+create table if not exists cv_pilot_changes (
+  id           uuid primary key default gen_random_uuid(),
+  org_id       uuid not null references cv_orgs (id) on delete cascade,
+  happened_on  date not null,
+  note         text not null check (char_length(note) between 1 and 600),
+  created_at   timestamptz not null default now()
+);
+create index if not exists cv_pilot_changes_org_idx on cv_pilot_changes (org_id, happened_on);
+
+-- Sessions a teacher logged for their class: the date, how many learners
+-- came (a number, never names), the lessons used, and two short notes for
+-- Thinkerwell (what worked, what got in the way). The form asks teachers not
+-- to write learners' names. Seen by the class's teacher, its organisation
+-- and Thinkerwell; deleted by the teacher or the organisation.
+create table if not exists cv_sessions (
+  id          uuid primary key default gen_random_uuid(),
+  class_id    uuid not null references cv_classes (id) on delete cascade,
+  held_on     date not null,
+  attended    integer check (attended between 0 and 500),
+  lesson_ids  text[] not null default '{}',
+  went_well   text not null default '' check (char_length(went_well) <= 1000),
+  problems    text not null default '' check (char_length(problems) <= 1000),
+  created_at  timestamptz not null default now()
+);
+create index if not exists cv_sessions_class_idx on cv_sessions (class_id, held_on);
 `;
