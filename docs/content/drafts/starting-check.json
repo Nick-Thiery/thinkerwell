@@ -11,89 +11,196 @@
     {
       "id": "start-01",
       "skill": "vocabulary",
-      "stimulus": { "type": "text", "title": "A made-up town", "body": "Many people in Hillside grow vegetables. They sell the extra vegetables at the market every week." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up town",
+        "body": "Many people in Hillside grow vegetables. They sell the extra vegetables at the market every week."
+      },
       "question": "What does \"extra\" mean here?",
       "options": [
-        { "text": "More than they need", "correct": true },
-        { "text": "Very fresh", "correct": false },
-        { "text": "Too small to eat", "correct": false }
+        {
+          "text": "More than they need",
+          "correct": true
+        },
+        {
+          "text": "Very fresh",
+          "correct": false
+        },
+        {
+          "text": "Too small to eat",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-02",
       "skill": "vocabulary",
-      "stimulus": { "type": "text", "title": "A made-up school", "body": "The school has a rule: the youngest children eat first. Everyone follows the rule, even the teachers." },
-      "question": "Which word means the same as \"rule\" here?",
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up school",
+        "body": "The school has a rule: the youngest children eat first. Everyone follows the rule, even the teachers."
+      },
+      "question": "What does \"rule\" mean here?",
       "options": [
-        { "text": "Something everyone agrees to do", "correct": true },
-        { "text": "A kind of food", "correct": false },
-        { "text": "A place to eat", "correct": false }
+        {
+          "text": "Something everyone agrees to do",
+          "correct": true
+        },
+        {
+          "text": "A kind of food",
+          "correct": false
+        },
+        {
+          "text": "A place to eat",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-03",
       "skill": "understand",
-      "stimulus": { "type": "text", "title": "A made-up village", "body": "Long ago, people in Riverbend moved their houses up the hill. Every year the river flooded the low land. On the hill, their houses stayed dry." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up village",
+        "body": "Long ago, people in Riverbend moved their houses up the hill. Every year the river flooded the low land. On the hill, their houses stayed dry."
+      },
       "question": "Why did people move their houses?",
       "options": [
-        { "text": "To keep their houses safe from floods", "correct": true },
-        { "text": "To be closer to the river", "correct": false },
-        { "text": "Because the hill had more shops", "correct": false }
+        {
+          "text": "To keep their houses safe from floods",
+          "correct": true
+        },
+        {
+          "text": "To be closer to the river",
+          "correct": false
+        },
+        {
+          "text": "Because the hill had more shops",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-04",
       "skill": "understand",
-      "stimulus": { "type": "text", "title": "A made-up market", "body": "At the Sunday market, people swap things. Ana swaps eggs for bread. Tomas swaps a basket he made for some fruit. Nobody uses money." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up market",
+        "body": "At the Sunday market, people swap things. Ana swaps eggs for bread. Tomas swaps a basket he made for some fruit. Nobody uses money."
+      },
       "question": "What is the main idea?",
       "options": [
-        { "text": "People at the market swap goods without money", "correct": true },
-        { "text": "Ana does not like eggs", "correct": false },
-        { "text": "The market only opens on Sundays", "correct": false }
+        {
+          "text": "People at the market swap goods without money",
+          "correct": true
+        },
+        {
+          "text": "Ana does not like eggs",
+          "correct": false
+        },
+        {
+          "text": "Tomas cannot make baskets",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-05",
       "skill": "evidence",
-      "stimulus": { "type": "items", "title": "Two made-up sources about an old school", "items": ["A photo shows a small school with about 20 children.", "A letter says: \"Our new school opened this year.\""] },
+      "stimulus": {
+        "type": "items",
+        "title": "Two made-up sources about Hilltop School",
+        "items": [
+          "A photo labelled \"Hilltop School, 1990\" shows a small school with about 20 children.",
+          "A letter from 1990 says: \"Hilltop School opened this year.\""
+        ]
+      },
       "question": "What can you say by using both sources?",
       "options": [
-        { "text": "A new school opened, with about 20 children", "correct": true },
-        { "text": "Every child loved going to the school", "correct": false },
-        { "text": "The school is still open today", "correct": false }
+        {
+          "text": "Hilltop School was new and small in 1990",
+          "correct": true
+        },
+        {
+          "text": "Every child loved going to the school",
+          "correct": false
+        },
+        {
+          "text": "Hilltop School is still open today",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-06",
       "skill": "evidence",
-      "stimulus": { "type": "text", "title": "A made-up cup in a museum", "body": "An old cup has a crack. Someone glued the crack closed." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up cup in a museum",
+        "body": "An old cup has a crack. Someone glued the crack closed."
+      },
       "question": "Which sentence is something you can see, not a guess?",
       "options": [
-        { "text": "The cup has a crack that was glued", "correct": true },
-        { "text": "The owner loved this cup", "correct": false },
-        { "text": "A child broke the cup", "correct": false }
+        {
+          "text": "The cup has a crack that was glued",
+          "correct": true
+        },
+        {
+          "text": "The owner loved this cup",
+          "correct": false
+        },
+        {
+          "text": "A child broke the cup",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-07",
       "skill": "apply",
-      "stimulus": { "type": "text", "title": "A made-up problem", "body": "In a small town, the only path to the school is very dark at night. Some learners walk home late." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up problem",
+        "body": "In a small town, the only path to the school is very dark at night. Some learners walk home late."
+      },
       "question": "What is the best first step to help?",
       "options": [
-        { "text": "Ask the people who use the path what would help", "correct": true },
-        { "text": "Close the school", "correct": false },
-        { "text": "Tell the learners to walk faster", "correct": false }
+        {
+          "text": "Ask the people who use the path what would help",
+          "correct": true
+        },
+        {
+          "text": "Close the school",
+          "correct": false
+        },
+        {
+          "text": "Tell the learners to walk faster",
+          "correct": false
+        }
       ]
     },
     {
       "id": "start-08",
       "skill": "apply",
-      "stimulus": { "type": "text", "title": "A made-up post", "body": "A post says: \"The clinic is closed tomorrow.\" It has no name, no date and an old photo." },
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up post",
+        "body": "A post says: \"The clinic is closed tomorrow.\" It has no name, no date and an old photo."
+      },
       "question": "What should you do before you share it?",
       "options": [
-        { "text": "Check who posted it and when", "correct": true },
-        { "text": "Share it quickly so everyone knows", "correct": false },
-        { "text": "Add your own photo to it", "correct": false }
+        {
+          "text": "Check who posted it and when",
+          "correct": true
+        },
+        {
+          "text": "Share it quickly so everyone knows",
+          "correct": false
+        },
+        {
+          "text": "Add your own photo to it",
+          "correct": false
+        }
       ]
     }
   ],
@@ -101,5 +208,6 @@
     "Justin and a teacher review the 8 questions (accuracy, level, that the right answer is the only right one)",
     "move to content/start/check.json with a schema and checker (QUIZ_SPEC.md rules), translated into id, ms, vi and th",
     "build the page (PERSONALIZATION_SPEC.md 8, step 6: DB_VERSION 3, startingChecks store, work file version 2)"
-  ]
+  ],
+  "checked": "21 December 2026, by Claude: start-02's question asked for a word but the options are phrases; start-04 had a wrong option that the example made true; start-05's two sources did not clearly name the same school."
 }
