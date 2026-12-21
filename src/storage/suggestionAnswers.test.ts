@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { describe, expect, it } from 'vitest';
-import { mergeSuggestionAnswers, planImport } from './mergeWork';
+import { mergeStartingCheck, mergeSuggestionAnswers, planImport } from './mergeWork';
 import type { Learner } from './types';
 import { buildWorkFile, checkWorkFile, serialiseWorkFile, type KnownContent } from './workFile';
 
@@ -72,5 +72,45 @@ describe('"My words" in the work file', () => {
     const { emptyProgress } = await import('./store');
     const base = { ...emptyProgress(BASE.id, 'towns-near-rivers'), startedAt: '2026-12-01T00:00:00.000Z', updatedAt: '2026-12-01T00:00:00.000Z' };
     expect(mergeProgress({ ...base, wordsOpened: [0, 3] }, { ...base, wordsOpened: [1, 3] }).wordsOpened).toEqual([0, 1, 3]);
+  });
+});
+
+describe('the starting check in the work file', () => {
+  const first = { answers: { 'start-01': 0, 'start-02': 2 }, finishedAt: '2026-12-02T08:00:00.000Z' };
+  const second = { answers: { 'start-01': 1 }, finishedAt: '2026-12-09T08:00:00.000Z' };
+  const third = { answers: {}, finishedAt: '2026-12-15T08:00:00.000Z' };
+
+  it('is kept when saved and loaded', () => {
+    const record = { first, latest: second, attempts: 2 };
+    const check = load({ ...BASE, startingCheck: record });
+    expect(check.ok && check.file.learners[0]!.learner.startingCheck).toEqual(record);
+  });
+
+  it('refuses a file with a wrong question id, answer, date or count', () => {
+    for (const bad of [
+      { first: { ...first, answers: { 'history-01': 0 } }, latest: second, attempts: 2 },
+      { first: { ...first, answers: { 'start-01': 12 } }, latest: second, attempts: 2 },
+      { first: { ...first, finishedAt: 'yesterday' }, latest: second, attempts: 2 },
+      { first, latest: second, attempts: 0 },
+      { first, attempts: 1 },
+    ]) {
+      const check = load({ ...BASE, startingCheck: bad });
+      expect(check.ok, JSON.stringify(bad)).toBe(false);
+    }
+  });
+
+  it('merges the earlier first attempt, the later latest one and the larger count', () => {
+    expect(mergeStartingCheck({ first: second, latest: second, attempts: 1 }, { first, latest: third, attempts: 2 })).toEqual({ first, latest: third, attempts: 2 });
+    expect(mergeStartingCheck(undefined, { first, latest: first, attempts: 1 })).toEqual({ first, latest: first, attempts: 1 });
+    expect(mergeStartingCheck(undefined, undefined)).toBeUndefined();
+  });
+
+  it('updates a learner already on the device', () => {
+    const plan = planImport(
+      [{ learner: { ...BASE, startingCheck: { first, latest: third, attempts: 3 } }, progress: [], quizAttempts: [] }],
+      new Map([[BASE.id, { learner: { ...BASE, startingCheck: { first: second, latest: second, attempts: 1 } }, progress: [], quizAttempts: [] }]]),
+    );
+    expect(plan.learners[0]?.startingCheck).toEqual({ first, latest: third, attempts: 3 });
+    expect(plan.summary.updated.map((l) => l.id)).toEqual([BASE.id]);
   });
 });

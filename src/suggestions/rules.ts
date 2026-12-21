@@ -65,3 +65,12 @@ export const WORD_FIRST_AFTER_DAYS = 1;
 export const WORD_INTERVAL_DAYS = [1, 3, 7, 16, 60] as const;
 /** Words shown at one sitting, at most. */
 export const WORDS_PER_SITTING = 5;
+
+/**
+ * The optional starting check (8 questions, 2 per skill): right on this many
+ * or fewer, the end of the check suggests Simpler reading to begin with
+ * (about what guessing gives, 8 x 1/3). Its answers also count for the
+ * skills, like a section check's.
+ */
+export const START_SIMPLER_AT_MOST = 3;
+

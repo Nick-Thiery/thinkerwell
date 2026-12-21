@@ -1,3 +1,4 @@
+import { STARTING_CHECK_KEY } from './startingCheckKey';
 import type { LearnerWork } from '../storage';
 import type { ReadingLevel } from '../storage/types';
 import type { SkillContent } from './observations';
@@ -17,6 +18,7 @@ export function teacherHints(work: LearnerWork, content: SkillContent, deviceLev
     quizzes: work.quizAttempts,
     content,
     readingLevel: work.learner.readingLevel ?? deviceLevel,
+    start: work.learner.startingCheck ? { attempt: work.learner.startingCheck.latest, key: STARTING_CHECK_KEY } : undefined,
   });
   const hints: TeacherHint[] = [];
   for (const s of model.suggestions) {

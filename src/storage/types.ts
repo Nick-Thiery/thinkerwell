@@ -85,6 +85,26 @@ export interface Learner {
    * migration. In the work file; merged per word, the later due date winning.
    */
   words?: Record<string, WordReview>;
+  /**
+   * The optional starting check (src/suggestions/startingCheck.ts): the
+   * first and latest attempts, and how many there were. Missing until the
+   * learner finishes one; optional, so no migration. In the work file;
+   * merged by keeping the earlier first, the later latest and the larger
+   * count.
+   */
+  startingCheck?: StartingCheckRecord;
+}
+
+/** One finished starting check: the option chosen per question id (in the content file's order), and when. */
+export interface StartingCheckAttempt {
+  answers: Record<string, number>;
+  finishedAt: string;
+}
+
+export interface StartingCheckRecord {
+  first: StartingCheckAttempt;
+  latest: StartingCheckAttempt;
+  attempts: number;
 }
 
 /** Where one word stands in "My words": a box from 1 (new) to 5 (known), and when to see it again. */

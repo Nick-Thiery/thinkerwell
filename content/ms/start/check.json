@@ -1,0 +1,200 @@
+{
+  "$comment": "The starting check in this language, drafted by AI (Claude) on 21 December 2026 and not yet read by a native speaker. The same ids, skills and correct options as content/start/check.json.",
+  "questions": [
+    {
+      "id": "start-01",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Pekan rekaan",
+        "body": "Ramai orang di Hillside menanam sayur. Mereka menjual sayur yang lebih di pasar setiap minggu."
+      },
+      "question": "Apakah maksud \"yang lebih\" di sini?",
+      "options": [
+        {
+          "text": "Lebih daripada yang mereka perlukan",
+          "correct": true
+        },
+        {
+          "text": "Sangat segar",
+          "correct": false
+        },
+        {
+          "text": "Terlalu kecil untuk dimakan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-02",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Sekolah rekaan",
+        "body": "Sekolah itu ada satu peraturan: kanak-kanak yang paling kecil makan dahulu. Semua orang mengikut peraturan itu, termasuk guru-guru."
+      },
+      "question": "Apakah maksud \"peraturan\" di sini?",
+      "options": [
+        {
+          "text": "Sesuatu yang semua orang setuju untuk lakukan",
+          "correct": true
+        },
+        {
+          "text": "Sejenis makanan",
+          "correct": false
+        },
+        {
+          "text": "Tempat untuk makan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-03",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Kampung rekaan",
+        "body": "Dahulu, orang di Riverbend memindahkan rumah mereka ke atas bukit. Setiap tahun, sungai membanjiri tanah rendah. Di atas bukit, rumah mereka kekal kering."
+      },
+      "question": "Mengapakah orang memindahkan rumah mereka?",
+      "options": [
+        {
+          "text": "Supaya rumah mereka selamat daripada banjir",
+          "correct": true
+        },
+        {
+          "text": "Supaya lebih dekat dengan sungai",
+          "correct": false
+        },
+        {
+          "text": "Kerana bukit itu ada lebih banyak kedai",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-04",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Pasar rekaan",
+        "body": "Di pasar hari Ahad, orang bertukar-tukar barang. Ana menukar telur dengan roti. Tomas menukar bakul yang dibuatnya dengan buah. Tiada sesiapa menggunakan wang."
+      },
+      "question": "Apakah idea utamanya?",
+      "options": [
+        {
+          "text": "Orang di pasar bertukar barang tanpa wang",
+          "correct": true
+        },
+        {
+          "text": "Ana tidak suka telur",
+          "correct": false
+        },
+        {
+          "text": "Tomas tidak boleh membuat bakul",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-05",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Dua sumber rekaan tentang Sekolah Hilltop",
+        "items": [
+          "Sekeping gambar berlabel \"Sekolah Hilltop, 1990\" menunjukkan sebuah sekolah kecil dengan kira-kira 20 orang kanak-kanak.",
+          "Sepucuk surat dari tahun 1990 menyatakan: \"Sekolah Hilltop dibuka tahun ini.\""
+        ]
+      },
+      "question": "Apakah yang boleh kamu katakan dengan menggunakan kedua-dua sumber itu?",
+      "options": [
+        {
+          "text": "Sekolah Hilltop masih baharu dan kecil pada tahun 1990",
+          "correct": true
+        },
+        {
+          "text": "Setiap kanak-kanak suka pergi ke sekolah itu",
+          "correct": false
+        },
+        {
+          "text": "Sekolah Hilltop masih dibuka hari ini",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-06",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "text",
+        "title": "Cawan rekaan di muzium",
+        "body": "Sebiji cawan lama ada retakan. Seseorang telah menggam retakan itu."
+      },
+      "question": "Ayat manakah sesuatu yang boleh kamu nampak, bukan tekaan?",
+      "options": [
+        {
+          "text": "Cawan itu ada retakan yang telah digam",
+          "correct": true
+        },
+        {
+          "text": "Pemiliknya sayang akan cawan ini",
+          "correct": false
+        },
+        {
+          "text": "Seorang kanak-kanak memecahkan cawan itu",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-07",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Masalah rekaan",
+        "body": "Di sebuah pekan kecil, satu-satunya jalan ke sekolah sangat gelap pada waktu malam. Sesetengah pelajar pulang lewat."
+      },
+      "question": "Apakah langkah pertama yang terbaik untuk membantu?",
+      "options": [
+        {
+          "text": "Bertanya kepada orang yang menggunakan jalan itu apa yang boleh membantu",
+          "correct": true
+        },
+        {
+          "text": "Menutup sekolah",
+          "correct": false
+        },
+        {
+          "text": "Menyuruh pelajar berjalan lebih cepat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-08",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Hantaran rekaan",
+        "body": "Satu hantaran menyatakan: \"Klinik tutup esok.\" Hantaran itu tiada nama, tiada tarikh dan menggunakan gambar lama."
+      },
+      "question": "Apakah yang patut kamu lakukan sebelum berkongsi?",
+      "options": [
+        {
+          "text": "Semak siapa yang menghantarnya dan bila",
+          "correct": true
+        },
+        {
+          "text": "Kongsi dengan cepat supaya semua orang tahu",
+          "correct": false
+        },
+        {
+          "text": "Tambah gambarmu sendiri",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

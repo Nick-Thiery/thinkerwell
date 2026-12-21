@@ -325,3 +325,7 @@ With every card in ("My words" too), a first visit to the home page grows by 0.7
 ### Explain it another way
 
 21 December 2026. "Explain it another way" (`read.anotherWay`, `src/suggestions/AnotherWay.tsx`) adds a paragraph of about 60 words to each of Exploring Our World's 24 lessons, in English, Indonesian, Malay, Vietnamese and Thai. The lessons are in the offline copy so the paragraph has to be too: the precache grows from 1,545.8 kB to 1,559.1 kB with Brotli, almost all of it this text (the card's code and words are a few hundred bytes, and its words are in the lazily loaded `suggestions` group). The budget in `e2e/build-output.spec.ts` goes from 1,548 kB to 1,562 kB. A first visit to the home page grows by 0.1 kB, to 233.6 kB, under its 234.0 kB budget: the card's rules in the one stylesheet.
+
+### Starting check
+
+21 December 2026. The optional starting check (`/start-check`, `src/suggestions/StartingCheckPage.tsx`) adds its page and its 8 questions in five languages (`content/start/check.json` and each translated copy) to the lessons chunk, the Home offer as a small chunk of its own, and its answer key to the Suggestions' shared code. Everything has to work offline, so it is all precached: the precache grows from 1,559.1 kB to 1,568.6 kB with Brotli, and the budget in `e2e/build-output.spec.ts` goes from 1,562 kB to 1,572 kB. Its words are in the lazily loaded `suggestions` group, so a first visit doesn't change.
