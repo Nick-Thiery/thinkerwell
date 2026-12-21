@@ -1027,11 +1027,6 @@
             "failed": "The work couldn't be loaded, so nothing changed on this device. Try again."
           }
         }
-      },
-      "suggestions": {
-        "title": "Suggestions",
-        "show": "Show suggestions to learners",
-        "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
       }
     },
     "about": {
@@ -2400,6 +2395,11 @@
       "keepSimpler": "Stay with Simpler",
       "whyTricky": "Suggested because some quick-check questions in your last 3 lessons were tricky.",
       "whyEasy": "Suggested because you got the quick checks right in your last 3 lessons."
+    },
+    "settings": {
+      "title": "Suggestions",
+      "show": "Show suggestions to learners",
+      "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
     }
   }
 }

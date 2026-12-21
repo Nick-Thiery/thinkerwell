@@ -1011,11 +1011,6 @@
             "failed": "Chưa nhập được bài làm, nên không có gì thay đổi trên thiết bị này. Thử lại."
           }
         }
-      },
-      "suggestions": {
-        "title": "Gợi ý",
-        "show": "Hiện gợi ý cho người học",
-        "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
       }
     },
     "about": {
@@ -2367,6 +2362,11 @@
       "keepSimpler": "Giữ mức Dễ hơn",
       "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
       "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
+    },
+    "settings": {
+      "title": "Gợi ý",
+      "show": "Hiện gợi ý cho người học",
+      "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
     }
   }
 }

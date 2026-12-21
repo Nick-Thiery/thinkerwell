@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { useI18n } from '../i18n';
+import { useSuggestionWords } from './useSuggestionWords';
 import { useLessonPlayer } from '../lesson/LessonPlayerContext';
 import { useLearnerSession } from '../session/LearnerSessionContext';
 import { getStore } from '../storage/store';
@@ -16,7 +16,7 @@ import { SuggestionCard } from './SuggestionCard';
  * saved lessons on this device; nothing is stored but their answer.
  */
 export function ReadingSuggestion() {
-  const { t } = useI18n();
+  const { t } = useSuggestionWords();
   const { readingLevel, setReadingLevel, settings, lesson } = useLessonPlayer();
   const { activeLearner, reloadLearners } = useLearnerSession();
   const [progress, setProgress] = useState<LessonProgress[] | null>(null);
