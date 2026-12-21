@@ -246,24 +246,23 @@ export function planImport(incoming: readonly LearnerWork[], onDevice: ReadonlyM
   return plan;
 }
 
-/** A learner's answers to suggestions from both sides: per suggestion, the later answer. Undefined when neither has any. */
-export function mergeSuggestionAnswers(device: Learner['suggestions'], file: Learner['suggestions']): Learner['suggestions'] {
+/** Per key, the entry from either side with the later value of `field` (an ISO time). Undefined when neither side has any. */
+function laterPerKey<T extends Record<K, string>, K extends string>(
+  device: Readonly<Record<string, T>> | undefined,
+  file: Readonly<Record<string, T>> | undefined,
+  field: K,
+): Record<string, T> | undefined {
   if (!device && !file) return undefined;
-  const merged = { ...(device ?? {}) };
-  for (const [key, answer] of Object.entries(file ?? {})) {
+  const merged = { ...device };
+  for (const [key, entry] of Object.entries(file ?? {})) {
     const here = merged[key];
-    if (!here || answer.at > here.at) merged[key] = answer;
+    if (!here || entry[field] > here[field]) merged[key] = entry;
   }
   return merged;
 }
 
-/** "My words" from both sides: per word, the review with the later due date. Undefined when neither has any. */
-export function mergeWordReviews(device: Learner['words'], file: Learner['words']): Learner['words'] {
-  if (!device && !file) return undefined;
-  const merged = { ...(device ?? {}) };
-  for (const [key, review] of Object.entries(file ?? {})) {
-    const here = merged[key];
-    if (!here || review.due > here.due) merged[key] = review;
-  }
-  return merged;
-}
+/** A learner's answers to suggestions from both sides: per suggestion, the later answer. */
+export const mergeSuggestionAnswers = (device: Learner['suggestions'], file: Learner['suggestions']) => laterPerKey(device, file, 'at');
+
+/** "My words" from both sides: per word, the review with the later due date. */
+export const mergeWordReviews = (device: Learner['words'], file: Learner['words']) => laterPerKey(device, file, 'due');
