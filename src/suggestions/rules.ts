@@ -44,3 +44,15 @@ export const STANDARD_AT_LEAST = 5;
 
 /** After an answer ("Use it" or "No thanks"), the same suggestion waits until this many more lessons are finished. */
 export const HOLD_LESSONS = 3;
+
+/**
+ * "My words" (spaced repetition, Leitner boxes): a word first comes back a
+ * day after the lesson where it was opened; each "I knew it" moves it up a
+ * box and further away, "Not yet" back to box 1 and tomorrow. Box 5 means
+ * known: it doesn't come back for a long while.
+ */
+export const WORD_FIRST_AFTER_DAYS = 1;
+/** Days until the next review after reaching box 1, 2, 3, 4 and 5. */
+export const WORD_INTERVAL_DAYS = [1, 3, 7, 16, 60] as const;
+/** Words shown at one sitting, at most. */
+export const WORDS_PER_SITTING = 5;

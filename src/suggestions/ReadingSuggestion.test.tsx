@@ -98,3 +98,19 @@ describe('the reading-level suggestion', () => {
     expect(screen.queryByText(/reading\?/)).not.toBeInTheDocument();
   });
 });
+
+describe('My words: the glossary words a learner opens', () => {
+  it('are saved with the lesson, by their index in the glossary, once each', async () => {
+    const user = userEvent.setup();
+    const store = await getStore();
+    const learner = await store.addLearner({ name: 'Amina', colour: 'lemon' });
+    await store.setCurrentLearnerId(learner.id);
+    renderRead();
+    const term = (await screen.findAllByRole('button', { name: /fertile/ }))[0]!;
+    await user.click(term);
+    await user.click(term);
+    await user.click(term);
+    const index = L10.read.glossary.findIndex((e) => e.word === 'fertile');
+    await waitFor(async () => expect((await store.getProgress(learner.id, L10.id))?.wordsOpened).toEqual([index]));
+  });
+});

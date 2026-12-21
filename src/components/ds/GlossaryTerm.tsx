@@ -15,6 +15,8 @@ export interface GlossaryTermProps {
   listening?: boolean;
   /** Not in the design-system docs: the word's meaning in the learner's own language (DefinitionCard). */
   meaning?: DefinitionCardProps['meaning'];
+  /** Not in the design-system docs: called each time the learner opens the meaning ("My words", src/suggestions/). */
+  onOpen?: () => void;
   children: ReactNode;
 }
 
@@ -24,7 +26,7 @@ export interface GlossaryTermProps {
  * Escape, an outside click or the popover's own close button closes it
  * again and returns focus to the trigger.
  */
-export function GlossaryTerm({ word, definition, example, open, onListen, listening, meaning, children }: GlossaryTermProps) {
+export function GlossaryTerm({ word, definition, example, open, onListen, listening, meaning, onOpen, children }: GlossaryTermProps) {
   const [isOpen, setIsOpen] = useState(!!open);
   const wrapRef = useRef<HTMLSpanElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -94,7 +96,10 @@ export function GlossaryTerm({ word, definition, example, open, onListen, listen
         className="tw-term"
         aria-expanded={isOpen}
         aria-controls={isOpen ? popoverId : undefined}
-        onClick={() => setIsOpen((wasOpen) => !wasOpen)}
+        onClick={() => {
+          if (!isOpen) onOpen?.();
+          setIsOpen(!isOpen);
+        }}
       >
         {children}
       </button>

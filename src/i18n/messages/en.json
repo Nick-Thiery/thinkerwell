@@ -1954,7 +1954,7 @@
       "device1": "Saved work. Profiles, preferences, progress, journal responses and the latest speaking recording stay in the browser’s storage on the device (IndexedDB, with a few small settings in local storage). Nothing is uploaded, unless a learner joins an online class (above).",
       "device2": "Listen. It reads lessons aloud with recordings delivered with the site, or with a voice already on the device. No lesson text or learner writing is sent to a voice service.",
       "device3": "Record yourself. The microphone is used only when a learner taps Start. The clip stays on the device and is never uploaded.",
-      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, worked out on the device from a learner's quick checks. No language model is used and nothing is sent anywhere.",
+      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. No language model is used and nothing is sent anywhere.",
       "device5": "AI. No AI service receives learner information. The pretend tool in the Digital World course gives pre-written answers."
     },
     "services": {
@@ -2419,6 +2419,18 @@
         "evidence": "Suggested because a few questions about using evidence were tricky.",
         "apply": "Suggested because a few questions about using ideas in new places were tricky."
       }
+    },
+    "words": {
+      "title": "Words to practise",
+      "prompt": "Word {n} of {total}. Do you remember what it means?",
+      "from": "From Lesson {number}: {title}",
+      "show": "Show meaning",
+      "later": "Not now",
+      "howWell": "Did you know it?",
+      "knew": "I knew it",
+      "notYet": "Not yet",
+      "done": "That's all your words for now. They come back when it's time to practise them again.",
+      "close": "Close"
     },
     "settings": {
       "title": "Suggestions",

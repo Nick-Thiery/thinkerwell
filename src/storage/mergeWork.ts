@@ -9,7 +9,8 @@
  *   are in the file (name, colour, class code, reading level, language,
  *   created date), even if someone else here has the same name. A learner who is
  *   here keeps their details from this device; only their work is combined,
- *   and their answers to suggestions (per suggestion, the later answer wins).
+ *   and their answers to suggestions (per suggestion, the later answer wins)
+ *   and "My words" (per word, the later due date wins).
  *
  * Lesson work (one record per learner and lesson), when both have a record
  *   Nothing is lost. Stages done: every stage done on either side. Completed
@@ -167,6 +168,10 @@ export function mergeProgress(device: LessonProgress, file: LessonProgress): Les
   // The level Read was first finished at: this device's, else the file's.
   const readLevel = device.readLevel ?? file.readLevel;
   if (readLevel) merged.readLevel = readLevel;
+  // "My words": every word opened on either side.
+  if (device.wordsOpened || file.wordsOpened) {
+    merged.wordsOpened = [...new Set([...(device.wordsOpened ?? []), ...(file.wordsOpened ?? [])])].sort((a, b) => a - b);
+  }
   return merged;
 }
 
@@ -228,8 +233,11 @@ export function planImport(incoming: readonly LearnerWork[], onDevice: ReadonlyM
       changed = true;
     }
     const suggestions = mergeSuggestionAnswers(here.learner.suggestions, work.learner.suggestions);
-    if (suggestions && !sameData(suggestions, here.learner.suggestions ?? {})) {
-      plan.learners.push({ ...here.learner, suggestions });
+    const words = mergeWordReviews(here.learner.words, work.learner.words);
+    const suggestionsChanged = !!suggestions && !sameData(suggestions, here.learner.suggestions ?? {});
+    const wordsChanged = !!words && !sameData(words, here.learner.words ?? {});
+    if (suggestionsChanged || wordsChanged) {
+      plan.learners.push({ ...here.learner, ...(suggestions ? { suggestions } : {}), ...(words ? { words } : {}) });
       changed = true;
     }
     (changed ? plan.summary.updated : plan.summary.unchanged).push(here.learner);
@@ -245,6 +253,17 @@ export function mergeSuggestionAnswers(device: Learner['suggestions'], file: Lea
   for (const [key, answer] of Object.entries(file ?? {})) {
     const here = merged[key];
     if (!here || answer.at > here.at) merged[key] = answer;
+  }
+  return merged;
+}
+
+/** "My words" from both sides: per word, the review with the later due date. Undefined when neither has any. */
+export function mergeWordReviews(device: Learner['words'], file: Learner['words']): Learner['words'] {
+  if (!device && !file) return undefined;
+  const merged = { ...(device ?? {}) };
+  for (const [key, review] of Object.entries(file ?? {})) {
+    const here = merged[key];
+    if (!here || review.due > here.due) merged[key] = review;
   }
   return merged;
 }

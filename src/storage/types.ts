@@ -78,6 +78,19 @@ export interface Learner {
    * the later answer winning.
    */
   suggestions?: Record<string, SuggestionResponse>;
+  /**
+   * "My words" (src/suggestions/): each glossary word this learner reviewed,
+   * by "<lessonId>:<index>", with its box (1 to 5: how well they know it)
+   * and when it is next due. Missing until they review one; optional, so no
+   * migration. In the work file; merged per word, the later due date winning.
+   */
+  words?: Record<string, WordReview>;
+}
+
+/** Where one word stands in "My words": a box from 1 (new) to 5 (known), and when to see it again. */
+export interface WordReview {
+  box: number;
+  due: string;
 }
 
 /** A learner's answer to one suggestion. */
@@ -177,6 +190,13 @@ export interface LessonProgress {
    * (docs/content/PERSONALIZATION_SPEC.md); nothing shows it yet.
    */
   readLevel?: ReadingLevel;
+  /**
+   * The glossary words the learner opened in this lesson, by their index in
+   * read.glossary (the same in every language), for "My words"
+   * (src/suggestions/). Optional; no migration. In the work file, merged
+   * as the words opened on either side.
+   */
+  wordsOpened?: number[];
 }
 
 /** One go at a section check. */
