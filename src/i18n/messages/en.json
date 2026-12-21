@@ -2394,6 +2394,7 @@
       "useStandard": "Try Standard",
       "keepSimpler": "Stay with Simpler",
       "whyTricky": "Suggested because some quick-check questions in your last 3 lessons were tricky.",
+      "whyWords": "Suggested because some quick-check questions in your last 3 lessons were tricky, and some of your words need more practice.",
       "whyEasy": "Suggested because you got the quick checks right in your last 3 lessons."
     },
     "look": {
@@ -2423,7 +2424,7 @@
     "words": {
       "title": "Words to practise",
       "prompt": "Word {n} of {total}. Do you remember what it means?",
-      "from": "From Lesson {number}: {title}",
+      "from": "From {lesson}",
       "show": "Show meaning",
       "later": "Not now",
       "howWell": "Did you know it?",

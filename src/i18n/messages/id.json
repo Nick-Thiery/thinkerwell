@@ -2361,6 +2361,7 @@
       "useStandard": "Coba Standar",
       "keepSimpler": "Tetap Lebih mudah",
       "whyTricky": "Disarankan karena beberapa soal cek cepat di 3 pelajaran terakhirmu cukup sulit.",
+      "whyWords": "Disarankan karena beberapa soal cek cepat di 3 pelajaran terakhirmu cukup sulit, dan beberapa katamu perlu dilatih lagi.",
       "whyEasy": "Disarankan karena kamu menjawab cek cepat dengan benar di 3 pelajaran terakhirmu."
     },
     "look": {
@@ -2390,7 +2391,7 @@
     "words": {
       "title": "Kata untuk dilatih",
       "prompt": "Kata {n} dari {total}. Masih ingat artinya?",
-      "from": "Dari Pelajaran {number}: {title}",
+      "from": "Dari {lesson}",
       "show": "Tampilkan arti",
       "later": "Nanti saja",
       "howWell": "Apakah kamu tahu?",

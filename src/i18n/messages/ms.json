@@ -2361,6 +2361,7 @@
       "useStandard": "Cuba Biasa",
       "keepSimpler": "Kekal Lebih mudah",
       "whyTricky": "Dicadangkan kerana beberapa soalan semakan pantas dalam 3 pelajaran terakhir anda agak sukar.",
+      "whyWords": "Dicadangkan kerana beberapa soalan semakan pantas dalam 3 pelajaran terakhir anda agak sukar, dan beberapa perkataan anda perlu dilatih lagi.",
       "whyEasy": "Dicadangkan kerana anda menjawab semakan pantas dengan betul dalam 3 pelajaran terakhir anda."
     },
     "look": {
@@ -2390,7 +2391,7 @@
     "words": {
       "title": "Perkataan untuk dilatih",
       "prompt": "Perkataan {n} daripada {total}. Masih ingat maksudnya?",
-      "from": "Daripada Pelajaran {number}: {title}",
+      "from": "Daripada {lesson}",
       "show": "Tunjukkan maksud",
       "later": "Bukan sekarang",
       "howWell": "Adakah anda tahu?",

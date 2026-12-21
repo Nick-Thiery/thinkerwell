@@ -47,7 +47,7 @@ export interface ReadingResult {
 
 /** Why a suggestion is made, as data; one message per kind turns it into words. */
 export type SuggestionReason =
-  | { kind: 'reading-tricky'; lessonIds: string[] }
+  | { kind: 'reading-tricky'; lessonIds: string[]; /** True when missed words, not the quick checks alone, made the suggestion. */ words?: true }
   | { kind: 'reading-easy'; lessonIds: string[] }
   | { kind: 'skill-tricky'; skill: Skill; lessonId: string | null };
 

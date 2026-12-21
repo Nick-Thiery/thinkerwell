@@ -2361,6 +2361,7 @@
       "useStandard": "Thử mức Chuẩn",
       "keepSimpler": "Giữ mức Dễ hơn",
       "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
+      "whyWords": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó, và một số từ của bạn cần luyện thêm.",
       "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
     },
     "look": {
@@ -2390,7 +2391,7 @@
     "words": {
       "title": "Từ cần luyện",
       "prompt": "Từ {n} trên {total}. Bạn còn nhớ nghĩa của từ này không?",
-      "from": "Trong Bài {number}: {title}",
+      "from": "Trong {lesson}",
       "show": "Hiện nghĩa",
       "later": "Để sau",
       "howWell": "Bạn có biết không?",

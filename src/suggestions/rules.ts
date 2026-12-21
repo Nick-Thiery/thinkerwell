@@ -41,6 +41,14 @@ export const READING_LESSONS = 3;
 export const SIMPLER_AT_MOST = 2;
 /** Reading Simpler and right first time on this many or more of the 6: offer Standard. */
 export const STANDARD_AT_LEAST = 5;
+/**
+ * Words from "My words" the learner said "Not yet" to last time (in box 1
+ * after a review). With at least this many, Simpler is suggested a step
+ * sooner (at SIMPLER_AT_MOST_WITH_WORDS of the 6), and Standard is not
+ * offered until they come up a box.
+ */
+export const WORDS_MISSED = 3;
+export const SIMPLER_AT_MOST_WITH_WORDS = 3;
 
 /** After an answer ("Use it" or "No thanks"), the same suggestion waits until this many more lessons are finished. */
 export const HOLD_LESSONS = 3;
@@ -48,7 +56,8 @@ export const HOLD_LESSONS = 3;
 /**
  * "My words" (spaced repetition, Leitner boxes): a word first comes back a
  * day after the lesson where it was opened; each "I knew it" moves it up a
- * box and further away, "Not yet" back to box 1 and tomorrow. Box 5 means
+ * box and further away (a word never reviewed counts as box 1), "Not yet"
+ * back to box 1 and tomorrow. Box 5 means
  * known: it doesn't come back for a long while.
  */
 export const WORD_FIRST_AFTER_DAYS = 1;

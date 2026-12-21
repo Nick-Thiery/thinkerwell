@@ -136,7 +136,7 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
       {suggestionsOn ? (
         <Suspense fallback={null}>
           <LookAgainCard learner={learner} courseName={courseName} />
-          <MyWordsCard learner={learner} />
+          <MyWordsCard learner={learner} courseName={courseName} />
         </Suspense>
       ) : null}
 
