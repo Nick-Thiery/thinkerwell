@@ -115,6 +115,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Which idea starts by asking people and working together?",
         "options": [
           {
@@ -136,6 +137,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Why should the learners get permission before a clean-up?",
         "options": [
           {

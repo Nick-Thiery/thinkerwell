@@ -129,6 +129,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What does the bicycle trial show?",
         "options": [
           {
@@ -150,6 +151,7 @@
       },
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Why might a solar lamp fail to help some people?",
         "options": [
           {

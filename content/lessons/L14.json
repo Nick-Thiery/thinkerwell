@@ -116,6 +116,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Which idea changes the bridge itself to make it safer?",
         "options": [
           {
@@ -137,6 +138,7 @@
       },
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Why should Brookside use printed notices as well as phone alerts?",
         "options": [
           {

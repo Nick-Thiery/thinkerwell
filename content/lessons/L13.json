@@ -126,6 +126,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "Which Sunrise School record tells you about climate?",
         "options": [
           {
@@ -147,6 +148,7 @@
       },
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "Which of these is an adaptation to hot days?",
         "options": [
           {

@@ -107,6 +107,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Which question is best answered with evidence that scientists can measure?",
         "options": [
           {
@@ -128,6 +129,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "What does it mean to learn about origin accounts with respect?",
         "options": [
           {

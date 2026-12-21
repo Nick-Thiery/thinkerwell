@@ -118,6 +118,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "Which source is best for finding the price of rice?",
         "options": [
           {
@@ -139,6 +140,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Why do historians compare more than one source?",
         "options": [
           {

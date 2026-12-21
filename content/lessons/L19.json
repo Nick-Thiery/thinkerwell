@@ -113,6 +113,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Which change could help the member who finds meetings hard?",
         "options": [
           {
@@ -134,6 +135,7 @@
       },
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "Which change gives members more agency?",
         "options": [
           {

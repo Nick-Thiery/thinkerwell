@@ -114,6 +114,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "Which fact about the bag comes straight from the evidence?",
         "options": [
           {
@@ -135,6 +136,7 @@
       },
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What makes a museum label stronger?",
         "options": [
           {

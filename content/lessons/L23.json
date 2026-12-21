@@ -126,6 +126,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "Which post is the best one to trust about the centre tomorrow?",
         "options": [
           {
@@ -147,6 +148,7 @@
       },
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What is the main problem with Post C?",
         "options": [
           {

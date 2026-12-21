@@ -128,6 +128,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "What does scarcity mean?",
         "options": [
           {
@@ -149,6 +150,7 @@
       },
       {
         "type": "choice",
+        "skill": "apply",
         "question": "Noor practises English on Saturday. What is her opportunity cost?",
         "options": [
           {

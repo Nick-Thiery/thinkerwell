@@ -114,6 +114,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "Which of these is an observation?",
         "options": [
           {
@@ -135,6 +136,7 @@
       },
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What does the notebook add to what we know about the tin?",
         "options": [
           {
