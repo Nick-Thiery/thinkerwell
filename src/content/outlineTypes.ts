@@ -20,7 +20,18 @@ export interface OutlineSection {
   lessons: readonly number[];
   /** How many questions the section's check has, or null when the section has none. */
   checkQuestions: number | null;
+  /**
+   * The check's questions as the Suggestions read them (src/suggestions/),
+   * kept short because the outline is precached: one word per question, in
+   * order, of the skill's first letter (v, u, e, a), the index of the right
+   * option and the lesson number, as "e0.3". Question n's id is
+   * "<section>-<nn>" (the build checks it). Empty when there is no check.
+   */
+  checkSkills: string;
 }
+
+/** A check question's skill (src/content/quizSkills.ts). */
+export type OutlineSkill = 'vocabulary' | 'understand' | 'evidence' | 'apply';
 
 export interface OutlineLesson {
   id: string;
@@ -30,6 +41,8 @@ export interface OutlineLesson {
   estimatedMinutes: readonly [number, number];
   /** True when the lesson has a Watch step in English (a video); in a translated language it has none. */
   video: boolean;
+  /** The skill of each quick-check question by index, as its first letter (v, u, e, a), or "-" for a think question or an untagged one (src/suggestions/). */
+  checkSkills: string;
 }
 
 export interface CourseOutline {

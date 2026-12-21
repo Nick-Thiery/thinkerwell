@@ -2396,6 +2396,30 @@
       "whyTricky": "Suggested because some quick-check questions in your last 3 lessons were tricky.",
       "whyEasy": "Suggested because you got the quick checks right in your last 3 lessons."
     },
+    "look": {
+      "lessonName": "{course}, Lesson {number}: {title}",
+      "open": "Look again",
+      "noThanks": "No thanks",
+      "practice": "Or practise it in a new lesson: {lesson}",
+      "title": {
+        "vocabulary": "Worth another look: key words.",
+        "understand": "Worth another look: main ideas.",
+        "evidence": "Worth another look: using evidence.",
+        "apply": "Worth another look: using ideas in new places."
+      },
+      "why": {
+        "vocabulary": "Suggested because a few questions about key words were tricky, most recently in {lesson}.",
+        "understand": "Suggested because a few questions about main ideas were tricky, most recently in {lesson}.",
+        "evidence": "Suggested because a few questions about using evidence were tricky, most recently in {lesson}.",
+        "apply": "Suggested because a few questions about using ideas in new places were tricky, most recently in {lesson}."
+      },
+      "whyNoLesson": {
+        "vocabulary": "Suggested because a few questions about key words were tricky.",
+        "understand": "Suggested because a few questions about main ideas were tricky.",
+        "evidence": "Suggested because a few questions about using evidence were tricky.",
+        "apply": "Suggested because a few questions about using ideas in new places were tricky."
+      }
+    },
     "settings": {
       "title": "Suggestions",
       "show": "Show suggestions to learners",

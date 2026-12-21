@@ -11,6 +11,7 @@ import { Badge, Button, Icon, StageDots, type IconName } from '../../components/
 import { useI18n, type MessageKey } from '../../i18n';
 import { useLearnerSession } from '../../session';
 import { stagesDoneForLesson, type Learner, type ProgressByLessonId } from '../../storage';
+import { useSuggestionsOn } from '../../suggestions/useSuggestionsOn';
 import { courseCount, homeTarget, latestWriting, platformCount, type PlatformCourse } from './platformProgress';
 
 /** Each course's one-line description in "Your courses" (the handoff of December 2026). */
@@ -27,6 +28,8 @@ const COURSE_DESCRIPTIONS: Readonly<Record<string, MessageKey>> = {
 const OfflineStatus = lazy(() => import('./OfflineStatus'));
 // Joining an online class (docs/notes/online-classes.md), with its own words: loaded after the first paint too.
 const ClassCard = lazy(() => import('../../classes/ClassCard'));
+// "Worth another look" (src/suggestions/), loaded only where Settings turned Suggestions on: it reads the lessons' skills.
+const LookAgainCard = lazy(() => import('../../suggestions/LookAgainCard'));
 
 const MASCOT_SRC = '/images/thinkerwell-mascot-transparent.png';
 
@@ -58,6 +61,7 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
   const named = useNamed();
   const { previewCourses } = useLearnerSession();
   const hasLanguageChoice = useHasLanguageChoice();
+  const suggestionsOn = useSuggestionsOn();
   const coursesRef = useId();
 
   const ourWorldTitle = catalog.getCourse().course.title;
@@ -126,6 +130,12 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
         onChoose={focusCourses}
         tx={tx}
       />
+
+      {suggestionsOn ? (
+        <Suspense fallback={null}>
+          <LookAgainCard learner={learner} courseName={courseName} />
+        </Suspense>
+      ) : null}
 
       <div className="tw-dash-grid">
         <section aria-labelledby={coursesRef} className="tw-dash-sections">

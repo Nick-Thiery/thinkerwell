@@ -15,8 +15,11 @@ export function SuggestionCard({
   whyLabel,
   onTake,
   onDecline,
+  children,
 }: {
   message: ReactNode;
+  /** More about the suggestion, under the message (a lesson's name, another lesson to try). */
+  children?: ReactNode;
   take: string;
   decline: string;
   why: ReactNode;
@@ -32,6 +35,7 @@ export function SuggestionCard({
         <p id={messageId} className="tw-suggestion-message">
           {message}
         </p>
+        {children}
         <div className="tw-suggestion-actions">
           <Button variant="secondary" onClick={onTake}>
             {take}

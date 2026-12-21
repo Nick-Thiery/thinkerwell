@@ -18,6 +18,7 @@ import type {
   CreditSource,
   OutlineLesson,
   OutlineSection,
+  OutlineSkill,
   Titles,
 } from '../../src/content/outlineTypes.ts';
 
@@ -54,6 +55,7 @@ interface RawLesson {
   watch: { youtubeId: string; title: string; channel: string } | null;
   visual?: RawPicture;
   secondVisual?: RawPicture | null;
+  read?: { checks?: Array<{ type: string; skill?: OutlineSkill }> };
 }
 
 function readJson<T>(file: string): T {
@@ -111,10 +113,20 @@ export function buildOutlines(root: string): CourseOutlines {
         if (titles && section.title) titles[code] = section.title;
       });
     }
-    const checkQuestions = (sectionId: string): number | null => {
+    type RawQuestion = { id: string; lesson: number; skill: OutlineSkill; options: Array<{ correct: boolean }> };
+    const quizOf = (sectionId: string): RawQuestion[] | null => {
       const file = path.join(dir, 'quizzes', `${sectionId}.json`);
-      return existsSync(file) ? readJson<{ questions: unknown[] }>(file).questions.length : null;
+      return existsSync(file) ? readJson<{ questions: RawQuestion[] }>(file).questions : null;
     };
+    const checkQuestions = (sectionId: string): number | null => quizOf(sectionId)?.length ?? null;
+    const checkSkills = (sectionId: string): string =>
+      (quizOf(sectionId) ?? [])
+        .map((q, i) => {
+          // The app works the id out from the order (src/suggestions/outlineSkills.ts), so it must follow it.
+          if (q.id !== `${sectionId}-${String(i + 1).padStart(2, '0')}`) throw new Error(`${course.id}/${sectionId}: question ${i + 1} should have the id ${sectionId}-${String(i + 1).padStart(2, '0')}, not ${q.id}`);
+          return `${q.skill[0]}${q.options.findIndex((o) => o.correct)}.${q.lesson}`;
+        })
+        .join(' ');
     const lessons: OutlineLesson[] = [];
     for (const name of lessonFiles(dir)) {
       const lesson = readJson<RawLesson>(path.join(dir, 'lessons', name));
@@ -133,6 +145,7 @@ export function buildOutlines(root: string): CourseOutlines {
         titles,
         estimatedMinutes: lesson.estimatedMinutes,
         video: lesson.watch !== null,
+        checkSkills: (lesson.read?.checks ?? []).map((check) => (check.type === 'choice' && check.skill ? check.skill[0] : '-')).join(''),
       });
     }
     lessons.sort((a, b) => a.number - b.number);
@@ -145,6 +158,7 @@ export function buildOutlines(root: string): CourseOutlines {
         look: (COURSE_SECTION_LOOKS as Record<string, Record<string, OutlineSection['look']>>)[course.id]![section.id]!,
         lessons: section.lessons,
         checkQuestions: checkQuestions(section.id),
+        checkSkills: checkSkills(section.id),
       }));
     result[course.id] = { sections, lessons };
   }
