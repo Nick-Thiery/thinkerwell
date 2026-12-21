@@ -1,0 +1,123 @@
+import type { LessonProgress, SectionQuizRecord } from '../storage/types';
+import type { Skill } from './rules';
+import type { Observation, ReadingResult } from './types';
+
+/**
+ * Which skill each check question tests, from the content on screen, for
+ * every course. Untagged quick-check questions (Our World's, until the
+ * content team tags them) and think questions are left out.
+ */
+export interface SkillContent {
+  /** Per lesson id, in course order: the skill of each quick-check question by index (undefined: untagged or a think question). */
+  lessonChecks: ReadonlyMap<string, ReadonlyArray<Skill | undefined>>;
+  /** Per section id: its questions, with the lesson each is about and the index of the right option. */
+  sectionChecks: ReadonlyMap<string, ReadonlyArray<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>;
+}
+
+/** The parts of a lesson and a section check this needs; the content types fit them. */
+export interface LessonLike {
+  id: string;
+  number: number;
+  read: { checks?: ReadonlyArray<{ type: string; skill?: Skill }> } | null;
+}
+export interface QuizLike {
+  section: string;
+  questions: ReadonlyArray<{ id: string; lesson: number; skill: Skill; options: ReadonlyArray<{ correct: boolean }> }>;
+}
+
+/** Builds SkillContent from each course's lessons and section checks (lesson numbers are per course). */
+export function skillContentFrom(courses: ReadonlyArray<{ lessons: readonly LessonLike[]; quizzes: readonly QuizLike[] }>): SkillContent {
+  const lessonChecks = new Map<string, Array<Skill | undefined>>();
+  const sectionChecks = new Map<string, Array<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>();
+  for (const course of courses) {
+    const byNumber = new Map(course.lessons.map((lesson) => [lesson.number, lesson.id]));
+    for (const lesson of course.lessons) {
+      lessonChecks.set(
+        lesson.id,
+        (lesson.read?.checks ?? []).map((check) => (check.type === 'choice' ? check.skill : undefined)),
+      );
+    }
+    for (const quiz of course.quizzes) {
+      sectionChecks.set(
+        quiz.section,
+        quiz.questions.map((q) => ({
+          id: q.id,
+          skill: q.skill,
+          lessonId: byNumber.get(q.lesson) ?? null,
+          correctIndex: q.options.findIndex((o) => o.correct),
+        })),
+      );
+    }
+  }
+  return { lessonChecks, sectionChecks };
+}
+
+/** When a lesson's answers were saved, as near as the record says. */
+function lessonTime(progress: LessonProgress): string {
+  return progress.completedAt ?? progress.updatedAt;
+}
+
+/**
+ * Every answer that tests a skill: quick checks (right the first time, or
+ * not) and each section check's latest attempt. Answers to questions that no
+ * longer exist are ignored, as the work file does for removed lessons.
+ */
+export function observationsFrom(progress: readonly LessonProgress[], quizzes: readonly SectionQuizRecord[], content: SkillContent): Observation[] {
+  const out: Observation[] = [];
+  for (const record of progress) {
+    const skills = content.lessonChecks.get(record.lessonId);
+    if (!skills) continue;
+    for (const [key, answer] of Object.entries(record.checkAnswers)) {
+      const index = Number(key);
+      const skill = skills[index];
+      if (!skill || answer.type !== 'choice') continue;
+      out.push({
+        skill,
+        correct: answer.correct && answer.tries === 1,
+        source: 'quick-check',
+        lessonId: record.lessonId,
+        at: lessonTime(record),
+        order: index,
+      });
+    }
+  }
+  for (const record of quizzes) {
+    const questions = content.sectionChecks.get(record.sectionId);
+    if (!questions) continue;
+    questions.forEach((q, index) => {
+      const chosen = record.latest.answers[q.id];
+      if (chosen === undefined) return;
+      out.push({
+        skill: q.skill,
+        correct: chosen === q.correctIndex,
+        source: 'section-check',
+        lessonId: q.lessonId,
+        at: record.latest.finishedAt,
+        order: index,
+      });
+    });
+  }
+  return out;
+}
+
+/**
+ * Each finished lesson's quick-check result at the reading level it was read
+ * at. Lessons without a saved level (finished before it was saved) are left
+ * out: the level is "not known".
+ */
+export function readingResultsFrom(progress: readonly LessonProgress[]): ReadingResult[] {
+  const out: ReadingResult[] = [];
+  for (const record of progress) {
+    if (!record.completedAt || !record.readLevel) continue;
+    const choices = Object.values(record.checkAnswers).filter((a) => a.type === 'choice');
+    if (choices.length === 0) continue;
+    out.push({
+      lessonId: record.lessonId,
+      level: record.readLevel,
+      finishedAt: record.completedAt,
+      answered: choices.length,
+      rightFirstTime: choices.filter((a) => a.type === 'choice' && a.correct && a.tries === 1).length,
+    });
+  }
+  return out;
+}

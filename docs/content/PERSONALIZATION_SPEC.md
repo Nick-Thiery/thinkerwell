@@ -1,8 +1,30 @@
 # Suggestions: on-device personalisation (design spec)
 
-Status: **proposed, not built.** Planned for after the HELP pilot, using what the pilot shows. Only the groundwork below is in the pilot build, and learners cannot see it: the optional `skill` field on quick-check questions (schema and `scripts/check_lesson.py`; the tags themselves are still to be written by Justin) and the reading level saved per lesson (`LessonProgress.readLevel`, in the work file and its merge). No suggestion is worked out or shown.
+Status (21 December 2026): **the learner model is built, with nothing shown to learners** (`src/suggestions/`, tests in `suggestions.test.ts`). Nick's brief of 21 December: start now rather than after the pilots, and make it something that stands out for learners with few resources. The plan is section 0; sections 1 to 9 are the detailed design, updated where the plan changed them. Groundwork from before: the optional `skill` field on quick-check questions (the tags themselves are still to be written by Justin; the section checks already have them) and the reading level saved per lesson (`LessonProgress.readLevel`).
 
 Every rule in `CLAUDE.md` applies; where this spec seems to disagree, `CLAUDE.md` wins. In the interface the feature is called **Suggestions**; the code goes in `src/suggestions/`.
+
+## 0. The plan (December 2026)
+
+**The idea in one line:** an adaptive tutor that runs entirely on a shared, offline tablet, knows each learner's skills without an account, a server or a single byte leaving the device, and is built for learners who are still learning English.
+
+Most adaptive learning products need a login, a connection and a company's server holding children's data. Thinkerwell's learners have none of those to give. That constraint is the design: everything below runs in a few kilobytes of code on the device, and every suggestion can be explained in one sentence.
+
+| # | Part | What it does | Status |
+|---|---|---|---|
+| 1 | **Learner model** | Bayesian knowledge tracing, the technique behind intelligent tutoring systems, estimates each learner's four skills (words, main ideas, using evidence, applying) from every quick check and section check, in every course. | **Built** (`src/suggestions/`), no UI |
+| 2 | **Reading level that adapts** | Suggests Simpler or Standard reading from how the last three lessons went (3.1). | Next |
+| 3 | **One skill, five courses** | A skill that was tricky in one course is practised in another: "using evidence" missed in Our World can be practised with Southeast Asia Through Time's real photos (`practiceFor`, 3.2). | Logic built, no UI |
+| 4 | **My words** | For English learners: the glossary words a learner opened are kept on the device, come back for a short review a few lessons later (spaced repetition), with the meaning in their own language where a native speaker has written one, and feed the reading-level suggestion. | Planned (new on-device data: needs a schema version) |
+| 5 | **Teacher hints** | At most two plain hints per learner on the device's class page (3.3). Not on the online dashboards: sending them would change rule 1 and needs each organisation's agreement. | Planned |
+| 6 | **Explain it another way** | For each lesson's key idea, a second explanation (a comparison, an example from daily life), drafted with AI, checked by people, translated like the rest, and shipped offline. The model offers it when a skill is tricky. AI helps write; it never talks to a learner. | Planned (content work) |
+| 7 | **Starting check** | An optional 8-minute check to start in the right place (section 2). | Planned |
+
+**Research track (Nick).** The tracing parameters (`TRACING` in `src/suggestions/rules.ts`) start from the knowledge-tracing literature. Refitting them for these learners needs answers, which never leave the device today. Two honest routes, both only with the founders' say-so and an organisation's written agreement: an organisation exports its own devices' work files for a one-off fit, or devices share only aggregated, noised counts per skill (federated, with differential privacy). Either would change rule 1, so neither is built. Written up, it is a study of knowledge tracing on shared, offline devices for displaced learners.
+
+**How it reaches learners.** Each part ships behind the Settings switch ("Show suggestions to learners", 5), off by default until the team has tried it, then on for an organisation that has agreed. Thresholds stay in `rules.ts` and change only with their tests. Nothing public calls a part built before it is released (9).
+
+**Why no chatbot or large language model in front of learners.** It would need the internet and a server, send children's words away (rule 1), fail offline (rule 2), and say things no one has checked or translated (rule 7). Where AI helps, it helps the team write and translate, and people check its work (part 6).
 
 ## 1. Goal and non-goals
 
@@ -101,16 +123,16 @@ Build this only if the pilot shows learners going on with a skill they hadn't go
 
 ## 4. The model
 
-**Per-skill estimates from answers, with thresholds.** For each learner and each of the four skills:
+**Per-skill knowledge tracing, with thresholds** (changed on 21 December 2026 from a smoothed count of right answers; `src/suggestions/knowledgeTracing.ts`). For each learner and each of the four skills:
 
-- **Observations:** each quick-check choice question answered (right first time = 1, else 0); each section-check question in the latest attempt; each starting-check question, until the learner has 6 lesson observations for that skill.
+- **Observations:** each quick-check choice question answered (right first time = 1, else 0); each section-check question in the latest attempt; later, each starting-check question. In every course.
 - **Window:** only the 8 most recent observations per skill count, so old work and a slow start fade, and if someone else once used the tile it washes out.
-- **Estimate:** (right + 1) / (count + 2). The "+1, +2" keeps a single answer from swinging it.
-- **Bands:** fewer than 4 observations, "not enough yet" (no suggestion); under 0.5, "getting there"; otherwise "on track". Bands are internal: nobody sees them, only the suggestions they lead to.
+- **Estimate:** Bayesian knowledge tracing (Corbett and Anderson, 1995). Starting from a chance of 0.35 that the learner has the skill, each answer updates it by Bayes' rule, allowing a 1-in-3 guess (every question has three options) and a 0.1 slip, then adds a 0.12 chance of learning from the question. Recent answers count more than old ones, which a plain count can't do. All four numbers are in `rules.ts`.
+- **Bands:** fewer than 4 observations, "not enough yet" (no suggestion); under 0.5, "getting there"; 0.85 or more, "strong"; otherwise "on track". Bands are internal: nobody sees them, only the suggestions they lead to.
 
 Estimates are **worked out from saved work each time, never stored**, like the journal and certificates: delete a learner's work and their estimates are gone.
 
-**Why not an LLM.** A useful language model is hundreds of megabytes; the whole offline course is under 490 kB and runs on shared, low-end tablets. An online model would send children's work away (rule 1) and fail offline (rule 2). Its output can't be checked in advance, translated and reviewed by a native speaker (rule 7), or explained in one sentence. The rules above are a few kilobytes, testable line by line and the same on every device.
+**Why not an LLM.** (Section 0 says the same for learners; AI may still help the team write content.) A useful language model is hundreds of megabytes; the whole offline course is under 490 kB and runs on shared, low-end tablets. An online model would send children's work away (rule 1) and fail offline (rule 2). Its output can't be checked in advance, translated and reviewed by a native speaker (rule 7), or explained in one sentence. The rules above are a few kilobytes, testable line by line and the same on every device.
 
 **Explaining a suggestion.** Each suggestion carries its reason as data (`{ kind, skill?, lessons[], source }`), and one message per reason turns it into "Suggested because…", naming lessons and skills, never a count of wrong answers. If a reason can't be said in plain words, the rule is too complicated.
 
@@ -119,7 +141,7 @@ Estimates are **worked out from saved work each time, never stored**, like the j
 - **New store `startingChecks`** (key `learnerId`): `{ learnerId, first, latest, attempts }`, each attempt `{ answers: Record<questionId, number>, finishedAt }`. "First" is kept to match the pilot's before-and-after design.
 - **`Learner.suggestions?`**: dismissals and choices, `Record<suggestionKey, { response: 'took' | 'no-thanks', at, lessonsDoneAt }>`, so a "No thanks" lasts across devices.
 - **`LessonProgress.readLevel?`**: from 2.
-- **`DeviceSettings.suggestions?`**: an educator's on/off switch in Settings ("Show suggestions to learners"). Missing means on (open, see 8).
+- **`DeviceSettings.suggestions?`**: an educator's on/off switch in Settings ("Show suggestions to learners"). Missing means off until the team has tried it on real devices (section 0); then decided again (see 8).
 - **Schema:** `DB_VERSION` 2 → 3. Migration 3 creates `startingChecks`; no records are rewritten (the new fields are optional). `migrations.test.ts` upgrades a version-2 database with data and checks nothing was lost.
 - **Deleting a learner:** `removeLearner` deletes their `startingChecks` record in the same transaction as the rest.
 - **Work file:** gains `startingCheck` per learner (plus the optional `suggestions` and `readLevel`). A new kind of record with its own merge rule means **`WORK_FILE_VERSION` goes to 2**. Version 2 still loads version 1 files. A device not yet updated refuses a version 2 file as "saved by a newer Thinkerwell" rather than quietly dropping the starting check. Merge (`mergeWork.ts`): `first` is the earlier attempt, `latest` the later, `attempts` the larger count; per suggestion key, the later response wins. Update the checker in `workFile.ts` and `docs/notes/device-transfer.md`.
@@ -152,7 +174,7 @@ Estimates are **worked out from saved work each time, never stored**, like the j
 Small PRs, each green on CI, with en.json, en.notes.json and id.json updated, and `CLAUDE.md` and `docs/PRODUCT.md` when a decision lands.
 
 1. **Skill tags on quick checks.** *Groundwork done:* the optional `skill` on choice checks (schema, `check_lesson.py` rule: both choice questions tagged or neither, one of the four values, never on the think question; schema tests). *Still to do:* Justin writes the tags (about 48 questions), then a test that every lesson has both. Indonesian lessons take them from the English.
-2. **The model, no UI.** `src/suggestions/`: observations from progress and quiz attempts, estimates, bands, rules, reasons. (*Groundwork done:* `readLevel` is saved when Read first counts as done, once and never changed; it is also in the work file and its merge, with no new file version because it is an optional field. Lessons finished before this change have no `readLevel`, and the model must treat that as "not known".) Tests: unit tests for every worked example in this spec, the window, the thresholds' edges, and that nothing is stored.
+2. **The model, no UI.** *Done 21 December 2026*, with knowledge tracing (section 4) and cross-course practice (`practiceFor`). `src/suggestions/`: observations from progress and quiz attempts, estimates, bands, rules, reasons. (*Groundwork done:* `readLevel` is saved when Read first counts as done, once and never changed; it is also in the work file and its merge, with no new file version because it is an optional field. Lessons finished before this change have no `readLevel`, and the model must treat that as "not known".) Tests: unit tests for every worked example in this spec, the window, the thresholds' edges, and that nothing is stored.
 3. **Reading-level suggestion.** Card at the start of Read, `Learner.suggestions`, merge rule (no file version change yet: an optional field), Settings switch. Tests: component tests, e2e at 390/820/1280, axe and focus, `e2e/languages.spec.ts`, page tour stop, keyboard.
 4. **Worth another look.** Learner home and section-check results. Tests: as above, plus the "no counts of wrong answers" copy check.
 5. **Teacher hints.** Class page disclosure, closed by default. Tests: `classSummary.test.ts` hints, no sorting by hint, print only when open.
@@ -171,8 +193,10 @@ Small PRs, each green on CI, with en.json, en.notes.json and id.json updated, an
 
 ## 9. How to describe it in grant applications
 
-Until it is released, say it as a plan:
+Until a part is released to learners, say it as work in progress. What is true today (21 December 2026):
 
-> After our first pilot with HELP for Refugees in Jakarta, we plan to add on-device suggestions to Thinkerwell: a short optional starting check, a suggested reading level, and "worth another look" suggestions tied to skills, with short hints for teachers. They will use simple, explainable rules that run entirely on the learner's device, offline, with no accounts and no learner data leaving the device. Suggestions never lock or hide anything; learners and teachers can always ignore them. We will set the rules using what the pilot shows, and tell partners what changed.
+> We are building on-device personalisation into Thinkerwell. Its learner model, now built and tested, uses Bayesian knowledge tracing, a well-established technique from intelligent tutoring systems, to estimate each learner's skills from their answers across all five courses. It runs entirely on the learner's device, offline, on shared tablets and laptops, with no accounts and no learner data leaving the device. Next, it will suggest a reading level, offer a second look at tricky skills (including in another course), and help English learners remember new words. Suggestions never lock or hide anything; learners and teachers can always ignore them. We will tune it with the partner organisations in our pilots.
 
-Don't call it "AI-powered" without saying it is a small rule-based model, don't call it built before it is, and keep saying Thinkerwell is a student-led project, not a registered charity.
+Call it "AI-powered" only together with what it is (an on-device learner model using knowledge tracing), never imply a chatbot, and never call a part built before it is.
+
+Keep saying Thinkerwell is a student-led platform, not a registered charity.
