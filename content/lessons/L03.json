@@ -101,6 +101,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Why might a historian change scale?",
         "options": [
           {
@@ -122,6 +123,7 @@
       },
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "Which source would best show how Riverstone grew over 20 years?",
         "options": [
           {

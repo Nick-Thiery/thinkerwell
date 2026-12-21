@@ -101,6 +101,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What is one limit of the pictogram?",
         "options": [
           {
@@ -122,6 +123,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Which idea about languages comes from the lesson?",
         "options": [
           {

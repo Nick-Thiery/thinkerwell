@@ -94,6 +94,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What first made Bayview grow quickly?",
         "options": [
           {
@@ -115,6 +116,7 @@
       },
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "What do the long waits at the Bayview clinic tell you?",
         "options": [
           {

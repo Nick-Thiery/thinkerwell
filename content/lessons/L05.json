@@ -106,6 +106,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "What is collective learning?",
         "options": [
           {
@@ -127,6 +128,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "To learn how early humans moved, what do archaeologists need?",
         "options": [
           {

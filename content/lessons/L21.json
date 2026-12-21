@@ -116,6 +116,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "Which of these is a service?",
         "options": [
           {
@@ -137,6 +138,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "What stopped Leo from swapping his fish for rice?",
         "options": [
           {

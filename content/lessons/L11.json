@@ -137,6 +137,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "evidence",
         "question": "On the Riverstone map, how long is the footpath?",
         "options": [
           {
@@ -158,6 +159,7 @@
       },
       {
         "type": "choice",
+        "skill": "apply",
         "question": "You want to know if the footpath has lights at night. What should you do?",
         "options": [
           {

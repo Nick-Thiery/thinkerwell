@@ -141,6 +141,7 @@
     "checks": [
       {
         "type": "choice",
+        "skill": "vocabulary",
         "question": "Which example shows saving?",
         "options": [
           {
@@ -162,6 +163,7 @@
       },
       {
         "type": "choice",
+        "skill": "understand",
         "question": "Why does Mei have a Plan B?",
         "options": [
           {
