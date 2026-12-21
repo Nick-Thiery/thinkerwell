@@ -227,3 +227,35 @@
     padding: var(--space-4);
   }
 }
+
+/* Suggestions for the teacher (src/suggestions/TeacherHints.tsx): closed by default, lavender means help, printed only when open. */
+.tw-class-hints {
+  margin-block-start: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--lavender);
+  border-radius: var(--radius-md);
+  background: var(--lavender-wash);
+}
+
+.tw-class-hints summary {
+  display: flex;
+  align-items: center;
+  min-block-size: var(--target-min);
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.tw-class-hints ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media print {
+  .tw-class-hints:not([open]) {
+    display: none;
+  }
+}

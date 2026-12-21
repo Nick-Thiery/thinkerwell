@@ -2391,6 +2391,24 @@
       "title": "Cadangan",
       "show": "Tunjukkan cadangan kepada pelajar",
       "help": "Mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, daripada semakan pantas setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
+    },
+    "hints": {
+      "show": "Tunjukkan cadangan",
+      "none": "Belum ada cadangan.",
+      "simpler": "Mungkin lebih senang dengan bacaan Lebih mudah.",
+      "standard": "Sedia mencuba bacaan Biasa.",
+      "skill": {
+        "vocabulary": "Boleh lihat semula: kata kunci.",
+        "understand": "Boleh lihat semula: idea utama.",
+        "evidence": "Boleh lihat semula: menggunakan bukti.",
+        "apply": "Boleh lihat semula: menggunakan idea di tempat baharu."
+      },
+      "whySimpler": "Beberapa soalan semakan pantas dalam 3 pelajaran terakhirnya agak sukar.",
+      "whyStandard": "Jawapan semakan pantasnya betul dalam 3 pelajaran terakhirnya.",
+      "whySkill": "Beberapa soalan seperti ini agak sukar, paling baru dalam {lesson}.",
+      "whySkillNoLesson": "Beberapa soalan seperti ini agak sukar.",
+      "lesson": "Pelajaran {number}: {title}",
+      "otherLesson": "{course}, Pelajaran {number}: {title}"
     }
   }
 }

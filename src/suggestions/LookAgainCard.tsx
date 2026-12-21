@@ -1,27 +1,17 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { lessonPath } from '../app/lessonUrls';
-import { getLessons, getQuizzes } from '../content';
 import { COURSES, DEFAULT_COURSE_ID } from '../content/courses';
-import { useCourseOutlines } from '../content/outline';
-import type { CourseOutlines } from '../content/outlineTypes';
 import { useCatalog } from '../content/useCatalog';
 import { useLearnerSession } from '../session';
 import { getStore } from '../storage/store';
 import type { Learner, LessonProgress, SectionQuizRecord } from '../storage/types';
+import { useAllSkills } from './allSkills';
 import { isWaiting, withAnswer, type SuggestionKey } from './answers';
-import { skillContentFrom, type SkillContent } from './observations';
-import { skillsFromOutline } from './outlineSkills';
 import type { Skill } from './rules';
 import { learnerModel } from './suggest';
 import { SuggestionCard } from './SuggestionCard';
 import { useSuggestionWords } from './useSuggestionWords';
-
-/** Every course's skills: Our World's from its lessons and checks, the others' from the build-time outline. */
-function allSkills(outlines: CourseOutlines): SkillContent {
-  const others = COURSES.filter((c) => c.id !== DEFAULT_COURSE_ID && outlines[c.id]).map((c) => skillsFromOutline(outlines[c.id]!));
-  return skillContentFrom([{ lessons: getLessons(), quizzes: getQuizzes() }, ...others]);
-}
 
 export interface LookAgainCardProps {
   learner: Learner;
@@ -40,7 +30,7 @@ export default function LookAgainCard({ learner, courseName }: LookAgainCardProp
   const navigate = useNavigate();
   const catalog = useCatalog();
   const { reloadLearners } = useLearnerSession();
-  const { outlines } = useCourseOutlines(true);
+  const { content, outlines } = useAllSkills();
   const [work, setWork] = useState<{ progress: LessonProgress[]; quizzes: SectionQuizRecord[] } | null>(null);
   const [answered, setAnswered] = useState(false);
 
@@ -55,7 +45,6 @@ export default function LookAgainCard({ learner, courseName }: LookAgainCardProp
     };
   }, [learner.id]);
 
-  const content = useMemo(() => (outlines ? allSkills(outlines) : null), [outlines]);
   if (!work || !content || !outlines || answered) return null;
   const lessonsDone = work.progress.filter((p) => p.completedAt).length;
   const model = learnerModel({ ...work, content, readingLevel: learner.readingLevel ?? 'standard' });

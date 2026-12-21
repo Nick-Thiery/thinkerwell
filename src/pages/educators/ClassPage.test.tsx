@@ -222,3 +222,43 @@ describe('ClassPage', { timeout: 20_000 }, () => {
     expect(await card('Amina')).toBeInTheDocument();
   });
 });
+
+describe('suggestions for the teacher (src/suggestions/)', () => {
+  async function trickyReader(): Promise<string> {
+    const id = await addLearner('Amina');
+    const store = await getStore();
+    const wrong = { type: 'choice' as const, selected: 1, correct: false, tries: 1 };
+    for (const n of [1, 2, 3]) {
+      const at = `2026-12-0${n}T03:00:00.000Z`;
+      await store.updateProgress(id, lesson(n).id, (p) => ({
+        ...p,
+        stagesDone: ['read', 'write', 'speak', 'reflect'],
+        checkAnswers: { 0: wrong, 1: wrong },
+        updatedAt: at,
+        completedAt: at,
+        readLevel: 'standard',
+      }));
+    }
+    return id;
+  }
+
+  it('shows hints, folded away, only where Settings turned Suggestions on', async () => {
+    const user = userEvent.setup();
+    await trickyReader();
+    await (await getStore()).updateSettings({ suggestions: true });
+    renderClass();
+    const summary = await screen.findByText('Show suggestions', {}, { timeout: 5000 });
+    const details = summary.closest('details')!;
+    expect(details).not.toHaveAttribute('open');
+    await user.click(summary);
+    expect(within(details).getByText('Might find Simpler reading easier.')).toBeVisible();
+    expect(details.textContent).not.toMatch(/\d+ of \d+|%/);
+  });
+
+  it('shows no hints with Suggestions off', async () => {
+    await trickyReader();
+    renderClass();
+    await screen.findByRole('heading', { name: 'Amina' });
+    expect(screen.queryByText('Show suggestions')).not.toBeInTheDocument();
+  });
+});
