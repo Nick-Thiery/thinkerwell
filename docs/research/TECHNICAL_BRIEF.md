@@ -44,10 +44,10 @@ Each suggestion explains itself in one sentence ("Why this suggestion?"). Each c
 | Plain rule: fewer than half right of the last 4 | 90% | 59% | 3% |
 | Plain rule: last answer wrong | 73% | 67% | 10% |
 
-- The model catches about four in five moments when a learner hasn't got a skill, against three in five for the best plain rule.
-- It reaches 93% of learners who never got the skill by their sixth answer, against 75% for that rule.
+- The model catches about four in five moments when a learner hasn't got a skill (81%), against 59% and 67% for the two plain rules, with fewer false alarms than the second.
+- It reaches 93% of learners who never got the skill by their sixth answer, against 75% for "fewer than half right of the last 4".
 - When simulated learners break the model's assumptions (guessing more, slipping more, learning slower, all at once), recall stays at 62% or above and false alarms at 12% or below.
-- Its weakest case is learners who learn much faster than assumed (precision 64%). That is exactly what tuning with real data fixes.
+- Its weakest case is learners who learn much faster than assumed (precision 64%), which is what tuning to real learners is for.
 
 **Tuning it to real learners.** `npm run suggestions:fit` refits the four parameters with expectation–maximisation (Baum–Welch), using work files an organisation chooses to export. It judges the result by 5-fold cross-validation by learner.
 
