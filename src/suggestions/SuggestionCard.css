@@ -78,3 +78,28 @@
   margin: 0;
   max-inline-size: 68ch;
 }
+
+/* The starting check (./StartingCheckPage.tsx): its intro and end screens; its questions use the section check's layout (tw-quiz-*). */
+.tw-start-check {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-inline-size: 68ch;
+  margin-inline: auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.tw-start-check h1 {
+  margin: 0;
+}
+
+.tw-start-check-lead,
+.tw-start-check-note {
+  margin: 0;
+}
+
+.tw-start-check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

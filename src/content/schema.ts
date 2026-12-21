@@ -1052,6 +1052,43 @@ export type QuizFile = z.infer<typeof quizFileSchema>;
 /** A section check of any course: Our World's, or a preview course's with its own section ids. */
 export type AnyQuizFile = Omit<QuizFile, 'section'> & { section: string };
 
+/**
+ * The optional starting check (content/start/check.json, and a full copy in
+ * each translated language at content/<code>/start/check.json;
+ * docs/content/PERSONALIZATION_SPEC.md, section 0, part 7): 8 questions, 2 per
+ * skill, each on a short made-up example, with no feedback because nothing
+ * is marked right or wrong for the learner.
+ */
+export const startingCheckQuestionSchema = z
+  .strictObject({
+    /** "start-01" to "start-08", the same in every language. */
+    id: z.string().regex(/^start-\d{2}$/),
+    skill: quizSkillSchema,
+    stimulus: quizStimulusSchema,
+    question: text,
+    options: z.array(z.strictObject({ text, correct: z.boolean() })).length(3),
+  })
+  .refine((q) => q.options.filter((o) => o.correct).length === 1, {
+    message: 'a starting-check question needs exactly one correct option',
+    path: ['options'],
+  });
+export type StartingCheckQuestion = z.infer<typeof startingCheckQuestionSchema>;
+
+export const startingCheckFileSchema = z
+  .strictObject({
+    $comment: z.string().optional(),
+    questions: z.array(startingCheckQuestionSchema).length(8),
+  })
+  .refine((file) => new Set(file.questions.map((q) => q.id)).size === file.questions.length, {
+    message: 'starting-check question ids must be unique',
+    path: ['questions'],
+  })
+  .refine((file) => QUIZ_SKILLS.every((skill) => file.questions.filter((q) => q.skill === skill).length === 2), {
+    message: 'the starting check needs 2 questions for each skill',
+    path: ['questions'],
+  });
+export type StartingCheckFile = z.infer<typeof startingCheckFileSchema>;
+
 /** Each course's section-check schema, by course id: the same file, with that course's section ids. */
 export const COURSE_QUIZ_SCHEMAS = {
   'our-world': quizFileSchema,

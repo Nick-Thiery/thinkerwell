@@ -1929,7 +1929,7 @@
       "device1": "Hasil kerja yang tersimpan. Profil, preferensi, kemajuan, jawaban jurnal, dan rekaman berbicara terbaru tetap berada di penyimpanan peramban pada perangkat (IndexedDB, dengan beberapa pengaturan kecil di penyimpanan lokal). Tidak ada yang diunggah, kecuali jika pelajar bergabung dengan kelas online (di atas).",
       "device2": "Dengarkan. Fitur ini membacakan pelajaran dengan rekaman yang dikirim bersama situs, atau dengan suara yang sudah ada di perangkat. Teks pelajaran dan tulisan pelajar tidak dikirim ke layanan suara.",
       "device3": "Rekam suaramu. Mikrofon dipakai hanya saat pelajar mengetuk Mulai. Rekaman tetap di perangkat dan tidak pernah diunggah.",
-      "device4": "Saran. Jika pendidik menyalakannya di Pengaturan, Thinkerwell menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, serta memunculkan kembali kata kunci yang pernah dibuka pelajar untuk latihan singkat. Semuanya dihitung di perangkat dari apa yang dikerjakan pelajar. Tidak memakai model bahasa dan tidak ada yang dikirim ke mana pun.",
+      "device4": "Saran. Jika pendidik menyalakannya di Pengaturan, Thinkerwell menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, serta memunculkan kembali kata kunci yang pernah dibuka pelajar untuk latihan singkat. Semuanya dihitung di perangkat dari apa yang dikerjakan pelajar. Cek awal singkat yang opsional membantu memilih tempat untuk mulai; jawabannya tetap di perangkat bersama hasil kerja pelajar dan tidak pernah dinilai benar atau salah. Tidak memakai model bahasa dan tidak ada yang dikirim ke mana pun.",
       "device5": "AI. Tidak ada layanan AI yang menerima informasi pelajar. Alat pura-pura di kursus Dunia Digital memberikan jawaban yang sudah ditulis sebelumnya."
     },
     "services": {
@@ -2428,6 +2428,33 @@
       "whySkillNoLesson": "Beberapa soal seperti ini cukup sulit.",
       "lesson": "Pelajaran {number}: {title}",
       "otherLesson": "{course}, Pelajaran {number}: {title}"
+    },
+    "start": {
+      "title": "Temukan tempat yang pas untuk mulai",
+      "intro": "8 pertanyaan singkat, sekitar 8 menit. Tidak ada batas waktu, dan tidak ada jawaban yang dinilai benar atau salah. Kamu boleh melewatkan pertanyaan mana pun dan berhenti kapan saja.",
+      "guestNote": "Kamu sedang melihat-lihat, jadi jawabanmu tidak disimpan.",
+      "begin": "Mulai",
+      "notNow": "Nanti saja",
+      "questionOf": "Pertanyaan {n} dari {total}",
+      "stop": "Berhenti",
+      "back": "Pertanyaan sebelumnya",
+      "next": "Pertanyaan berikutnya",
+      "finish": "Selesai",
+      "skipHelper": "Pilih jawaban, atau lanjutkan tanpa menjawab.",
+      "doneTitle": "Terima kasih, itu tadi semua 8 pertanyaan.",
+      "doneBody": "Jawabanmu tetap ada di perangkat ini. Jawaban itu membantu menyarankan apa yang bisa kamu baca dan latih. Tidak ada yang mendapat nilai.",
+      "doneGuest": "Jawabanmu tidak disimpan karena kamu sedang melihat-lihat.",
+      "readingLabel": "Tingkat bacaan",
+      "simpler": "Untuk mulai, coba bacaan Lebih mudah. Isinya gagasan yang sama dengan kalimat yang lebih pendek. Kamu bisa kembali kapan saja.",
+      "simplerChosen": "Bacaan Lebih mudah sudah aktif. Kamu bisa kembali kapan saja.",
+      "standardKept": "Bacaan Standar tetap aktif. Kamu bisa menggantinya kapan saja.",
+      "anyLevel": "Kamu bisa memilih bacaan Standar atau Lebih mudah di awal setiap pelajaran.",
+      "firstLesson": "Mulai dengan Pelajaran 1",
+      "home": "Kembali ke beranda",
+      "offerTitle": "Temukan tempat yang pas untuk mulai",
+      "offerBody": "8 pertanyaan singkat, sekitar 8 menit. Tidak ada jawaban yang dinilai benar atau salah.",
+      "offerStart": "Mulai",
+      "offerSkip": "Lewati dulu"
     }
   }
 }

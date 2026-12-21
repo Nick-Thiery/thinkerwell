@@ -1,0 +1,200 @@
+{
+  "$comment": "The starting check in this language, drafted by AI (Claude) on 21 December 2026 and not yet read by a native speaker. The same ids, skills and correct options as content/start/check.json.",
+  "questions": [
+    {
+      "id": "start-01",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "เมืองสมมติ",
+        "body": "หลายคนในเมือง Hillside ปลูกผัก พวกเขานำผักที่เหลือไปขายที่ตลาดทุกสัปดาห์"
+      },
+      "question": "คำว่า “ที่เหลือ” ในที่นี้หมายถึงอะไร",
+      "options": [
+        {
+          "text": "มากกว่าที่พวกเขาต้องใช้",
+          "correct": true
+        },
+        {
+          "text": "สดมาก",
+          "correct": false
+        },
+        {
+          "text": "เล็กเกินกว่าจะกิน",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-02",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "โรงเรียนสมมติ",
+        "body": "โรงเรียนมีกฎข้อหนึ่ง คือเด็กที่เล็กที่สุดได้กินก่อน ทุกคนทำตามกฎนี้ รวมทั้งครูด้วย"
+      },
+      "question": "คำว่า “กฎ” ในที่นี้หมายถึงอะไร",
+      "options": [
+        {
+          "text": "สิ่งที่ทุกคนตกลงกันว่าจะทำ",
+          "correct": true
+        },
+        {
+          "text": "อาหารชนิดหนึ่ง",
+          "correct": false
+        },
+        {
+          "text": "ที่สำหรับกินอาหาร",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-03",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "หมู่บ้านสมมติ",
+        "body": "นานมาแล้ว ผู้คนใน Riverbend ย้ายบ้านขึ้นไปบนเนิน ทุกปีแม่น้ำท่วมที่ลุ่ม บนเนิน บ้านของพวกเขาไม่เปียก"
+      },
+      "question": "ทำไมผู้คนจึงย้ายบ้าน",
+      "options": [
+        {
+          "text": "เพื่อให้บ้านปลอดภัยจากน้ำท่วม",
+          "correct": true
+        },
+        {
+          "text": "เพื่อให้อยู่ใกล้แม่น้ำมากขึ้น",
+          "correct": false
+        },
+        {
+          "text": "เพราะบนเนินมีร้านค้ามากกว่า",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-04",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "ตลาดสมมติ",
+        "body": "ที่ตลาดวันอาทิตย์ ผู้คนแลกของกัน Ana เอาไข่แลกขนมปัง Tomas เอาตะกร้าที่เขาสานเองแลกผลไม้ ไม่มีใครใช้เงิน"
+      },
+      "question": "ใจความสำคัญคืออะไร",
+      "options": [
+        {
+          "text": "ผู้คนที่ตลาดแลกของกันโดยไม่ใช้เงิน",
+          "correct": true
+        },
+        {
+          "text": "Ana ไม่ชอบไข่",
+          "correct": false
+        },
+        {
+          "text": "Tomas สานตะกร้าไม่เป็น",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-05",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "แหล่งข้อมูลสมมติสองชิ้นเกี่ยวกับโรงเรียน Hilltop",
+        "items": [
+          "รูปภาพที่เขียนว่า “โรงเรียน Hilltop ปี 1990” แสดงโรงเรียนเล็ก ๆ ที่มีเด็กประมาณ 20 คน",
+          "จดหมายจากปี 1990 เขียนว่า “โรงเรียน Hilltop เปิดปีนี้”"
+        ]
+      },
+      "question": "เมื่อใช้แหล่งข้อมูลทั้งสองชิ้น คุณบอกอะไรได้",
+      "options": [
+        {
+          "text": "ในปี 1990 โรงเรียน Hilltop ยังใหม่และเล็ก",
+          "correct": true
+        },
+        {
+          "text": "เด็กทุกคนชอบไปโรงเรียนนี้",
+          "correct": false
+        },
+        {
+          "text": "โรงเรียน Hilltop ยังเปิดอยู่จนถึงวันนี้",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-06",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "text",
+        "title": "ถ้วยสมมติในพิพิธภัณฑ์",
+        "body": "ถ้วยเก่าใบหนึ่งมีรอยร้าว มีคนเอากาวมาติดรอยร้าวไว้"
+      },
+      "question": "ประโยคไหนเป็นสิ่งที่คุณมองเห็น ไม่ใช่การเดา",
+      "options": [
+        {
+          "text": "ถ้วยมีรอยร้าวที่ถูกติดกาวไว้",
+          "correct": true
+        },
+        {
+          "text": "เจ้าของรักถ้วยใบนี้มาก",
+          "correct": false
+        },
+        {
+          "text": "เด็กคนหนึ่งทำถ้วยแตก",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-07",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "ปัญหาสมมติ",
+        "body": "ในเมืองเล็ก ๆ แห่งหนึ่ง ทางเดียวที่ไปโรงเรียนมืดมากตอนกลางคืน นักเรียนบางคนกลับบ้านดึก"
+      },
+      "question": "ขั้นแรกที่ดีที่สุดในการช่วยคืออะไร",
+      "options": [
+        {
+          "text": "ถามคนที่ใช้ทางนั้นว่าอะไรจะช่วยได้",
+          "correct": true
+        },
+        {
+          "text": "ปิดโรงเรียน",
+          "correct": false
+        },
+        {
+          "text": "บอกนักเรียนให้เดินเร็วขึ้น",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-08",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "โพสต์สมมติ",
+        "body": "โพสต์หนึ่งเขียนว่า “พรุ่งนี้คลินิกปิด” โพสต์นี้ไม่มีชื่อ ไม่มีวันที่ และใช้รูปเก่า"
+      },
+      "question": "คุณควรทำอะไรก่อนแชร์",
+      "options": [
+        {
+          "text": "ตรวจสอบว่าใครโพสต์และโพสต์เมื่อไร",
+          "correct": true
+        },
+        {
+          "text": "รีบแชร์ให้ทุกคนรู้",
+          "correct": false
+        },
+        {
+          "text": "ใส่รูปของคุณเองลงไป",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

@@ -34,6 +34,7 @@ describe('lazyChunkFor', () => {
     '/lesson/towns-near-rivers/print',
     '/lesson/l6/print/',
     '/section/history/check',
+    '/start-check',
     '/journal',
     '/journal/print',
     '/educators',

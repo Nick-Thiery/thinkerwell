@@ -172,3 +172,9 @@ A learner's record can hold their answers to on-device suggestions (`suggestions
 
 Two more optional fields, the same way: a lesson record's `wordsOpened` (the glossary words opened, by index; at most 100, each 0 to 999; merged as every word opened on either side) and a learner's `words` ("<lesson id>:<glossary index>" to a box from 1 to 5 and a due time; at most 2,000; merged per word, the later due time winning). The file version stays 1. Tests: `src/storage/suggestionAnswers.test.ts`.
 
+
+## Changed: the starting check, and loading a learner who is already here (21 December 2026)
+
+A learner's record can hold their optional starting check (`startingCheck`: the first and latest attempts, each the option chosen per question id such as `start-03` and when it was finished, and how many attempts; `docs/content/PERSONALIZATION_SPEC.md`, part 7). It travels in the file like the learner's other optional details, and the file version stays 1: an older Thinkerwell drops it, which loses only a suggestion's input, where a new version would have refused the whole file. The checker refuses a question id that isn't `start-` and two digits, an option outside 0 to 9, a bad time, a count under 1, a missing attempt, or more than 20 answers. Merging keeps the earlier first attempt, the later latest one and the larger count (`mergeStartingCheck`).
+
+Fixed the same day: a learner already on the device whose answers to suggestions, "My words" or starting check changed came back from `planImport` as a merged record, but `importWork` wrote it with `add()`, which refuses an existing key, so the whole load failed. It is written with `put()` now, in the same transaction as the read. Tests: `src/storage/transfer.test.ts`, `src/storage/suggestionAnswers.test.ts`.

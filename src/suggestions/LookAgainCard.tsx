@@ -9,6 +9,7 @@ import type { Learner, LessonProgress, SectionQuizRecord } from '../storage/type
 import { useAllSkills } from './allSkills';
 import { isWaiting, withAnswer, type SuggestionKey } from './answers';
 import type { Skill } from './rules';
+import { STARTING_CHECK_KEY } from './startingCheckKey';
 import { learnerModel } from './suggest';
 import { SuggestionCard } from './SuggestionCard';
 import { useSuggestionWords } from './useSuggestionWords';
@@ -47,7 +48,8 @@ export default function LookAgainCard({ learner, courseName }: LookAgainCardProp
 
   if (!work || !content || !outlines || answered) return null;
   const lessonsDone = work.progress.filter((p) => p.completedAt).length;
-  const model = learnerModel({ ...work, content, readingLevel: learner.readingLevel ?? 'standard' });
+  const start = learner.startingCheck ? { attempt: learner.startingCheck.latest, key: STARTING_CHECK_KEY } : undefined;
+  const model = learnerModel({ ...work, content, readingLevel: learner.readingLevel ?? 'standard', start });
   const look = model.suggestions.find(
     (s): s is Extract<typeof s, { kind: 'look-again' }> => s.kind === 'look-again' && !isWaiting(learner, `look:${s.skill}`, lessonsDone),
   );

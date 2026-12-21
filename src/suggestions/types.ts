@@ -12,7 +12,7 @@ export interface Observation {
   /** Right the first time it was answered (a quick check can be retried; a section check's latest attempt counts). */
   correct: boolean;
   /** Where it came from: a lesson's quick check or a section check. */
-  source: 'quick-check' | 'section-check';
+  source: 'quick-check' | 'section-check' | 'starting-check';
   /** The lesson the question is about, when known. */
   lessonId: string | null;
   /** When it was answered, as near as saved data says (ISO). */

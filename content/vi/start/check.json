@@ -1,0 +1,200 @@
+{
+  "$comment": "The starting check in this language, drafted by AI (Claude) on 21 December 2026 and not yet read by a native speaker. The same ids, skills and correct options as content/start/check.json.",
+  "questions": [
+    {
+      "id": "start-01",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Một thị trấn tưởng tượng",
+        "body": "Nhiều người ở Hillside trồng rau. Mỗi tuần, họ đem số rau dư ra chợ bán."
+      },
+      "question": "Ở đây, \"dư\" có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Nhiều hơn mức họ cần",
+          "correct": true
+        },
+        {
+          "text": "Rất tươi",
+          "correct": false
+        },
+        {
+          "text": "Quá nhỏ để ăn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-02",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Một ngôi trường tưởng tượng",
+        "body": "Trường có một quy định: các em nhỏ nhất được ăn trước. Mọi người đều làm theo quy định đó, kể cả thầy cô."
+      },
+      "question": "Ở đây, \"quy định\" có nghĩa là gì?",
+      "options": [
+        {
+          "text": "Điều mà mọi người cùng đồng ý làm",
+          "correct": true
+        },
+        {
+          "text": "Một loại thức ăn",
+          "correct": false
+        },
+        {
+          "text": "Một nơi để ăn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-03",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Một ngôi làng tưởng tượng",
+        "body": "Ngày xưa, người dân ở Riverbend dời nhà lên đồi. Năm nào nước sông cũng làm ngập vùng đất thấp. Trên đồi, nhà của họ vẫn khô ráo."
+      },
+      "question": "Vì sao người dân dời nhà?",
+      "options": [
+        {
+          "text": "Để giữ nhà an toàn khỏi lũ",
+          "correct": true
+        },
+        {
+          "text": "Để ở gần sông hơn",
+          "correct": false
+        },
+        {
+          "text": "Vì trên đồi có nhiều cửa hàng hơn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-04",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Một khu chợ tưởng tượng",
+        "body": "Ở chợ ngày Chủ nhật, mọi người đổi đồ cho nhau. Ana đổi trứng lấy bánh mì. Tomas đổi một chiếc giỏ do mình làm lấy trái cây. Không ai dùng tiền."
+      },
+      "question": "Ý chính là gì?",
+      "options": [
+        {
+          "text": "Mọi người ở chợ đổi hàng mà không dùng tiền",
+          "correct": true
+        },
+        {
+          "text": "Ana không thích trứng",
+          "correct": false
+        },
+        {
+          "text": "Tomas không biết làm giỏ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-05",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Hai nguồn tưởng tượng về Trường Hilltop",
+        "items": [
+          "Một bức ảnh có ghi \"Trường Hilltop, 1990\" cho thấy một ngôi trường nhỏ với khoảng 20 em.",
+          "Một lá thư năm 1990 viết: \"Trường Hilltop mở cửa năm nay.\""
+        ]
+      },
+      "question": "Dùng cả hai nguồn, bạn có thể nói điều gì?",
+      "options": [
+        {
+          "text": "Năm 1990, Trường Hilltop còn mới và nhỏ",
+          "correct": true
+        },
+        {
+          "text": "Em nào cũng thích đến trường đó",
+          "correct": false
+        },
+        {
+          "text": "Trường Hilltop đến nay vẫn còn mở",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-06",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "text",
+        "title": "Một chiếc cốc tưởng tượng trong bảo tàng",
+        "body": "Một chiếc cốc cũ có một vết nứt. Ai đó đã dán vết nứt lại."
+      },
+      "question": "Câu nào là điều bạn nhìn thấy được, không phải đoán?",
+      "options": [
+        {
+          "text": "Chiếc cốc có một vết nứt đã được dán",
+          "correct": true
+        },
+        {
+          "text": "Người chủ rất quý chiếc cốc này",
+          "correct": false
+        },
+        {
+          "text": "Một em nhỏ đã làm vỡ chiếc cốc",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-07",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Một vấn đề tưởng tượng",
+        "body": "Ở một thị trấn nhỏ, con đường duy nhất đến trường rất tối vào ban đêm. Một số học sinh đi về muộn."
+      },
+      "question": "Bước đầu tiên tốt nhất để giúp là gì?",
+      "options": [
+        {
+          "text": "Hỏi những người đi con đường đó xem điều gì sẽ giúp được họ",
+          "correct": true
+        },
+        {
+          "text": "Đóng cửa trường",
+          "correct": false
+        },
+        {
+          "text": "Bảo học sinh đi nhanh hơn",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-08",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Một bài đăng tưởng tượng",
+        "body": "Một bài đăng viết: \"Ngày mai phòng khám đóng cửa.\" Bài đăng không có tên, không có ngày và dùng một tấm ảnh cũ."
+      },
+      "question": "Bạn nên làm gì trước khi chia sẻ nó?",
+      "options": [
+        {
+          "text": "Kiểm tra ai đã đăng và đăng khi nào",
+          "correct": true
+        },
+        {
+          "text": "Chia sẻ ngay để mọi người biết",
+          "correct": false
+        },
+        {
+          "text": "Thêm ảnh của chính bạn vào",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

@@ -97,6 +97,7 @@ export const routes: RouteObject[] = [
       { path: 'lesson/:id/print', ...page(teacherPages, (m) => m.LessonPrintRoute) },
       { path: 'lesson/:id/:stage', ...lesson },
       { path: 'section/:id/check', ...page(lessonPages, (m) => m.SectionCheckRoute) },
+      { path: 'start-check', ...page(lessonPages, (m) => m.StartingCheckPage) },
       { path: 'journal', ...page(teacherPages, (m) => m.JournalPage) },
       { path: 'journal/print', ...page(teacherPages, (m) => m.JournalPrintPage) },
       // Printable certificates, built on the print views' page and toolbar.

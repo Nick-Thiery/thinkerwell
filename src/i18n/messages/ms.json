@@ -1929,7 +1929,7 @@
       "device1": "Hasil kerja yang disimpan. Profil, pilihan, kemajuan, jawapan jurnal dan rakaman bercakap terbaru kekal dalam storan pelayar pada peranti (IndexedDB, dengan beberapa tetapan kecil dalam storan setempat). Tiada apa-apa dimuat naik, kecuali jika pelajar menyertai kelas dalam talian (di atas).",
       "device2": "Dengar. Ciri ini membacakan pelajaran dengan rakaman yang dihantar bersama tapak, atau dengan suara yang sudah ada pada peranti. Teks pelajaran dan tulisan pelajar tidak dihantar kepada perkhidmatan suara.",
       "device3": "Rakam suara kamu. Mikrofon digunakan hanya apabila pelajar mengetik Mula. Klip kekal pada peranti dan tidak pernah dimuat naik.",
-      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, serta membawa kembali kata kunci yang pernah dibuka pelajar untuk latihan ringkas. Semuanya dikira pada peranti daripada apa yang dibuat oleh pelajar. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
+      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, serta membawa kembali kata kunci yang pernah dibuka pelajar untuk latihan ringkas. Semuanya dikira pada peranti daripada apa yang dibuat oleh pelajar. Semakan permulaan ringkas yang pilihan membantu memilih tempat untuk bermula; jawapannya kekal pada peranti bersama hasil kerja pelajar dan tidak pernah ditanda betul atau salah. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
       "device5": "AI. Tiada perkhidmatan AI yang menerima maklumat pelajar. Alat olok-olok dalam kursus Dunia Digital memberikan jawapan yang telah ditulis lebih awal."
     },
     "services": {
@@ -2428,6 +2428,33 @@
       "whySkillNoLesson": "Beberapa soalan seperti ini agak sukar.",
       "lesson": "Pelajaran {number}: {title}",
       "otherLesson": "{course}, Pelajaran {number}: {title}"
+    },
+    "start": {
+      "title": "Cari tempat yang sesuai untuk bermula",
+      "intro": "8 soalan pendek, kira-kira 8 minit. Tiada had masa, dan tiada jawapan yang ditanda betul atau salah. Kamu boleh tinggalkan mana-mana soalan dan berhenti bila-bila masa.",
+      "guestNote": "Kamu sedang melihat-lihat, jadi jawapanmu tidak akan disimpan.",
+      "begin": "Mula",
+      "notNow": "Bukan sekarang",
+      "questionOf": "Soalan {n} daripada {total}",
+      "stop": "Berhenti",
+      "back": "Soalan sebelumnya",
+      "next": "Soalan seterusnya",
+      "finish": "Selesai",
+      "skipHelper": "Pilih jawapan, atau teruskan tanpa menjawab.",
+      "doneTitle": "Terima kasih, itu sahaja 8 soalan.",
+      "doneBody": "Jawapanmu kekal pada peranti ini. Jawapan itu membantu mencadangkan apa yang boleh kamu baca dan latih. Tiada sesiapa mendapat markah.",
+      "doneGuest": "Jawapanmu tidak disimpan kerana kamu sedang melihat-lihat.",
+      "readingLabel": "Tahap bacaan",
+      "simpler": "Untuk bermula, cuba bacaan Lebih mudah. Ia mempunyai idea yang sama dalam ayat yang lebih pendek. Kamu boleh tukar semula bila-bila masa.",
+      "simplerChosen": "Bacaan Lebih mudah telah dihidupkan. Kamu boleh tukar semula bila-bila masa.",
+      "standardKept": "Bacaan Biasa kekal. Kamu boleh menukarnya bila-bila masa.",
+      "anyLevel": "Kamu boleh memilih bacaan Biasa atau Lebih mudah pada permulaan setiap pelajaran.",
+      "firstLesson": "Mula dengan Pelajaran 1",
+      "home": "Kembali ke laman utama",
+      "offerTitle": "Cari tempat yang sesuai untuk bermula",
+      "offerBody": "8 soalan pendek, kira-kira 8 minit. Tiada jawapan yang ditanda betul atau salah.",
+      "offerStart": "Mula",
+      "offerSkip": "Langkau dahulu"
     }
   }
 }

@@ -1,0 +1,200 @@
+{
+  "$comment": "The starting check in this language, drafted by AI (Claude) on 21 December 2026 and not yet read by a native speaker. The same ids, skills and correct options as content/start/check.json.",
+  "questions": [
+    {
+      "id": "start-01",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Kota rekaan",
+        "body": "Banyak orang di Hillside menanam sayur. Mereka menjual sisa sayurnya di pasar setiap minggu."
+      },
+      "question": "Apa arti \"sisa\" di sini?",
+      "options": [
+        {
+          "text": "Lebih dari yang mereka butuhkan",
+          "correct": true
+        },
+        {
+          "text": "Sangat segar",
+          "correct": false
+        },
+        {
+          "text": "Terlalu kecil untuk dimakan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-02",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "Sekolah rekaan",
+        "body": "Sekolah itu punya aturan: anak-anak yang paling kecil makan lebih dulu. Semua orang mengikuti aturan itu, bahkan para guru."
+      },
+      "question": "Apa arti \"aturan\" di sini?",
+      "options": [
+        {
+          "text": "Sesuatu yang disepakati untuk dilakukan semua orang",
+          "correct": true
+        },
+        {
+          "text": "Sejenis makanan",
+          "correct": false
+        },
+        {
+          "text": "Tempat untuk makan",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-03",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Desa rekaan",
+        "body": "Dulu, orang-orang di Riverbend memindahkan rumah mereka ke atas bukit. Setiap tahun, sungai membanjiri tanah yang rendah. Di atas bukit, rumah mereka tetap kering."
+      },
+      "question": "Mengapa orang-orang memindahkan rumah mereka?",
+      "options": [
+        {
+          "text": "Supaya rumah mereka aman dari banjir",
+          "correct": true
+        },
+        {
+          "text": "Supaya lebih dekat ke sungai",
+          "correct": false
+        },
+        {
+          "text": "Karena di bukit ada lebih banyak toko",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-04",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "Pasar rekaan",
+        "body": "Di pasar hari Minggu, orang-orang saling bertukar barang. Ana menukar telur dengan roti. Tomas menukar keranjang buatannya dengan buah. Tidak ada yang memakai uang."
+      },
+      "question": "Apa gagasan utamanya?",
+      "options": [
+        {
+          "text": "Orang-orang di pasar bertukar barang tanpa uang",
+          "correct": true
+        },
+        {
+          "text": "Ana tidak suka telur",
+          "correct": false
+        },
+        {
+          "text": "Tomas tidak bisa membuat keranjang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-05",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Dua sumber rekaan tentang Sekolah Hilltop",
+        "items": [
+          "Sebuah foto berlabel \"Sekolah Hilltop, 1990\" menunjukkan sekolah kecil dengan sekitar 20 anak.",
+          "Sebuah surat dari tahun 1990 berkata: \"Sekolah Hilltop dibuka tahun ini.\""
+        ]
+      },
+      "question": "Apa yang bisa kamu katakan dengan memakai kedua sumber itu?",
+      "options": [
+        {
+          "text": "Sekolah Hilltop masih baru dan kecil pada tahun 1990",
+          "correct": true
+        },
+        {
+          "text": "Setiap anak senang pergi ke sekolah itu",
+          "correct": false
+        },
+        {
+          "text": "Sekolah Hilltop masih buka sampai sekarang",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-06",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "text",
+        "title": "Cangkir rekaan di museum",
+        "body": "Sebuah cangkir tua punya retakan. Seseorang menutup retakan itu dengan lem."
+      },
+      "question": "Kalimat mana yang bisa kamu lihat, bukan tebakan?",
+      "options": [
+        {
+          "text": "Cangkir itu punya retakan yang sudah dilem",
+          "correct": true
+        },
+        {
+          "text": "Pemiliknya menyayangi cangkir ini",
+          "correct": false
+        },
+        {
+          "text": "Seorang anak memecahkan cangkir itu",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-07",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Masalah rekaan",
+        "body": "Di sebuah kota kecil, satu-satunya jalan ke sekolah sangat gelap di malam hari. Beberapa pelajar pulang larut malam."
+      },
+      "question": "Apa langkah pertama yang paling baik untuk membantu?",
+      "options": [
+        {
+          "text": "Bertanya kepada orang yang memakai jalan itu apa yang bisa membantu",
+          "correct": true
+        },
+        {
+          "text": "Menutup sekolah",
+          "correct": false
+        },
+        {
+          "text": "Menyuruh para pelajar berjalan lebih cepat",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-08",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Unggahan rekaan",
+        "body": "Sebuah unggahan berkata: \"Klinik tutup besok.\" Unggahan itu tidak punya nama, tidak punya tanggal, dan memakai foto lama."
+      },
+      "question": "Apa yang harus kamu lakukan sebelum membagikannya?",
+      "options": [
+        {
+          "text": "Memeriksa siapa yang mengunggahnya dan kapan",
+          "correct": true
+        },
+        {
+          "text": "Langsung membagikannya supaya semua orang tahu",
+          "correct": false
+        },
+        {
+          "text": "Menambahkan fotomu sendiri",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

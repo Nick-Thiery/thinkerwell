@@ -1,4 +1,5 @@
-import type { LessonProgress, ReadingLevel, SectionQuizRecord } from '../storage/types';
+import type { LessonProgress, ReadingLevel, SectionQuizRecord, StartingCheckAttempt } from '../storage/types';
+import type { StartingCheckKeyEntry } from './startingCheckKey';
 import { estimateSkill } from './knowledgeTracing';
 import { observationsFrom, readingResultsFrom, type SkillContent } from './observations';
 import { READING_LESSONS, SIMPLER_AT_MOST, SIMPLER_AT_MOST_WITH_WORDS, SKILLS, STANDARD_AT_LEAST, WORDS_MISSED, type Skill } from './rules';
@@ -86,8 +87,10 @@ export function learnerModel(input: {
   quizzes: readonly SectionQuizRecord[];
   content: SkillContent;
   readingLevel: ReadingLevel;
+  /** The learner's starting check and its answer key (./startingCheckKey.ts), if they took one. */
+  start?: { attempt: StartingCheckAttempt; key: readonly StartingCheckKeyEntry[] };
 }): LearnerModel {
-  const observations = observationsFrom(input.progress, input.quizzes, input.content);
+  const observations = observationsFrom(input.progress, input.quizzes, input.content, input.start);
   const estimates = SKILLS.map((skill) => estimateSkill(skill, observations));
   const finished = new Set(input.progress.filter((p) => p.completedAt).map((p) => p.lessonId));
   const suggestions: Suggestion[] = [];
