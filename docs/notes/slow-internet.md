@@ -314,3 +314,8 @@ Checked by serving `main`'s build to a browser, letting its worker store the cou
 ## World History
 
 The 40-lesson course loads separately when opened or saved. Its five-language outline and source credits are available on the offline educator pages. With these records the compressed precache is about 1,531 kB (budget 1,536 kB). The first-visit limit is unchanged. Read recordings are fetched on demand or saved explicitly.
+
+## Suggestions
+
+21 December 2026. The on-device Suggestions (`src/suggestions/`, `docs/content/PERSONALIZATION_SPEC.md`) grow the precache from 1,533.1 kB on `main` by about 3 kB for the reading-level card and up to about 12 kB once every card is in, so the budget in `e2e/build-output.spec.ts` goes from 1,536 kB to 1,548 kB. Their words are a lazily loaded group (`suggestions`, `src/i18n/lazyGroups.ts`), so a first visit stays as it was: with them in the main messages it grew by 1.3 kB, past its budget.
+

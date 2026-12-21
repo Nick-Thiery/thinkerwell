@@ -72,7 +72,7 @@ The rules are in `src/storage/mergeWork.ts`. Each one has a test in `src/storage
 - **Matched by id, never by name.**
 - **A learner who isn't on this device is added** as they are in the file: name, colour, class code, reading level, language and the date they were first added.
 - **A different learner with the same name is still added.** Two tiles then share a name. So wherever learner tiles show (the "Who's learning today?" picker and the learner switcher), learners who share a name (ignoring case and spaces) also show the day each was added, for example "Up to Lesson 3 · added Sep 2, 2026". The list of learners under "Save work to a file" does the same, and the preview warns before loading. Nobody is renamed. Other tiles are unchanged.
-- **A learner already on this device keeps their details from this device** (name, colour, class code, reading level, language). Only their work is combined.
+- **A learner already on this device keeps their details from this device** (name, colour, class code, reading level, language). Only their work is combined, and their answers to suggestions (below).
 
 ### Lesson work
 
@@ -163,3 +163,8 @@ A learner's record can hold their interface language (`language`, a code such as
 ## Changed: the reading level a lesson was read at (pilot groundwork)
 
 A lesson's record can hold `readLevel` (`standard` or `simpler`): the reading level on screen when Read first counted as done. It is saved once and never changed. The checker refuses any other value. The file version stays 1: a file without it loads as before, and an older Thinkerwell loading a newer file drops the field. When the same lesson is combined from this device and a file, this device's `readLevel` is kept, else the file's.
+
+## Changed: answers to suggestions (December 2026)
+
+A learner's record can hold their answers to on-device suggestions (`suggestions`: per suggestion, such as `reading:simpler`, "took" or "no-thanks", when, and how many lessons they had finished; `docs/content/PERSONALIZATION_SPEC.md`). It travels in the file like the language, so a "No thanks" holds on another device too. The checker refuses an unknown answer, a key that isn't lower-case letters, digits, colons and hyphens, a negative count, a bad time, or more than 50 answers. Merging keeps both sides' answers, and for a suggestion both answered, the later one; this is the one learner detail that changes for a learner already on the device (`mergeSuggestionAnswers`). The file version stays 1, for the same reason as the language. Tests: `src/storage/suggestionAnswers.test.ts`.
+

@@ -41,3 +41,6 @@ export const READING_LESSONS = 3;
 export const SIMPLER_AT_MOST = 2;
 /** Reading Simpler and right first time on this many or more of the 6: offer Standard. */
 export const STANDARD_AT_LEAST = 5;
+
+/** After an answer ("Use it" or "No thanks"), the same suggestion waits until this many more lessons are finished. */
+export const HOLD_LESSONS = 3;

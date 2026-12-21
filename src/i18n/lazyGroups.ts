@@ -37,6 +37,8 @@ export const LAZY_MESSAGE_GROUPS = [
   // What every preview course's pages share (src/courses/kit/): the draft banner, the course choice, the switch page.
   // Built into assets/preview/ with that code, never precached.
   'previewCourse',
+  // Suggestions (src/suggestions/): its cards, the Settings switch and the teachers' hints, all on lazily loaded pages.
+  'suggestions',
 ] as const;
 
 export type LazyMessageGroup = (typeof LAZY_MESSAGE_GROUPS)[number];
