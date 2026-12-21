@@ -7,7 +7,10 @@ import { getStore } from '../storage/store';
 import type { Learner, LessonProgress, WordReview } from '../storage/types';
 import { useSuggestionWords } from './useSuggestionWords';
 import { afterReview, dueWords, type WordToReview } from './words';
-import './SuggestionCard.css';
+// Its styles (.tw-words-*) are in ./SuggestionCard.css, imported only by
+// ./SuggestionCard.tsx: the site has one stylesheet (cssCodeSplit: false), and
+// a second import made a CSS-only chunk that the build then dropped while the
+// first-page preload and the precache still named it (a 404 offline).
 
 /**
  * "My words" on the learner home (PERSONALIZATION_SPEC.md, section 0, part
