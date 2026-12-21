@@ -1011,6 +1011,11 @@
             "failed": "Hasil kerja tidak dapat dimasukkan, jadi tiada apa-apa yang berubah pada peranti ini. Cuba lagi."
           }
         }
+      },
+      "suggestions": {
+        "title": "Cadangan",
+        "show": "Tunjukkan cadangan kepada pelajar",
+        "help": "Mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, daripada semakan pantas setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
       }
     },
     "about": {
@@ -1929,7 +1934,7 @@
       "device1": "Hasil kerja yang disimpan. Profil, pilihan, kemajuan, jawapan jurnal dan rakaman bercakap terbaru kekal dalam storan pelayar pada peranti (IndexedDB, dengan beberapa tetapan kecil dalam storan setempat). Tiada apa-apa dimuat naik, kecuali jika pelajar menyertai kelas dalam talian (di atas).",
       "device2": "Dengar. Ciri ini membacakan pelajaran dengan rakaman yang dihantar bersama tapak, atau dengan suara yang sudah ada pada peranti. Teks pelajaran dan tulisan pelajar tidak dihantar kepada perkhidmatan suara.",
       "device3": "Rakam suara kamu. Mikrofon digunakan hanya apabila pelajar mengetik Mula. Klip kekal pada peranti dan tidak pernah dimuat naik.",
-      "device4": "Fon, gambar dan audio. Semuanya datang daripada pelayan Thinkerwell sendiri.",
+      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, yang dikira pada peranti daripada semakan pantas pelajar. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
       "device5": "AI. Tiada perkhidmatan AI yang menerima maklumat pelajar. Alat olok-olok dalam kursus Dunia Digital memberikan jawapan yang telah ditulis lebih awal."
     },
     "services": {
@@ -2350,5 +2355,18 @@
       "reviewNote": "Setiap pelajaran menyertakan sumber yang boleh kamu terokai."
     },
     "pathNote": "Pilih satu zaman atau mulakan dengan penghijrahan manusia awal. Dalam setiap pelajaran, teliti artifak, dokumen, foto atau rajah dan gunakan bukti itu untuk menjawab soalan."
+  },
+  "suggestions": {
+    "why": "Kenapa cadangan ini?",
+    "reading": {
+      "trySimpler": "Mahu cuba bacaan Lebih mudah? Isinya sama, dengan ayat yang lebih pendek. Anda boleh tukar semula bila-bila masa.",
+      "useSimpler": "Guna bacaan Lebih mudah",
+      "keepStandard": "Kekal Biasa",
+      "tryStandard": "Jawapan semakan pantas anda betul. Mahu cuba bacaan Biasa?",
+      "useStandard": "Cuba Biasa",
+      "keepSimpler": "Kekal Lebih mudah",
+      "whyTricky": "Dicadangkan kerana beberapa soalan semakan pantas dalam 3 pelajaran terakhir anda agak sukar.",
+      "whyEasy": "Dicadangkan kerana anda menjawab semakan pantas dengan betul dalam 3 pelajaran terakhir anda."
+    }
   }
 }

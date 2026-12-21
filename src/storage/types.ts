@@ -69,6 +69,23 @@ export interface Learner {
    * learners saved before it existed need no migration.
    */
   language?: string;
+  /**
+   * What this learner said to a suggestion (docs/content/PERSONALIZATION_SPEC.md),
+   * by its key ("reading:simpler", "look:evidence"): "Use it" or "No
+   * thanks", when, and how many lessons they had finished then, so the same
+   * suggestion waits a few lessons before it comes back. Missing until they
+   * answer one; optional, so no migration. In the work file; merged per key,
+   * the later answer winning.
+   */
+  suggestions?: Record<string, SuggestionResponse>;
+}
+
+/** A learner's answer to one suggestion. */
+export interface SuggestionResponse {
+  response: 'took' | 'no-thanks';
+  at: string;
+  /** Lessons this learner had finished when they answered. */
+  lessonsDone: number;
 }
 
 /** What addLearner() needs; id and createdAt are filled in. */
@@ -275,6 +292,12 @@ export interface DeviceSettings {
    * from getSettings(), so it needs no migration.
    */
   language: string | null;
+  /**
+   * "Show suggestions to learners" (Settings): the on-device Suggestions
+   * (docs/content/PERSONALIZATION_SPEC.md) show only where an educator
+   * turned this on. Missing means off; no migration.
+   */
+  suggestions?: boolean;
   /**
    * Preview courses this device shows (src/content/courses.ts): a draft
    * course is hidden everywhere until someone visits its hidden address

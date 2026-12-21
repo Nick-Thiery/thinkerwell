@@ -1027,6 +1027,11 @@
             "failed": "The work couldn't be loaded, so nothing changed on this device. Try again."
           }
         }
+      },
+      "suggestions": {
+        "title": "Suggestions",
+        "show": "Show suggestions to learners",
+        "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
       }
     },
     "about": {
@@ -1954,7 +1959,7 @@
       "device1": "Saved work. Profiles, preferences, progress, journal responses and the latest speaking recording stay in the browser’s storage on the device (IndexedDB, with a few small settings in local storage). Nothing is uploaded, unless a learner joins an online class (above).",
       "device2": "Listen. It reads lessons aloud with recordings delivered with the site, or with a voice already on the device. No lesson text or learner writing is sent to a voice service.",
       "device3": "Record yourself. The microphone is used only when a learner taps Start. The clip stays on the device and is never uploaded.",
-      "device4": "Fonts, pictures and audio. They come from Thinkerwell’s own servers.",
+      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, worked out on the device from a learner's quick checks. No language model is used and nothing is sent anywhere.",
       "device5": "AI. No AI service receives learner information. The pretend tool in the Digital World course gives pre-written answers."
     },
     "services": {
@@ -2383,5 +2388,18 @@
       "reviewNote": "Each lesson includes sources you can explore."
     },
     "pathNote": "Choose an era or begin with early human migrations. In each lesson, study a historical object, document, photograph or diagram and use it to answer a question."
+  },
+  "suggestions": {
+    "why": "Why this suggestion?",
+    "reading": {
+      "trySimpler": "Want to try Simpler reading? It has the same ideas in shorter sentences. You can switch back any time.",
+      "useSimpler": "Use Simpler reading",
+      "keepStandard": "Keep Standard",
+      "tryStandard": "You've been getting the quick checks right. Want to try Standard reading?",
+      "useStandard": "Try Standard",
+      "keepSimpler": "Stay with Simpler",
+      "whyTricky": "Suggested because some quick-check questions in your last 3 lessons were tricky.",
+      "whyEasy": "Suggested because you got the quick checks right in your last 3 lessons."
+    }
   }
 }

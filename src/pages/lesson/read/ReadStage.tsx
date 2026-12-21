@@ -29,6 +29,7 @@
  * - When Read counts as done is decided in src/lesson/progressRules.ts: every
  *   choice question answered, or Continue from the quick check.
  */
+import { ReadingSuggestion } from '../../../suggestions/ReadingSuggestion';
 import { useEffect, useId, useMemo, useRef } from 'react';
 import { recordingRef, sectionKey } from '../../../audio/recordings';
 import { ListenBar, ReadingCard, SegmentedControl, ToolToggle } from '../../../components/ds';
@@ -197,6 +198,8 @@ export function ReadStage() {
       <WarmUp />
 
       <div ref={readingRef} className="tw-read-part">
+        {/* A suggested reading level, at the start of Read only, where Settings turned Suggestions on (src/suggestions/). */}
+        {part === 1 && settings.suggestions === true ? <ReadingSuggestion /> : null}
         <div role="toolbar" aria-label={t('lessonPlayer.read.toolsLabel')} className="tw-read-tools">
           {voice || recording ? (
             <ToolToggle

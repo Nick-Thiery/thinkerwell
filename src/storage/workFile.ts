@@ -40,6 +40,9 @@ import {
 export const WORK_FILE_FORMAT = 'thinkerwell-work';
 export const WORK_FILE_VERSION = 1;
 
+/** At most this many answers to suggestions per learner (there are a handful of kinds). */
+const MAX_SUGGESTION_ANSWERS = 50;
+
 /** A file bigger than this is refused before it is read. Real files are far smaller (about 50 kB for one learner who has done every lesson). */
 export const MAX_WORK_FILE_BYTES = 5 * 1024 * 1024;
 /** The longest answer a file may hold (about 8,000 words). No lesson answer comes near it. */
@@ -268,6 +271,23 @@ function checkLearner(value: unknown): Learner {
     const language = source.language;
     if (typeof language !== 'string' || language.length > MAX_LANGUAGE_LENGTH || !LOCALE_CODE_PATTERN.test(language)) fail();
     learner.language = language;
+  }
+  // Answers to suggestions (December 2026), added the same way: optional, no new version.
+  if (source.suggestions !== undefined) {
+    const answers = object(source.suggestions);
+    const keys = Object.keys(answers);
+    if (keys.length > MAX_SUGGESTION_ANSWERS) fail();
+    const out: NonNullable<Learner['suggestions']> = {};
+    for (const key of keys) {
+      if (!/^[a-z0-9:-]{1,40}$/.test(key)) fail();
+      const answer = object(answers[key]);
+      const response = answer.response;
+      if (response !== 'took' && response !== 'no-thanks') fail();
+      const lessonsDone = answer.lessonsDone;
+      if (typeof lessonsDone !== 'number' || !Number.isInteger(lessonsDone) || lessonsDone < 0 || lessonsDone > 10_000) fail();
+      out[key] = { response, at: date(answer.at), lessonsDone };
+    }
+    learner.suggestions = out;
   }
   return learner;
 }

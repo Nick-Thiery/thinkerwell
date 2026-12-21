@@ -1011,6 +1011,11 @@
             "failed": "Hasil kerja belum bisa dimuat, jadi tidak ada yang berubah di perangkat ini. Coba lagi."
           }
         }
+      },
+      "suggestions": {
+        "title": "Saran",
+        "show": "Tampilkan saran untuk pelajar",
+        "help": "Menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, dari cek cepat setiap pelajar. Semua dihitung di perangkat ini dan tidak ada yang dikirim ke mana pun. Pelajar selalu bisa memilih tidak."
       }
     },
     "about": {
@@ -1929,7 +1934,7 @@
       "device1": "Hasil kerja yang tersimpan. Profil, preferensi, kemajuan, jawaban jurnal, dan rekaman berbicara terbaru tetap berada di penyimpanan peramban pada perangkat (IndexedDB, dengan beberapa pengaturan kecil di penyimpanan lokal). Tidak ada yang diunggah, kecuali jika pelajar bergabung dengan kelas online (di atas).",
       "device2": "Dengarkan. Fitur ini membacakan pelajaran dengan rekaman yang dikirim bersama situs, atau dengan suara yang sudah ada di perangkat. Teks pelajaran dan tulisan pelajar tidak dikirim ke layanan suara.",
       "device3": "Rekam suaramu. Mikrofon dipakai hanya saat pelajar mengetuk Mulai. Rekaman tetap di perangkat dan tidak pernah diunggah.",
-      "device4": "Font, gambar, dan audio. Semuanya berasal dari server Thinkerwell sendiri.",
+      "device4": "Saran. Jika pendidik menyalakannya di Pengaturan, Thinkerwell menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, yang dihitung di perangkat dari cek cepat pelajar. Tidak memakai model bahasa dan tidak ada yang dikirim ke mana pun.",
       "device5": "AI. Tidak ada layanan AI yang menerima informasi pelajar. Alat pura-pura di kursus Dunia Digital memberikan jawaban yang sudah ditulis sebelumnya."
     },
     "services": {
@@ -2350,5 +2355,18 @@
       "reviewNote": "Setiap pelajaran menyertakan sumber yang dapat kamu telusuri."
     },
     "pathNote": "Pilih satu zaman atau mulailah dari perpindahan manusia purba. Di setiap pelajaran, amati benda bersejarah, dokumen, foto, atau diagram, lalu gunakan bukti itu untuk menjawab pertanyaan."
+  },
+  "suggestions": {
+    "why": "Kenapa saran ini?",
+    "reading": {
+      "trySimpler": "Mau coba bacaan Lebih mudah? Isinya sama, dengan kalimat yang lebih pendek. Kamu bisa kembali kapan saja.",
+      "useSimpler": "Pakai bacaan Lebih mudah",
+      "keepStandard": "Tetap Standar",
+      "tryStandard": "Jawaban cek cepatmu sudah benar. Mau coba bacaan Standar?",
+      "useStandard": "Coba Standar",
+      "keepSimpler": "Tetap Lebih mudah",
+      "whyTricky": "Disarankan karena beberapa soal cek cepat di 3 pelajaran terakhirmu cukup sulit.",
+      "whyEasy": "Disarankan karena kamu menjawab cek cepat dengan benar di 3 pelajaran terakhirmu."
+    }
   }
 }

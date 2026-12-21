@@ -10,6 +10,7 @@ import { ListenVoiceSetting } from './settings/ListenVoiceSetting';
 import { OfflineSetting } from './settings/OfflineSetting';
 import { ReadingSetting } from './settings/ReadingSetting';
 import { SpeechToTextSetting } from './settings/SpeechToTextSetting';
+import { SuggestionsSetting } from './settings/SuggestionsSetting';
 import { useDeviceSettings } from './settings/useDeviceSettings';
 import { WorkFileSetting } from './settings/WorkFileSetting';
 import './settings/SettingsPage.css';
@@ -46,6 +47,7 @@ export function SettingsPage() {
       {/* What anyone might change first; then what an educator sets up once (docs/notes/simpler-lessons.md). */}
       <LanguageSetting />
       <ReadingSetting deviceSettings={deviceSettings} />
+      <SuggestionsSetting deviceSettings={deviceSettings} />
       <OfflineSetting deviceSettings={deviceSettings} />
       <div className="tw-settings-more">
         <p className="eyebrow">{t('pages.settings.moreTitle')}</p>

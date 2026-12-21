@@ -1011,6 +1011,11 @@
             "failed": "Chưa nhập được bài làm, nên không có gì thay đổi trên thiết bị này. Thử lại."
           }
         }
+      },
+      "suggestions": {
+        "title": "Gợi ý",
+        "show": "Hiện gợi ý cho người học",
+        "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
       }
     },
     "about": {
@@ -1929,7 +1934,7 @@
       "device1": "Bài làm đã lưu. Hồ sơ, tùy chọn, tiến độ, câu trả lời trong nhật ký và bản ghi âm nói gần nhất nằm trong bộ nhớ của trình duyệt trên thiết bị (IndexedDB, cùng vài thiết lập nhỏ trong bộ nhớ cục bộ). Không có gì được tải lên, trừ khi người học tham gia một lớp học trực tuyến (ở trên).",
       "device2": "Nghe. Tính năng này đọc bài học thành tiếng bằng các bản ghi âm đi kèm trang web, hoặc bằng giọng đọc có sẵn trên thiết bị. Văn bản bài học và bài viết của người học không được gửi đến dịch vụ giọng đọc nào.",
       "device3": "Ghi âm giọng của bạn. Micrô chỉ được dùng khi người học chạm vào Bắt đầu. Đoạn ghi âm nằm trên thiết bị và không bao giờ được tải lên.",
-      "device4": "Phông chữ, hình ảnh và âm thanh. Tất cả đến từ máy chủ của chính Thinkerwell.",
+      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, được tính trên thiết bị từ các câu hỏi nhanh của người học. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
       "device5": "AI. Không có dịch vụ AI nào nhận thông tin của người học. Công cụ giả lập trong khóa Thế giới số đưa ra các câu trả lời viết sẵn."
     },
     "services": {
@@ -2350,5 +2355,18 @@
       "reviewNote": "Mỗi bài đều dẫn nguồn để em tìm hiểu thêm."
     },
     "pathNote": "Em có thể chọn một thời kỳ hoặc bắt đầu từ những cuộc di cư đầu tiên của loài người. Trong mỗi bài, hãy quan sát một hiện vật, tài liệu, bức ảnh hoặc sơ đồ rồi dùng bằng chứng để trả lời câu hỏi."
+  },
+  "suggestions": {
+    "why": "Vì sao có gợi ý này?",
+    "reading": {
+      "trySimpler": "Bạn muốn thử bài đọc Dễ hơn không? Ý vẫn như vậy, nhưng câu ngắn hơn. Bạn có thể đổi lại bất cứ lúc nào.",
+      "useSimpler": "Dùng bài đọc Dễ hơn",
+      "keepStandard": "Giữ mức Chuẩn",
+      "tryStandard": "Bạn trả lời đúng các câu hỏi nhanh. Bạn muốn thử bài đọc Chuẩn không?",
+      "useStandard": "Thử mức Chuẩn",
+      "keepSimpler": "Giữ mức Dễ hơn",
+      "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
+      "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
+    }
   }
 }

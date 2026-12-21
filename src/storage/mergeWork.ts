@@ -8,7 +8,8 @@
  *   Matched by id, never by name. A learner who isn't here is added as they
  *   are in the file (name, colour, class code, reading level, language,
  *   created date), even if someone else here has the same name. A learner who is
- *   here keeps their details from this device; only their work is combined.
+ *   here keeps their details from this device; only their work is combined,
+ *   and their answers to suggestions (per suggestion, the later answer wins).
  *
  * Lesson work (one record per learner and lesson), when both have a record
  *   Nothing is lost. Stages done: every stage done on either side. Completed
@@ -226,8 +227,24 @@ export function planImport(incoming: readonly LearnerWork[], onDevice: ReadonlyM
       plan.quizAttempts.push(next);
       changed = true;
     }
+    const suggestions = mergeSuggestionAnswers(here.learner.suggestions, work.learner.suggestions);
+    if (suggestions && !sameData(suggestions, here.learner.suggestions ?? {})) {
+      plan.learners.push({ ...here.learner, suggestions });
+      changed = true;
+    }
     (changed ? plan.summary.updated : plan.summary.unchanged).push(here.learner);
   }
 
   return plan;
+}
+
+/** A learner's answers to suggestions from both sides: per suggestion, the later answer. Undefined when neither has any. */
+export function mergeSuggestionAnswers(device: Learner['suggestions'], file: Learner['suggestions']): Learner['suggestions'] {
+  if (!device && !file) return undefined;
+  const merged = { ...(device ?? {}) };
+  for (const [key, answer] of Object.entries(file ?? {})) {
+    const here = merged[key];
+    if (!here || answer.at > here.at) merged[key] = answer;
+  }
+  return merged;
 }

@@ -120,7 +120,7 @@ export interface ThinkerwellStore {
 }
 
 /** What updateLearner() can change. */
-export type LearnerPatch = Partial<Pick<Learner, 'name' | 'colour' | 'classCode' | 'readingLevel'>> & {
+export type LearnerPatch = Partial<Pick<Learner, 'name' | 'colour' | 'classCode' | 'readingLevel' | 'suggestions'>> & {
   language?: string | null;
 };
 
@@ -238,6 +238,7 @@ function createStore(db: IDBPDatabase<ThinkerwellDB>): ThinkerwellStore {
       if (patch.readingLevel !== undefined) next.readingLevel = patch.readingLevel;
       if (patch.language === null) delete next.language;
       else if (patch.language !== undefined) next.language = patch.language;
+      if (patch.suggestions !== undefined) next.suggestions = patch.suggestions;
       if ('classCode' in patch) {
         const classCode = patch.classCode?.trim();
         if (classCode) next.classCode = classCode;
