@@ -2363,6 +2363,30 @@
       "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
       "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
     },
+    "look": {
+      "lessonName": "{course}, Bài {number}: {title}",
+      "open": "Xem lại",
+      "noThanks": "Không, cảm ơn",
+      "practice": "Hoặc luyện tập trong một bài mới: {lesson}",
+      "title": {
+        "vocabulary": "Nên xem lại: từ khóa.",
+        "understand": "Nên xem lại: ý chính.",
+        "evidence": "Nên xem lại: dùng bằng chứng.",
+        "apply": "Nên xem lại: áp dụng ý tưởng vào chỗ mới."
+      },
+      "why": {
+        "vocabulary": "Gợi ý vì một vài câu hỏi về từ khóa hơi khó, gần nhất là trong {lesson}.",
+        "understand": "Gợi ý vì một vài câu hỏi về ý chính hơi khó, gần nhất là trong {lesson}.",
+        "evidence": "Gợi ý vì một vài câu hỏi về dùng bằng chứng hơi khó, gần nhất là trong {lesson}.",
+        "apply": "Gợi ý vì một vài câu hỏi về áp dụng ý tưởng vào chỗ mới hơi khó, gần nhất là trong {lesson}."
+      },
+      "whyNoLesson": {
+        "vocabulary": "Gợi ý vì một vài câu hỏi về từ khóa hơi khó.",
+        "understand": "Gợi ý vì một vài câu hỏi về ý chính hơi khó.",
+        "evidence": "Gợi ý vì một vài câu hỏi về dùng bằng chứng hơi khó.",
+        "apply": "Gợi ý vì một vài câu hỏi về áp dụng ý tưởng vào chỗ mới hơi khó."
+      }
+    },
     "settings": {
       "title": "Gợi ý",
       "show": "Hiện gợi ý cho người học",

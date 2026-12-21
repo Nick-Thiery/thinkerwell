@@ -2363,6 +2363,30 @@
       "whyTricky": "Dicadangkan kerana beberapa soalan semakan pantas dalam 3 pelajaran terakhir anda agak sukar.",
       "whyEasy": "Dicadangkan kerana anda menjawab semakan pantas dengan betul dalam 3 pelajaran terakhir anda."
     },
+    "look": {
+      "lessonName": "{course}, Pelajaran {number}: {title}",
+      "open": "Lihat semula",
+      "noThanks": "Tidak, terima kasih",
+      "practice": "Atau berlatih dalam pelajaran baharu: {lesson}",
+      "title": {
+        "vocabulary": "Wajar dilihat semula: kata kunci.",
+        "understand": "Wajar dilihat semula: idea utama.",
+        "evidence": "Wajar dilihat semula: menggunakan bukti.",
+        "apply": "Wajar dilihat semula: menggunakan idea di tempat baharu."
+      },
+      "why": {
+        "vocabulary": "Dicadangkan kerana beberapa soalan tentang kata kunci agak sukar, paling baru dalam {lesson}.",
+        "understand": "Dicadangkan kerana beberapa soalan tentang idea utama agak sukar, paling baru dalam {lesson}.",
+        "evidence": "Dicadangkan kerana beberapa soalan tentang menggunakan bukti agak sukar, paling baru dalam {lesson}.",
+        "apply": "Dicadangkan kerana beberapa soalan tentang menggunakan idea di tempat baharu agak sukar, paling baru dalam {lesson}."
+      },
+      "whyNoLesson": {
+        "vocabulary": "Dicadangkan kerana beberapa soalan tentang kata kunci agak sukar.",
+        "understand": "Dicadangkan kerana beberapa soalan tentang idea utama agak sukar.",
+        "evidence": "Dicadangkan kerana beberapa soalan tentang menggunakan bukti agak sukar.",
+        "apply": "Dicadangkan kerana beberapa soalan tentang menggunakan idea di tempat baharu agak sukar."
+      }
+    },
     "settings": {
       "title": "Cadangan",
       "show": "Tunjukkan cadangan kepada pelajar",

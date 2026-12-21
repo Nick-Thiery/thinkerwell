@@ -2363,6 +2363,30 @@
       "whyTricky": "Disarankan karena beberapa soal cek cepat di 3 pelajaran terakhirmu cukup sulit.",
       "whyEasy": "Disarankan karena kamu menjawab cek cepat dengan benar di 3 pelajaran terakhirmu."
     },
+    "look": {
+      "lessonName": "{course}, Pelajaran {number}: {title}",
+      "open": "Lihat lagi",
+      "noThanks": "Tidak, terima kasih",
+      "practice": "Atau latih di pelajaran baru: {lesson}",
+      "title": {
+        "vocabulary": "Layak dilihat lagi: kata kunci.",
+        "understand": "Layak dilihat lagi: gagasan utama.",
+        "evidence": "Layak dilihat lagi: memakai bukti.",
+        "apply": "Layak dilihat lagi: memakai gagasan di tempat baru."
+      },
+      "why": {
+        "vocabulary": "Disarankan karena beberapa soal tentang kata kunci cukup sulit, terakhir di {lesson}.",
+        "understand": "Disarankan karena beberapa soal tentang gagasan utama cukup sulit, terakhir di {lesson}.",
+        "evidence": "Disarankan karena beberapa soal tentang memakai bukti cukup sulit, terakhir di {lesson}.",
+        "apply": "Disarankan karena beberapa soal tentang memakai gagasan di tempat baru cukup sulit, terakhir di {lesson}."
+      },
+      "whyNoLesson": {
+        "vocabulary": "Disarankan karena beberapa soal tentang kata kunci cukup sulit.",
+        "understand": "Disarankan karena beberapa soal tentang gagasan utama cukup sulit.",
+        "evidence": "Disarankan karena beberapa soal tentang memakai bukti cukup sulit.",
+        "apply": "Disarankan karena beberapa soal tentang memakai gagasan di tempat baru cukup sulit."
+      }
+    },
     "settings": {
       "title": "Saran",
       "show": "Tampilkan saran untuk pelajar",
