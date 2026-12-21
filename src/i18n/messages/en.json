@@ -2421,6 +2421,12 @@
         "apply": "Suggested because a few questions about using ideas in new places were tricky."
       }
     },
+    "another": {
+      "summary": "Explain it another way",
+      "lead": "The same idea as this lesson, explained another way.",
+      "guideTitle": "Another way to explain it",
+      "guideIntro": "If the reading didn't work for some learners, try this comparison. Where Suggestions are on in Settings, learners see it after a tricky quick check."
+    },
     "words": {
       "title": "Words to practise",
       "prompt": "Word {n} of {total}. Do you remember what it means?",
@@ -2436,7 +2442,7 @@
     "settings": {
       "title": "Suggestions",
       "show": "Show suggestions to learners",
-      "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
+      "help": "Suggests a reading level, lessons to look at again, words to practise and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
     },
     "hints": {
       "show": "Show suggestions",

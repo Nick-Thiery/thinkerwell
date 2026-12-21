@@ -321,3 +321,7 @@ The 40-lesson course loads separately when opened or saved. Its five-language ou
 
 With every card in ("My words" too), a first visit to the home page grows by 0.7 kB with Brotli, to 233.5 kB: the storage code every page shares gained the two merge rules (0.2 kB), the one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page preloads names the Suggestions' small chunks (0.3 kB). Grouping those chunks into one was tried and dropped: the group pulled shared code into the first visit (239.6 kB). The first-visit budget goes from 233.5 kB to 234.0 kB.
 
+
+### Explain it another way
+
+21 December 2026. "Explain it another way" (`read.anotherWay`, `src/suggestions/AnotherWay.tsx`) adds a paragraph of about 60 words to each of Exploring Our World's 24 lessons, in English, Indonesian, Malay, Vietnamese and Thai. The lessons are in the offline copy so the paragraph has to be too: the precache grows from 1,545.8 kB to 1,559.1 kB with Brotli, almost all of it this text (the card's code and words are a few hundred bytes, and its words are in the lazily loaded `suggestions` group). The budget in `e2e/build-output.spec.ts` goes from 1,548 kB to 1,562 kB. A first visit to the home page grows by 0.1 kB, to 233.6 kB, under its 234.0 kB budget: the card's rules in the one stylesheet.

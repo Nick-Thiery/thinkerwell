@@ -92,7 +92,7 @@ export default function LookAgainCard({ learner, courseName }: LookAgainCardProp
   const open = () => {
     answer('took');
     // The lesson where the skill was missed opens on its quick check; without one, the practice lesson from the start.
-    void navigate(look.lessonId ? `${lessonPath(look.lessonId, 'read')}?part=check` : lessonPath(practiceId!, 'read'));
+    void navigate(look.lessonId ? `${lessonPath(look.lessonId, 'read')}?part=check&another=1` : lessonPath(practiceId!, 'read'));
   };
 
   return (

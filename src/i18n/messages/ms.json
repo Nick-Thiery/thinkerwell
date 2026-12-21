@@ -2388,6 +2388,12 @@
         "apply": "Dicadangkan kerana beberapa soalan tentang menggunakan idea di tempat baharu agak sukar."
       }
     },
+    "another": {
+      "summary": "Terangkan dengan cara lain",
+      "lead": "Idea yang sama dengan pelajaran ini, diterangkan dengan cara lain.",
+      "guideTitle": "Cara lain untuk menerangkannya",
+      "guideIntro": "Jika bacaan ini kurang berkesan bagi sesetengah pelajar, cuba perbandingan ini. Jika Cadangan dihidupkan dalam Tetapan, pelajar melihatnya selepas semakan pantas yang sukar."
+    },
     "words": {
       "title": "Perkataan untuk dilatih",
       "prompt": "Perkataan {n} daripada {total}. Masih ingat maksudnya?",
@@ -2403,7 +2409,7 @@
     "settings": {
       "title": "Cadangan",
       "show": "Tunjukkan cadangan kepada pelajar",
-      "help": "Mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, daripada semakan pantas setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
+      "help": "Mencadangkan tahap bacaan, pelajaran untuk dilihat semula, perkataan untuk dilatih dan cara lain untuk menerangkan idea yang sukar, daripada hasil kerja setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
     },
     "hints": {
       "show": "Tunjukkan cadangan",

@@ -24,6 +24,7 @@ import { formatDuration } from '../../lesson/format';
 import { LessonEvidence } from '../lesson/evidence/LessonEvidence';
 import { feedbackWithoutVerdict } from '../lesson/read/feedbackText';
 import { PrintToolbar } from '../print/PrintToolbar';
+import { useSuggestionWords } from '../../suggestions/useSuggestionWords';
 import '../print/print.css';
 import { AnswerOptions } from './AnswerOptions';
 import { planTotal, SESSION_MINUTES, sessionPlan, SHORT_SESSION_MINUTES, type SessionStep } from './sessionPlan';
@@ -163,6 +164,9 @@ export function TeacherGuidePage({ lesson }: { lesson: CourseLesson }) {
             </ol>
           </section>
         ) : null}
+
+        {/* "Explain it another way" (src/suggestions/AnotherWay.tsx): for the teacher too, whether or not Suggestions are on. */}
+        {'anotherWay' in read && read.anotherWay ? <AnotherWayPart text={read.anotherWay} /> : null}
 
         <section className="tw-print-part">
           <h2>{t('stages.write')}</h2>
@@ -465,5 +469,17 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
       {children}{' '}
       <span className="tw-visually-hidden">{t('pages.teacherTools.newTab')}</span>
     </a>
+  );
+}
+
+/** The lesson's key idea explained another way (lesson.read.anotherWay); its words are the lazily loaded Suggestions group. */
+function AnotherWayPart({ text }: { text: string }) {
+  const { t, contentLang } = useSuggestionWords();
+  return (
+    <section className="tw-print-part">
+      <h2>{t('suggestions.another.guideTitle')}</h2>
+      <p className="tw-print-muted">{t('suggestions.another.guideIntro')}</p>
+      <p {...contentLang}>{text}</p>
+    </section>
   );
 }

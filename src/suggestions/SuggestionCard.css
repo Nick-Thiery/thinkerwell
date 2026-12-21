@@ -60,3 +60,21 @@
   line-height: 36px;
   font-weight: 500;
 }
+
+/* "Explain it another way" (./AnotherWay.tsx): a lesson fold in lavender, because it is help. */
+.tw-another-way {
+  margin-block: var(--space-4);
+  border: 1px solid var(--lavender);
+  border-radius: var(--radius-lg);
+  background: var(--lavender-wash);
+}
+
+.tw-another-way-lead {
+  margin: 0 0 var(--space-2);
+  max-inline-size: 68ch;
+}
+
+.tw-another-way-text {
+  margin: 0;
+  max-inline-size: 68ch;
+}

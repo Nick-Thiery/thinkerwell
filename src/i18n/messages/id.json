@@ -2388,6 +2388,12 @@
         "apply": "Disarankan karena beberapa soal tentang memakai gagasan di tempat baru cukup sulit."
       }
     },
+    "another": {
+      "summary": "Jelaskan dengan cara lain",
+      "lead": "Gagasan yang sama dengan pelajaran ini, dijelaskan dengan cara lain.",
+      "guideTitle": "Cara lain untuk menjelaskannya",
+      "guideIntro": "Jika bacaan ini belum berhasil bagi sebagian pelajar, coba perbandingan ini. Jika Saran diaktifkan di Pengaturan, pelajar melihatnya setelah cek cepat yang sulit."
+    },
     "words": {
       "title": "Kata untuk dilatih",
       "prompt": "Kata {n} dari {total}. Masih ingat artinya?",
@@ -2403,7 +2409,7 @@
     "settings": {
       "title": "Saran",
       "show": "Tampilkan saran untuk pelajar",
-      "help": "Menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, dari cek cepat setiap pelajar. Semua dihitung di perangkat ini dan tidak ada yang dikirim ke mana pun. Pelajar selalu bisa memilih tidak."
+      "help": "Menyarankan tingkat bacaan, pelajaran untuk dilihat lagi, kata untuk dilatih, dan cara lain untuk menjelaskan gagasan yang sulit, dari hasil kerja setiap pelajar. Semua dihitung di perangkat ini dan tidak ada yang dikirim ke mana pun. Pelajar selalu bisa memilih tidak."
     },
     "hints": {
       "show": "Tampilkan saran",

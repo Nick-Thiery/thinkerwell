@@ -162,7 +162,8 @@
         "placeholder": "For example: A list of workers at the repair workshop could ...",
         "optional": true
       }
-    ]
+    ],
+    "anotherWay": "You see a wet street. That is an observation. \"It rained\" is an inference: it might be true, but someone might have washed the street. To check, you look for more: wet roofs, dark clouds, a friend who saw the rain. An old object works the same way. First say what you see, then test what you think."
   },
   "write": {
     "prompt": "Write a short museum label for the tin. Include two observations, one inference and one thing we do not know yet.",

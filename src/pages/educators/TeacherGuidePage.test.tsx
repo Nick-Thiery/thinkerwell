@@ -212,6 +212,12 @@ describe('TeacherGuidePage', () => {
     expect(plan).toHaveTextContent(/Only 30 minutes\?/);
   });
 
+  it('explains the key idea another way, for the teacher, whether or not Suggestions are on', async () => {
+    renderGuide(L10);
+    const heading = await screen.findByRole('heading', { level: 2, name: 'Another way to explain it' });
+    expect(squash(heading.closest('section')?.textContent)).toContain(squash((L10.read as { anotherWay?: string }).anotherWay));
+  });
+
   it('offers "Print teacher guide", a way back to its section in the list of teacher guides, a preview and the learners\' printout', () => {
     const print = vi.spyOn(window, 'print').mockImplementation(() => undefined);
     renderGuide(L10);
