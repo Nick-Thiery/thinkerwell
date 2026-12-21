@@ -26,6 +26,8 @@ import { useClassWork } from './useClassWork';
 import { useAllSkills } from '../../suggestions/allSkills';
 import { teacherHints, type TeacherHint } from '../../suggestions/teacherHints';
 import { TeacherHints } from '../../suggestions/TeacherHints';
+import { SuggestionsSummary } from '../../suggestions/SuggestionsSummary';
+import { suggestionUse } from '../../suggestions/suggestionUse';
 import { useSuggestionsOn } from '../../suggestions/useSuggestionsOn';
 import { useSuggestionWords } from '../../suggestions/useSuggestionWords';
 
@@ -124,22 +126,26 @@ export function ClassPage() {
           </div>
         </section>
       ) : (
-        <ul className="tw-class-list" role="list" aria-label={t('pages.classView.listLabel')}>
-          {summaries.map((summary) => (
-            <li key={summary.learner.id}>
-              <LearnerCard
-                summary={summary}
-                name={
-                  sameName.has(summary.learner.id)
-                    ? t('pages.classView.learnerAdded', { name: summary.learner.name, date: addedOn(summary.learner, formatDate) })
-                    : summary.learner.name
-                }
-                hints={hintsFor(summary.learner.id)}
-                lessonName={lessonName}
-              />
-            </li>
-          ))}
-        </ul>
+        <>
+          {/* Counts of how Suggestions are used here, for everyone together (src/suggestions/suggestionUse.ts). */}
+          {suggestionsOn ? <SuggestionsSummary use={suggestionUse(work.map((each) => each.learner))} /> : null}
+          <ul className="tw-class-list" role="list" aria-label={t('pages.classView.listLabel')}>
+            {summaries.map((summary) => (
+              <li key={summary.learner.id}>
+                <LearnerCard
+                  summary={summary}
+                  name={
+                    sameName.has(summary.learner.id)
+                      ? t('pages.classView.learnerAdded', { name: summary.learner.name, date: addedOn(summary.learner, formatDate) })
+                      : summary.learner.name
+                  }
+                  hints={hintsFor(summary.learner.id)}
+                  lessonName={lessonName}
+                />
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </div>
   );

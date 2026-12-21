@@ -2455,6 +2455,23 @@
       "offerBody": "8 pertanyaan singkat, sekitar 8 menit. Tidak ada jawaban yang dinilai benar atau salah.",
       "offerStart": "Mulai",
       "offerSkip": "Lewati dulu"
+    },
+    "summary": {
+      "title": "Bagaimana saran dipakai di perangkat ini",
+      "intro": "Jumlah untuk semua orang di perangkat ini sekaligus. Angka ini menunjukkan apakah pelajar memakai saran, bukan seberapa baik seseorang, dan tetap ada di perangkat ini.",
+      "startingChecks": {
+        "other": "{count} pelajar mengikuti cek awal"
+      },
+      "taken": {
+        "other": "{count} saran dipakai"
+      },
+      "declined": {
+        "other": "{count} saran ditolak"
+      },
+      "words": {
+        "other": "{count} kata dilatih di Kata untuk dilatih"
+      },
+      "nothing": "Belum ada saran yang dipakai."
     }
   }
 }
