@@ -10,7 +10,7 @@
  *   using the device now, and this page never switches who that is.
  * - Read from the device only (./useClassWork.ts); nothing is written.
  */
-import { useId } from 'react';
+import { useId, type ReactNode } from 'react';
 import { allCertificatesPath, educatorsPath, setupPath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
 import { Button, Icon, SectionBadge, type IconName } from '../../components/ds';
@@ -23,6 +23,11 @@ import { byName, summariseLearner, type LearnerSummary, type OnNow } from './cla
 import './ClassPage.css';
 import { useAddLearner } from './useAddLearner';
 import { useClassWork } from './useClassWork';
+import { useAllSkills } from '../../suggestions/allSkills';
+import { teacherHints, type TeacherHint } from '../../suggestions/teacherHints';
+import { TeacherHints } from '../../suggestions/TeacherHints';
+import { useSuggestionsOn } from '../../suggestions/useSuggestionsOn';
+import { useSuggestionWords } from '../../suggestions/useSuggestionWords';
 
 /** How many lessons each other course has, from the build-time list (so no course's code loads for this page). */
 const courseLessonTotals: Readonly<Record<string, number>> = Object.fromEntries(
@@ -30,13 +35,17 @@ const courseLessonTotals: Readonly<Record<string, number>> = Object.fromEntries(
 );
 
 export function ClassPage() {
-  const { t, lang, formatDate } = useI18n();
+  const { t, lang, formatDate, contentLang, contentLocale } = useI18n();
+  const { tx } = useSuggestionWords();
   const content = useContent();
   const title = t('pages.classView.title');
   usePageTitle(title);
   const session = useLearnerSession();
   const { status, work } = useClassWork();
   const addLearner = useAddLearner();
+  // Suggestions for teachers, where Settings turned Suggestions on (src/suggestions/).
+  const suggestionsOn = useSuggestionsOn();
+  const skills = useAllSkills(suggestionsOn);
 
   // Nothing (not even a heading) until every learner's work is read, like
   // home and the course map (AppLayout moves focus to the h1 once it appears).
@@ -49,6 +58,29 @@ export function ClassPage() {
     lang,
   );
   const sameName = learnersWithSameName(work.map((each) => each.learner));
+  const hintsFor = (learnerId: string): TeacherHint[] | null => {
+    const each = work.find((w) => w.learner.id === learnerId);
+    return suggestionsOn && skills.content && each ? teacherHints(each, skills.content, 'standard') : null;
+  };
+  /** "Lesson 6: title" for an Our World lesson, "<course>, Lesson 3: title" for another, in the language on screen. */
+  const lessonName = (lessonId: string): ReactNode | null => {
+    const ours = lessons.find((l) => l.id === lessonId);
+    if (ours) return tx('suggestions.hints.lesson', { number: ours.number, title: <span {...contentLang}>{ours.title}</span> });
+    for (const [courseId, outline] of Object.entries(skills.outlines ?? {})) {
+      const lesson = outline.lessons.find((l) => l.id === lessonId);
+      if (lesson) {
+        const titles = courseSummaries[courseId]?.titles ?? {};
+        const course = titles[contentLocale.code];
+        const title = lesson.titles[contentLocale.code];
+        return tx('suggestions.hints.otherLesson', {
+          course: <span {...(course ? contentLang : { lang: 'en' })}>{course ?? titles.en ?? courseId}</span>,
+          number: lesson.number,
+          title: <span {...(title ? contentLang : { lang: 'en' })}>{title ?? lesson.titles.en ?? ''}</span>,
+        });
+      }
+    }
+    return null;
+  };
 
   return (
     <div className="tw-class-page">
@@ -102,6 +134,8 @@ export function ClassPage() {
                     ? t('pages.classView.learnerAdded', { name: summary.learner.name, date: addedOn(summary.learner, formatDate) })
                     : summary.learner.name
                 }
+                hints={hintsFor(summary.learner.id)}
+                lessonName={lessonName}
               />
             </li>
           ))}
@@ -111,7 +145,18 @@ export function ClassPage() {
   );
 }
 
-function LearnerCard({ summary, name }: { summary: LearnerSummary; name: string }) {
+function LearnerCard({
+  summary,
+  name,
+  hints,
+  lessonName,
+}: {
+  summary: LearnerSummary;
+  name: string;
+  /** Hints for the teacher, or null where Suggestions are off (src/suggestions/). */
+  hints: TeacherHint[] | null;
+  lessonName: (lessonId: string) => ReactNode | null;
+}) {
   const { t, formatDate, contentLang, contentLocale } = useI18n();
   const { learner, sections, otherCourses, onNow, lastActive, checksTried } = summary;
   const titleId = useId();
@@ -191,6 +236,8 @@ function LearnerCard({ summary, name }: { summary: LearnerSummary; name: string 
           <p className="tw-class-muted">{t('pages.classView.checksNone')}</p>
         )}
       </section>
+
+      {hints ? <TeacherHints hints={hints} lessonName={lessonName} /> : null}
     </article>
   );
 }

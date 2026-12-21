@@ -2391,6 +2391,24 @@
       "title": "Saran",
       "show": "Tampilkan saran untuk pelajar",
       "help": "Menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, dari cek cepat setiap pelajar. Semua dihitung di perangkat ini dan tidak ada yang dikirim ke mana pun. Pelajar selalu bisa memilih tidak."
+    },
+    "hints": {
+      "show": "Tampilkan saran",
+      "none": "Belum ada saran.",
+      "simpler": "Mungkin lebih mudah dengan bacaan Lebih mudah.",
+      "standard": "Siap mencoba bacaan Standar.",
+      "skill": {
+        "vocabulary": "Bisa melihat lagi: kata kunci.",
+        "understand": "Bisa melihat lagi: gagasan utama.",
+        "evidence": "Bisa melihat lagi: memakai bukti.",
+        "apply": "Bisa melihat lagi: memakai gagasan di tempat baru."
+      },
+      "whySimpler": "Beberapa soal cek cepat di 3 pelajaran terakhirnya cukup sulit.",
+      "whyStandard": "Jawaban cek cepatnya benar di 3 pelajaran terakhirnya.",
+      "whySkill": "Beberapa soal seperti ini cukup sulit, terakhir di {lesson}.",
+      "whySkillNoLesson": "Beberapa soal seperti ini cukup sulit.",
+      "lesson": "Pelajaran {number}: {title}",
+      "otherLesson": "{course}, Pelajaran {number}: {title}"
     }
   }
 }

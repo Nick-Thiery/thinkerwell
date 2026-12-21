@@ -2391,6 +2391,24 @@
       "title": "Gợi ý",
       "show": "Hiện gợi ý cho người học",
       "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
+    },
+    "hints": {
+      "show": "Hiện gợi ý",
+      "none": "Chưa có gợi ý.",
+      "simpler": "Có thể thấy bài đọc Dễ hơn dễ theo hơn.",
+      "standard": "Sẵn sàng thử bài đọc Chuẩn.",
+      "skill": {
+        "vocabulary": "Có thể xem lại: từ khóa.",
+        "understand": "Có thể xem lại: ý chính.",
+        "evidence": "Có thể xem lại: dùng bằng chứng.",
+        "apply": "Có thể xem lại: áp dụng ý tưởng vào chỗ mới."
+      },
+      "whySimpler": "Một số câu hỏi nhanh trong 3 bài học gần nhất của em ấy hơi khó.",
+      "whyStandard": "Em ấy trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất.",
+      "whySkill": "Một vài câu hỏi loại này hơi khó, gần nhất là trong {lesson}.",
+      "whySkillNoLesson": "Một vài câu hỏi loại này hơi khó.",
+      "lesson": "Bài {number}: {title}",
+      "otherLesson": "{course}, Bài {number}: {title}"
     }
   }
 }

@@ -2424,6 +2424,24 @@
       "title": "Suggestions",
       "show": "Show suggestions to learners",
       "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
+    },
+    "hints": {
+      "show": "Show suggestions",
+      "none": "No suggestions yet.",
+      "simpler": "Might find Simpler reading easier.",
+      "standard": "Ready to try Standard reading.",
+      "skill": {
+        "vocabulary": "Could look again at: key words.",
+        "understand": "Could look again at: main ideas.",
+        "evidence": "Could look again at: using evidence.",
+        "apply": "Could look again at: using ideas in new places."
+      },
+      "whySimpler": "Some quick-check questions in their last 3 lessons were tricky.",
+      "whyStandard": "They got the quick checks right in their last 3 lessons.",
+      "whySkill": "A few of these questions were tricky, most recently in {lesson}.",
+      "whySkillNoLesson": "A few of these questions were tricky.",
+      "lesson": "Lesson {number}: {title}",
+      "otherLesson": "{course}, Lesson {number}: {title}"
     }
   }
 }
