@@ -4,7 +4,7 @@
  * here, with their tests, and say so in the pull request.
  */
 
-import { QUIZ_SKILLS } from '../content/quizSkills';
+import { QUIZ_SKILLS } from '../content/quizSkills.ts';
 
 /** The four skills every check question is tagged with: the content's own list. */
 export const SKILLS = QUIZ_SKILLS;

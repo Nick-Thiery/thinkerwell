@@ -1,5 +1,5 @@
-import { GETTING_THERE_BELOW, MIN_ANSWERS, STRONG_FROM, TRACING, WINDOW, type Skill } from './rules';
-import type { Band, Observation, SkillEstimate } from './types';
+import { GETTING_THERE_BELOW, MIN_ANSWERS, STRONG_FROM, TRACING, WINDOW, type Skill } from './rules.ts';
+import type { Band, Observation, SkillEstimate } from './types.ts';
 
 export interface TracingParameters {
   start: number;
