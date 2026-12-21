@@ -150,7 +150,7 @@ export function fitTracing(sequences: readonly Sequence[], initial: TracingParam
         scale.push(s);
       }
       // Scaled backward pass: beta[t][state].
-      const beta: Array<[number, number]> = new Array(n);
+      const beta = new Array<[number, number]>(n);
       beta[n - 1] = [1, 1];
       for (let t = n - 2; t >= 0; t--) {
         const [b0, b1] = beta[t + 1]!;
