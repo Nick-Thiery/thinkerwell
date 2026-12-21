@@ -41,3 +41,7 @@ npm run check:i18n                                                     # the int
 - **Faith wording** in Our World Lesson 4 and Art, Architecture and Society Lessons 3, 11, 17 and 19, ideally checked by a reader from each faith.
 - **Thai history and monarchy** wording in Southeast Asia Through Time and Art, Architecture and Society Lesson 11.
 - The interface terms marked "check" in `KEY_TERMS.md` (ลองดูก่อน for "Just look around", คิดทบทวน for Reflect, หน่วย for a section).
+
+## "Explain it another way" (21 December 2026)
+
+Each Exploring Our World lesson has a new learner string, `read.anotherWay`: the key idea explained a second time, about 60 words (`docs/content/PERSONALIZATION_SPEC.md`, section 0, part 6). The English was drafted with AI and checked against each lesson. The translation was drafted by AI (Claude) in one pass, matching the lesson's glossary words and register, and checked with `scripts/check_translation.py` (0 errors). No native speaker or second AI pass has read it yet. Each one is flagged in that lesson's notes file (`read.anotherWay`, with its English as `source`). Learners see it only where an educator turned on Suggestions in Settings, and teachers see it in each teacher guide.

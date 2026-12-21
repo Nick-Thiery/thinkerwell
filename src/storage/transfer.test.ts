@@ -87,6 +87,21 @@ describe('exportWork', () => {
 });
 
 describe('importWork', () => {
+  it('loads a learner who is already here when their suggestions or words changed, and merges them', async () => {
+    const amina = await tablet.addLearner({ name: 'Amina', colour: 'lemon' });
+    await laptop.importWork(await carry(tablet));
+    await tablet.updateLearner(amina.id, {
+      words: { 'towns-near-rivers:0': { box: 2, due: '2027-01-05T00:00:00.000Z' } },
+      suggestions: { 'reading:simpler': { response: 'no-thanks', at: '2026-12-20T00:00:00.000Z', lessonsDone: 3 } },
+    });
+    await laptop.updateLearner(amina.id, { words: { 'towns-near-rivers:1': { box: 1, due: '2027-01-02T00:00:00.000Z' } } });
+    const summary = await laptop.importWork(await carry(tablet));
+    expect(summary.updated.map((l) => l.id)).toEqual([amina.id]);
+    const here = await laptop.getLearner(amina.id);
+    expect(Object.keys(here?.words ?? {}).sort()).toEqual(['towns-near-rivers:0', 'towns-near-rivers:1']);
+    expect(here?.suggestions?.['reading:simpler']?.response).toBe('no-thanks');
+  });
+
   it('puts a learner and their work on a new device exactly as they were, without recordings', async () => {
     const amina = await aminaWithWork(tablet);
     const summary = await laptop.importWork(await carry(tablet));
@@ -167,13 +182,13 @@ describe('importWork', () => {
     await aminaWithWork(tablet);
     const before = await everything(laptop);
     const work = await carry(tablet);
-    // A learner who is somehow already there makes add() fail inside the transaction.
+    // A write that fails inside the transaction: each learner put is followed by an add of the same record, which fails with a ConstraintError.
     const proto = IDBObjectStore.prototype;
+    const realPut: (this: IDBObjectStore, value: unknown, key?: IDBValidKey) => IDBRequest<IDBValidKey> = Reflect.get(proto, 'put');
     const realAdd: (this: IDBObjectStore, value: unknown, key?: IDBValidKey) => IDBRequest<IDBValidKey> = Reflect.get(proto, 'add');
-    vi.spyOn(proto, 'add').mockImplementation(function (this: IDBObjectStore, value) {
-      const request = realAdd.call(this, value);
-      // Adding the same learner twice: the second add fails with a ConstraintError.
-      realAdd.call(this, value);
+    vi.spyOn(proto, 'put').mockImplementation(function (this: IDBObjectStore, value, key) {
+      const request = realPut.call(this, value, key);
+      if (this.name === 'learners') realAdd.call(this, value);
       return request;
     });
     await expect(laptop.importWork(work)).rejects.toThrow();

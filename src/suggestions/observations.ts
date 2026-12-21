@@ -12,6 +12,8 @@ export interface SkillContent {
   lessonChecks: ReadonlyMap<string, ReadonlyArray<Skill | undefined>>;
   /** Per section id: its questions, with the lesson each is about and the index of the right option. */
   sectionChecks: ReadonlyMap<string, ReadonlyArray<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>;
+  /** Per lesson id: which course it is in (its place in the list given to skillContentFrom), so practice can span courses. */
+  lessonCourse?: ReadonlyMap<string, number>;
 }
 
 /** The parts of a lesson and a section check this needs; the content types fit them. */
@@ -29,9 +31,11 @@ export interface QuizLike {
 export function skillContentFrom(courses: ReadonlyArray<{ lessons: readonly LessonLike[]; quizzes: readonly QuizLike[] }>): SkillContent {
   const lessonChecks = new Map<string, Array<Skill | undefined>>();
   const sectionChecks = new Map<string, Array<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>();
-  for (const course of courses) {
+  const lessonCourse = new Map<string, number>();
+  for (const [place, course] of courses.entries()) {
     const byNumber = new Map(course.lessons.map((lesson) => [lesson.number, lesson.id]));
     for (const lesson of course.lessons) {
+      lessonCourse.set(lesson.id, place);
       lessonChecks.set(
         lesson.id,
         (lesson.read?.checks ?? []).map((check) => (check.type === 'choice' ? check.skill : undefined)),
@@ -49,7 +53,7 @@ export function skillContentFrom(courses: ReadonlyArray<{ lessons: readonly Less
       );
     }
   }
-  return { lessonChecks, sectionChecks };
+  return { lessonChecks, sectionChecks, lessonCourse };
 }
 
 /** When a lesson's answers were saved, as near as the record says. */

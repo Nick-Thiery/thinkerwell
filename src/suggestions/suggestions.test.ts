@@ -3,7 +3,7 @@ import { getLessons, getQuizzes } from '../content';
 import type { CheckAnswer, LessonProgress, SectionQuizRecord } from '../storage/types';
 import { estimateSkill, traceStep } from './knowledgeTracing';
 import { observationsFrom, readingResultsFrom, skillContentFrom, type SkillContent } from './observations';
-import { MIN_ANSWERS, TRACING, WINDOW, type Skill } from './rules';
+import { MIN_ANSWERS, TRACING, WINDOW, WORDS_MISSED, type Skill } from './rules';
 import { learnerModel, practiceFor, readingSuggestion } from './suggest';
 import type { Observation } from './types';
 
@@ -101,6 +101,22 @@ describe('reading level (spec 3.1)', () => {
     expect(readingSuggestion(readingResultsFrom(progress), 'simpler')?.kind).toBe('try-standard');
   });
 
+  it('Rina: Standard, 3 of 6 right, and 3 words still "Not yet" in My words, so Simpler comes a step sooner', () => {
+    const progress = [lesson('l2', 2, [right, wrong]), lesson('l3', 3, [right, wrong]), lesson('l4', 4, [right, wrong])];
+    const results = readingResultsFrom(progress);
+    expect(readingSuggestion(results, 'standard')).toBeNull();
+    expect(readingSuggestion(results, 'standard', WORDS_MISSED - 1)).toBeNull();
+    expect(readingSuggestion(results, 'standard', WORDS_MISSED)).toEqual({
+      kind: 'try-simpler',
+      reason: { kind: 'reading-tricky', lessonIds: ['l2', 'l3', 'l4'], words: true },
+    });
+  });
+
+  it('waits to offer Standard while words are still "Not yet"', () => {
+    const progress = [5, 6, 7].map((d) => lesson(`l${d}`, d, [right, right], { readLevel: 'simpler' }));
+    expect(readingSuggestion(readingResultsFrom(progress), 'simpler', WORDS_MISSED)).toBeNull();
+  });
+
   it('says nothing with fewer than 3 lessons at the level, a middle result, or no saved level', () => {
     expect(readingSuggestion(readingResultsFrom([lesson('l1', 1, [wrong, wrong]), lesson('l2', 2, [wrong, wrong])]), 'standard')).toBeNull();
     const middle = [lesson('l1', 1, [right, right]), lesson('l2', 2, [right, wrong]), lesson('l3', 3, [wrong, right])];
@@ -177,8 +193,25 @@ describe('skills from saved work', () => {
   });
 
   it('ranks practice lessons by how much they test the skill, leaving out finished ones', () => {
-    expect(practiceFor('evidence', content, new Set(['l1', 'l2']))).toEqual(['l4', 'sat1', 'l3']);
+    // l3: one quick-check question and one section-check question; l4 and sat1: two quick-check questions.
+    expect(practiceFor('evidence', content, new Set(['l1', 'l2']))).toEqual(['l3', 'l4', 'sat1']);
     expect(practiceFor('apply', content, new Set(['l3']))).toEqual(['sat2']);
+  });
+
+  it('spans courses: the best lesson of each course first, so one well-tagged course cannot crowd out the rest', () => {
+    const withCourses: SkillContent = {
+      ...content,
+      lessonCourse: new Map([
+        ['l1', 0],
+        ['l2', 0],
+        ['l3', 0],
+        ['l4', 0],
+        ['sat1', 1],
+        ['sat2', 1],
+      ]),
+    };
+    expect(practiceFor('evidence', withCourses, new Set(['l1', 'l2']))).toEqual(['l3', 'sat1', 'l4']);
+    expect(practiceFor('evidence', withCourses, new Set(), 2)).toEqual(['l2', 'sat1']);
   });
 
   it('is worked out the same way every time from the same work (nothing is kept between calls)', () => {

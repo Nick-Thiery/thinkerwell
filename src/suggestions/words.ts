@@ -45,6 +45,12 @@ export function dueWords(
 
 /** A word's review after "I knew it" (up a box, further away) or "Not yet" (box 1, tomorrow). */
 export function afterReview(previous: WordReview | undefined, knew: boolean, now: Date): WordReview {
-  const box = knew ? Math.min((previous?.box ?? 0) + 1, WORD_INTERVAL_DAYS.length) : 1;
+  // A word never reviewed is in box 1, so a first "I knew it" moves it up, and box 1 always means "Not yet" last time.
+  const box = knew ? Math.min((previous?.box ?? 1) + 1, WORD_INTERVAL_DAYS.length) : 1;
   return { box, due: new Date(now.getTime() + WORD_INTERVAL_DAYS[box - 1]! * DAY).toISOString() };
+}
+
+/** How many words the learner said "Not yet" to the last time they came back (the reading suggestion reads it). */
+export function missedWords(words: Readonly<Record<string, WordReview>> | undefined): number {
+  return Object.values(words ?? {}).filter((review) => review.box === 1).length;
 }

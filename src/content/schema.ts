@@ -210,6 +210,13 @@ export const readSchema = z.strictObject({
   sections: z.array(readSectionSchema).min(2).max(3),
   glossary: z.array(glossaryEntrySchema).min(1),
   checks: z.array(quickCheckSchema).min(1),
+  /**
+   * "Explain it another way" (PERSONALIZATION_SPEC.md, section 0, part 6): the
+   * lesson's key idea explained a second time, through a comparison or an
+   * everyday example the lesson doesn't use. Shown only by Suggestions, when
+   * the lesson's quick check was tricky, and in the teacher guide.
+   */
+  anotherWay: z.string().min(1).optional(),
 });
 export type Read = z.infer<typeof readSchema>;
 

@@ -2361,6 +2361,7 @@
       "useStandard": "Thử mức Chuẩn",
       "keepSimpler": "Giữ mức Dễ hơn",
       "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
+      "whyWords": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó, và một số từ của bạn cần luyện thêm.",
       "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
     },
     "look": {
@@ -2387,10 +2388,16 @@
         "apply": "Gợi ý vì một vài câu hỏi về áp dụng ý tưởng vào chỗ mới hơi khó."
       }
     },
+    "another": {
+      "summary": "Giải thích theo cách khác",
+      "lead": "Cùng một ý của bài học này, được giải thích theo cách khác.",
+      "guideTitle": "Một cách khác để giải thích",
+      "guideIntro": "Nếu bài đọc chưa hiệu quả với một số người học, hãy thử phép so sánh này. Khi Gợi ý được bật trong Cài đặt, người học sẽ thấy nó sau một phần câu hỏi nhanh khó."
+    },
     "words": {
       "title": "Từ cần luyện",
       "prompt": "Từ {n} trên {total}. Bạn còn nhớ nghĩa của từ này không?",
-      "from": "Trong Bài {number}: {title}",
+      "from": "Trong {lesson}",
       "show": "Hiện nghĩa",
       "later": "Để sau",
       "howWell": "Bạn có biết không?",
@@ -2402,7 +2409,7 @@
     "settings": {
       "title": "Gợi ý",
       "show": "Hiện gợi ý cho người học",
-      "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
+      "help": "Gợi ý mức độ đọc, bài học nên xem lại, từ cần luyện và một cách khác để giải thích ý khó, dựa trên bài làm của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
     },
     "hints": {
       "show": "Hiện gợi ý",

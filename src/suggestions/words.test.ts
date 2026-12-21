@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { emptyProgress } from '../storage';
 import type { LessonProgress } from '../storage/types';
 import { WORD_INTERVAL_DAYS } from './rules';
-import { afterReview, dueWords, wordKey } from './words';
+import { afterReview, dueWords, missedWords, wordKey } from './words';
 
 const now = new Date('2026-12-21T08:00:00.000Z');
 const DAY = 86_400_000;
@@ -21,11 +21,13 @@ describe('My words: spaced review', () => {
   });
 
   it('follows each review: "I knew it" moves it up a box and further away, "Not yet" back to box 1 and tomorrow', () => {
+    // A word never reviewed is in box 1: a first "I knew it" moves it to box 2.
     let review = afterReview(undefined, true, now);
-    expect(review).toEqual({ box: 1, due: new Date(now.getTime() + WORD_INTERVAL_DAYS[0] * DAY).toISOString() });
+    expect(review).toEqual({ box: 2, due: new Date(now.getTime() + WORD_INTERVAL_DAYS[1] * DAY).toISOString() });
     review = afterReview(review, true, now);
-    expect(review.box).toBe(2);
-    expect(Date.parse(review.due) - now.getTime()).toBe(WORD_INTERVAL_DAYS[1] * DAY);
+    expect(review.box).toBe(3);
+    expect(Date.parse(review.due) - now.getTime()).toBe(WORD_INTERVAL_DAYS[2] * DAY);
+    expect(afterReview(undefined, false, now).box).toBe(1);
     expect(afterReview(review, false, now)).toEqual({ box: 1, due: new Date(now.getTime() + DAY).toISOString() });
     let top = review;
     for (let i = 0; i < 10; i++) top = afterReview(top, true, now);
@@ -40,5 +42,11 @@ describe('My words: spaced review', () => {
     const progress = [opened('a', [0, 1, 2], 3), opened('b', [0, 1, 2, 3, 4], 2)];
     const due = dueWords(progress, words, now, (lessonId, i) => !(lessonId === 'b' && i === 4));
     expect(due.map((w) => w.key)).toEqual(['a:0', 'a:2', 'b:0', 'b:1', 'b:2']);
+  });
+
+  it('counts the words last answered "Not yet" (box 1 after a review)', () => {
+    expect(missedWords(undefined)).toBe(0);
+    const later = new Date(now.getTime() + DAY).toISOString();
+    expect(missedWords({ a: { box: 1, due: later }, b: { box: 2, due: later }, c: { box: 1, due: later } })).toBe(2);
   });
 });
