@@ -172,7 +172,11 @@ const PRECACHE_BUDGET = 1_548_000;
  * wording for where to start (the catalogue line and paragraph, a description and badge for each course, Exploring Our
  * World's course-page paragraph) and a fifth course's name in the build-time catalog. No course code or lesson is in it.
  */
-const FIRST_VISIT_HOME_BUDGET = 233_500;
+// Raised to 234,000 on 21 December 2026 (measured 233.5 kB, +0.7 kB on main's 232.8 kB) for Suggestions:
+// the storage code every page shares gained the merge rules for answers to suggestions and "My words" (0.2 kB),
+// the site's one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page loads
+// names the Suggestions' small chunks (0.3 kB). Their words and code are lazily loaded (docs/notes/slow-internet.md).
+const FIRST_VISIT_HOME_BUDGET = 234_000;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 

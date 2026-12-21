@@ -1929,7 +1929,7 @@
       "device1": "Hasil kerja yang disimpan. Profil, pilihan, kemajuan, jawapan jurnal dan rakaman bercakap terbaru kekal dalam storan pelayar pada peranti (IndexedDB, dengan beberapa tetapan kecil dalam storan setempat). Tiada apa-apa dimuat naik, kecuali jika pelajar menyertai kelas dalam talian (di atas).",
       "device2": "Dengar. Ciri ini membacakan pelajaran dengan rakaman yang dihantar bersama tapak, atau dengan suara yang sudah ada pada peranti. Teks pelajaran dan tulisan pelajar tidak dihantar kepada perkhidmatan suara.",
       "device3": "Rakam suara kamu. Mikrofon digunakan hanya apabila pelajar mengetik Mula. Klip kekal pada peranti dan tidak pernah dimuat naik.",
-      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, yang dikira pada peranti daripada semakan pantas pelajar. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
+      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, serta membawa kembali kata kunci yang pernah dibuka pelajar untuk latihan ringkas. Semuanya dikira pada peranti daripada apa yang dibuat oleh pelajar. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
       "device5": "AI. Tiada perkhidmatan AI yang menerima maklumat pelajar. Alat olok-olok dalam kursus Dunia Digital memberikan jawapan yang telah ditulis lebih awal."
     },
     "services": {
@@ -2386,6 +2386,18 @@
         "evidence": "Dicadangkan kerana beberapa soalan tentang menggunakan bukti agak sukar.",
         "apply": "Dicadangkan kerana beberapa soalan tentang menggunakan idea di tempat baharu agak sukar."
       }
+    },
+    "words": {
+      "title": "Perkataan untuk dilatih",
+      "prompt": "Perkataan {n} daripada {total}. Masih ingat maksudnya?",
+      "from": "Daripada Pelajaran {number}: {title}",
+      "show": "Tunjukkan maksud",
+      "later": "Bukan sekarang",
+      "howWell": "Adakah anda tahu?",
+      "knew": "Saya tahu",
+      "notYet": "Belum lagi",
+      "done": "Itu sahaja perkataan anda buat masa ini. Perkataan ini akan kembali apabila tiba masa untuk berlatih semula.",
+      "close": "Tutup"
     },
     "settings": {
       "title": "Cadangan",

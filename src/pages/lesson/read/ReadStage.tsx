@@ -70,7 +70,7 @@ function bringIntoView(element: Element) {
 /** The Read stage, as LessonPage renders it. */
 export function ReadStage() {
   const { t, contentLocale, contentLang } = useI18n();
-  const { lesson, readingLevel, setReadingLevel, settings, setListeningSpeed, stageEvent } = useLessonPlayer();
+  const { lesson, readingLevel, setReadingLevel, settings, setListeningSpeed, stageEvent, update } = useLessonPlayer();
   // Without a Watch step the video's key points stay with the reading (folded, at the last part).
   const content = useLessonContent();
   const keyPointsHere = !content.stagesFor(lesson).includes('watch');
@@ -260,7 +260,18 @@ export function ReadStage() {
           heading={section.heading}
         >
           {/* Keyed by part and version so open definitions close when either changes. */}
-          <ReadingPassage key={`${part}-${readingLevel}`} text={text} glossary={glossary} highlight={highlight} />
+          <ReadingPassage
+            key={`${part}-${readingLevel}`}
+            text={text}
+            glossary={glossary}
+            highlight={highlight}
+            onWordOpened={(entry) => {
+              // "My words" (src/suggestions/): which glossary words this learner opened, saved with the lesson.
+              const index = glossary.indexOf(entry);
+              if (index < 0) return;
+              update((p) => (p.wordsOpened?.includes(index) ? p : { ...p, wordsOpened: [...(p.wordsOpened ?? []), index].sort((a, b) => a - b) }));
+            }}
+          />
         </ReadingCard>
 
         {/* A course's second picture, after the last part, which talks about it; nothing in Our World. */}

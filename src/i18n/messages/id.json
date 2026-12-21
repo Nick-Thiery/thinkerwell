@@ -1929,7 +1929,7 @@
       "device1": "Hasil kerja yang tersimpan. Profil, preferensi, kemajuan, jawaban jurnal, dan rekaman berbicara terbaru tetap berada di penyimpanan peramban pada perangkat (IndexedDB, dengan beberapa pengaturan kecil di penyimpanan lokal). Tidak ada yang diunggah, kecuali jika pelajar bergabung dengan kelas online (di atas).",
       "device2": "Dengarkan. Fitur ini membacakan pelajaran dengan rekaman yang dikirim bersama situs, atau dengan suara yang sudah ada di perangkat. Teks pelajaran dan tulisan pelajar tidak dikirim ke layanan suara.",
       "device3": "Rekam suaramu. Mikrofon dipakai hanya saat pelajar mengetuk Mulai. Rekaman tetap di perangkat dan tidak pernah diunggah.",
-      "device4": "Saran. Jika pendidik menyalakannya di Pengaturan, Thinkerwell menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, yang dihitung di perangkat dari cek cepat pelajar. Tidak memakai model bahasa dan tidak ada yang dikirim ke mana pun.",
+      "device4": "Saran. Jika pendidik menyalakannya di Pengaturan, Thinkerwell menyarankan tingkat bacaan dan pelajaran untuk dilihat lagi, serta memunculkan kembali kata kunci yang pernah dibuka pelajar untuk latihan singkat. Semuanya dihitung di perangkat dari apa yang dikerjakan pelajar. Tidak memakai model bahasa dan tidak ada yang dikirim ke mana pun.",
       "device5": "AI. Tidak ada layanan AI yang menerima informasi pelajar. Alat pura-pura di kursus Dunia Digital memberikan jawaban yang sudah ditulis sebelumnya."
     },
     "services": {
@@ -2386,6 +2386,18 @@
         "evidence": "Disarankan karena beberapa soal tentang memakai bukti cukup sulit.",
         "apply": "Disarankan karena beberapa soal tentang memakai gagasan di tempat baru cukup sulit."
       }
+    },
+    "words": {
+      "title": "Kata untuk dilatih",
+      "prompt": "Kata {n} dari {total}. Masih ingat artinya?",
+      "from": "Dari Pelajaran {number}: {title}",
+      "show": "Tampilkan arti",
+      "later": "Nanti saja",
+      "howWell": "Apakah kamu tahu?",
+      "knew": "Aku tahu",
+      "notYet": "Belum",
+      "done": "Itu semua katamu untuk sekarang. Kata-kata ini akan kembali saat waktunya berlatih lagi.",
+      "close": "Tutup"
     },
     "settings": {
       "title": "Saran",

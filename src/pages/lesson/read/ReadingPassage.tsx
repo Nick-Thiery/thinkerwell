@@ -14,6 +14,8 @@ export interface ReadingPassageProps {
    * Wrapped in <mark class="tw-speaking"> (the screen's one lemon highlight).
    */
   highlight?: TextRange | null;
+  /** Called when the learner opens a glossary word's meaning ("My words", src/suggestions/). */
+  onWordOpened?: (entry: GlossaryEntry) => void;
 }
 
 /**
@@ -29,7 +31,11 @@ export interface ReadingPassageProps {
  * highlighted text on either side gets a <mark> of its own, and the word
  * carries the highlight inside its button.
  */
-function renderParagraph(paragraph: ReadingParagraph, meaningOf: (entry: GlossaryEntry) => GlossaryMeaning | undefined): ReactNode[] {
+function renderParagraph(
+  paragraph: ReadingParagraph,
+  meaningOf: (entry: GlossaryEntry) => GlossaryMeaning | undefined,
+  onOpen?: (entry: GlossaryEntry) => void,
+): ReactNode[] {
   const nodes: ReactNode[] = [];
   let at = paragraph.start;
   for (const run of paragraph.runs) {
@@ -55,6 +61,7 @@ function renderParagraph(paragraph: ReadingParagraph, meaningOf: (entry: Glossar
             definition={segment.entry.definition}
             example={segment.entry.example}
             meaning={meaningOf(segment.entry)}
+            onOpen={onOpen ? () => onOpen(segment.entry) : undefined}
           >
             {run.highlighted ? <mark className="tw-speaking">{segment.text}</mark> : segment.text}
           </GlossaryTerm>,
@@ -77,7 +84,7 @@ function renderParagraph(paragraph: ReadingParagraph, meaningOf: (entry: Glossar
  * definition), and the sentence Listen is reading highlighted. Goes inside
  * a ReadingCard.
  */
-export function ReadingPassage({ text, glossary, highlight }: ReadingPassageProps) {
+export function ReadingPassage({ text, glossary, highlight, onWordOpened }: ReadingPassageProps) {
   const { definition: locale, contentLocale } = useI18n();
   const meaningOf = (entry: GlossaryEntry) => glossaryMeaning(entry, locale);
   const start = highlight?.start;
@@ -90,7 +97,7 @@ export function ReadingPassage({ text, glossary, highlight }: ReadingPassageProp
     <>
       {paragraphs.map((paragraph) => (
         <p key={paragraph.start} className="tw-read-para">
-          {renderParagraph(paragraph, meaningOf)}
+          {renderParagraph(paragraph, meaningOf, onWordOpened)}
         </p>
       ))}
     </>

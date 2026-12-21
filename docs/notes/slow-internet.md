@@ -319,3 +319,5 @@ The 40-lesson course loads separately when opened or saved. Its five-language ou
 
 21 December 2026. The on-device Suggestions (`src/suggestions/`, `docs/content/PERSONALIZATION_SPEC.md`) grow the precache from 1,533.1 kB on `main` by about 3 kB for the reading-level card and up to about 12 kB once every card is in, so the budget in `e2e/build-output.spec.ts` goes from 1,536 kB to 1,548 kB. Their words are a lazily loaded group (`suggestions`, `src/i18n/lazyGroups.ts`), so a first visit stays as it was: with them in the main messages it grew by 1.3 kB, past its budget.
 
+With every card in ("My words" too), a first visit to the home page grows by 0.7 kB with Brotli, to 233.5 kB: the storage code every page shares gained the two merge rules (0.2 kB), the one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page preloads names the Suggestions' small chunks (0.3 kB). Grouping those chunks into one was tried and dropped: the group pulled shared code into the first visit (239.6 kB). The first-visit budget goes from 233.5 kB to 234.0 kB.
+

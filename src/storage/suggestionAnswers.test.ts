@@ -55,3 +55,22 @@ describe("a learner's answers to suggestions in the work file", () => {
     expect(plan.summary.updated).toHaveLength(1);
   });
 });
+
+describe('"My words" in the work file', () => {
+  it('keeps reviews and opened words, refuses wrong ones, and merges them', async () => {
+    const { mergeWordReviews, mergeProgress } = await import('./mergeWork');
+    const review = { box: 2, due: '2026-12-24T08:00:00.000Z' };
+    const check = load({ ...BASE, words: { 'towns-near-rivers:0': review } });
+    expect(check.ok && check.file.learners[0]!.learner.words).toEqual({ 'towns-near-rivers:0': review });
+    for (const bad of [{ 'towns-near-rivers:0': { ...review, box: 6 } }, { 'Towns:0': review }, { 'towns-near-rivers:x': review }]) {
+      expect(load({ ...BASE, words: bad }).ok).toBe(false);
+    }
+    expect(mergeWordReviews({ 'a:0': review }, { 'a:0': { box: 1, due: '2026-12-30T08:00:00.000Z' }, 'b:1': review })).toEqual({
+      'a:0': { box: 1, due: '2026-12-30T08:00:00.000Z' },
+      'b:1': review,
+    });
+    const { emptyProgress } = await import('./store');
+    const base = { ...emptyProgress(BASE.id, 'towns-near-rivers'), startedAt: '2026-12-01T00:00:00.000Z', updatedAt: '2026-12-01T00:00:00.000Z' };
+    expect(mergeProgress({ ...base, wordsOpened: [0, 3] }, { ...base, wordsOpened: [1, 3] }).wordsOpened).toEqual([0, 1, 3]);
+  });
+});

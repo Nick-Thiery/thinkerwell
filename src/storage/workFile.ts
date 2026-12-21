@@ -40,6 +40,9 @@ import {
 export const WORK_FILE_FORMAT = 'thinkerwell-work';
 export const WORK_FILE_VERSION = 1;
 
+/** At most this many words in a learner's "My words" (every course has fewer glossary words than this). */
+const MAX_WORD_REVIEWS = 2000;
+
 /** At most this many answers to suggestions per learner (there are a handful of kinds). */
 const MAX_SUGGESTION_ANSWERS = 50;
 
@@ -289,6 +292,21 @@ function checkLearner(value: unknown): Learner {
     }
     learner.suggestions = out;
   }
+  // "My words" (December 2026), the same way.
+  if (source.words !== undefined) {
+    const words = object(source.words);
+    const keys = Object.keys(words);
+    if (keys.length > MAX_WORD_REVIEWS) fail();
+    const out: NonNullable<Learner['words']> = {};
+    for (const key of keys) {
+      if (!/^[a-z0-9-]{1,80}:(?:0|[1-9]\d{0,2})$/.test(key)) fail();
+      const review = object(words[key]);
+      const box = review.box;
+      if (typeof box !== 'number' || !Number.isInteger(box) || box < 1 || box > 5) fail();
+      out[key] = { box, due: date(review.due) };
+    }
+    learner.words = out;
+  }
   return learner;
 }
 
@@ -347,6 +365,10 @@ function checkProgress(value: unknown, learnerId: string): LessonProgress {
     const level = source.readLevel;
     if (level !== 'standard' && level !== 'simpler') fail();
     progress.readLevel = level;
+  }
+  if (source.wordsOpened !== undefined) {
+    const opened = array(source.wordsOpened, 100);
+    progress.wordsOpened = opened.map((n) => (typeof n === 'number' && Number.isInteger(n) && n >= 0 && n < 1000 ? n : fail()));
   }
   return progress;
 }

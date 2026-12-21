@@ -168,3 +168,7 @@ A lesson's record can hold `readLevel` (`standard` or `simpler`): the reading le
 
 A learner's record can hold their answers to on-device suggestions (`suggestions`: per suggestion, such as `reading:simpler`, "took" or "no-thanks", when, and how many lessons they had finished; `docs/content/PERSONALIZATION_SPEC.md`). It travels in the file like the language, so a "No thanks" holds on another device too. The checker refuses an unknown answer, a key that isn't lower-case letters, digits, colons and hyphens, a negative count, a bad time, or more than 50 answers. Merging keeps both sides' answers, and for a suggestion both answered, the later one; this is the one learner detail that changes for a learner already on the device (`mergeSuggestionAnswers`). The file version stays 1, for the same reason as the language. Tests: `src/storage/suggestionAnswers.test.ts`.
 
+## Changed: "My words" (December 2026)
+
+Two more optional fields, the same way: a lesson record's `wordsOpened` (the glossary words opened, by index; at most 100, each 0 to 999; merged as every word opened on either side) and a learner's `words` ("<lesson id>:<glossary index>" to a box from 1 to 5 and a due time; at most 2,000; merged per word, the later due time winning). The file version stays 1. Tests: `src/storage/suggestionAnswers.test.ts`.
+

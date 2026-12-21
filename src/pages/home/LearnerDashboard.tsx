@@ -30,6 +30,8 @@ const OfflineStatus = lazy(() => import('./OfflineStatus'));
 const ClassCard = lazy(() => import('../../classes/ClassCard'));
 // "Worth another look" (src/suggestions/), loaded only where Settings turned Suggestions on: it reads the lessons' skills.
 const LookAgainCard = lazy(() => import('../../suggestions/LookAgainCard'));
+// "My words" (src/suggestions/): the glossary words this learner opened, back for a short review. Same switch.
+const MyWordsCard = lazy(() => import('../../suggestions/MyWordsCard'));
 
 const MASCOT_SRC = '/images/thinkerwell-mascot-transparent.png';
 
@@ -134,6 +136,7 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
       {suggestionsOn ? (
         <Suspense fallback={null}>
           <LookAgainCard learner={learner} courseName={courseName} />
+          <MyWordsCard learner={learner} />
         </Suspense>
       ) : null}
 

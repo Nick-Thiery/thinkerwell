@@ -1929,7 +1929,7 @@
       "device1": "Bài làm đã lưu. Hồ sơ, tùy chọn, tiến độ, câu trả lời trong nhật ký và bản ghi âm nói gần nhất nằm trong bộ nhớ của trình duyệt trên thiết bị (IndexedDB, cùng vài thiết lập nhỏ trong bộ nhớ cục bộ). Không có gì được tải lên, trừ khi người học tham gia một lớp học trực tuyến (ở trên).",
       "device2": "Nghe. Tính năng này đọc bài học thành tiếng bằng các bản ghi âm đi kèm trang web, hoặc bằng giọng đọc có sẵn trên thiết bị. Văn bản bài học và bài viết của người học không được gửi đến dịch vụ giọng đọc nào.",
       "device3": "Ghi âm giọng của bạn. Micrô chỉ được dùng khi người học chạm vào Bắt đầu. Đoạn ghi âm nằm trên thiết bị và không bao giờ được tải lên.",
-      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, được tính trên thiết bị từ các câu hỏi nhanh của người học. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
+      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, và đưa lại những từ khóa người học đã mở để ôn tập ngắn. Mọi thứ được tính trên thiết bị từ những gì người học đã làm. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
       "device5": "AI. Không có dịch vụ AI nào nhận thông tin của người học. Công cụ giả lập trong khóa Thế giới số đưa ra các câu trả lời viết sẵn."
     },
     "services": {
@@ -2386,6 +2386,18 @@
         "evidence": "Gợi ý vì một vài câu hỏi về dùng bằng chứng hơi khó.",
         "apply": "Gợi ý vì một vài câu hỏi về áp dụng ý tưởng vào chỗ mới hơi khó."
       }
+    },
+    "words": {
+      "title": "Từ cần luyện",
+      "prompt": "Từ {n} trên {total}. Bạn còn nhớ nghĩa của từ này không?",
+      "from": "Trong Bài {number}: {title}",
+      "show": "Hiện nghĩa",
+      "later": "Để sau",
+      "howWell": "Bạn có biết không?",
+      "knew": "Mình biết",
+      "notYet": "Chưa",
+      "done": "Đó là tất cả các từ của bạn lúc này. Chúng sẽ quay lại khi đến lúc luyện tập lần nữa.",
+      "close": "Đóng"
     },
     "settings": {
       "title": "Gợi ý",
