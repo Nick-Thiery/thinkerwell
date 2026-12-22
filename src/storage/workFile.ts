@@ -35,6 +35,7 @@ import {
   type QuizAttempt,
   type SectionQuizRecord,
   type StageId,
+  type StartingCheckAttempt,
 } from './types';
 
 export const WORK_FILE_FORMAT = 'thinkerwell-work';
@@ -307,7 +308,29 @@ function checkLearner(value: unknown): Learner {
     }
     learner.words = out;
   }
+  // The starting check (December 2026), the same way.
+  if (source.startingCheck !== undefined) {
+    const check = object(source.startingCheck);
+    learner.startingCheck = {
+      first: checkStartingAttempt(check.first),
+      latest: checkStartingAttempt(check.latest),
+      attempts: integer(check.attempts, 1, MAX_COUNT),
+    };
+  }
   return learner;
+}
+
+function checkStartingAttempt(value: unknown): StartingCheckAttempt {
+  const source = object(value);
+  const answers = object(source.answers);
+  const keys = Object.keys(answers);
+  if (keys.length > 20) fail();
+  const out: Record<string, number> = {};
+  for (const key of keys) {
+    if (!/^start-\d{2}$/.test(key)) fail();
+    out[key] = integer(answers[key], 0, 9);
+  }
+  return { answers: out, finishedAt: date(source.finishedAt) };
 }
 
 function checkAnswer(value: unknown): CheckAnswer {

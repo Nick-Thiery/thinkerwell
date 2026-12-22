@@ -58,3 +58,7 @@ Still open:
 - **The information sheet** (`pages.infoSheet`, "in simple English, Bahasa Indonesia or Bahasa Melayu") still names two languages: the study's owners review that wording, so it was left alone.
 - **The optional learning study** has no Vietnamese questions (`content/pilot-check/`); a Vietnamese learner sees them in English, marked `lang="en"`.
 - **No local-language Watch videos** have been looked for in Vietnamese (`docs/notes/local-videos/vi.json` does not exist); every Vietnamese lesson has four steps.
+
+## "Explain it another way" (21 December 2026)
+
+Each Exploring Our World lesson has a new learner string, `read.anotherWay`: the key idea explained a second time, about 60 words (`docs/content/PERSONALIZATION_SPEC.md`, section 0, part 6). The English was drafted with AI and checked against each lesson. The translation was drafted by AI (Claude) in one pass, matching the lesson's glossary words and register, and checked with `scripts/check_translation.py` (0 errors). No native speaker or second AI pass has read it yet. Each one is flagged in that lesson's notes file (`read.anotherWay`, with its English as `source`). Learners see it only where an educator turned on Suggestions in Settings, and teachers see it in each teacher guide.

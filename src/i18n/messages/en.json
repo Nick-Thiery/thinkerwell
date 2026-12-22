@@ -1954,7 +1954,7 @@
       "device1": "Saved work. Profiles, preferences, progress, journal responses and the latest speaking recording stay in the browser’s storage on the device (IndexedDB, with a few small settings in local storage). Nothing is uploaded, unless a learner joins an online class (above).",
       "device2": "Listen. It reads lessons aloud with recordings delivered with the site, or with a voice already on the device. No lesson text or learner writing is sent to a voice service.",
       "device3": "Record yourself. The microphone is used only when a learner taps Start. The clip stays on the device and is never uploaded.",
-      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. No language model is used and nothing is sent anywhere.",
+      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. An optional short starting check helps choose where to begin; its answers stay on the device with the learner's work and are never marked right or wrong. No language model is used and nothing is sent anywhere.",
       "device5": "AI. No AI service receives learner information. The pretend tool in the Digital World course gives pre-written answers."
     },
     "services": {
@@ -2394,6 +2394,7 @@
       "useStandard": "Try Standard",
       "keepSimpler": "Stay with Simpler",
       "whyTricky": "Suggested because some quick-check questions in your last 3 lessons were tricky.",
+      "whyWords": "Suggested because some quick-check questions in your last 3 lessons were tricky, and some of your words need more practice.",
       "whyEasy": "Suggested because you got the quick checks right in your last 3 lessons."
     },
     "look": {
@@ -2420,10 +2421,16 @@
         "apply": "Suggested because a few questions about using ideas in new places were tricky."
       }
     },
+    "another": {
+      "summary": "Explain it another way",
+      "lead": "The same idea as this lesson, explained another way.",
+      "guideTitle": "Another way to explain it",
+      "guideIntro": "If the reading didn't work for some learners, try this comparison. Where Suggestions are on in Settings, learners see it after a tricky quick check."
+    },
     "words": {
       "title": "Words to practise",
       "prompt": "Word {n} of {total}. Do you remember what it means?",
-      "from": "From Lesson {number}: {title}",
+      "from": "From {lesson}",
       "show": "Show meaning",
       "later": "Not now",
       "howWell": "Did you know it?",
@@ -2435,7 +2442,7 @@
     "settings": {
       "title": "Suggestions",
       "show": "Show suggestions to learners",
-      "help": "Suggests a reading level, and lessons to look at again, from each learner's quick checks. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
+      "help": "Suggests a reading level, lessons to look at again, words to practise and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
     },
     "hints": {
       "show": "Show suggestions",
@@ -2454,6 +2461,33 @@
       "whySkillNoLesson": "A few of these questions were tricky.",
       "lesson": "Lesson {number}: {title}",
       "otherLesson": "{course}, Lesson {number}: {title}"
+    },
+    "start": {
+      "title": "Find a good place to start",
+      "intro": "8 short questions, about 8 minutes. There's no timer, and nothing is marked right or wrong. You can leave out any question and stop at any time.",
+      "guestNote": "You're looking around, so your answers won't be kept.",
+      "begin": "Start",
+      "notNow": "Not now",
+      "questionOf": "Question {n} of {total}",
+      "stop": "Stop",
+      "back": "Previous question",
+      "next": "Next question",
+      "finish": "Finish",
+      "skipHelper": "Choose an answer, or go on without one.",
+      "doneTitle": "Thanks, that's all 8 questions.",
+      "doneBody": "Your answers stay on this device. They help suggest what to read and practise. Nobody gets a score.",
+      "doneGuest": "Your answers weren't kept, because you're looking around.",
+      "readingLabel": "Reading level",
+      "simpler": "To begin, try Simpler reading. It has the same ideas in shorter sentences. You can switch back any time.",
+      "simplerChosen": "Simpler reading is on. You can switch back any time.",
+      "standardKept": "Standard reading stays on. You can switch any time.",
+      "anyLevel": "You can choose Standard or Simpler reading at the start of any lesson.",
+      "firstLesson": "Start with Lesson 1",
+      "home": "Back to home",
+      "offerTitle": "Find a good place to start",
+      "offerBody": "8 short questions, about 8 minutes. Nothing is marked right or wrong.",
+      "offerStart": "Start",
+      "offerSkip": "Skip for now"
     }
   }
 }

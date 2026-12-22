@@ -120,7 +120,7 @@ export interface ThinkerwellStore {
 }
 
 /** What updateLearner() can change. */
-export type LearnerPatch = Partial<Pick<Learner, 'name' | 'colour' | 'classCode' | 'readingLevel' | 'suggestions' | 'words'>> & {
+export type LearnerPatch = Partial<Pick<Learner, 'name' | 'colour' | 'classCode' | 'readingLevel' | 'suggestions' | 'words' | 'startingCheck'>> & {
   language?: string | null;
 };
 
@@ -240,6 +240,7 @@ function createStore(db: IDBPDatabase<ThinkerwellDB>): ThinkerwellStore {
       else if (patch.language !== undefined) next.language = patch.language;
       if (patch.suggestions !== undefined) next.suggestions = patch.suggestions;
       if (patch.words !== undefined) next.words = patch.words;
+      if (patch.startingCheck !== undefined) next.startingCheck = patch.startingCheck;
       if ('classCode' in patch) {
         const classCode = patch.classCode?.trim();
         if (classCode) next.classCode = classCode;
@@ -429,7 +430,8 @@ function createStore(db: IDBPDatabase<ThinkerwellDB>): ThinkerwellStore {
           request.catch(() => undefined);
           requests.push(request);
         };
-        for (const learner of plan.learners) track(learners.add(learner));
+        // put, not add: a learner already on this device comes back with merged answers to suggestions and "My words".
+        for (const learner of plan.learners) track(learners.put(learner));
         for (const record of plan.progress) track(progress.put(record));
         for (const record of plan.quizAttempts) track(quizAttempts.put(record));
         await Promise.all(requests);

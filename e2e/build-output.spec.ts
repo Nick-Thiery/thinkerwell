@@ -119,7 +119,7 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // "Suggestions"): the cards and the learner model in lazily loaded chunks, the other courses' check skills in the
 // build-time outline, and the Suggestions' words in five languages (a lazily loaded group). Nothing of it reaches
 // a first visit.
-const PRECACHE_BUDGET = 1_548_000;
+const PRECACHE_BUDGET = 1_572_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language

@@ -32,6 +32,8 @@ const ClassCard = lazy(() => import('../../classes/ClassCard'));
 const LookAgainCard = lazy(() => import('../../suggestions/LookAgainCard'));
 // "My words" (src/suggestions/): the glossary words this learner opened, back for a short review. Same switch.
 const MyWordsCard = lazy(() => import('../../suggestions/MyWordsCard'));
+// The optional starting check's offer, for a learner who hasn't started (src/suggestions/). Same switch.
+const StartCheckOffer = lazy(() => import('../../suggestions/StartCheckOffer'));
 
 const MASCOT_SRC = '/images/thinkerwell-mascot-transparent.png';
 
@@ -135,8 +137,9 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
 
       {suggestionsOn ? (
         <Suspense fallback={null}>
+          <StartCheckOffer learner={learner} lessonsDone={[...progress.values()].filter((p) => p.completedAt).length} />
           <LookAgainCard learner={learner} courseName={courseName} />
-          <MyWordsCard learner={learner} />
+          <MyWordsCard learner={learner} courseName={courseName} />
         </Suspense>
       ) : null}
 

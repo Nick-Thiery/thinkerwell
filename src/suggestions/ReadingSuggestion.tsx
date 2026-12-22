@@ -8,6 +8,7 @@ import { isWaiting, withAnswer, type SuggestionKey } from './answers';
 import { readingResultsFrom } from './observations';
 import { readingSuggestion } from './suggest';
 import { SuggestionCard } from './SuggestionCard';
+import { missedWords } from './words';
 
 /**
  * The reading-level suggestion (PERSONALIZATION_SPEC.md 3.1), at the start
@@ -37,7 +38,7 @@ export function ReadingSuggestion() {
   }, [on, learnerId, lesson.id]);
 
   if (!on || !activeLearner || !progress || answered) return null;
-  const suggestion = readingSuggestion(readingResultsFrom(progress), readingLevel);
+  const suggestion = readingSuggestion(readingResultsFrom(progress), readingLevel, missedWords(activeLearner.words));
   if (!suggestion || (suggestion.kind !== 'try-simpler' && suggestion.kind !== 'try-standard')) return null;
   const toSimpler = suggestion.kind === 'try-simpler';
   const key: SuggestionKey = toSimpler ? 'reading:simpler' : 'reading:standard';
@@ -60,7 +61,9 @@ export function ReadingSuggestion() {
       take={t(toSimpler ? 'suggestions.reading.useSimpler' : 'suggestions.reading.useStandard')}
       decline={t(toSimpler ? 'suggestions.reading.keepStandard' : 'suggestions.reading.keepSimpler')}
       whyLabel={t('suggestions.why')}
-      why={t(toSimpler ? 'suggestions.reading.whyTricky' : 'suggestions.reading.whyEasy')}
+      why={t(
+        !toSimpler ? 'suggestions.reading.whyEasy' : suggestion.reason.kind === 'reading-tricky' && suggestion.reason.words ? 'suggestions.reading.whyWords' : 'suggestions.reading.whyTricky',
+      )}
       onTake={() => answer('took')}
       onDecline={() => answer('no-thanks')}
     />

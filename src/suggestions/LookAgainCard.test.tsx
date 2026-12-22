@@ -62,7 +62,7 @@ describe('Worth another look', () => {
     const learner = await missedEvidence();
     renderCard(learner);
     await user.click(await screen.findByRole('button', { name: 'Look again' }, { timeout: 5000 }));
-    expect(screen.getByTestId('where').textContent).toMatch(/^\/lesson\/.+\/read\?part=check$/);
+    expect(screen.getByTestId('where').textContent).toMatch(/^\/lesson\/.+\/read\?part=check&another=1$/);
     const store = await getStore();
     await waitFor(async () => expect((await store.getLearner(learner.id))?.suggestions?.['look:evidence']?.response).toBe('took'));
   });

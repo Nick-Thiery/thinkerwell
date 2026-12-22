@@ -234,10 +234,17 @@ export function planImport(incoming: readonly LearnerWork[], onDevice: ReadonlyM
     }
     const suggestions = mergeSuggestionAnswers(here.learner.suggestions, work.learner.suggestions);
     const words = mergeWordReviews(here.learner.words, work.learner.words);
+    const startingCheck = mergeStartingCheck(here.learner.startingCheck, work.learner.startingCheck);
     const suggestionsChanged = !!suggestions && !sameData(suggestions, here.learner.suggestions ?? {});
     const wordsChanged = !!words && !sameData(words, here.learner.words ?? {});
-    if (suggestionsChanged || wordsChanged) {
-      plan.learners.push({ ...here.learner, ...(suggestions ? { suggestions } : {}), ...(words ? { words } : {}) });
+    const startChanged = !!startingCheck && !sameData(startingCheck, here.learner.startingCheck ?? {});
+    if (suggestionsChanged || wordsChanged || startChanged) {
+      plan.learners.push({
+        ...here.learner,
+        ...(suggestions ? { suggestions } : {}),
+        ...(words ? { words } : {}),
+        ...(startingCheck ? { startingCheck } : {}),
+      });
       changed = true;
     }
     (changed ? plan.summary.updated : plan.summary.unchanged).push(here.learner);
@@ -266,3 +273,13 @@ export const mergeSuggestionAnswers = (device: Learner['suggestions'], file: Lea
 
 /** "My words" from both sides: per word, the review with the later due date. */
 export const mergeWordReviews = (device: Learner['words'], file: Learner['words']) => laterPerKey(device, file, 'due');
+
+/** The starting check from both sides: the earlier first attempt, the later latest one, and the larger count. */
+export function mergeStartingCheck(device: Learner['startingCheck'], file: Learner['startingCheck']): Learner['startingCheck'] {
+  if (!device || !file) return device ?? file;
+  return {
+    first: file.first.finishedAt < device.first.finishedAt ? file.first : device.first,
+    latest: file.latest.finishedAt > device.latest.finishedAt ? file.latest : device.latest,
+    attempts: Math.max(device.attempts, file.attempts),
+  };
+}

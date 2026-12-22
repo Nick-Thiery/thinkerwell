@@ -1,5 +1,7 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useId, useState, type ReactNode } from 'react';
 import { Button, DefinitionCard, Icon } from '../components/ds';
+import type { LessonContent } from '../content/courseContent';
+import { DEFAULT_COURSE_ID, previewCourseOfLesson } from '../content/courses';
 import { useContent } from '../content/useContent';
 import { glossaryMeaning } from '../lesson/glossaryMeaning';
 import { useLearnerSession } from '../session';
@@ -18,43 +20,74 @@ import { afterReview, dueWords, type WordToReview } from './words';
  * spaced out (./words.ts). One at a time: the word, "Show meaning" (the
  * definition, an example and the meaning in their own language where a
  * native speaker wrote one), then "I knew it" or "Not yet". Only where
- * Settings turned Suggestions on; Exploring Our World's words for now.
- * Nothing leaves the device, and nothing is scored.
+ * Settings turned Suggestions on. Words come from every course: another
+ * course's lessons are loaded (src/courses/preview.tsx) only when this
+ * learner opened words in it, as the journal does, and a course that can't
+ * be loaded just leaves its words out this time. Nothing leaves the device,
+ * and nothing is scored.
  */
-export default function MyWordsCard({ learner }: { learner: Learner }) {
-  const { t, tx, contentLang, definition: locale } = useSuggestionWords();
-  const content = useContent();
+type Lesson = ReturnType<LessonContent['getLessons']>[number];
+
+interface Found {
+  lesson: Lesson;
+  courseId: string;
+}
+
+export interface MyWordsCardProps {
+  learner: Learner;
+  /** A course's name, in the language on screen where it has one (the Home's own helper). */
+  courseName: (courseId: string) => { node: ReactNode; text: string };
+}
+
+export default function MyWordsCard({ learner, courseName }: MyWordsCardProps) {
+  const { t, tx, contentLang, locale, definition: meaningLocale } = useSuggestionWords();
+  const ourWorld = useContent();
   const { reloadLearners } = useLearnerSession();
   const titleId = useId();
-  const [queue, setQueue] = useState<WordToReview[] | null>(null);
+  const [state, setState] = useState<{ queue: WordToReview[]; lessons: ReadonlyMap<string, Found> } | null>(null);
   const [at, setAt] = useState(0);
   const [shown, setShown] = useState(false);
   const [closed, setClosed] = useState(false);
   const [reviews, setReviews] = useState<Record<string, WordReview>>(learner.words ?? {});
 
-  const glossaryOf = useMemo(() => {
-    const lessons = new Map(content.getLessons().map((l) => [l.id, l]));
-    return (lessonId: string, index: number) => lessons.get(lessonId)?.read.glossary[index];
-  }, [content]);
-
   useEffect(() => {
     let live = true;
-    void getStore()
-      .then((store) => store.listProgress(learner.id))
-      .then((progress: LessonProgress[]) => live && setQueue(dueWords(progress, learner.words, new Date(), (id, i) => !!glossaryOf(id, i))))
-      .catch(() => live && setQueue([]));
+    void (async () => {
+      const progress: LessonProgress[] = await (await getStore()).listProgress(learner.id);
+      const lessons = new Map<string, Found>(ourWorld.getLessons().map((lesson) => [lesson.id, { lesson, courseId: DEFAULT_COURSE_ID }]));
+      // The other courses this learner opened words in, loaded only then.
+      const courseIds = new Set<string>();
+      for (const record of progress) {
+        if (!record.wordsOpened?.length || lessons.has(record.lessonId)) continue;
+        const course = previewCourseOfLesson(record.lessonId);
+        if (course) courseIds.add(course.id);
+      }
+      await Promise.all(
+        [...courseIds].map(async (id) => {
+          try {
+            const { loadPreviewCourse } = await import('../courses/preview');
+            for (const lesson of (await loadPreviewCourse(id)).contentIn(locale).getLessons()) lessons.set(lesson.id, { lesson, courseId: id });
+          } catch (error) {
+            if (import.meta.env.DEV) console.error(error);
+          }
+        }),
+      );
+      const known = (lessonId: string, index: number) => !!lessons.get(lessonId)?.lesson.read.glossary[index];
+      if (live) setState({ queue: dueWords(progress, learner.words, new Date(), known), lessons });
+    })().catch(() => live && setState({ queue: [], lessons: new Map() }));
     return () => {
       live = false;
     };
     // The queue is set once per visit: reviewing a word changes learner.words, which shouldn't restart it.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [learner.id, glossaryOf]);
+  }, [learner.id, ourWorld, locale]);
 
+  const queue = state?.queue;
   if (!queue || queue.length === 0 || closed) return null;
   const done = at >= queue.length;
   const word = done ? null : queue[at]!;
-  const entry = word ? glossaryOf(word.lessonId, word.index) : undefined;
-  const lesson = word ? content.getLessons().find((l) => l.id === word.lessonId) : undefined;
+  const found = word ? state?.lessons.get(word.lessonId) : undefined;
+  const entry = word ? found?.lesson.read.glossary[word.index] : undefined;
 
   const answer = (knew: boolean) => {
     if (!word) return;
@@ -92,9 +125,15 @@ export default function MyWordsCard({ learner }: { learner: Learner }) {
             <p className="tw-words-word" {...contentLang}>
               {entry.word}
             </p>
-            {lesson ? (
+            {found ? (
               <p className="tw-suggestion-lesson">
-                {tx('suggestions.words.from', { number: lesson.number, title: <span {...contentLang}>{lesson.title}</span> })}
+                {tx('suggestions.words.from', {
+                  lesson: tx('suggestions.look.lessonName', {
+                    course: courseName(found.courseId).node,
+                    number: found.lesson.number,
+                    title: <span {...contentLang}>{found.lesson.title}</span>,
+                  }),
+                })}
               </p>
             ) : null}
             {shown ? (
@@ -103,7 +142,7 @@ export default function MyWordsCard({ learner }: { learner: Learner }) {
                   word={<span {...contentLang}>{entry.word}</span>}
                   definition={entry.definition}
                   example={entry.example}
-                  meaning={glossaryMeaning(entry, locale)}
+                  meaning={glossaryMeaning(entry, meaningLocale)}
                   onClose={false}
                 />
                 <div className="tw-suggestion-actions" role="group" aria-label={t('suggestions.words.howWell')}>

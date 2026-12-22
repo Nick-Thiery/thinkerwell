@@ -1,5 +1,6 @@
-import type { LessonProgress, SectionQuizRecord } from '../storage/types';
+import type { LessonProgress, SectionQuizRecord, StartingCheckAttempt } from '../storage/types';
 import type { Skill } from './rules';
+import type { StartingCheckKeyEntry } from './startingCheckKey';
 import type { Observation, ReadingResult } from './types';
 
 /**
@@ -12,6 +13,8 @@ export interface SkillContent {
   lessonChecks: ReadonlyMap<string, ReadonlyArray<Skill | undefined>>;
   /** Per section id: its questions, with the lesson each is about and the index of the right option. */
   sectionChecks: ReadonlyMap<string, ReadonlyArray<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>;
+  /** Per lesson id: which course it is in (its place in the list given to skillContentFrom), so practice can span courses. */
+  lessonCourse?: ReadonlyMap<string, number>;
 }
 
 /** The parts of a lesson and a section check this needs; the content types fit them. */
@@ -29,9 +32,11 @@ export interface QuizLike {
 export function skillContentFrom(courses: ReadonlyArray<{ lessons: readonly LessonLike[]; quizzes: readonly QuizLike[] }>): SkillContent {
   const lessonChecks = new Map<string, Array<Skill | undefined>>();
   const sectionChecks = new Map<string, Array<{ id: string; skill: Skill; lessonId: string | null; correctIndex: number }>>();
-  for (const course of courses) {
+  const lessonCourse = new Map<string, number>();
+  for (const [place, course] of courses.entries()) {
     const byNumber = new Map(course.lessons.map((lesson) => [lesson.number, lesson.id]));
     for (const lesson of course.lessons) {
+      lessonCourse.set(lesson.id, place);
       lessonChecks.set(
         lesson.id,
         (lesson.read?.checks ?? []).map((check) => (check.type === 'choice' ? check.skill : undefined)),
@@ -49,7 +54,7 @@ export function skillContentFrom(courses: ReadonlyArray<{ lessons: readonly Less
       );
     }
   }
-  return { lessonChecks, sectionChecks };
+  return { lessonChecks, sectionChecks, lessonCourse };
 }
 
 /** When a lesson's answers were saved, as near as the record says. */
@@ -62,7 +67,13 @@ function lessonTime(progress: LessonProgress): string {
  * not) and each section check's latest attempt. Answers to questions that no
  * longer exist are ignored, as the work file does for removed lessons.
  */
-export function observationsFrom(progress: readonly LessonProgress[], quizzes: readonly SectionQuizRecord[], content: SkillContent): Observation[] {
+export function observationsFrom(
+  progress: readonly LessonProgress[],
+  quizzes: readonly SectionQuizRecord[],
+  content: SkillContent,
+  /** The starting check's latest attempt and its answer key (./startingCheckKey.ts), when there is one. */
+  start?: { attempt: StartingCheckAttempt; key: readonly StartingCheckKeyEntry[] },
+): Observation[] {
   const out: Observation[] = [];
   for (const record of progress) {
     const skills = content.lessonChecks.get(record.lessonId);
@@ -97,6 +108,12 @@ export function observationsFrom(progress: readonly LessonProgress[], quizzes: r
       });
     });
   }
+  // The starting check counts like a section check: its latest attempt, about no lesson.
+  start?.key.forEach((q, index) => {
+    const chosen = start.attempt.answers[q.id];
+    if (chosen === undefined) return;
+    out.push({ skill: q.skill, correct: chosen === q.correctIndex, source: 'starting-check', lessonId: null, at: start.attempt.finishedAt, order: index });
+  });
   return out;
 }
 

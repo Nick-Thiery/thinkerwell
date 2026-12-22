@@ -60,3 +60,46 @@
   line-height: 36px;
   font-weight: 500;
 }
+
+/* "Explain it another way" (./AnotherWay.tsx): a lesson fold in lavender, because it is help. */
+.tw-another-way {
+  margin-block: var(--space-4);
+  border: 1px solid var(--lavender);
+  border-radius: var(--radius-lg);
+  background: var(--lavender-wash);
+}
+
+.tw-another-way-lead {
+  margin: 0 0 var(--space-2);
+  max-inline-size: 68ch;
+}
+
+.tw-another-way-text {
+  margin: 0;
+  max-inline-size: 68ch;
+}
+
+/* The starting check (./StartingCheckPage.tsx): its intro and end screens; its questions use the section check's layout (tw-quiz-*). */
+.tw-start-check {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-inline-size: 68ch;
+  margin-inline: auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.tw-start-check h1 {
+  margin: 0;
+}
+
+.tw-start-check-lead,
+.tw-start-check-note {
+  margin: 0;
+}
+
+.tw-start-check-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

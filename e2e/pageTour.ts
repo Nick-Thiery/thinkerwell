@@ -317,6 +317,29 @@ export const pageTour: TourStop[] = [
     },
   },
   {
+    name: 'starting check: intro',
+    go: (page, { ui }) => openPath(page, '/start-check', ui('suggestions.start.title')),
+  },
+  {
+    name: 'starting check: a question, answered',
+    go: async (page, { ui }) => {
+      await page.getByRole('button', { name: ui('suggestions.start.begin') }).click();
+      await page.getByRole('radio').first().click();
+      await expect(page.getByRole('heading', { level: 1, name: ui('suggestions.start.questionOf', { n: 1, total: 8 }) })).toBeAttached();
+    },
+  },
+  {
+    name: 'starting check: the end',
+    go: async (page, { ui }) => {
+      for (let i = 1; i < 8; i++) {
+        await page.getByRole('button', { name: ui('suggestions.start.next') }).click();
+        await page.getByRole('radio').first().click();
+      }
+      await page.getByRole('button', { name: ui('suggestions.start.finish') }).click();
+      await expect(page.getByRole('heading', { level: 1, name: ui('suggestions.start.doneTitle') })).toBeVisible();
+    },
+  },
+  {
     name: 'journal',
     go: async (page, { ui }) => {
       await openPath(page, '/journal', ui('pages.journal.title'));

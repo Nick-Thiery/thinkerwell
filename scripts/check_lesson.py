@@ -108,6 +108,7 @@ def learner_strings(L):
         out.append((key + " look closely", v.get("lookClosely", "")))
     for p in L.get("reflect", {}).get("prompts", []):
         out.append(("reflect", p.get("text", "")))
+    out.append(("another way", L.get("read", {}).get("anotherWay", "")))
     return out
 
 
@@ -326,6 +327,16 @@ def check(path):
         warns.append(f"simpler has a sentence of {long_s} words (max 14)")
     if n_t and n_s and n_s > 0.85 * n_t:
         warns.append("simpler is nearly as long as text; make it genuinely simpler")
+    # "Explain it another way" (optional): short and plain, at about the standard text's level.
+    another = L.get("read", {}).get("anotherWay")
+    if another is not None:
+        _, n_a, a_a, long_a = fk(another)  # its grade is checked with the other learner strings
+        if not 30 <= n_a <= 80:
+            errs.append(f"read.anotherWay length {n_a} words (need 30–80)")
+        if a_a > 14:
+            warns.append(f"read.anotherWay average sentence {a_a} words (target ≤14)")
+        if long_a > 22:
+            warns.append(f"read.anotherWay has a sentence of {long_a} words (max 22)")
     # copied sentences
     ts = {s.strip().lower() for s in sentences(text)}
     copied = [s for s in sentences(simp) if s.strip().lower() in ts and len(words(s)) > 6]

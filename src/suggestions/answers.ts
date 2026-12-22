@@ -2,7 +2,7 @@ import type { Learner, SuggestionResponse } from '../storage/types';
 import { HOLD_LESSONS } from './rules';
 
 /** The key a learner's answer is saved under, one per suggestion and direction. */
-export type SuggestionKey = 'reading:simpler' | 'reading:standard' | `look:${string}`;
+export type SuggestionKey = 'reading:simpler' | 'reading:standard' | `look:${string}` | 'start';
 
 /** True while a suggestion the learner answered waits: until HOLD_LESSONS more lessons are finished. */
 export function isWaiting(learner: Pick<Learner, 'suggestions'>, key: SuggestionKey, lessonsDone: number): boolean {

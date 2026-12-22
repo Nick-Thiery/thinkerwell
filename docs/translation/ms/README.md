@@ -53,3 +53,7 @@ About 520 of 4,354 strings are flagged for the native reviewers. None of this re
 ## Before it is called reviewed
 
 A native reviewer's changes applied (`npm run review:import -- ms <file.xlsx>`), a decision on the open points in `KEY_TERMS.md`, and recordings made again for any lesson text that changes (`npm run audio:generate`; `npm run check:audio` fails until they match).
+
+## "Explain it another way" (21 December 2026)
+
+Each Exploring Our World lesson has a new learner string, `read.anotherWay`: the key idea explained a second time, about 60 words (`docs/content/PERSONALIZATION_SPEC.md`, section 0, part 6). The English was drafted with AI and checked against each lesson. The translation was drafted by AI (Claude) in one pass, matching the lesson's glossary words and register, and checked with `scripts/check_translation.py` (0 errors). No native speaker or second AI pass has read it yet. Each one is flagged in that lesson's notes file (`read.anotherWay`, with its English as `source`). Learners see it only where an educator turned on Suggestions in Settings, and teachers see it in each teacher guide.

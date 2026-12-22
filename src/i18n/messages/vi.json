@@ -1929,7 +1929,7 @@
       "device1": "Bài làm đã lưu. Hồ sơ, tùy chọn, tiến độ, câu trả lời trong nhật ký và bản ghi âm nói gần nhất nằm trong bộ nhớ của trình duyệt trên thiết bị (IndexedDB, cùng vài thiết lập nhỏ trong bộ nhớ cục bộ). Không có gì được tải lên, trừ khi người học tham gia một lớp học trực tuyến (ở trên).",
       "device2": "Nghe. Tính năng này đọc bài học thành tiếng bằng các bản ghi âm đi kèm trang web, hoặc bằng giọng đọc có sẵn trên thiết bị. Văn bản bài học và bài viết của người học không được gửi đến dịch vụ giọng đọc nào.",
       "device3": "Ghi âm giọng của bạn. Micrô chỉ được dùng khi người học chạm vào Bắt đầu. Đoạn ghi âm nằm trên thiết bị và không bao giờ được tải lên.",
-      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, và đưa lại những từ khóa người học đã mở để ôn tập ngắn. Mọi thứ được tính trên thiết bị từ những gì người học đã làm. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
+      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, và đưa lại những từ khóa người học đã mở để ôn tập ngắn. Mọi thứ được tính trên thiết bị từ những gì người học đã làm. Một phần kiểm tra ngắn không bắt buộc lúc bắt đầu giúp chọn chỗ bắt đầu; câu trả lời được giữ trên thiết bị cùng bài làm của người học và không bao giờ bị chấm đúng hay sai. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
       "device5": "AI. Không có dịch vụ AI nào nhận thông tin của người học. Công cụ giả lập trong khóa Thế giới số đưa ra các câu trả lời viết sẵn."
     },
     "services": {
@@ -2361,6 +2361,7 @@
       "useStandard": "Thử mức Chuẩn",
       "keepSimpler": "Giữ mức Dễ hơn",
       "whyTricky": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó.",
+      "whyWords": "Gợi ý vì một số câu hỏi nhanh trong 3 bài học gần nhất của bạn hơi khó, và một số từ của bạn cần luyện thêm.",
       "whyEasy": "Gợi ý vì bạn trả lời đúng các câu hỏi nhanh trong 3 bài học gần nhất."
     },
     "look": {
@@ -2387,10 +2388,16 @@
         "apply": "Gợi ý vì một vài câu hỏi về áp dụng ý tưởng vào chỗ mới hơi khó."
       }
     },
+    "another": {
+      "summary": "Giải thích theo cách khác",
+      "lead": "Cùng một ý của bài học này, được giải thích theo cách khác.",
+      "guideTitle": "Một cách khác để giải thích",
+      "guideIntro": "Nếu bài đọc chưa hiệu quả với một số người học, hãy thử phép so sánh này. Khi Gợi ý được bật trong Cài đặt, người học sẽ thấy nó sau một phần câu hỏi nhanh khó."
+    },
     "words": {
       "title": "Từ cần luyện",
       "prompt": "Từ {n} trên {total}. Bạn còn nhớ nghĩa của từ này không?",
-      "from": "Trong Bài {number}: {title}",
+      "from": "Trong {lesson}",
       "show": "Hiện nghĩa",
       "later": "Để sau",
       "howWell": "Bạn có biết không?",
@@ -2402,7 +2409,7 @@
     "settings": {
       "title": "Gợi ý",
       "show": "Hiện gợi ý cho người học",
-      "help": "Gợi ý mức độ đọc và bài học nên xem lại, dựa trên các câu hỏi nhanh của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
+      "help": "Gợi ý mức độ đọc, bài học nên xem lại, từ cần luyện và một cách khác để giải thích ý khó, dựa trên bài làm của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
     },
     "hints": {
       "show": "Hiện gợi ý",
@@ -2421,6 +2428,33 @@
       "whySkillNoLesson": "Một vài câu hỏi loại này hơi khó.",
       "lesson": "Bài {number}: {title}",
       "otherLesson": "{course}, Bài {number}: {title}"
+    },
+    "start": {
+      "title": "Tìm chỗ bắt đầu phù hợp",
+      "intro": "8 câu hỏi ngắn, khoảng 8 phút. Không giới hạn thời gian, và không có câu trả lời nào bị chấm đúng hay sai. Bạn có thể bỏ qua bất kỳ câu nào và dừng lại bất cứ lúc nào.",
+      "guestNote": "Bạn đang xem thử, nên câu trả lời của bạn sẽ không được lưu.",
+      "begin": "Bắt đầu",
+      "notNow": "Để sau",
+      "questionOf": "Câu {n} trên {total}",
+      "stop": "Dừng",
+      "back": "Câu trước",
+      "next": "Câu tiếp theo",
+      "finish": "Xong",
+      "skipHelper": "Chọn một câu trả lời, hoặc đi tiếp mà không trả lời.",
+      "doneTitle": "Cảm ơn bạn, vậy là xong cả 8 câu.",
+      "doneBody": "Câu trả lời của bạn chỉ ở trên thiết bị này. Chúng giúp gợi ý nên đọc và luyện tập gì. Không ai bị chấm điểm.",
+      "doneGuest": "Câu trả lời của bạn không được lưu, vì bạn đang xem thử.",
+      "readingLabel": "Mức độ đọc",
+      "simpler": "Để bắt đầu, hãy thử bài đọc Dễ hơn. Bài đọc này có cùng ý nhưng câu ngắn hơn. Bạn có thể đổi lại bất cứ lúc nào.",
+      "simplerChosen": "Đã bật bài đọc Dễ hơn. Bạn có thể đổi lại bất cứ lúc nào.",
+      "standardKept": "Vẫn giữ bài đọc mức Chuẩn. Bạn có thể đổi bất cứ lúc nào.",
+      "anyLevel": "Bạn có thể chọn bài đọc mức Chuẩn hoặc Dễ hơn ở đầu mỗi bài học.",
+      "firstLesson": "Bắt đầu với Bài 1",
+      "home": "Về trang chủ",
+      "offerTitle": "Tìm chỗ bắt đầu phù hợp",
+      "offerBody": "8 câu hỏi ngắn, khoảng 8 phút. Không có câu trả lời nào bị chấm đúng hay sai.",
+      "offerStart": "Bắt đầu",
+      "offerSkip": "Bỏ qua lúc này"
     }
   }
 }

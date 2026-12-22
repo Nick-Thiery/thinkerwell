@@ -4,6 +4,7 @@ import type { ChoiceCheck, ThinkCheck } from '../../../content';
 import { useI18n } from '../../../i18n';
 import { checkSeed, seededShuffle, useLessonPlayer } from '../../../lesson';
 import { track } from '../../../measurement/track';
+import { AnotherWay } from '../../../suggestions/AnotherWay';
 import { StageActionBar } from '../StageActionBar';
 import { feedbackWithoutVerdict } from './feedbackText';
 
@@ -44,6 +45,9 @@ export function QuickCheck({ headingRef, onBack }: QuickCheckProps) {
           <ThinkQuestion key={index} check={check} index={index} total={checks.length} />
         ),
       )}
+
+      {/* Suggestions (src/suggestions/): the key idea explained another way, once a question was tricky. */}
+      <AnotherWay />
 
       <StageActionBar
         back={t('lessonPlayer.read.backPart', { n: lesson.read.sections.length })}

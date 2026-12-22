@@ -12,7 +12,7 @@ export interface Observation {
   /** Right the first time it was answered (a quick check can be retried; a section check's latest attempt counts). */
   correct: boolean;
   /** Where it came from: a lesson's quick check or a section check. */
-  source: 'quick-check' | 'section-check';
+  source: 'quick-check' | 'section-check' | 'starting-check';
   /** The lesson the question is about, when known. */
   lessonId: string | null;
   /** When it was answered, as near as saved data says (ISO). */
@@ -47,7 +47,7 @@ export interface ReadingResult {
 
 /** Why a suggestion is made, as data; one message per kind turns it into words. */
 export type SuggestionReason =
-  | { kind: 'reading-tricky'; lessonIds: string[] }
+  | { kind: 'reading-tricky'; lessonIds: string[]; /** True when missed words, not the quick checks alone, made the suggestion. */ words?: true }
   | { kind: 'reading-easy'; lessonIds: string[] }
   | { kind: 'skill-tricky'; skill: Skill; lessonId: string | null };
 

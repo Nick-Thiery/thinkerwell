@@ -3,6 +3,8 @@
 // themselves (src/content/index.ts brings the `content` chunk).
 export { LessonRoute } from '../LessonRoute';
 export { SectionCheckRoute } from '../SectionCheckRoute';
+// The optional starting check (src/suggestions/), a quiz-like page.
+export { StartingCheckPage } from '../../suggestions/StartingCheckPage';
 // For the reviewers' page (/review/videos, src/courses/routes.tsx): the Watch
 // step's player and the duration format, so that page plays videos exactly as a
 // lesson does without pulling these out of this chunk into files of their own.
