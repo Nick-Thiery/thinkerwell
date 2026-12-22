@@ -1,39 +1,37 @@
-# Licences for Thinkerwell's content
+# What the licences cover
 
-**Draft for the founders to decide on (21 December 2026). Nothing here applies until Nick and Justin both agree and this file is merged.**
+Agreed by Thinkerwell's founders, Justin Park and Nick Thiery, on 22 December 2026.
 
-The code is under the MIT License (`LICENSE`). This file covers everything else in the repository.
+| | Licence |
+|---|---|
+| **Code**: `src/`, `api/`, `db/`, `scripts/`, `tools/`, `e2e/`, the build settings, and the documentation in `docs/` apart from what is listed below | [MIT](LICENSE) |
+| **Lessons**: the words of Thinkerwell's lessons, section checks, starting check and course pages in `content/`, in every language | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0) |
+| **Everything else** | Not licensed here: see below |
 
-## Thinkerwell's own content: CC BY 4.0
+## Using the lessons
 
-Thinkerwell's original lessons and course text are under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). That covers:
+You may share, print, translate and adapt the lessons, for any purpose, if you credit Thinkerwell, link to the licence and say what you changed. For example:
 
-- the lessons, section checks and starting check (`content/`), with their translations;
-- the original diagrams (`content/visuals/` and the original SVGs in `content/courses/*/visuals/`);
-- the teacher guides' text;
-- the documentation (`docs/`).
+> From Thinkerwell (thinkerwell.app), CC BY 4.0. Translated into Khmer and shortened.
 
-Anyone may share and adapt them, for any purpose, if they credit "Thinkerwell (thinkerwell.app)" and say what they changed. Organisations can then translate, print and adapt lessons for their own learners.
+The Indonesian, Malay, Vietnamese and Thai translations were drafted by AI, and native speakers are still reviewing them. Have someone who speaks the language check a translation before you use it.
 
-## Not under these licences
+Words quoted from another author or source inside a lesson keep that author's or source's own terms.
 
-These files keep their own terms. Each is credited on the site's Credits page (`/credits`):
+## Not covered by either licence
+
+These keep their own terms, and being in this repository gives no permission to reuse them. If you want to use one that is Thinkerwell's, write to thinkerwell.hello@gmail.com.
 
 | What | Where | Terms |
 |---|---|---|
-| Photos, maps and artworks from museums and Wikimedia Commons | JPEGs in `content/courses/*/visuals/` | Each file's own licence (public domain, CC BY or CC BY-SA), as credited per picture |
-| The UN Sustainable Development Goal icons | `public/images/sdg-*.png` | The United Nations' terms for the icons |
-| Partner organisations' logos | `public/images/partner-*`, `docs/design-system/assets/partner-*` | The organisation's own; used with its permission, not licensed onward |
-| Founders' photos | `public/images/*-park.jpg`, `public/images/nick-thiery.jpg` and their originals | All rights reserved |
-| The Thinkerwell name, wordmark and mascot | `public/images/thinkerwell-mascot-*`, `docs/design-system/assets/` | Not licensed: they identify Thinkerwell. Adaptations must not look like official Thinkerwell material. |
-| Fonts | `src/styles/fonts/`, Fontsource packages | SIL Open Font License 1.1 |
-| Recorded voices in English, Vietnamese and Thai | `public/audio/en`, `vi`, `th` | Made with Apache-2.0 models (Kokoro-82M, VieNeu-TTS, MakHam); offered under CC BY 4.0 with the content |
-| Recorded voices in Indonesian and Malay | `public/audio/id`, `ms` | Made with Meta's MMS-TTS, licensed CC BY-NC 4.0: **non-commercial use only** |
-| Lesson videos | YouTube, embedded only when a learner starts one | Their publishers' own; nothing of them is in this repository |
-| Third-party libraries | `node_modules`, `package.json` | Each package's own licence |
-
-## For the founders: what to decide
-
-1. **Code under MIT?** It is the most permissive common licence: anyone may reuse the code, including commercially, if they keep the notice. Funders that ask for open source (UNICEF's innovation fund, for example) accept it. The alternative is AGPL-3.0, which would force anyone who runs a changed copy as a website to publish their changes.
-2. **Content under CC BY 4.0?** It lets organisations adapt and translate lessons freely, with credit. The alternative is CC BY-SA 4.0, which would make adaptations stay open too.
-3. **The copyright holder.** "Thinkerwell contributors" until Thinkerwell is a registered organisation. Anyone who has contributed code or content should agree before this is merged.
+| The Thinkerwell name, wordmark and mascot | `public/images/thinkerwell-mascot-*`, `public/icons/`, `public/favicon.ico`, `public/social-card.png`, `docs/design-system/assets/`, and wherever else they appear | All rights reserved. They identify Thinkerwell: an adapted copy needs its own name and look, and must not seem to come from Thinkerwell. |
+| Thinkerwell's own diagrams and pictures | SVG files in `content/` | All rights reserved for now |
+| Thinkerwell's videos | `public/video/` | All rights reserved for now |
+| Photos, maps and artworks from museums, Wikimedia Commons and others | JPEG and PNG files in `content/courses/*/visuals/` | Each picture's own licence, given in its lesson's file and on the [Credits page](https://thinkerwell.app/credits) |
+| Recorded voices | `public/audio/` | All rights reserved for now. The Indonesian and Malay recordings are also limited to non-commercial use, because Meta's MMS-TTS models are CC BY-NC 4.0. |
+| The UN Sustainable Development Goal icons | `public/images/sdg-*`, `docs/design-system/assets/sdg-*` | The United Nations' own terms |
+| Partner organisations' logos | `public/images/partner-*`, `docs/design-system/assets/partner-*` | Each organisation's own, used with its permission |
+| Photos of the founders | `public/images/`, `docs/design-system/assets/` | All rights reserved |
+| Fonts | `src/styles/fonts/` and the font packages | SIL Open Font License 1.1 |
+| Lesson videos | On YouTube; no copy is kept here | Their publishers' own |
+| Libraries | Listed in `package.json` | Each package's own licence |
