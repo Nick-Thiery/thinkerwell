@@ -6,7 +6,7 @@ const json = (p) => JSON.parse(readFileSync('site/' + p, 'utf8'));
 const quiz = json('content/quizzes/history.json');
 const lessons = [1, 2, 3, 4, 5, 6, 7].map((n) => { const l = json(`content/lessons/L0${n}.json`); return { id: l.id, number: n, title: l.title, questions: l.read.checks.filter((c) => c.type === 'choice').map((c, i) => pick({ ...c, id: `L${n}-${i}` })) }; });
 writeFileSync(D + 'quizSample.json', JSON.stringify({ section: { id: 'history', title: quiz.title, questions: quiz.questions.filter((q) => q.options).map(pick) }, lessons }));
-copyFileSync('QuizResults.tsx', D + 'QuizResults.tsx');
+copyFileSync('QuizResults.tsx.txt', D + 'QuizResults.tsx');
 appendFileSync(D + 'classViews.css', readFileSync('quiz.css', 'utf8'));
 function edit(f, pairs) { let s = readFileSync(D + f, 'utf8'); for (const [a, b, all] of pairs) { const n = s.split(a).length - 1; if (n < 1 || (n > 1 && !all)) throw new Error(`${f}: ${n} of ${a.slice(0, 60)}`); s = s.split(a).join(b); } writeFileSync(D + f, s); }
 edit('ClassView.tsx', [
