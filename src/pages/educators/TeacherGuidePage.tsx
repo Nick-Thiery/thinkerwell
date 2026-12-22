@@ -120,7 +120,7 @@ export function TeacherGuidePage({ lesson }: { lesson: CourseLesson }) {
                 <dt>{entry.word}</dt>
                 <dd>
                   {entry.definition}
-                  <br />
+                  <br />{' '}
                   <em>{entry.example}</em>
                 </dd>
               </div>
@@ -476,14 +476,12 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
   );
 }
 
-/** A quick-check question's hints (check.hints), to give aloud one at a time. */
+/** A quick-check question's hints (check.hints), to give aloud one at a time: run on in one paragraph, to save paper. */
 function HintsPart({ hints }: { hints: readonly string[] }) {
   const { t, contentLang } = useSuggestionWords();
   return (
     <div className="tw-guide-hints">
-      <p className="tw-print-muted">
-        <strong>{t('suggestions.hint.guideTitle')}</strong> {t('suggestions.hint.guideNote')}
-      </p>
+      <strong>{t('suggestions.hint.guideTitle')}</strong>{' '}
       <ol {...contentLang}>
         {hints.map((hint, step) => (
           <li key={step}>{hint}</li>

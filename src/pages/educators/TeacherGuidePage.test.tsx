@@ -220,7 +220,7 @@ describe('TeacherGuidePage', () => {
 
   it('gives the teacher each choice question\'s hints, whether or not Suggestions are on', async () => {
     renderGuide(L10);
-    expect(await screen.findAllByText('Hints you can give')).toHaveLength(2);
+    expect(await screen.findAllByText('Hints to give, one at a time:')).toHaveLength(2);
     for (const check of L10.read.checks) if (check.type === 'choice') for (const hint of check.hints!) expect(screen.getByText(hint)).toBeInTheDocument();
   });
 
