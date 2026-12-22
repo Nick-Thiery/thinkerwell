@@ -103,3 +103,22 @@
   flex-wrap: wrap;
   gap: var(--space-3);
 }
+
+/* The class page's counts of how suggestions are used (./SuggestionsSummary.tsx). */
+.tw-suggestion-use {
+  margin-block: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--lavender);
+  border-radius: var(--radius-lg);
+  background: var(--lavender-wash);
+}
+
+.tw-suggestion-use h2,
+.tw-suggestion-use p {
+  margin-block: 0 var(--space-2);
+}
+
+.tw-suggestion-use ul {
+  margin: 0;
+  padding-inline-start: var(--space-5);
+}

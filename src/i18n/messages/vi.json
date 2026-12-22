@@ -2455,6 +2455,23 @@
       "offerBody": "8 câu hỏi ngắn, khoảng 8 phút. Không có câu trả lời nào bị chấm đúng hay sai.",
       "offerStart": "Bắt đầu",
       "offerSkip": "Bỏ qua lúc này"
+    },
+    "summary": {
+      "title": "Gợi ý được dùng thế nào trên thiết bị này",
+      "intro": "Số liệu chung cho mọi người trên thiết bị này. Chúng cho biết người học có dùng gợi ý hay không, không phải ai học giỏi đến đâu, và chỉ ở trên thiết bị này.",
+      "startingChecks": {
+        "other": "{count} người học đã làm phần kiểm tra lúc bắt đầu"
+      },
+      "taken": {
+        "other": "{count} gợi ý đã được dùng"
+      },
+      "declined": {
+        "other": "{count} gợi ý đã bị từ chối"
+      },
+      "words": {
+        "other": "{count} từ đã được luyện trong Từ cần luyện"
+      },
+      "nothing": "Chưa có gợi ý nào được dùng."
     }
   }
 }

@@ -18,7 +18,8 @@
  * ./workFile.ts, the merge rules in ./mergeWork.ts, and WORK_FILE_VERSION if
  * the file's shape changes.
  */
-import type { SectionId, StageId } from '../content';
+import type { SectionId } from '../content/schema';
+import type { StageId } from '../content/stages';
 
 export type { SectionId, StageId };
 

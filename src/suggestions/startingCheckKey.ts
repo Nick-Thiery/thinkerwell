@@ -1,5 +1,5 @@
 import english from '../../content/start/check.json';
-import type { QuizSkill } from '../content';
+import type { QuizSkill } from '../content/schema';
 
 /**
  * What the Suggestions need from each starting-check question: its id, skill

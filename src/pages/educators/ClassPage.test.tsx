@@ -261,4 +261,31 @@ describe('suggestions for the teacher (src/suggestions/)', () => {
     await screen.findByRole('heading', { name: 'Amina' });
     expect(screen.queryByText('Show suggestions')).not.toBeInTheDocument();
   });
+
+  it('counts how suggestions are used, for everyone together, where Suggestions are on', async () => {
+    const id = await trickyReader();
+    const store = await getStore();
+    await store.updateLearner(id, {
+      suggestions: {
+        'reading:simpler': { response: 'took', at: '2026-12-10T00:00:00.000Z', lessonsDone: 3 },
+        'look:evidence': { response: 'no-thanks', at: '2026-12-11T00:00:00.000Z', lessonsDone: 3 },
+      },
+      words: { 'towns-near-rivers:0': { box: 2, due: '2027-01-01T00:00:00.000Z' } },
+    });
+    await store.updateSettings({ suggestions: true });
+    renderClass();
+    const section = (await screen.findByRole('heading', { name: 'How suggestions are used on this device' }, { timeout: 5000 })).closest('section')!;
+    expect(within(section).getByText('1 suggestion taken')).toBeInTheDocument();
+    expect(within(section).getByText('1 suggestion declined')).toBeInTheDocument();
+    expect(within(section).getByText('1 word practised in My words')).toBeInTheDocument();
+    expect(within(section).getByText('0 learners took the starting check')).toBeInTheDocument();
+    expect(section.textContent).not.toContain('Amina');
+  });
+
+  it('shows no counts with Suggestions off', async () => {
+    await trickyReader();
+    renderClass();
+    await screen.findByRole('heading', { name: 'Amina' });
+    expect(screen.queryByText('How suggestions are used on this device')).not.toBeInTheDocument();
+  });
 });

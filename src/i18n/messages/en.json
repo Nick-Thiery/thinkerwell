@@ -2488,6 +2488,27 @@
       "offerBody": "8 short questions, about 8 minutes. Nothing is marked right or wrong.",
       "offerStart": "Start",
       "offerSkip": "Skip for now"
+    },
+    "summary": {
+      "title": "How suggestions are used on this device",
+      "intro": "Counts for everyone on this device together. They show whether learners use the suggestions, not how well anyone is doing, and they stay on this device.",
+      "startingChecks": {
+        "one": "{count} learner took the starting check",
+        "other": "{count} learners took the starting check"
+      },
+      "taken": {
+        "one": "{count} suggestion taken",
+        "other": "{count} suggestions taken"
+      },
+      "declined": {
+        "one": "{count} suggestion declined",
+        "other": "{count} suggestions declined"
+      },
+      "words": {
+        "one": "{count} word practised in My words",
+        "other": "{count} words practised in My words"
+      },
+      "nothing": "No suggestions used yet."
     }
   }
 }

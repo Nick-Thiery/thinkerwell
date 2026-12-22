@@ -2455,6 +2455,23 @@
       "offerBody": "8 soalan pendek, kira-kira 8 minit. Tiada jawapan yang ditanda betul atau salah.",
       "offerStart": "Mula",
       "offerSkip": "Langkau dahulu"
+    },
+    "summary": {
+      "title": "Cara cadangan digunakan pada peranti ini",
+      "intro": "Jumlah untuk semua orang pada peranti ini bersama-sama. Ia menunjukkan sama ada pelajar menggunakan cadangan, bukan sejauh mana prestasi seseorang, dan ia kekal pada peranti ini.",
+      "startingChecks": {
+        "other": "{count} pelajar mengambil semakan permulaan"
+      },
+      "taken": {
+        "other": "{count} cadangan digunakan"
+      },
+      "declined": {
+        "other": "{count} cadangan ditolak"
+      },
+      "words": {
+        "other": "{count} perkataan dilatih dalam Perkataan untuk dilatih"
+      },
+      "nothing": "Belum ada cadangan yang digunakan."
     }
   }
 }
