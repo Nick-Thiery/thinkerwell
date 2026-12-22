@@ -218,6 +218,12 @@ describe('TeacherGuidePage', () => {
     expect(squash(heading.closest('section')?.textContent)).toContain(squash((L10.read as { anotherWay?: string }).anotherWay));
   });
 
+  it('gives the teacher each choice question\'s hints, whether or not Suggestions are on', async () => {
+    renderGuide(L10);
+    expect(await screen.findAllByText('Hints you can give')).toHaveLength(2);
+    for (const check of L10.read.checks) if (check.type === 'choice') for (const hint of check.hints!) expect(screen.getByText(hint)).toBeInTheDocument();
+  });
+
   it('offers "Print teacher guide", a way back to its section in the list of teacher guides, a preview and the learners\' printout', () => {
     const print = vi.spyOn(window, 'print').mockImplementation(() => undefined);
     renderGuide(L10);

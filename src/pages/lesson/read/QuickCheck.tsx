@@ -5,6 +5,7 @@ import { useI18n } from '../../../i18n';
 import { checkSeed, seededShuffle, useLessonPlayer } from '../../../lesson';
 import { track } from '../../../measurement/track';
 import { AnotherWay } from '../../../suggestions/AnotherWay';
+import { QuestionHints } from '../../../suggestions/QuestionHints';
 import { StageActionBar } from '../StageActionBar';
 import { feedbackWithoutVerdict } from './feedbackText';
 
@@ -145,6 +146,8 @@ function ChoiceQuestion({ check, index, total }: QuestionProps<ChoiceCheck>) {
             </Button>
           </div>
         ) : null}
+        {/* Suggestions (src/suggestions/): this question's own hints, a step at a time, until it is right. */}
+        <QuestionHints check={check} index={index} answeredRight={result === 'correct'} />
       </QuestionCard>
     </div>
   );

@@ -1929,7 +1929,7 @@
       "device1": "Hasil kerja yang disimpan. Profil, pilihan, kemajuan, jawapan jurnal dan rakaman bercakap terbaru kekal dalam storan pelayar pada peranti (IndexedDB, dengan beberapa tetapan kecil dalam storan setempat). Tiada apa-apa dimuat naik, kecuali jika pelajar menyertai kelas dalam talian (di atas).",
       "device2": "Dengar. Ciri ini membacakan pelajaran dengan rakaman yang dihantar bersama tapak, atau dengan suara yang sudah ada pada peranti. Teks pelajaran dan tulisan pelajar tidak dihantar kepada perkhidmatan suara.",
       "device3": "Rakam suara kamu. Mikrofon digunakan hanya apabila pelajar mengetik Mula. Klip kekal pada peranti dan tidak pernah dimuat naik.",
-      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, serta membawa kembali kata kunci yang pernah dibuka pelajar untuk latihan ringkas. Semuanya dikira pada peranti daripada apa yang dibuat oleh pelajar. Semakan permulaan ringkas yang pilihan membantu memilih tempat untuk bermula; jawapannya kekal pada peranti bersama hasil kerja pelajar dan tidak pernah ditanda betul atau salah. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
+      "device4": "Cadangan. Jika pendidik menghidupkannya dalam Tetapan, Thinkerwell mencadangkan tahap bacaan dan pelajaran untuk dilihat semula, serta membawa kembali kata kunci yang pernah dibuka pelajar untuk latihan ringkas. Semuanya dikira pada peranti daripada apa yang dibuat oleh pelajar. Soalan semakan pantas boleh menunjukkan pembayang yang ditulis lebih awal oleh pasukan kami; bilangan pembayang yang dibuka disimpan pada peranti bersama hasil kerja pelajar. Semakan permulaan ringkas yang pilihan membantu memilih tempat untuk bermula; jawapannya kekal pada peranti bersama hasil kerja pelajar dan tidak pernah ditanda betul atau salah. Tiada model bahasa digunakan dan tiada apa yang dihantar ke mana-mana.",
       "device5": "AI. Tiada perkhidmatan AI yang menerima maklumat pelajar. Alat olok-olok dalam kursus Dunia Digital memberikan jawapan yang telah ditulis lebih awal."
     },
     "services": {
@@ -2394,6 +2394,14 @@
       "guideTitle": "Cara lain untuk menerangkannya",
       "guideIntro": "Jika bacaan ini kurang berkesan bagi sesetengah pelajar, cuba perbandingan ini. Jika Cadangan dihidupkan dalam Tetapan, pelajar melihatnya selepas semakan pantas yang sukar."
     },
+    "hint": {
+      "first": "Beri saya pembayang",
+      "next": "Pembayang lain",
+      "step": "Pembayang {n} daripada {total}",
+      "part": "Baca semula Petikan {n}",
+      "guideTitle": "Pembayang yang boleh diberi",
+      "guideNote": "Beri satu demi satu. Pembayang ini tidak pernah mendedahkan jawapannya."
+    },
     "words": {
       "title": "Perkataan untuk dilatih",
       "prompt": "Perkataan {n} daripada {total}. Masih ingat maksudnya?",
@@ -2409,7 +2417,7 @@
     "settings": {
       "title": "Cadangan",
       "show": "Tunjukkan cadangan kepada pelajar",
-      "help": "Mencadangkan tahap bacaan, pelajaran untuk dilihat semula, perkataan untuk dilatih dan cara lain untuk menerangkan idea yang sukar, daripada hasil kerja setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
+      "help": "Mencadangkan tahap bacaan, pelajaran untuk dilihat semula, perkataan untuk dilatih, pembayang untuk soalan semakan pantas dan cara lain untuk menerangkan idea yang sukar, daripada hasil kerja setiap pelajar. Semuanya dikira pada peranti ini dan tiada apa yang dihantar ke mana-mana. Pelajar sentiasa boleh menolak."
     },
     "hints": {
       "show": "Tunjukkan cadangan",
@@ -2467,6 +2475,9 @@
       },
       "declined": {
         "other": "{count} cadangan ditolak"
+      },
+      "hints": {
+        "other": "{count} pembayang dibuka"
       },
       "words": {
         "other": "{count} perkataan dilatih dalam Perkataan untuk dilatih"

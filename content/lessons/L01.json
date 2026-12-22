@@ -136,7 +136,12 @@
             "correct": true,
             "feedback": "Yes. A receipt lists what someone bought and how much it cost. It shows that rice cost 12 tokens."
           }
-        ]
+        ],
+        "hints": [
+          "A price is a number. Which kind of source would have numbers on it?",
+          "Think about each source. Does it show how things looked, what someone did, or what was sold?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -158,7 +163,12 @@
             "correct": false,
             "feedback": "Not quite. Sources often give different facts. That is why historians compare them. Look again at the section about comparing sources."
           }
-        ]
+        ],
+        "hints": [
+          "Imagine you only had the market drawing. What would you still not know?",
+          "Now add the diary. What do you learn that the drawing did not show?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

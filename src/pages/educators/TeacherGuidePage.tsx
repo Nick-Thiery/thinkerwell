@@ -146,14 +146,18 @@ export function TeacherGuidePage({ lesson }: { lesson: CourseLesson }) {
                     {check.question}
                   </p>
                   {check.type === 'choice' ? (
-                    <AnswerOptions
-                      options={check.options.map((option) =>
-                        option.correct
-                          ? { ...option, feedback: feedbackWithoutVerdict(option.feedback, true, contentLocale.code) }
-                          : option,
-                      )}
-                      feedback="why"
-                    />
+                    <>
+                      <AnswerOptions
+                        options={check.options.map((option) =>
+                          option.correct
+                            ? { ...option, feedback: feedbackWithoutVerdict(option.feedback, true, contentLocale.code) }
+                            : option,
+                        )}
+                        feedback="why"
+                      />
+                      {/* "Give me a hint" (src/suggestions/QuestionHints.tsx): for the teacher to say, whether or not Suggestions are on. */}
+                      {check.hints ? <HintsPart hints={check.hints} /> : null}
+                    </>
                   ) : (
                     <p className="tw-print-muted">
                       {t(check.optional ? 'pages.teacherGuide.thinkOptional' : 'pages.teacherGuide.think')}
@@ -469,6 +473,23 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
       {children}{' '}
       <span className="tw-visually-hidden">{t('pages.teacherTools.newTab')}</span>
     </a>
+  );
+}
+
+/** A quick-check question's hints (check.hints), to give aloud one at a time. */
+function HintsPart({ hints }: { hints: readonly string[] }) {
+  const { t, contentLang } = useSuggestionWords();
+  return (
+    <div className="tw-guide-hints">
+      <p className="tw-print-muted">
+        <strong>{t('suggestions.hint.guideTitle')}</strong> {t('suggestions.hint.guideNote')}
+      </p>
+      <ol {...contentLang}>
+        {hints.map((hint, step) => (
+          <li key={step}>{hint}</li>
+        ))}
+      </ol>
+    </div>
   );
 }
 

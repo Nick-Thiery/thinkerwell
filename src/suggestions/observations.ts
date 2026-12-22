@@ -63,6 +63,17 @@ function lessonTime(progress: LessonProgress): string {
 }
 
 /**
+ * True for a question that was right the first time, but with a hint open
+ * ("Give me a hint", ./QuestionHints.tsx). It is left out of everything
+ * below: it doesn't show the learner has the skill on their own, and asking
+ * for help is never counted against them.
+ */
+function rightWithHint(record: LessonProgress, index: number): boolean {
+  const answer = record.checkAnswers[index];
+  return answer?.type === 'choice' && answer.correct && answer.tries === 1 && (record.hintsOpened?.[index] ?? 0) > 0;
+}
+
+/**
  * Every answer that tests a skill: quick checks (right the first time, or
  * not) and each section check's latest attempt. Answers to questions that no
  * longer exist are ignored, as the work file does for removed lessons.
@@ -81,7 +92,7 @@ export function observationsFrom(
     for (const [key, answer] of Object.entries(record.checkAnswers)) {
       const index = Number(key);
       const skill = skills[index];
-      if (!skill || answer.type !== 'choice') continue;
+      if (!skill || answer.type !== 'choice' || rightWithHint(record, index)) continue;
       out.push({
         skill,
         correct: answer.correct && answer.tries === 1,
@@ -126,14 +137,14 @@ export function readingResultsFrom(progress: readonly LessonProgress[]): Reading
   const out: ReadingResult[] = [];
   for (const record of progress) {
     if (!record.completedAt || !record.readLevel) continue;
-    const choices = Object.values(record.checkAnswers).filter((a) => a.type === 'choice');
+    const choices = Object.entries(record.checkAnswers).flatMap(([key, a]) => (a.type === 'choice' && !rightWithHint(record, Number(key)) ? [a] : []));
     if (choices.length === 0) continue;
     out.push({
       lessonId: record.lessonId,
       level: record.readLevel,
       finishedAt: record.completedAt,
       answered: choices.length,
-      rightFirstTime: choices.filter((a) => a.type === 'choice' && a.correct && a.tries === 1).length,
+      rightFirstTime: choices.filter((a) => a.correct && a.tries === 1).length,
     });
   }
   return out;

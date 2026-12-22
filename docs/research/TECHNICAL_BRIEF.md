@@ -18,7 +18,7 @@ No language model or chatbot ever talks to a learner.
 
 **The model.** Each check question is tagged with one of four skills: key words, main ideas, using evidence, or applying ideas. Bayesian knowledge tracing estimates the chance that a learner has each skill:
 
-- **Inputs:** their quick-check answers (right first time or not), the latest attempt at each section check, and an optional starting check, across all six courses.
+- **Inputs:** their quick-check answers (right first time or not; one right first time with a hint open is left out, so asking for help never counts against a learner), the latest attempt at each section check, and an optional starting check, across all six courses.
 - **Window:** the last 8 answers per skill, so an early bad run or someone else on the learner's tile washes out.
 - **Minimum:** at least 4 answers before it says anything.
 - **Parameters** (start, learn, slip, guess) come from the knowledge-tracing literature, with guess fixed at 1 in 3 because every question has three options. They are kept in one file with tests (`src/suggestions/rules.ts`).
@@ -30,6 +30,7 @@ No language model or chatbot ever talks to a learner.
 | Reading level | Suggests Simpler or Standard reading from the last 3 lessons' quick checks. Missed words make Simpler come a step sooner. |
 | Worth another look | Names a skill the model thinks is tricky, reopens the lesson where it was missed, and suggests a lesson **in another course** that practises the same skill. |
 | Explain it another way | A second explanation of each lesson's key idea, through a different everyday example. It appears after a quick check that wasn't right first time. Drafted with AI, checked against each lesson so it never repeats the lesson's own example, in five languages; educator review to come. |
+| Give me a hint | Two hints for each of Exploring Our World's 48 quick-check questions, one per tap, each a bit more helpful and never the answer, then a way back to the reading that helps. Written ahead of time (drafted with AI, checked against each lesson, in five languages; educator review to come), so they work offline and nothing a child types goes anywhere. |
 | My words | Glossary words a learner opened come back for review, spaced out (Leitner boxes: 1, 3, 7, 16 and 60 days), with the meaning in their own language where a native speaker wrote one. |
 | Starting check | 8 short questions with nothing marked right or wrong. It suggests a reading level to begin with and never skips a lesson. |
 | Teacher hints | At most two plain hints per learner, folded away, plus device-wide counts of how suggestions are used. |
@@ -105,7 +106,7 @@ Learners reading in a second language can listen to every reading section, at bo
 ## 6. Limits, stated plainly
 
 - No learner has used the tutor yet, and there are no learning results. The first pilot begins in January 2027, with Suggestions turned on from its third week if the organisation agrees.
-- The translations and the AI-drafted "another way" explanations await native-speaker and educator review.
+- The translations and the AI-drafted "another way" explanations and hints await native-speaker and educator review.
 - The Indonesian and Malay voices are licensed for non-commercial use only. They must be replaced if Thinkerwell ever charges for anything.
 - The starting check's questions aren't read aloud yet.
 

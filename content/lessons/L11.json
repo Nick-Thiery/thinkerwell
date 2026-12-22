@@ -155,7 +155,12 @@
             "correct": false,
             "feedback": "Not quite. 4 kilometres is 4,000 metres. Four squares of 100 metres is much less. Check the scale again."
           }
-        ]
+        ],
+        "hints": [
+          "The scale tells you how far one square is. Find that number first.",
+          "Now count the squares along the footpath. Then multiply the two numbers."
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -177,7 +182,12 @@
             "correct": false,
             "feedback": "Not quite. The scale shows distance, not lights. Section 3 says to ask people who know the place."
           }
-        ]
+        ],
+        "hints": [
+          "Look for lights on the map. If they are not there, can the map's tools help you?",
+          "Who would know what the path is like after dark?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

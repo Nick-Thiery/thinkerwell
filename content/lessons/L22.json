@@ -159,7 +159,12 @@
             "correct": true,
             "feedback": "Yes. Keeping coins to use later is saving, just like Sami does for his notebook."
           }
-        ]
+        ],
+        "hints": [
+          "To spend is to use something now. How is saving different?",
+          "After each example, is anything left for another day?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -181,7 +186,12 @@
             "correct": false,
             "feedback": "Not quite. Plan B is about reading at a different time. Read the part about flexible plans again."
           }
-        ]
+        ],
+        "hints": [
+          "Plan B is for when something changes. What could change in Mei's evening?",
+          "What is Mei's goal? Which answer helps her keep going with it?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

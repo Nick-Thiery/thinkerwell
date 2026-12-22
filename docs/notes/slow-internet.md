@@ -329,3 +329,7 @@ With every card in ("My words" too), a first visit to the home page grows by 0.7
 ### Starting check
 
 21 December 2026. The optional starting check (`/start-check`, `src/suggestions/StartingCheckPage.tsx`) adds its page and its 8 questions in five languages (`content/start/check.json` and each translated copy) to the lessons chunk, the Home offer as a small chunk of its own, and its answer key to the Suggestions' shared code. Everything has to work offline, so it is all precached: the precache grows from 1,559.1 kB to 1,568.6 kB with Brotli, and the budget in `e2e/build-output.spec.ts` goes from 1,562 kB to 1,572 kB. Its words are in the lazily loaded `suggestions` group, so a first visit doesn't change.
+
+### Give me a hint
+
+22 December 2026. "Give me a hint" (`read.checks[i].hints`, `src/suggestions/QuestionHints.tsx`) adds two short hints to each of Exploring Our World's 48 quick-check questions, in English, Indonesian, Malay, Vietnamese and Thai: 480 short texts. They are part of the lessons, so they have to work offline: the precache grows from 1,568.6 kB to 1,580.5 kB with Brotli, nearly all of it this text, and the budget in `e2e/build-output.spec.ts` goes from 1,572 kB to 1,584 kB. A first visit to the home page is 233.9 kB, still under its 234.0 kB budget (the card's rules in the one stylesheet, and one merge rule), so the next thing added to a first visit has to make room for itself.

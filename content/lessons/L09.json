@@ -147,7 +147,12 @@
             "correct": false,
             "feedback": "Not quite. Walking is still useful, for example on the route with steps. Look at the last part."
           }
-        ]
+        ],
+        "hints": [
+          "Look at the numbers in the trial: 30 minutes and 12 minutes.",
+          "The trial was one person on one route. Which answer says only what the trial can show?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "choice",
@@ -169,7 +174,12 @@
             "correct": false,
             "feedback": "Not quite. The old lamps made smoke. A solar lamp does not. Look at the second part."
           }
-        ]
+        ],
+        "hints": [
+          "An invention can work well and still not reach everyone. What could stop someone using it?",
+          "Think about Hana and the bike. What was her problem?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

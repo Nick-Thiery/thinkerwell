@@ -73,6 +73,14 @@ describe('"My words" in the work file', () => {
     const base = { ...emptyProgress(BASE.id, 'towns-near-rivers'), startedAt: '2026-12-01T00:00:00.000Z', updatedAt: '2026-12-01T00:00:00.000Z' };
     expect(mergeProgress({ ...base, wordsOpened: [0, 3] }, { ...base, wordsOpened: [1, 3] }).wordsOpened).toEqual([0, 1, 3]);
   });
+
+  it('merges opened hints as the most steps opened on either side', async () => {
+    const { mergeProgress } = await import('./mergeWork');
+    const { emptyProgress } = await import('./store');
+    const base = { ...emptyProgress(BASE.id, 'towns-near-rivers'), startedAt: '2026-12-01T00:00:00.000Z', updatedAt: '2026-12-01T00:00:00.000Z' };
+    expect(mergeProgress({ ...base, hintsOpened: { 0: 2 } }, { ...base, hintsOpened: { 0: 1, 1: 1 } }).hintsOpened).toEqual({ 0: 2, 1: 1 });
+    expect('hintsOpened' in mergeProgress(base, base)).toBe(false);
+  });
 });
 
 describe('the starting check in the work file', () => {

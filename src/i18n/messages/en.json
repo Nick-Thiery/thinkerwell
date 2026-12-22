@@ -1954,7 +1954,7 @@
       "device1": "Saved work. Profiles, preferences, progress, journal responses and the latest speaking recording stay in the browser’s storage on the device (IndexedDB, with a few small settings in local storage). Nothing is uploaded, unless a learner joins an online class (above).",
       "device2": "Listen. It reads lessons aloud with recordings delivered with the site, or with a voice already on the device. No lesson text or learner writing is sent to a voice service.",
       "device3": "Record yourself. The microphone is used only when a learner taps Start. The clip stays on the device and is never uploaded.",
-      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. An optional short starting check helps choose where to begin; its answers stay on the device with the learner's work and are never marked right or wrong. No language model is used and nothing is sent anywhere.",
+      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. A quick-check question can show hints written ahead of time by our team; how many were opened is kept on the device with the learner's work. An optional short starting check helps choose where to begin; its answers stay on the device with the learner's work and are never marked right or wrong. No language model is used and nothing is sent anywhere.",
       "device5": "AI. No AI service receives learner information. The pretend tool in the Digital World course gives pre-written answers."
     },
     "services": {
@@ -2427,6 +2427,14 @@
       "guideTitle": "Another way to explain it",
       "guideIntro": "If the reading didn't work for some learners, try this comparison. Where Suggestions are on in Settings, learners see it after a tricky quick check."
     },
+    "hint": {
+      "first": "Give me a hint",
+      "next": "Another hint",
+      "step": "Hint {n} of {total}",
+      "part": "Read Part {n} again",
+      "guideTitle": "Hints you can give",
+      "guideNote": "Give one at a time. They never give the answer away."
+    },
     "words": {
       "title": "Words to practise",
       "prompt": "Word {n} of {total}. Do you remember what it means?",
@@ -2442,7 +2450,7 @@
     "settings": {
       "title": "Suggestions",
       "show": "Show suggestions to learners",
-      "help": "Suggests a reading level, lessons to look at again, words to practise and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
+      "help": "Suggests a reading level, lessons to look at again, words to practise, hints for quick-check questions and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
     },
     "hints": {
       "show": "Show suggestions",
@@ -2503,6 +2511,10 @@
       "declined": {
         "one": "{count} suggestion declined",
         "other": "{count} suggestions declined"
+      },
+      "hints": {
+        "one": "{count} hint opened",
+        "other": "{count} hints opened"
       },
       "words": {
         "one": "{count} word practised in My words",

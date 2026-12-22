@@ -128,7 +128,10 @@ export function ClassPage() {
       ) : (
         <>
           {/* Counts of how Suggestions are used here, for everyone together (src/suggestions/suggestionUse.ts). */}
-          {suggestionsOn ? <SuggestionsSummary use={suggestionUse(work.map((each) => each.learner))} /> : null}
+          {suggestionsOn ? <SuggestionsSummary use={suggestionUse(
+                work.map((each) => each.learner),
+                work.flatMap((each) => each.progress),
+              )} /> : null}
           <ul className="tw-class-list" role="list" aria-label={t('pages.classView.listLabel')}>
             {summaries.map((summary) => (
               <li key={summary.learner.id}>
