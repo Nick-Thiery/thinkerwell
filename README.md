@@ -170,3 +170,7 @@ Only home, the course map and the 404 come with the first page; every other page
 ## Deploying
 
 The site is static and hosted on Vercel (`vercel.json` sends every page address to `index.html` so deep links work; files on disk, such as `sw.js`, are served first, and an address that ends in a file name is never answered with the page). `sw.js` and the manifest are sent with `Cache-Control: max-age=0, must-revalidate`, so browsers always see a new version; hashed files in `/assets/` are cached for a year. Every response carries the security headers in `vercel.json`, including a Content-Security-Policy that allows only this site and the youtube-nocookie.com player; `npm run preview` sends them too. The import steps and the checks to run after the first deploy are in `docs/LAUNCH_CHECKLIST.md`.
+
+## Licence
+
+The code is open source under the [MIT License](LICENSE). The words of the lessons are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share, translate and adapt them with credit to Thinkerwell. The name, mascot, pictures, videos, recordings, logos and other third-party files are not covered by either. [LICENSE-CONTENT.md](LICENSE-CONTENT.md) says exactly what is.
