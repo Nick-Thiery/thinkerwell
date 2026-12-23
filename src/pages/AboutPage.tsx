@@ -159,7 +159,7 @@ function LessonSteps({ t }: { t: I18nContextValue['t'] }) {
 const TEAM = [
   { id: 'justin', photo: 'founder-justin-park.jpg', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
   { id: 'nick', photo: 'nick-thiery.jpg', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
-  { id: 'thomas', photo: null, linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
+  { id: 'thomas', photo: 'thomas-uhlmann.webp', linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
 ] as const;
 
 /**
@@ -204,7 +204,7 @@ function LinkedInLink({ href, name }: { href: string; name: string }) {
  * rule 8) live on For organisations and the consent form. The UN icons
  * carry a no-endorsement note.
  *
- * Team members have a local photo or their initials, plus a LinkedIn link.
+ * Each team member has a photo from public/images/ and a LinkedIn link.
  * Under them, the partner organisations (./about/, Justin's brief of
  * 5 December 2026).
  *
@@ -283,19 +283,13 @@ export function AboutPage() {
             const headingId = `about-${id}`;
             return (
               <article key={id} aria-labelledby={headingId} className="tw-about-person">
-                {photo ? (
-                  <img
-                    src={`/images/${photo}`}
-                    alt={t(`pages.about.${id}Alt`)}
-                    className="tw-about-photo"
-                    width={104}
-                    height={104}
-                  />
-                ) : (
-                  <span aria-hidden="true" className="tw-about-photo tw-about-initials">
-                    {name.split(' ').map((part) => part[0]).join('')}
-                  </span>
-                )}
+                <img
+                  src={`/images/${photo}`}
+                  alt={t(`pages.about.${id}Alt`)}
+                  className="tw-about-photo"
+                  width={104}
+                  height={104}
+                />
                 <span className="eyebrow">{t(`pages.about.${id}Role`)}</span>
                 <h3 id={headingId} className="h2">
                   {name}
