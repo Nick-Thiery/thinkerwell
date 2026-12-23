@@ -31,7 +31,7 @@ describe('AboutPage', () => {
     const thomas = team.getByRole('article', { name: 'Thomas Uhlmann' });
     expect(team.getAllByRole('article')[2]).toBe(thomas);
     expect(within(thomas).getByText('Program Lead')).toBeInTheDocument();
-    expect(within(thomas).getByText('TU')).toHaveAttribute('aria-hidden', 'true');
+    expect(within(thomas).getByRole('img', { name: 'Thomas Uhlmann' })).toHaveAttribute('src', '/images/thomas-uhlmann.webp');
     expect(thomas).toHaveTextContent('TASSEL Cambodia');
   });
 

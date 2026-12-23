@@ -344,16 +344,6 @@
   margin-block-end: var(--space-1);
 }
 
-.tw-about-initials {
-  display: grid;
-  place-items: center;
-  background: var(--lavender);
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 40px;
-  font-weight: 600;
-}
-
 /* LinkedIn, under each name: a quiet pill like a chip, the logo in ink
    beside the word, a full 44px tap target. */
 .tw-about-linkedin {
