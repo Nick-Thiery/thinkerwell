@@ -96,7 +96,7 @@ STYLE = {
         "retry_lead": "មិនទាន់ត្រូវទេ។",
         "completion": "អ្នកបានបញ្ចប់មេរៀនទី {n} ហើយ។",
         "self_check_start": "ខ្ញុំ",
-        "forbidden": [r"សូម(?!្បី)", r"លោកអ្នក"],
+        "forbidden": [r"សូម(?![្៉])", r"លោកអ្នក"],
         "voice_hint": 'speak to the learner as "អ្នក", without "please" (សូម) or "លោកអ្នក"',
         # Khmer has no spaces between words: words are counted with khmer-nltk; a sentence ends with ។ or ?.
         "simple_avg_warn": 13,

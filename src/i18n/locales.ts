@@ -111,9 +111,12 @@ export const LOCALES: readonly LocaleDefinition[] = [
   // review is in progress, like Vietnamese.
   { code: 'th', englishName: 'Thai', endonym: 'ไทย', dir: 'ltr', font: 'thai', ready: true, content: true, speechLang: 'th-TH' },
   // Khmer: asked for by a partner in Cambodia (24 December 2026, Justin and
-  // Nick; docs/translation/km/). Being translated: not offered until the
-  // interface and every Our World lesson are in and checked.
-  { code: 'km', englishName: 'Khmer', endonym: 'ខ្មែរ', dir: 'ltr', font: 'khmer', ready: false, content: true, speechLang: 'km-KH' },
+  // Nick; docs/translation/km/). Drafted by AI, and offered while
+  // native-speaker review is in progress, like Vietnamese and Thai. Our World
+  // is recorded; the other courses wait until a Khmer speaker has approved
+  // the voice (docs/notes/recorded-audio.md, "Khmer"), then `recordings`
+  // goes and they are recorded.
+  { code: 'km', englishName: 'Khmer', endonym: 'ខ្មែរ', dir: 'ltr', font: 'khmer', ready: true, content: true, speechLang: 'km-KH', recordings: false },
 ];
 
 /**

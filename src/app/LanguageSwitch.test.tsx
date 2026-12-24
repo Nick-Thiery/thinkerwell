@@ -41,6 +41,7 @@ describe('the header’s language switch', () => {
       ['Bahasa Melayu', 'ms'],
       ['Tiếng Việt', 'vi'],
       ['ไทย', 'th'],
+      ['ខ្មែរ', 'km'],
     ]);
     // The chosen one has focus, for the arrow keys.
     expect(within(group).getByRole('radio', { name: 'English' })).toHaveFocus();

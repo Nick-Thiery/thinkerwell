@@ -36,6 +36,13 @@
 //   the voice and only what it gets wrong is respelt: Vietnamese
 //   transliterations with consonant clusters ("Ti-grơ", "Ơ-phrát"), the
 //   Italian "caffè", apostrophes inside names, and odd spaces.
+// - Khmer (sengtha/khmer-tts-female-v2): reads Khmer letters one by one, so
+//   digits and Latin letters come out as noise. Numbers are written out in
+//   Khmer words, names kept in Latin letters are spelled in Khmer
+//   (khmerNames.ts) and quotation marks are dropped; generate.py stops at
+//   anything left that the voice can't say.
+
+import { KHMER_NAMES } from './khmerNames.ts';
 
 /** Bumped when the output changes, so `npm run audio:generate` records again what it now says differently. */
 export const NORMALISER_VERSION = 1;
@@ -331,11 +338,56 @@ function normaliseThai(text: string): string {
     .trim();
 }
 
-/** What the recording voice for `lang` ("en", "id", "ms", "vi", "th") is given for `text`. */
+const KM_ONES = ['សូន្យ', 'មួយ', 'ពីរ', 'បី', 'បួន', 'ប្រាំ', 'ប្រាំមួយ', 'ប្រាំពីរ', 'ប្រាំបី', 'ប្រាំបួន'];
+const KM_TENS = ['', 'ដប់', 'ម្ភៃ', 'សាមសិប', 'សែសិប', 'ហាសិប', 'ហុកសិប', 'ចិតសិប', 'ប៉ែតសិប', 'កៅសិប'];
+const KM_SCALES: ReadonlyArray<[number, string]> = [
+  [1_000_000_000, 'ប៊ីលាន'],
+  [1_000_000, 'លាន'],
+  [100_000, 'សែន'],
+  [10_000, 'ម៉ឺន'],
+  [1_000, 'ពាន់'],
+  [100, 'រយ'],
+];
+
+/** A whole number in Khmer words: 45 → "សែសិបប្រាំ", 12,000 → "មួយម៉ឺនពីរពាន់". */
+export function khmerNumber(n: number): string {
+  if (n < 10) return KM_ONES[n]!;
+  if (n < 100) return KM_TENS[Math.floor(n / 10)]! + (n % 10 ? KM_ONES[n % 10]! : '');
+  const [size, word] = KM_SCALES.find(([scale]) => n >= scale)!;
+  return khmerNumber(Math.floor(n / size)) + word + (n % size ? khmerNumber(n % size) : '');
+}
+
+/**
+ * Khmer: the voice reads Khmer letters only, so numbers become words and the names the lessons keep in Latin
+ * letters are spelled in Khmer (khmerNames.ts; the recorder stops at one that isn't there).
+ */
+function normaliseKhmer(text: string): string {
+  let out = text.normalize('NFC').replace(/[\u200b-\u200d\ufeff]/g, '');
+  for (const [name, said] of KHMER_NAMES) out = out.replace(name, said);
+  return out
+    .replace(/(\d)\s*[–-]\s*(?=\d)/g, '$1 ដល់ ')
+    .replace(/(\d)\s*%/g, '$1 ភាគរយ')
+    .replace(/\d[\d,]*(?:\.\d+)?/g, (written) => {
+      const trailing = written.endsWith(',') ? ',' : '';
+      const [whole, decimals] = written.replace(/,/g, '').split('.');
+      const said = khmerNumber(Number(whole));
+      return (decimals ? `${said}ចុច${[...decimals].map((d) => KM_ONES[Number(d)]).join('')}` : said) + trailing;
+    })
+    .replace(/ទី\s+(?=[\u1780-\u17ff])/g, 'ទី')
+    .replace(/\s*&\s*/g, ' និង ')
+    .replace(/[“”"‘’'«»()[\]]/g, '')
+    .replace(/\s*[–—]\s*/g, ' ')
+    .replace(/…|\.{3}/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/** What the recording voice for `lang` ("en", "id", "ms", "vi", "th", "km") is given for `text`. */
 export function speechInput(text: string, lang: string): string {
   if (lang === 'id') return normaliseIndonesian(text);
   if (lang === 'ms') return normaliseMalay(text);
   if (lang === 'vi') return normaliseVietnamese(text);
   if (lang === 'th') return normaliseThai(text);
+  if (lang === 'km') return normaliseKhmer(text);
   return normaliseEnglish(text);
 }

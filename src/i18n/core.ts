@@ -24,6 +24,7 @@
  * Outside React (tests, utilities): translate('en', 'nav.course') or t('nav.course').
  */
 import en from './messages/en.json';
+import { khmerDate, khmerList, needsKhmerFormats } from './khmerFormats';
 import { findLocale, formatLocale, SOURCE_LOCALE, type LocaleDefinition } from './locales';
 
 export type { Direction, LocaleDefinition } from './locales';
@@ -124,19 +125,21 @@ export function pluralRules(lang: string): Intl.PluralRules {
   return cached('plural', lang, undefined, () => new Intl.PluralRules(lang));
 }
 
-/** A number as the language writes it ("12", "۱۲"). */
+/** A number as the language writes it ("12", "۱۲"); as English does where the browser doesn't know the language. */
 export function formatNumberIn(lang: string, value: number, options?: Intl.NumberFormatOptions): string {
-  return cached('number', lang, options, () => new Intl.NumberFormat(lang, options)).format(value);
+  return cached('number', lang, options, () => new Intl.NumberFormat([lang, 'en'], options)).format(value);
 }
 
 /** A date as the language writes it, in its own calendar and digits. */
 export function formatDateIn(lang: string, value: Date | string | number, options?: Intl.DateTimeFormatOptions): string {
   const date = value instanceof Date ? value : new Date(value);
+  if (needsKhmerFormats(lang)) return khmerDate(date, options);
   return cached('date', lang, options, () => new Intl.DateTimeFormat(lang, options)).format(date);
 }
 
 /** "A, B and C" as the language writes it. Browsers without Intl.ListFormat get commas. */
 export function formatListIn(lang: string, items: readonly string[], options?: Intl.ListFormatOptions): string {
+  if (needsKhmerFormats(lang)) return khmerList(items);
   if (typeof Intl.ListFormat !== 'function') return items.join(', ');
   return cached('list', lang, options, () => new Intl.ListFormat(lang, options)).format(items);
 }
