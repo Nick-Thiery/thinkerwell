@@ -225,6 +225,14 @@ Not tried here: VoxCPM2 (Apache-2.0) ran out of memory on an 8 GB machine; VieNe
 
 Not usable here: FastThaiG2P's own Kokoro release (GitHub, blocked from the recording machine), ThonburianTTS and KhanomTan 1.0 (non-commercial share-alike), Typhoon2-Audio (Llama licence), SiangTTS (VoxCPM2, too big for 8 GB). A voice cloned from a consenting Thai speaker's recording would be the next step up.
 
+## Khmer
+
+**Voice.** `sengtha/khmer-tts-female-v2` (CC BY-SA 4.0, pinned revision): a VITS voice trained on DDD-Cambodia's open recordings, run with onnxruntime on the CPU (`KhmerVits` in `scripts/audio/generate.py`, `VOICES["km"]`). It reads Khmer letters one by one, with no phonemiser, so `speechInput()` (`tools/audio/normalise.ts`) writes numbers out in Khmer words and spells the names the lessons keep in Latin letters (`tools/audio/khmerNames.ts`); the recorder stops at any Latin letter or digit left. **When a lesson gains a new name in Latin letters, add it there.** The licence asks for credit (`/credits`).
+
+**Choosing the voice (24 December 2026).** Lesson 1 read by each candidate. A Khmer speech recogniser (`seanghay/whisper-small-khmer-v2`) transcribed 11 sentences of the first: 16.5% of letters misheard, some of them the recogniser's own mistakes. `sombochea/zio-tts` (CC BY-SA 4.0) was much worse on the three sentences checked before the run was stopped. `facebook/mms-tts-khm` was not scored, and its licence is non-commercial. **No Khmer speaker has chosen or approved the voice yet.**
+
+**Recorded (24 December 2026).** Exploring Our World only: 145 files, 26.4 MB, 110 minutes, 1,348 pieces, in about 50 minutes on two cores. The other courses wait until a Khmer speaker has approved the voice, so that they are recorded once: then take `recordings: false` out of `km` in `src/i18n/locales.ts` and run `npm run audio:generate -- --all-courses --lang km`. Until then Listen uses a Khmer voice on the device for them, where there is one.
+
 ## Not done, or for later
 
 - **Not heard by a person in this branch.** The recordings were checked by numbers (length against text, loudness, no clipped or silent piece) and the approved samples' settings were used exactly; someone should listen to a few parts in each language, Indonesian numbers especially, before the pilot. Samples: `/tmp/tw-audio-samples/` on the build machine (not committed).
