@@ -16,11 +16,13 @@ import type { FontKey } from '../locales';
 import arabicStylesheet from './arabic.css?url';
 import vietnameseStylesheet from './vietnamese.css?url';
 import thaiStylesheet from './thai.css?url';
+import khmerStylesheet from './khmer.css?url';
 
 const stylesheets: Record<Exclude<FontKey, 'latin'>, string> = {
   arabic: arabicStylesheet,
   vietnamese: vietnameseStylesheet,
   thai: thaiStylesheet,
+  khmer: khmerStylesheet,
 };
 
 const started = new Map<FontKey, Promise<void>>();

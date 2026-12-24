@@ -90,6 +90,18 @@ STYLE = {
         "simple_avg_warn": 12,
         "simple_long_warn": 20,
     },
+    "km": {
+        # Khmer (docs/translation/km/): "អ្នក" for the learner, "ខ្ញុំ" when the learner speaks, no "please" (សូម).
+        "correct_lead": "ត្រឹមត្រូវ។",
+        "retry_lead": "មិនទាន់ត្រូវទេ។",
+        "completion": "អ្នកបានបញ្ចប់មេរៀនទី {n} ហើយ។",
+        "self_check_start": "ខ្ញុំ",
+        "forbidden": [r"សូម(?!្បី)", r"លោកអ្នក"],
+        "voice_hint": 'speak to the learner as "អ្នក", without "please" (សូម) or "លោកអ្នក"',
+        # Khmer has no spaces between words: words are counted with khmer-nltk; a sentence ends with ។ or ?.
+        "simple_avg_warn": 13,
+        "simple_long_warn": 22,
+    },
     "ms": {
         "correct_lead": "Betul.",
         "retry_lead": "Belum tepat.",
@@ -116,7 +128,32 @@ except ImportError:  # pragma: no cover
     _thai_words = None
 
 
+# Khmer has no spaces between words either (U+200B may mark one); khmer-nltk finds them, else about one per five letters.
+KHMER = re.compile(r"[\u1780-\u17D3]")
+KHMER_RUN = re.compile(r"[\u1780-\u17D3\u200B]+")
+
+try:
+    import logging as _logging
+
+    from khmernltk import word_tokenize as _khmer_words
+    _logging.getLogger("khmer-nltk").setLevel(_logging.ERROR)
+except ImportError:  # pragma: no cover
+    _khmer_words = None
+
+
+def khmer_words(t):
+    out = re.findall(WORD, KHMER_RUN.sub(" ", t))
+    for run in KHMER_RUN.findall(t):
+        if _khmer_words:
+            out += [w for w in _khmer_words(run) if KHMER.search(w)]
+        else:
+            out += [run[i:i + 5] for i in range(0, len(run), 5)]
+    return out
+
+
 def words(t):
+    if KHMER.search(t):
+        return khmer_words(t)
     if not THAI.search(t):
         return re.findall(WORD, t)
     out = re.findall(WORD, THAI_RUN.sub(" ", t))
@@ -129,6 +166,8 @@ def words(t):
 
 
 def sentences(t):
+    if KHMER.search(t):  # Khmer ends a sentence with a khan or a question mark; its spaces only separate phrases.
+        return [s for s in re.split(r"(?<=[។៕?])[”\s]*|\n+", t.strip()) if KHMER.search(s)] or [t]
     # Thai marks the end of a sentence (or a clause) with a space, not a full stop.
     parts = [s for s in re.split(r"(?<=[.!?])\s+|\n+|(?<=[\u0E00-\u0E7F])\s+(?=[\u0E00-\u0E7F])", t.strip()) if words(s)]
     return parts or [t]
@@ -136,8 +175,8 @@ def sentences(t):
 
 def has_form(text, forms):
     for f in forms:
-        # Thai has no spaces between words, so a Thai form only has to be in the text.
-        if THAI.search(f) and f in text:
+        # Thai has no spaces between words, nor has Khmer, so a form only has to be in the text.
+        if (THAI.search(f) or KHMER.search(f)) and f in text:
             return True
         if re.search(r"(?<![\w-])" + re.escape(f) + r"(?![\w])", text, re.I):
             return True
