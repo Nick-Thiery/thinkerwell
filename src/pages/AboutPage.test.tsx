@@ -25,6 +25,16 @@ describe('AboutPage', () => {
     expect(screen.getByRole('img', { name: 'Nick Thiery' })).toHaveAttribute('src', '/images/nick-thiery.jpg');
   });
 
+  it('shows Thomas Uhlmann as Program Lead after Justin and Nick', () => {
+    render(<AboutPage />);
+    const team = within(screen.getByRole('region', { name: 'Who makes Thinkerwell' }));
+    const thomas = team.getByRole('article', { name: 'Thomas Uhlmann' });
+    expect(team.getAllByRole('article')[2]).toBe(thomas);
+    expect(within(thomas).getByText('Program Lead')).toBeInTheDocument();
+    expect(within(thomas).getByRole('img', { name: 'Thomas Uhlmann' })).toHaveAttribute('src', '/images/thomas-uhlmann.webp');
+    expect(thomas).toHaveTextContent('TASSEL Cambodia');
+  });
+
   it('lists Friends of Thai Daughters under "Partner organisations", right after the team', () => {
     render(<AboutPage />);
     const team = screen.getByRole('region', { name: 'Who makes Thinkerwell' });
@@ -134,6 +144,7 @@ describe('AboutPage', () => {
     for (const [name, href] of [
       ['Justin Park', 'https://www.linkedin.com/in/justin-park-a567b03a5/'],
       ['Nick Thiery', 'https://www.linkedin.com/in/nicholasthiery/'],
+      ['Thomas Uhlmann', 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/'],
     ] as const) {
       const link = screen.getByRole('link', { name: `${name} on LinkedIn (opens in a new tab)` });
       expect(link).toHaveAttribute('href', href);

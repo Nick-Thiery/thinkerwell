@@ -155,11 +155,12 @@ function LessonSteps({ t }: { t: I18nContextValue['t'] }) {
   );
 }
 
-/** The team's LinkedIn profiles, shown under their names. */
-const LINKEDIN = {
-  justin: 'https://www.linkedin.com/in/justin-park-a567b03a5/',
-  nick: 'https://www.linkedin.com/in/nicholasthiery/',
-} as const;
+/** Display order for "Who makes Thinkerwell". */
+const TEAM = [
+  { id: 'justin', photo: 'founder-justin-park.jpg', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
+  { id: 'nick', photo: 'nick-thiery.jpg', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
+  { id: 'thomas', photo: 'thomas-uhlmann.webp', linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
+] as const;
 
 /**
  * LinkedIn's logo, from Font Awesome Free's brand icons (CC BY 4.0, credited
@@ -203,9 +204,7 @@ function LinkedInLink({ href, name }: { href: string; name: string }) {
  * rule 8) live on For organisations and the consent form. The UN icons
  * carry a no-endorsement note.
  *
- * Both team members are shown with their photos (public/images/, made
- * from the originals in docs/design-system/assets/ by
- * scripts/optimise_images.py) and a link to their LinkedIn profiles.
+ * Each team member has a photo from public/images/ and a LinkedIn link.
  * Under them, the partner organisations (./about/, Justin's brief of
  * 5 December 2026).
  *
@@ -279,36 +278,27 @@ export function AboutPage() {
           {t('pages.about.teamTitle')}
         </h2>
         <div className="tw-about-team-grid">
-          <article aria-labelledby="about-justin" className="tw-about-person">
-            <img
-              src="/images/founder-justin-park.jpg"
-              alt={t('pages.about.justinAlt')}
-              className="tw-about-photo"
-              width={104}
-              height={104}
-            />
-            <span className="eyebrow">{t('pages.about.justinRole')}</span>
-            <h3 id="about-justin" className="h2">
-              {t('pages.about.justinName')}
-            </h3>
-            <LinkedInLink href={LINKEDIN.justin} name={t('pages.about.justinName')} />
-            <p>{t('pages.about.justinBio')}</p>
-          </article>
-          <article aria-labelledby="about-nick" className="tw-about-person">
-            <img
-              src="/images/nick-thiery.jpg"
-              alt={t('pages.about.nickAlt')}
-              className="tw-about-photo"
-              width={104}
-              height={104}
-            />
-            <span className="eyebrow">{t('pages.about.nickRole')}</span>
-            <h3 id="about-nick" className="h2">
-              {t('pages.about.nickName')}
-            </h3>
-            <LinkedInLink href={LINKEDIN.nick} name={t('pages.about.nickName')} />
-            <p>{t('pages.about.nickBio')}</p>
-          </article>
+          {TEAM.map(({ id, photo, linkedin }) => {
+            const name = t(`pages.about.${id}Name`);
+            const headingId = `about-${id}`;
+            return (
+              <article key={id} aria-labelledby={headingId} className="tw-about-person">
+                <img
+                  src={`/images/${photo}`}
+                  alt={t(`pages.about.${id}Alt`)}
+                  className="tw-about-photo"
+                  width={104}
+                  height={104}
+                />
+                <span className="eyebrow">{t(`pages.about.${id}Role`)}</span>
+                <h3 id={headingId} className="h2">
+                  {name}
+                </h3>
+                <LinkedInLink href={linkedin} name={name} />
+                <p>{t(`pages.about.${id}Bio`)}</p>
+              </article>
+            );
+          })}
         </div>
       </section>
 
