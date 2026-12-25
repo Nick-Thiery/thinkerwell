@@ -7,16 +7,59 @@
  * A failed send changes nothing; the next one tries again.
  */
 import { getStore, type ClassLink } from '../storage';
-import { sendSync } from './client';
+import { lookupClass, sendSync } from './client';
 import { fingerprint, newLinkIdentity, snapshotFor } from './links';
-import type { SyncLearner, SyncRemoval } from './protocol';
+import { SYNC_BATCH_BYTES, type SyncLearner, type SyncRemoval, type SyncResponse } from './protocol';
+import { checkShareKinds } from './sharing';
 
 const EVERY_MS = 2 * 60_000;
 const FIRST_MS = 3_000;
+/** How often an open device asks whether its classes share something new. */
+const CLASS_CHECK_MS = 10 * 60_000;
 /** Send an unchanged learner again after this long, so their teacher sees they are still around. */
 const REFRESH_MS = 3 * 86_400_000;
 
 let running = false;
+
+/** As many learners as one request takes: 30, or fewer where they share a lot of writing (always at least one). */
+export function firstBatch<S extends { snapshot: SyncLearner }>(sending: readonly S[]): S[] {
+  const batch: S[] = [];
+  let bytes = 0;
+  for (const item of sending.slice(0, 30)) {
+    bytes += new TextEncoder().encode(JSON.stringify(item.snapshot)).length;
+    if (batch.length > 0 && bytes > SYNC_BATCH_BYTES) break;
+    batch.push(item);
+  }
+  return batch;
+}
+
+/**
+ * Asks whether each class someone here is in shares something new (its
+ * teacher switched writing on, say), so the learner's Home can ask them. Only
+ * the class's code is sent. A failed look changes nothing.
+ */
+export async function checkClasses(): Promise<void> {
+  const store = await getStore();
+  const { classLinks = {} } = await store.getSettings();
+  const codes = new Set(Object.values(classLinks).flatMap((link) => (link.ended ? [] : [link.code])));
+  for (const code of codes) {
+    let shares;
+    try {
+      shares = checkShareKinds((await lookupClass(code)).shares ?? []);
+    } catch {
+      continue;
+    }
+    if (!shares) continue;
+    const found = shares;
+    const same = (link: ClassLink) => (link.shares ?? []).join() === found.join();
+    if (Object.values(classLinks).every((link) => link.code !== code || link.ended || same(link))) continue;
+    await store.changeSettings((current) => ({
+      classLinks: Object.fromEntries(
+        Object.entries(current.classLinks ?? {}).map(([learnerId, link]) => [learnerId, link.code === code && !link.ended && !same(link) ? { ...link, shares: found } : link]),
+      ),
+    }));
+  }
+}
 
 /** One sync now. Resolves to what happened, for the tests. */
 export async function syncClasses(options: { keepalive?: boolean; now?: () => Date } = {}): Promise<'sent' | 'nothing' | 'failed'> {
@@ -54,12 +97,14 @@ export async function syncClasses(options: { keepalive?: boolean; now?: () => Da
     }
     if (sending.length === 0 && removals.length === 0) return 'nothing';
 
+    const batch = firstBatch(sending);
     let results: Record<string, string>;
+    let sharing: SyncResponse['sharing'];
     try {
-      ({ results } = await sendSync(
+      ({ results, sharing } = await sendSync(
         {
           action: 'sync',
-          learners: sending.slice(0, 30).map((s) => s.snapshot),
+          learners: batch.map((s) => s.snapshot),
           removals: removals.slice(0, 30),
         },
         options.keepalive,
@@ -74,12 +119,15 @@ export async function syncClasses(options: { keepalive?: boolean; now?: () => Da
       for (const learnerId of gone) {
         if (next[learnerId] && sentRemovals.has(next[learnerId].id)) delete next[learnerId];
       }
-      for (const { learnerId, link, fp } of sending.slice(0, 30)) {
+      for (const { learnerId, link, fp } of batch) {
         const saved = next[learnerId];
         // The learner left or joined another class meanwhile: leave the new state alone.
         if (!saved || saved.id !== link.id) continue;
         const outcome = results[link.id];
-        if (outcome === 'saved') next[learnerId] = { ...saved, lastSentAt: builtAt, lastSentHash: fp };
+        if (outcome === 'saved') {
+          const shares = checkShareKinds(sharing?.[link.id]);
+          next[learnerId] = { ...saved, lastSentAt: builtAt, lastSentHash: fp, ...(shares && (shares.length > 0 || saved.shares) ? { shares } : {}) };
+        }
         else if (outcome === 'removed' || outcome === 'unknown-class') next[learnerId] = { ...saved, ended: 'removed' };
         else if (outcome === 'forbidden') {
           // The id belongs to someone else (it came from another device): join again as a new learner.
@@ -102,8 +150,13 @@ export async function syncClasses(options: { keepalive?: boolean; now?: () => Da
 
 /** Starts syncing; returns a function that stops it. */
 export function startClassSync(): () => void {
+  let checkedAt = 0;
   const tick = () => {
-    if (document.visibilityState === 'visible') void syncClasses();
+    if (document.visibilityState !== 'visible') return;
+    const look = Date.now() - checkedAt >= CLASS_CHECK_MS && navigator.onLine;
+    if (look) checkedAt = Date.now();
+    // What the class shares now, first: a kind switched off is then left out of this send.
+    void (look ? checkClasses().catch(() => undefined) : Promise.resolve()).then(() => syncClasses());
   };
   const first = window.setTimeout(tick, FIRST_MS);
   const timer = window.setInterval(tick, EVERY_MS);

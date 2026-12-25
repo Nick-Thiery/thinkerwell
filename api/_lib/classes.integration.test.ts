@@ -28,6 +28,8 @@ describe.skipIf(!URL_)('/api/classes through postgres.js', () => {
   it('makes its tables, saves a sync, and answers the teacher and the admin dashboard', async () => {
     const org = (await (await call('POST', '', { action: 'admin.createOrg', name: 'Org' }, ADMIN)).json()) as { orgKey: string };
     const cls = (await (await call('POST', '', { action: 'program.createClass', name: 'C' }, org.orgKey)).json()) as { code: string; teacherKey: string };
+    expect(await (await call('POST', '', { action: 'class.setSharing', kind: 'writing', on: true }, cls.teacherKey)).json()).toEqual({ sharing: ['writing'] });
+    const shared = [{ kind: 'writing', scope: 'lesson', id: 'towns-near-rivers', data: { text: 'Boats "came"', reflections: { '0': 'Water' }, thoughts: {} } }];
     const r = await call('POST', '', {
       action: 'sync',
       removals: [],
@@ -52,10 +54,14 @@ describe.skipIf(!URL_)('/api/classes through postgres.js', () => {
           ],
           checks: [{ sectionId: 'history', attempts: 1, lastAt: null }],
           days: [new Date().toISOString().slice(0, 10)],
+          agreed: ['writing'],
+          shared,
         },
       ],
     });
-    expect(await r.json()).toEqual({ results: { [learnerId]: 'saved' } });
+    expect(await r.json()).toEqual({ results: { [learnerId]: 'saved' }, sharing: { [learnerId]: ['writing'] } });
+    // Through postgres.js, a list of objects and a list of words both reach their columns whole.
+    expect(await (await call('GET', `?action=class.work&id=${learnerId}`, undefined, cls.teacherKey)).json()).toEqual({ learnerId, shared });
     const view = (await (await call('GET', '?action=class', undefined, cls.teacherKey)).json()) as { learners: Array<{ progress: Array<{ stagesDone: string[] }> }> };
     expect(view.learners[0]!.progress[0]!.stagesDone).toEqual(['read', 'write']);
     const stats = await call('GET', '?action=admin', undefined, ADMIN);

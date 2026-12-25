@@ -215,7 +215,8 @@
       "sectionCheckQuestion": "Gồm Bài {first}–{last}. Bạn làm lúc nào cũng được, bao nhiêu lần cũng được.",
       "backToCourse": "Quay lại khóa học",
       "openJournal": "Mở nhật ký của mình"
-    }
+    },
+    "teacherReads": "Bạn đang chia sẻ bài viết với lớp, nên thầy cô có thể đọc phần này."
   },
   "courseDisciplines": {
     "foundations": "Nền tảng khoa học xã hội",
@@ -508,36 +509,6 @@
       "feedbackSheetTitle": "Phiếu ghi buổi học và phản hồi",
       "feedbackSheetBody": "Một phiếu cho mỗi nhóm: bạn đã dùng những khóa học và bài học nào, buổi học diễn ra thế nào, và cần sửa gì. Bạn điền bằng tay.",
       "feedbackSheetCta": "In phiếu"
-    },
-    "organisations": {
-      "title": "Dùng Thinkerwell với người học của bạn",
-      "eyebrow": "Dành cho các tổ chức giáo dục",
-      "intro": "Thinkerwell có các khóa học khoa học xã hội miễn phí và tài liệu cho nhà giáo dục, dành cho thanh thiếu niên trên khắp Đông Nam Á. Hãy dùng chúng với một nhóm trên các thiết bị dùng chung hoặc trên giấy. Khám phá các khóa học và tài liệu giảng dạy, hoặc liên hệ với chúng tôi về việc dùng Thinkerwell trong không gian học tập của bạn.",
-      "honesty": "Thinkerwell là một nền tảng do học sinh dẫn dắt. Đây không phải là tổ chức từ thiện đã đăng ký, cũng không phải tổ chức phi lợi nhuận đã đăng ký.",
-      "whatTitle": "Thinkerwell có gì",
-      "whatBody": "Sáu khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Lịch sử thế giới gồm {worldHistory} bài, từ những cuộc di cư đầu tiên của loài người đến thương mại toàn cầu. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
-      "getTitle": "Bạn nhận được gì",
-      "get1": "Tất cả các khóa học đều miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
-      "get2": "Một hướng dẫn giáo viên cho mỗi bài học, đáp án cho các bài ôn tập phần, và mọi bài học đều sẵn sàng để in.",
-      "get3": "Một danh sách kiểm tra để thiết lập từng thiết bị, thẻ mã người học và một hướng dẫn buổi học một trang cho nhân viên.",
-      "get4": "Giải đáp thắc mắc của bạn, và điều chỉnh khóa học dựa trên những gì bạn cho chúng tôi biết.",
-      "askTitle": "Bạn cần gì để tổ chức một nhóm",
-      "ask1": "Một nhà giáo dục hoặc tình nguyện viên dẫn dắt mỗi buổi học.",
-      "ask2": "Một số máy tính xách tay hoặc máy tính bảng có trình duyệt web. Người học có thể dùng chung.",
-      "ask3": "Khoảng {min}–{max} phút cho mỗi bài học.",
-      "ask4": "Internet cho lần truy cập đầu tiên trên mỗi thiết bị, và cho các video tùy chọn.",
-      "privacyTitle": "Dùng Thinkerwell",
-      "privacy1": "Người học có thể dùng mã thay cho tên. Mỗi người học nhận một thẻ mã, như ABC-01, và gõ mã đó làm tên. Chỉ bạn giữ danh sách ghép mã với tên.",
-      "privacy2": "Không tài khoản, không địa chỉ email và không quảng cáo. Bài viết của người học ở lại trên thiết bị họ dùng, và bản ghi âm giọng nói không bao giờ rời khỏi thiết bị.",
-      "privacyNow": "Bài làm của người học nằm trên thiết bị họ dùng. Tiến độ của họ chỉ được gửi đến Thinkerwell nếu tổ chức của bạn đồng ý dùng lớp học trực tuyến và một người học tham gia lớp bằng mã lớp của thầy cô: khi đó thầy cô thấy tên trên thiết bị và những bài học, bước học mà người học đã hoàn thành, không bao giờ thấy bài viết, câu trả lời, điểm hay bản ghi âm của họ. Chuyển giọng nói thành văn bản trực tuyến tắt trừ khi nhân viên của bạn bật; khi bật, những gì người học nói sẽ được gửi đến dịch vụ của nhà sản xuất trình duyệt. Chúng tôi sẽ báo cho bạn trước khi có bất kỳ thay đổi nào khác.",
-      "privacy4": "Video không bắt buộc. Video phát từ YouTube, chỉ khi người học bấm phát, và mỗi video đều có bản viết.",
-      "startTitle": "Chuẩn bị",
-      "startBody": "Thiết lập từng thiết bị trước buổi học đầu tiên, và in những thứ bạn cần.",
-      "contactTitle": "Liên hệ với chúng tôi",
-      "contactBody": "Đặt một câu hỏi, hoặc cho chúng tôi biết về tổ chức của bạn: bạn ở đâu, và khoảng bao nhiêu người học sẽ dùng Thinkerwell.",
-      "getInTouch": "Liên hệ với chúng tôi",
-      "whoTitle": "Ai điều hành Thinkerwell?",
-      "pilotNote": "Chương trình thí điểm ban đầu của Thinkerwell dành cho một số tổ chức đối tác được chọn. Bài học, thời gian, phản hồi, mọi việc thu thập dữ liệu và các sự cho phép cần thiết được thống nhất trực tiếp với từng tổ chức trước khi chương trình thí điểm của họ bắt đầu."
     },
     "codeCards": {
       "title": "Thẻ mã",
@@ -1890,6 +1861,36 @@
     "translationBodyThai": "Bản ภาษาไทย cũng được soạn với sự trợ giúp của AI từ tiếng Anh, và được AI kiểm tra bằng cách dịch ngược lại sang tiếng Anh. Bản này đang chờ người bản ngữ kiểm tra.",
     "translationBodyKhmer": "Bản ភាសាខ្មែរ cũng được soạn với sự trợ giúp của AI từ tiếng Anh. Bản này đang chờ người bản ngữ kiểm tra."
   },
+  "organisationsPage": {
+    "title": "Dùng Thinkerwell với người học của bạn",
+    "eyebrow": "Dành cho các tổ chức giáo dục",
+    "intro": "Thinkerwell có các khóa học khoa học xã hội miễn phí và tài liệu cho nhà giáo dục, dành cho thanh thiếu niên trên khắp Đông Nam Á. Hãy dùng chúng với một nhóm trên các thiết bị dùng chung hoặc trên giấy. Khám phá các khóa học và tài liệu giảng dạy, hoặc liên hệ với chúng tôi về việc dùng Thinkerwell trong không gian học tập của bạn.",
+    "honesty": "Thinkerwell là một nền tảng do học sinh dẫn dắt. Đây không phải là tổ chức từ thiện đã đăng ký, cũng không phải tổ chức phi lợi nhuận đã đăng ký.",
+    "whatTitle": "Thinkerwell có gì",
+    "whatBody": "Sáu khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Đông Nam Á qua thời gian: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Lịch sử thế giới gồm {worldHistory} bài, từ những cuộc di cư đầu tiên của loài người đến thương mại toàn cầu. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt và ภาษาไทย). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt hoặc ภาษาไทย. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng.",
+    "getTitle": "Bạn nhận được gì",
+    "get1": "Tất cả các khóa học đều miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
+    "get2": "Một hướng dẫn giáo viên cho mỗi bài học, đáp án cho các bài ôn tập phần, và mọi bài học đều sẵn sàng để in.",
+    "get3": "Một danh sách kiểm tra để thiết lập từng thiết bị, thẻ mã người học và một hướng dẫn buổi học một trang cho nhân viên.",
+    "get4": "Giải đáp thắc mắc của bạn, và điều chỉnh khóa học dựa trên những gì bạn cho chúng tôi biết.",
+    "askTitle": "Bạn cần gì để tổ chức một nhóm",
+    "ask1": "Một nhà giáo dục hoặc tình nguyện viên dẫn dắt mỗi buổi học.",
+    "ask2": "Một số máy tính xách tay hoặc máy tính bảng có trình duyệt web. Người học có thể dùng chung.",
+    "ask3": "Khoảng {min}–{max} phút cho mỗi bài học.",
+    "ask4": "Internet cho lần truy cập đầu tiên trên mỗi thiết bị, và cho các video tùy chọn.",
+    "privacyTitle": "Dùng Thinkerwell",
+    "privacy1": "Người học có thể dùng mã thay cho tên. Mỗi người học nhận một thẻ mã, như ABC-01, và gõ mã đó làm tên. Chỉ bạn giữ danh sách ghép mã với tên.",
+    "privacy2": "Không tài khoản, không địa chỉ email và không quảng cáo. Bài viết của người học ở lại trên thiết bị họ dùng, trừ khi lớp học trực tuyến của họ muốn xem và họ đồng ý, và bản ghi âm giọng nói không bao giờ rời khỏi thiết bị.",
+    "privacyNow": "Bài làm của người học nằm trên thiết bị họ dùng. Tiến độ của họ chỉ được gửi đến Thinkerwell nếu tổ chức của bạn đồng ý dùng lớp học trực tuyến và một người học tham gia lớp bằng mã lớp của thầy cô: khi đó thầy cô thấy tên trên thiết bị và những bài học, bước học mà người học đã hoàn thành, và chỉ thấy điểm, câu trả lời hay bài viết của họ nếu lớp bật mục đó và người học đồng ý. Bản ghi âm không bao giờ được gửi đi. Chuyển giọng nói thành văn bản trực tuyến tắt trừ khi nhân viên của bạn bật; khi bật, những gì người học nói sẽ được gửi đến dịch vụ của nhà sản xuất trình duyệt. Chúng tôi sẽ báo cho bạn trước khi có bất kỳ thay đổi nào khác.",
+    "privacy4": "Video không bắt buộc. Video phát từ YouTube, chỉ khi người học bấm phát, và mỗi video đều có bản viết.",
+    "startTitle": "Chuẩn bị",
+    "startBody": "Thiết lập từng thiết bị trước buổi học đầu tiên, và in những thứ bạn cần.",
+    "contactTitle": "Liên hệ với chúng tôi",
+    "contactBody": "Đặt một câu hỏi, hoặc cho chúng tôi biết về tổ chức của bạn: bạn ở đâu, và khoảng bao nhiêu người học sẽ dùng Thinkerwell.",
+    "getInTouch": "Liên hệ với chúng tôi",
+    "whoTitle": "Ai điều hành Thinkerwell?",
+    "pilotNote": "Chương trình thí điểm ban đầu của Thinkerwell dành cho một số tổ chức đối tác được chọn. Bài học, thời gian, phản hồi, mọi việc thu thập dữ liệu và các sự cho phép cần thiết được thống nhất trực tiếp với từng tổ chức trước khi chương trình thí điểm của họ bắt đầu."
+  },
   "southeastAsia": {
     "switch": {
       "onBody": "Thiết bị này hiện đang hiển thị Southeast Asia Through Time, một khóa học nháp về lịch sử Đông Nam Á qua đồ vật, bản đồ, ảnh và thư thật. Không ai khác thấy nó, và không có gì về nó được gửi đi đâu cả. Chế độ này vẫn bật cho đến khi bạn tắt.",
@@ -1917,7 +1918,7 @@
     "learnersBody": "Hãy dùng biệt danh, tránh chia sẻ thông tin cá nhân nhạy cảm, và nhớ rằng những người khác dùng thiết bị của bạn có thể thấy bài làm đã lưu của bạn. Bạn có thể bỏ qua những câu hỏi làm bạn không thoải mái và nhờ một người lớn đáng tin cậy giúp đỡ.",
     "s1": {
       "title": "1. Thông tin và quyền riêng tư",
-      "p1": "Hồ sơ người học, tùy chọn, tiến độ và các câu trả lời trong nhật ký được lưu trong trình duyệt trên thiết bị đang dùng. Hồ sơ trên thiết bị dùng chung không nên được coi là tài khoản có mật khẩu bảo vệ. Tránh nhập địa chỉ, thông tin liên lạc, giấy tờ tùy thân hoặc thông tin nhạy cảm về gia đình vào các hoạt động học tập. Nếu người học tham gia một lớp học trực tuyến bằng mã của thầy cô, một phần tiến độ của họ được chia sẻ với lớp đó (mục 3).",
+      "p1": "Hồ sơ người học, tùy chọn, tiến độ và các câu trả lời trong nhật ký được lưu trong trình duyệt trên thiết bị đang dùng. Hồ sơ trên thiết bị dùng chung không nên được coi là tài khoản có mật khẩu bảo vệ. Tránh nhập địa chỉ, thông tin liên lạc, giấy tờ tùy thân hoặc thông tin nhạy cảm về gia đình vào các hoạt động học tập. Nếu người học tham gia một lớp học trực tuyến bằng mã của thầy cô, một phần tiến độ của họ được chia sẻ với lớp đó, còn điểm, câu trả lời hay bài viết chỉ được chia sẻ khi lớp đề nghị và họ đồng ý (mục 3).",
       "p2": "Nếu bạn liên hệ với chúng tôi, chúng tôi nhận được thông tin bạn chọn cung cấp, chẳng hạn địa chỉ email và tin nhắn của bạn. Dịch vụ lưu trữ trang web và các dịch vụ bên ngoài cũng có thể xử lý thông tin kỹ thuật, gồm địa chỉ IP và thông tin trình duyệt. Thinkerwell chỉ dùng thông tin cho những mục đích được nêu trong chính sách này."
     },
     "s2": {
@@ -1956,7 +1957,7 @@
       "classes": {
         "name": "Lớp học trực tuyến của Thinkerwell (chỉ khi tổ chức của bạn sử dụng)",
         "purpose": "Giúp giáo viên và tổ chức của họ thấy từng người học trong lớp đã học đến đâu. Tính năng này tắt trừ khi tổ chức đã thỏa thuận với Thinkerwell, và người học chỉ tham gia bằng cách nhập mã lớp rồi chạm Tham gia lớp này.",
-        "gets": "Với mỗi người học tham gia: tên họ dùng trên thiết bị (có thể là biệt danh), ngôn ngữ và mức đọc, những bài học và bước học đã hoàn thành và khi nào, số lần làm mỗi bài kiểm tra phần, và những ngày họ học. Không bao giờ có bài viết, câu trả lời, điểm hay bản ghi âm của họ. Trang riêng của Thinkerwell chỉ hiện các con số này, không có tên, và bản tóm tắt tác động hằng tháng mà Thinkerwell và tổ chức có thể in cũng vậy: chỉ có số liệu, như bao nhiêu người học tích cực và những khóa học, ngôn ngữ nào đã được dùng. Ngừng chia sẻ, hoặc giáo viên đưa người học ra khỏi lớp, sẽ xóa các dữ liệu này. Giáo viên cũng có thể ghi lại các buổi học ở đó: ngày, số người học đến, bài học đã dùng, và ghi chú ngắn về điều gì diễn ra tốt và điều gì gây trở ngại, cho tổ chức của họ và Thinkerwell. Biểu mẫu nhắc giáo viên không ghi tên người học. Thinkerwell ghi lại kế hoạch thí điểm đã thống nhất với tổ chức và những gì đã thay đổi cho họ, còn tổ chức thấy số liệu cho các lớp của mình và có thể in báo cáo thí điểm.",
+        "gets": "Với mỗi người học tham gia: tên họ dùng trên thiết bị (có thể là biệt danh), ngôn ngữ và mức đọc, những bài học và bước học đã hoàn thành và khi nào, số lần làm mỗi bài kiểm tra phần, và những ngày họ học. Điểm, câu trả lời hay bài viết của họ chỉ được thêm vào nếu lớp bật mục đó và người học đồng ý trên thiết bị của mình. Những nội dung này chỉ hiện cho thầy cô của lớp và tổ chức của họ, và bị xóa nếu lớp tắt đi hoặc người học ngừng chia sẻ. Không bao giờ có bản ghi âm của họ. Trang riêng của Thinkerwell chỉ hiện các con số này, không có tên, và bản tóm tắt tác động hằng tháng mà Thinkerwell và tổ chức có thể in cũng vậy: chỉ có số liệu, như bao nhiêu người học tích cực và những khóa học, ngôn ngữ nào đã được dùng. Ngừng chia sẻ, hoặc giáo viên đưa người học ra khỏi lớp, sẽ xóa các dữ liệu này. Giáo viên cũng có thể ghi lại các buổi học ở đó: ngày, số người học đến, bài học đã dùng, và ghi chú ngắn về điều gì diễn ra tốt và điều gì gây trở ngại, cho tổ chức của họ và Thinkerwell. Biểu mẫu nhắc giáo viên không ghi tên người học. Thinkerwell ghi lại kế hoạch thí điểm đã thống nhất với tổ chức và những gì đã thay đổi cho họ, còn tổ chức thấy số liệu cho các lớp của mình và có thể in báo cáo thí điểm.",
         "where": "Lưu trong một cơ sở dữ liệu Neon ở Singapore, mà Thinkerwell dùng qua dịch vụ lưu trữ trang web của mình.",
         "link": "Chính sách quyền riêng tư của Neon"
       },
@@ -2055,6 +2056,22 @@
     "keep": "Tiếp tục chia sẻ",
     "ended": "Bạn không còn ở lớp {className} nữa. Thầy cô đã đưa bạn ra khỏi lớp, hoặc lớp đã đóng. Bài làm của bạn vẫn ở trên thiết bị này.",
     "endedOk": "OK",
+    "alsoShares": "Lớp này còn chia sẻ:",
+    "kind": {
+      "scores": "Điểm của bạn trong câu hỏi nhanh và bài kiểm tra phần",
+      "answers": "Câu trả lời của bạn: những gì bạn chọn trong câu hỏi nhanh và bài kiểm tra phần",
+      "writing": "Bài viết của bạn: những gì bạn viết trong Viết và Suy ngẫm"
+    },
+    "yourChoice": "Bạn có thể từ chối và chỉ chia sẻ tiến độ. Bản ghi âm của bạn không bao giờ được chia sẻ. Bạn có thể thay đổi bất cứ lúc nào.",
+    "joinAll": "Tham gia và chia sẻ những mục này",
+    "joinProgress": "Tham gia và chỉ chia sẻ tiến độ",
+    "sharingProgress": "Thầy cô có thể thấy tên bạn, những bài học, bước học bạn hoàn thành và khi nào, số lần bạn làm bài kiểm tra phần, và ngôn ngữ, mức đọc của bạn.",
+    "sharingMore": "Thầy cô còn có thể thấy:",
+    "neverRecordings": "Bản ghi âm của bạn không bao giờ được chia sẻ.",
+    "askMore": "Lớp của bạn muốn xem thêm",
+    "shareThese": "Chia sẻ những mục này",
+    "notShared": "Bạn không chia sẻ:",
+    "onlyProgress": "Chỉ chia sẻ tiến độ của tôi",
     "problem": {
       "bad-code": "Mã lớp có sáu chữ cái và chữ số, như K7M-Q4P.",
       "not-found": "Không tìm thấy lớp đó. Hãy kiểm tra lại mã với thầy cô.",
@@ -2075,7 +2092,9 @@
       "notNow": "Để sau",
       "makeNewLink": "Tạo link mới",
       "whatYouSee": "Bạn thấy tên từng người học, những bài học, bước học họ đã hoàn thành và khi nào, số lần họ làm bài kiểm tra phần, và ngôn ngữ, mức đọc của họ. Không thấy bài viết, câu trả lời, điểm hay bản ghi âm của họ.",
-      "keepPrivate": "Hãy giữ kín đường link của trang này: ai có link cũng xem được trang này."
+      "keepPrivate": "Hãy giữ kín đường link của trang này: ai có link cũng xem được trang này.",
+      "whatYouSeeShared": "Bạn thấy tên từng người học, những bài học, bước học họ đã hoàn thành và khi nào, số lần họ làm bài kiểm tra phần, và ngôn ngữ, mức đọc của họ. Bạn còn thấy những gì lớp này chia sẻ, từ những người học đã đồng ý. Không bao giờ có bản ghi âm của họ.",
+      "whatYouSeeOrg": "Bạn thấy tên từng người học, những bài học, bước học họ đã hoàn thành và khi nào, số lần họ làm bài kiểm tra phần, và ngôn ngữ, mức đọc của họ. Mở một lớp để chọn lớp đó có chia sẻ thêm điểm, câu trả lời hay bài viết không. Không bao giờ có bản ghi âm."
     },
     "problem": {
       "noKey": "Trang này chỉ mở được bằng đường link riêng của nó. Hãy dùng đường link đã được gửi cho bạn.",
@@ -2352,6 +2371,37 @@
       "programTitle": "Người học của bạn dùng Thinkerwell như thế nào",
       "adminTitle": "Người học của họ dùng Thinkerwell như thế nào",
       "intro": "Chỉ là con số cho các lớp này, không bao giờ có tên. Người học đã ngừng chia sẻ không được tính."
+    },
+    "sharing": {
+      "title": "Những gì lớp này chia sẻ",
+      "intro": "Chọn những gì bạn thấy cho lớp này. Mỗi người học được hỏi trước trên Trang chủ của mình, và bạn chỉ thấy những gì họ đồng ý chia sẻ.",
+      "progress": "Tiến độ",
+      "progressHelp": "Tên, những bài học và bước học đã hoàn thành, số lần làm bài kiểm tra phần, ngôn ngữ và mức đọc.",
+      "alwaysOn": "Luôn bật",
+      "scores": "Điểm",
+      "scoresHelp": "Kết quả của họ trong câu hỏi nhanh và bài kiểm tra phần.",
+      "answers": "Câu trả lời",
+      "answersHelp": "Những gì họ chọn cho từng câu hỏi, và có đúng hay không.",
+      "writing": "Bài viết",
+      "writingHelp": "Những gì họ viết trong Viết và Suy ngẫm.",
+      "on": "Bật",
+      "off": "Tắt",
+      "turnOnQuestion": "Bật “{kind}” cho lớp này? Chỉ làm vậy khi tổ chức của bạn đã đồng ý, và cha mẹ hoặc người giám hộ đã cho phép khi cần.",
+      "turnOffQuestion": "Tắt “{kind}” cho lớp này? Những gì người học đã chia sẻ ở mục này sẽ bị xóa khỏi máy chủ của Thinkerwell. Bài làm của họ vẫn ở trên thiết bị của họ.",
+      "turnOn": "Bật",
+      "turnOff": "Tắt",
+      "recordings": "Bản ghi âm giọng nói không bao giờ được chia sẻ: chúng ở lại trên thiết bị của người học."
+    },
+    "work": {
+      "waiting": "{name} chưa đồng ý chia sẻ: {kinds}.",
+      "open": "Xem bài làm",
+      "hide": "Ẩn bài làm",
+      "empty": "Chưa có gì được chia sẻ. Bài làm sẽ hiện ở đây sau lần tới thiết bị của người học có mạng.",
+      "quickCheck": "Câu hỏi nhanh: đúng {right} trên {total}",
+      "sectionCheck": "{section}: bài kiểm tra phần",
+      "checkScore": "Lần gần nhất: {latest} trên {total}. Tốt nhất: {best} trên {bestTotal}.",
+      "right": "Đúng",
+      "notQuite": "Chưa đúng lắm"
     }
   },
   "worldHistory": {

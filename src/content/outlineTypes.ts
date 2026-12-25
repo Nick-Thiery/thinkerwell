@@ -87,9 +87,16 @@ export interface CreditLesson {
   id: string;
   number: number;
   section: string;
-  titles: Titles;
-  /** The lesson's sources by language code: always `en`, and a language's own labels where the lesson is translated. */
-  sources: Readonly<Record<string, readonly CreditSource[]>>;
+  /**
+   * The lesson's sources, in English. Its title is in the outline (CourseOutlines), which
+   * Credits loads too: every record here is precached, so nothing is kept twice.
+   */
+  sources: readonly CreditSource[];
+  /**
+   * The sources' labels in each language the lesson is translated into, in the same order as
+   * `sources`; null where a label is the same as the English one. The addresses are never repeated.
+   */
+  sourceLabels: Readonly<Record<string, ReadonlyArray<string | null>>>;
   video: CreditVideo | null;
   /** Only pictures that exist: a lesson whose picture isn't made yet has none. */
   pictures: readonly CreditPictureRecord[];

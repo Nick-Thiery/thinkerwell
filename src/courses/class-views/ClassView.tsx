@@ -26,6 +26,8 @@ export interface ClassViewProps {
   i18n: I18nContextValue;
   /** Present for a teacher or organisation: takes a learner out of the class. */
   onRemove?: (learner: ViewLearner) => Promise<void>;
+  /** Present for a teacher or organisation: a learner's shared scores, answers and writing (./Sharing.tsx). */
+  renderWork?: (learner: ViewLearner) => ReactNode;
   now?: Date;
 }
 
@@ -33,9 +35,10 @@ export interface ClassViewProps {
  * One class: who is in it and how far each has got, by course and section,
  * with what they are working on now. The same for a teacher, an
  * organisation and the admin dashboard (which gets numbers, not names).
- * Never scores or a ranking: learners are in the order they joined.
+ * Never a ranking: learners are in the order they joined, and what a class
+ * shares besides progress is opened one learner at a time.
  */
-export function ClassView({ detail, courses, i18n, onRemove, now = new Date() }: ClassViewProps) {
+export function ClassView({ detail, courses, i18n, onRemove, renderWork, now = new Date() }: ClassViewProps) {
   const { t } = i18n;
   const [courseFilter, setCourseFilter] = useState('all');
   const filterId = useId();
@@ -82,7 +85,7 @@ export function ClassView({ detail, courses, i18n, onRemove, now = new Date() }:
           ) : null}
           <ul className="tw-cv-learners" role="list">
             {detail.learners.map((learner) => (
-              <LearnerRow key={learner.id} learner={learner} courses={courses} shownCourses={shownCourses} i18n={i18n} onRemove={onRemove} now={now} />
+              <LearnerRow key={learner.id} learner={learner} courses={courses} shownCourses={shownCourses} i18n={i18n} onRemove={onRemove} renderWork={renderWork} now={now} />
             ))}
           </ul>
         </>
@@ -97,6 +100,7 @@ function LearnerRow({
   shownCourses,
   i18n,
   onRemove,
+  renderWork,
   now,
 }: {
   learner: ViewLearner;
@@ -104,6 +108,7 @@ function LearnerRow({
   shownCourses: FlatCourses['courses'];
   i18n: I18nContextValue;
   onRemove?: (learner: ViewLearner) => Promise<void>;
+  renderWork?: (learner: ViewLearner) => ReactNode;
   now: Date;
 }) {
   const { t, tx, formatDate, contentLang } = i18n;
@@ -216,6 +221,7 @@ function LearnerRow({
             </ul>
           </div>
         ))}
+        {renderWork?.(learner)}
         {onRemove ? (
           asking ? (
             <div className="tw-cv-confirm">

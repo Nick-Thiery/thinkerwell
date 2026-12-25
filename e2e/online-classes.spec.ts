@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { FAKE_CHANGE, FAKE_CLASS, FAKE_CODE, FAKE_GOAL, FAKE_KEY, FAKE_ORG, FAKE_PROBLEM, FAKE_WENT_WELL, standInForClasses } from './classesFake';
+import { FAKE_CHANGE, FAKE_CLASS, FAKE_CODE, FAKE_GOAL, FAKE_KEY, FAKE_ORG, FAKE_PROBLEM, FAKE_WENT_WELL, FAKE_WRITING, standInForClasses } from './classesFake';
 import { L10, pdfPageOrientations } from './lessonHelpers';
 
 // Online classes (docs/notes/online-classes.md), against a stand-in for
@@ -303,4 +303,63 @@ test('the admin sets a pilot plan and writes down what we changed', async ({ pag
   // Sessions are read-only here.
   await expect(page.getByRole('region', { name: 'Sessions' }).getByRole('button', { name: 'Delete session' })).toHaveCount(0);
   await expect(page.getByRole('region', { name: 'How their learners use Thinkerwell' })).toBeVisible();
+});
+
+test('a teacher switches on writing for a class that already exists, with the same link and code, and opens a learner’s work', async ({ page }) => {
+  const seen = await standInForClasses(page);
+  await page.goto(`/teach#key=${FAKE_KEY}`);
+  const writing = page.getByRole('switch', { name: 'Writing' });
+  await expect(writing).toHaveAttribute('aria-checked', 'false');
+  await expect(page.getByRole('button', { name: 'See their work' })).toHaveCount(0);
+  await writing.click();
+  await page.getByRole('button', { name: 'Turn on', exact: true }).click();
+  await expect(writing).toHaveAttribute('aria-checked', 'true');
+  await expect(page.getByText(FAKE_CODE, { exact: true })).toBeVisible();
+  await page.getByText('More about Amira').click();
+  await page.getByRole('button', { name: 'See their work' }).click();
+  await expect(page.getByText(FAKE_WRITING)).toBeVisible();
+  // Scores are still off, so none are shown.
+  await expect(page.getByText(/Latest: 7 of 10/)).toHaveCount(0);
+  await writing.click();
+  await page.getByRole('button', { name: 'Turn off', exact: true }).click();
+  await expect(writing).toHaveAttribute('aria-checked', 'false');
+  await expect(page.getByText(FAKE_WRITING)).toHaveCount(0);
+  expect(seen.filter((r) => r.method() === 'POST').map((r) => r.postDataJSON() as unknown)).toEqual([
+    { action: 'class.setSharing', kind: 'writing', on: true },
+    { action: 'class.setSharing', kind: 'writing', on: false },
+  ]);
+});
+
+test('an organisation has the same switches on each class it opens', async ({ page }) => {
+  const seen = await standInForClasses(page);
+  await page.goto(`/program#key=${FAKE_KEY}`);
+  await page.getByRole('button', { name: `Open ${FAKE_CLASS}` }).click();
+  await page.getByRole('switch', { name: 'Scores' }).click();
+  await page.getByRole('button', { name: 'Turn on', exact: true }).click();
+  await expect(page.getByRole('switch', { name: 'Scores' })).toHaveAttribute('aria-checked', 'true');
+  const sent = seen.find((r) => r.method() === 'POST')!.postDataJSON() as Record<string, unknown>;
+  expect(sent).toMatchObject({ action: 'program.setSharing', kind: 'scores', on: true });
+  expect(sent.classId).toBeTruthy();
+});
+
+test('a learner is asked before anything besides progress is shared, and can go back to progress only', async ({ page }) => {
+  await standInForClasses(page, ['scores', 'writing']);
+  const nextSync = () => page.waitForRequest((r) => r.url().includes('/api/classes') && r.method() === 'POST', { timeout: 15_000 });
+  await addLearner(page, 'Amira');
+  await page.getByRole('button', { name: 'Join a class' }).click();
+  await page.getByLabel('Class code').fill('k7m q4p');
+  await page.getByRole('button', { name: 'Find class' }).click();
+  await expect(page.getByText('This class also shares:')).toBeVisible();
+  await expect(page.getByText('Your writing: what you write in Write and Reflect')).toBeVisible();
+  // The promise that a teacher never sees it would not be true here.
+  await expect(page.getByText(/They don't see what you write/)).toHaveCount(0);
+  const first = nextSync();
+  await page.getByRole('button', { name: 'Join and share these' }).click();
+  expect(((await first).postDataJSON() as { learners: Array<{ agreed?: string[] }> }).learners[0]!.agreed).toEqual(['scores', 'writing']);
+  await page.waitForTimeout(500);
+  await page.getByRole('button', { name: 'Share only my progress' }).click();
+  await expect(page.getByText("You don't share:")).toBeVisible();
+  const second = nextSync();
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  expect(((await second).postDataJSON() as { learners: Array<Record<string, unknown>> }).learners[0]).not.toHaveProperty('agreed');
 });

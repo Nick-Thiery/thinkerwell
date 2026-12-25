@@ -4,6 +4,7 @@ import { applyStageEvent, hasText, isRequiredReflectionAnswered, useLessonPlayer
 import { LessonDisclosure } from '../LessonDisclosure';
 import { SayItBox, useSayIt } from '../sayIt';
 import { StageActionBar } from '../StageActionBar';
+import { TeacherReadsNote, useTeacherReads } from '../TeacherReadsNote';
 import './ReflectStage.css';
 
 /**
@@ -30,6 +31,7 @@ import './ReflectStage.css';
 export function ReflectStage() {
   const { t } = useI18n();
   const { lesson, progress, update, stageEvent, mode } = useLessonPlayer();
+  const teacherReads = useTeacherReads();
   const canFinish = isRequiredReflectionAnswered(lesson, progress);
   const sayIt = useSayIt();
 
@@ -79,7 +81,8 @@ export function ReflectStage() {
       ) : null}
 
       {/* Where a learner's answers go (a guest's head already says nothing is saved). */}
-      {mode === 'learner' ? <p className="tw-reflect-journal">{t('lessonPlayer.reflect.journalNote')}</p> : null}
+      {mode === 'learner' && !teacherReads ? <p className="tw-reflect-journal">{t('lessonPlayer.reflect.journalNote')}</p> : null}
+      <TeacherReadsNote />
 
       {sayIt.announcer}
 
