@@ -25,6 +25,7 @@ import { COURSES, DEFAULT_COURSE_ID, type CourseDefinition } from '../../src/con
 import { LOCALES } from '../../src/i18n/locales.ts';
 import { LISTEN_SAMPLES } from '../../src/speech/sampleText.ts';
 import { listenPieces, sentenceRanges, visibleSectionText } from '../../src/speech/sentences.ts';
+import { sayNamesInEnglish, sayNamesInMalay } from './eastAsianNames.ts';
 import { NORMALISER_VERSION, speechInput } from './normalise.ts';
 
 export const ROOT = path.resolve(import.meta.dirname, '..', '..');
@@ -153,12 +154,20 @@ function lessonsIn(lang: string, english: Map<string, Lesson>, root: string, cou
   });
 }
 
-function sectionOf(lang: string, key: string, label: string, texts: readonly string[], gaps: readonly PieceGap[]): SectionUtterances {
+/** What the voice is given for a piece of a course: East Asian History's names are spelled out for it (./eastAsianNames.ts). */
+function courseSpeech(text: string, lang: string, courseId: string): string {
+  if (courseId !== 'east-asian-history') return speechInput(text, lang);
+  if (lang === 'en') return sayNamesInEnglish(speechInput(text, lang));
+  if (lang === 'id' || lang === 'ms') return speechInput(sayNamesInMalay(text), lang);
+  return speechInput(text, lang);
+}
+
+function sectionOf(lang: string, key: string, label: string, texts: readonly string[], gaps: readonly PieceGap[], courseId = ''): SectionUtterances {
   return {
     key,
     label,
     hash: piecesHash(texts),
-    pieces: texts.map((text, i) => ({ text, hash: textHash(text), speak: text ? speechInput(text, lang) : '', after: gaps[i]! })),
+    pieces: texts.map((text, i) => ({ text, hash: textHash(text), speak: text ? courseSpeech(text, lang, courseId) : '', after: gaps[i]! })),
   };
 }
 
@@ -182,7 +191,7 @@ function lessonSections(lang: string, lessons: readonly Lesson[], course: Course
         });
         const part = index + 1;
         const number = String(lesson.number).padStart(2, '0');
-        sections.push(sectionOf(lang, `${lesson.id}/${level}/${part}`, `${prefix}${number} part ${part}, ${level}`, texts, gaps));
+        sections.push(sectionOf(lang, `${lesson.id}/${level}/${part}`, `${prefix}${number} part ${part}, ${level}`, texts, gaps, course.id));
       }
     });
   }
@@ -216,9 +225,7 @@ export function courseUtterances(root = ROOT): CourseUtterances[] {
     return courseLanguages(course, root).map(({ lang, ready }) => ({
       course: course.id,
       lang,
-      // East Asian History is available with device speech while its tracks are being
-      // recorded. As soon as a track exists the normal audio checks apply to all of it.
-      ready: ready && course.id !== 'east-asian-history',
+      ready,
       normaliser: NORMALISER_VERSION,
       sections: lessonSections(lang, lessonsIn(lang, english, root, course), course),
     }));
