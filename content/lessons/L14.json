@@ -134,7 +134,12 @@
             "correct": true,
             "feedback": "Yes. A higher bridge stays above the water, and a ramp helps more people cross."
           }
-        ]
+        ],
+        "hints": [
+          "Some ideas tell people about the problem. Other ideas change the place itself.",
+          "Imagine the water is high. With which idea could people still cross?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "choice",
@@ -156,7 +161,12 @@
             "correct": false,
             "feedback": "Not quite. People do not all have a phone or data. Read the part about a good plan again."
           }
-        ]
+        ],
+        "hints": [
+          "A phone alert is fast. Who might not get it?",
+          "A good plan is one that everyone can use. What do paper notices add?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

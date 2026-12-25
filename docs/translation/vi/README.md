@@ -62,3 +62,7 @@ Still open:
 ## "Explain it another way" (21 December 2026)
 
 Each Exploring Our World lesson has a new learner string, `read.anotherWay`: the key idea explained a second time, about 60 words (`docs/content/PERSONALIZATION_SPEC.md`, section 0, part 6). The English was drafted with AI and checked against each lesson. The translation was drafted by AI (Claude) in one pass, matching the lesson's glossary words and register, and checked with `scripts/check_translation.py` (0 errors). No native speaker or second AI pass has read it yet. Each one is flagged in that lesson's notes file (`read.anotherWay`, with its English as `source`). Learners see it only where an educator turned on Suggestions in Settings, and teachers see it in each teacher guide.
+
+## "Give me a hint" (22 December 2026)
+
+Each of Exploring Our World's 48 quick-check choice questions has two short hints, `read.checks.<n>.hints` (`docs/content/PERSONALIZATION_SPEC.md`, section 0, part 8). The first helps the learner think and the second narrows it down; **neither may give the answer away**, so a reviewer should read each pair with the question and its three options. The English was drafted with AI against each lesson. The translation was drafted by AI (Claude) in one pass, matching the lesson's glossary words and register. No native speaker or second AI pass has read it yet, and each hint is flagged in that lesson's notes file with its English as `source`. Learners see them only where an educator turned on Suggestions in Settings; every teacher guide lists them.

@@ -127,7 +127,12 @@
             "correct": true,
             "feedback": "Yes. Older cooks teach one recipe to younger helpers. The elder says the meal is for meeting, teaching and welcoming."
           }
-        ]
+        ],
+        "hints": [
+          "Read the elder's words again. What does the elder say the meal is for?",
+          "Think about who works side by side when the bread is made."
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -149,7 +154,12 @@
             "correct": false,
             "feedback": "Not quite. The time did change, so traditions can change. Look at what the new neighbour says."
           }
-        ]
+        ],
+        "hints": [
+          "The group changed the time for a reason. Who does the new time help?",
+          "Has the meal stopped, or has it stayed the same in some ways? Look at what is different this year."
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

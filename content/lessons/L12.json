@@ -112,7 +112,12 @@
             "correct": true,
             "feedback": "Yes. In Year 8, the new road and cold-storage building made 800 new jobs. People moved to Bayview for them."
           }
-        ]
+        ],
+        "hints": [
+          "Put the events in order. When did the population start to grow fast?",
+          "Look at what opened around that time. Why would people move to Bayview?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -134,7 +139,12 @@
             "correct": false,
             "feedback": "Not quite. The population grew to 12,000. People did not leave. Look for the answer about the clinic."
           }
-        ]
+        ],
+        "hints": [
+          "When do people wait in a long line? Think about how many people need the same place.",
+          "Compare two things in Year 15: the number of people and the number of clinics."
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

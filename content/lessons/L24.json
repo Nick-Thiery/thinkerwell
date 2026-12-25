@@ -133,7 +133,12 @@
             "correct": false,
             "feedback": "Not quite. Waiting does not help or ask anyone. Look for the idea that starts with evidence."
           }
-        ]
+        ],
+        "hints": [
+          "Starting with evidence means finding something out before you act.",
+          "In which idea do the learners listen to other people first?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -155,7 +160,12 @@
             "correct": false,
             "feedback": "Not quite. A clean-up is not against the rules. Permission makes sure it is safe and planned."
           }
-        ]
+        ],
+        "hints": [
+          "Think about what could go wrong if nobody knew about the clean-up.",
+          "Who gives permission? What can that person help with?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

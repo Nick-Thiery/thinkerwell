@@ -131,7 +131,12 @@
             "correct": true,
             "feedback": "Yes. This member finds it hard when everyone speaks at once. With turn-taking, one person speaks at a time."
           }
-        ]
+        ],
+        "hints": [
+          "Read what this member says. What exactly makes meetings hard?",
+          "Which change would fix that problem, and not a different one?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -153,7 +158,12 @@
             "correct": false,
             "feedback": "Not quite. If only adults lead, members have less say. Look for a change that lets members make choices."
           }
-        ]
+        ],
+        "hints": [
+          "Agency means you can make choices and act on them.",
+          "Ask about each answer: who makes the choices, the members or someone else?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

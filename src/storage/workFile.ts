@@ -393,6 +393,7 @@ function checkProgress(value: unknown, learnerId: string): LessonProgress {
     const opened = array(source.wordsOpened, 100);
     progress.wordsOpened = opened.map((n) => (typeof n === 'number' && Number.isInteger(n) && n >= 0 && n < 1000 ? n : fail()));
   }
+  if (source.hintsOpened !== undefined) progress.hintsOpened = indexed(source.hintsOpened, (n) => integer(n, 1, 9));
   return progress;
 }
 

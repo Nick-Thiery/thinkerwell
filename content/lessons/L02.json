@@ -132,7 +132,12 @@
             "correct": false,
             "feedback": "Not quite. A tin cannot show what someone liked. That is an inference. Look for a detail you can see on the tin."
           }
-        ]
+        ],
+        "hints": [
+          "An observation is something you can see. You do not need to guess.",
+          "Imagine you are holding the tin. Which answer could you point to with your finger?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -154,7 +159,12 @@
             "correct": true,
             "feedback": "Yes. The notebook names Mina L. and a tin, and the tin has the letters ML. That is a link worth checking, but it is not proof."
           }
-        ]
+        ],
+        "hints": [
+          "Look at the letters on the tin. Then look at the name in the notebook.",
+          "Ask about each answer: does the notebook really tell us this?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

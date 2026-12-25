@@ -154,7 +154,12 @@
             "correct": true,
             "feedback": "Yes. The trader shares a skill with the potter. That is an idea moving, not only goods."
           }
-        ]
+        ],
+        "hints": [
+          "Goods are things you can carry. An idea is something you know or can do.",
+          "After which of these does someone know something new?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "choice",
@@ -176,7 +181,12 @@
             "correct": false,
             "feedback": "Not quite. The winds helped ships travel. Look again at the second part."
           }
-        ]
+        ],
+        "hints": [
+          "These winds change direction twice a year. How could a sailor use that?",
+          "A trader wants to go far away and also come home. What kind of wind helps with each trip?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

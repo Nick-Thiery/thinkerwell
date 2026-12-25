@@ -146,7 +146,12 @@
             "correct": false,
             "feedback": "Not quite. People can still buy wants. Scarcity means there is not enough for every use."
           }
-        ]
+        ],
+        "hints": [
+          "Noor's home has some phone data. So why is there still a problem?",
+          "Be careful: having only a little is different from having nothing."
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -168,7 +173,12 @@
             "correct": true,
             "feedback": "Yes. Noor gives up the football game to practise English. That is her next-best choice, so it is her opportunity cost."
           }
-        ]
+        ],
+        "hints": [
+          "Opportunity cost is the best thing you did not pick.",
+          "Noor had two choices for Saturday. Which one did she leave?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

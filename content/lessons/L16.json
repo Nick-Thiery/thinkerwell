@@ -119,7 +119,12 @@
             "correct": false,
             "feedback": "Not quite. The pictures help people who do not read English. Look for what the pictures cannot show."
           }
-        ]
+        ],
+        "hints": [
+          "A limit is something the pictures cannot do. What do they show well?",
+          "Imagine you only see the pictures. What would you still need to ask?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "choice",
@@ -141,7 +146,12 @@
             "correct": true,
             "feedback": "Yes. “Coffee” came from Arabic, through Turkish and Italian, into English."
           }
-        ]
+        ],
+        "hints": [
+          "Check each answer against the reading. Does the lesson say this, or the opposite?",
+          "The first part is about people who speak languages. The second is about signs and pictures. What is the last part about?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

@@ -69,6 +69,27 @@
   font-weight: 700;
 }
 
+.tw-guide-hints {
+  margin-block-start: var(--space-2);
+}
+
+.tw-print-sheet .tw-guide-hints ol,
+.tw-print-sheet .tw-guide-hints li {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.tw-print-sheet .tw-guide-hints ol {
+  counter-reset: hint;
+}
+
+.tw-print-sheet .tw-guide-hints li::before {
+  counter-increment: hint;
+  content: ' ' counter(hint) '. ';
+  font-weight: 700;
+}
+
 .tw-guide-example {
   max-inline-size: var(--reading-measure);
   padding-inline-start: var(--space-4);
@@ -343,6 +364,11 @@
   /* A teacher needs the picture to talk about it, not to read from: smaller than on the learners' copy, so the evidence can share its page. */
   .tw-guide .tw-print-evidence img {
     max-block-size: 90mm;
+  }
+
+  /* On paper each key word's example runs on after its meaning: a line saved per word keeps the guide to fewer pages. */
+  .tw-guide .tw-print-glossary br {
+    display: none;
   }
 
   .tw-guide-callout {

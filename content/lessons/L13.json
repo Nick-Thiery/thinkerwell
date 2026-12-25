@@ -144,7 +144,12 @@
             "correct": false,
             "feedback": "Not quite. One month is still too short to show climate. Look for a pattern over many years."
           }
-        ]
+        ],
+        "hints": [
+          "Weather is what the air is like now. Climate is the usual weather over many years.",
+          "How long is the time in each answer? Which one is long enough to show a pattern?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -166,7 +171,12 @@
             "correct": false,
             "feedback": "Not quite. Forgetting about the heat does not help anyone. Look for a change that helps people."
           }
-        ]
+        ],
+        "hints": [
+          "An adaptation is a change people make to live well with the climate.",
+          "Ask about each answer: would this help a student feel better on a very hot day?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

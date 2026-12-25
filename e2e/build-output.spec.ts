@@ -119,7 +119,10 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // "Suggestions"): the cards and the learner model in lazily loaded chunks, the other courses' check skills in the
 // build-time outline, and the Suggestions' words in five languages (a lazily loaded group). Nothing of it reaches
 // a first visit.
-const PRECACHE_BUDGET = 1_572_000;
+// Raised to 1,584 kB on 22 December 2026 for "Give me a hint" (measured 1,580.5 kB, 1,568.6 kB before): two short
+// hints for each of Exploring Our World's 48 quick-check questions, in five languages. Lesson text has to be in the
+// offline copy (docs/notes/slow-internet.md, "Give me a hint").
+const PRECACHE_BUDGET = 1_584_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language

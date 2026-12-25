@@ -144,7 +144,12 @@
             "correct": false,
             "feedback": "Not quite. The photo is real, but it is from last year. Look for the post with a source and today's date."
           }
-        ]
+        ],
+        "hints": [
+          "For each post, ask two things. Who made it? When?",
+          "Big words and real photos can still mislead you. Which post gives facts you can check?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -166,7 +171,12 @@
             "correct": true,
             "feedback": "Yes. The photo is real, but it is old. It cannot show what will happen tomorrow."
           }
-        ]
+        ],
+        "hints": [
+          "The door in Post C is real. So the problem is something else.",
+          "You want to know about tomorrow. Can this photo tell you about tomorrow? Why not?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

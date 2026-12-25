@@ -22,6 +22,7 @@ export function SuggestionsSummary({ use }: { use: SuggestionUse }) {
           <li>{t('suggestions.summary.startingChecks', { count: use.startingChecks })}</li>
           <li>{t('suggestions.summary.taken', { count: use.taken })}</li>
           <li>{t('suggestions.summary.declined', { count: use.declined })}</li>
+          <li>{t('suggestions.summary.hints', { count: use.hintsOpened })}</li>
           <li>{t('suggestions.summary.words', { count: use.wordsPractised })}</li>
         </ul>
       ) : (

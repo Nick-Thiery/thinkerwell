@@ -12,8 +12,8 @@ describe('how suggestions are used on a device', () => {
       },
       { suggestions: { 'look:apply': { response: 'took', at, lessonsDone: 5 } } },
       {},
-    ]);
-    expect(use).toEqual({ startingChecks: 1, taken: 2, declined: 1, wordsPractised: 2 });
+    ], [{ hintsOpened: { 0: 2, 1: 1 } }, {}]);
+    expect(use).toEqual({ startingChecks: 1, taken: 2, declined: 1, wordsPractised: 2, hintsOpened: 3 });
     expect(anyUse(use)).toBe(true);
   });
 

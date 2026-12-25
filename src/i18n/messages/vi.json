@@ -1933,7 +1933,7 @@
       "device1": "Bài làm đã lưu. Hồ sơ, tùy chọn, tiến độ, câu trả lời trong nhật ký và bản ghi âm nói gần nhất nằm trong bộ nhớ của trình duyệt trên thiết bị (IndexedDB, cùng vài thiết lập nhỏ trong bộ nhớ cục bộ). Không có gì được tải lên, trừ khi người học tham gia một lớp học trực tuyến (ở trên).",
       "device2": "Nghe. Tính năng này đọc bài học thành tiếng bằng các bản ghi âm đi kèm trang web, hoặc bằng giọng đọc có sẵn trên thiết bị. Văn bản bài học và bài viết của người học không được gửi đến dịch vụ giọng đọc nào.",
       "device3": "Ghi âm giọng của bạn. Micrô chỉ được dùng khi người học chạm vào Bắt đầu. Đoạn ghi âm nằm trên thiết bị và không bao giờ được tải lên.",
-      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, và đưa lại những từ khóa người học đã mở để ôn tập ngắn. Mọi thứ được tính trên thiết bị từ những gì người học đã làm. Một phần kiểm tra ngắn không bắt buộc lúc bắt đầu giúp chọn chỗ bắt đầu; câu trả lời được giữ trên thiết bị cùng bài làm của người học và không bao giờ bị chấm đúng hay sai. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
+      "device4": "Gợi ý. Khi nhà giáo dục bật trong Cài đặt, Thinkerwell gợi ý mức độ đọc và bài học nên xem lại, và đưa lại những từ khóa người học đã mở để ôn tập ngắn. Mọi thứ được tính trên thiết bị từ những gì người học đã làm. Một câu hỏi nhanh có thể hiện những gợi ý do nhóm của chúng tôi viết sẵn; số gợi ý đã mở được giữ trên thiết bị cùng bài làm của người học. Một phần kiểm tra ngắn không bắt buộc lúc bắt đầu giúp chọn chỗ bắt đầu; câu trả lời được giữ trên thiết bị cùng bài làm của người học và không bao giờ bị chấm đúng hay sai. Không dùng mô hình ngôn ngữ và không gửi gì đi đâu cả.",
       "device5": "AI. Không có dịch vụ AI nào nhận thông tin của người học. Công cụ giả lập trong khóa Thế giới số đưa ra các câu trả lời viết sẵn."
     },
     "services": {
@@ -2398,6 +2398,13 @@
       "guideTitle": "Một cách khác để giải thích",
       "guideIntro": "Nếu bài đọc chưa hiệu quả với một số người học, hãy thử phép so sánh này. Khi Gợi ý được bật trong Cài đặt, người học sẽ thấy nó sau một phần câu hỏi nhanh khó."
     },
+    "hint": {
+      "first": "Gợi ý cho mình",
+      "next": "Thêm một gợi ý",
+      "step": "Gợi ý {n} trên {total}",
+      "part": "Đọc lại Đoạn {n}",
+      "guideTitle": "Gợi ý để đưa ra, từng gợi ý một:"
+    },
     "words": {
       "title": "Từ cần luyện",
       "prompt": "Từ {n} trên {total}. Bạn còn nhớ nghĩa của từ này không?",
@@ -2413,7 +2420,7 @@
     "settings": {
       "title": "Gợi ý",
       "show": "Hiện gợi ý cho người học",
-      "help": "Gợi ý mức độ đọc, bài học nên xem lại, từ cần luyện và một cách khác để giải thích ý khó, dựa trên bài làm của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
+      "help": "Gợi ý mức độ đọc, bài học nên xem lại, từ cần luyện, gợi ý cho từng câu hỏi nhanh và một cách khác để giải thích ý khó, dựa trên bài làm của từng người học. Mọi thứ được tính trên thiết bị này và không gửi đi đâu cả. Người học luôn có thể từ chối."
     },
     "hints": {
       "show": "Hiện gợi ý",
@@ -2471,6 +2478,9 @@
       },
       "declined": {
         "other": "{count} gợi ý đã bị từ chối"
+      },
+      "hints": {
+        "other": "{count} gợi ý cho câu hỏi đã được mở"
       },
       "words": {
         "other": "{count} từ đã được luyện trong Từ cần luyện"

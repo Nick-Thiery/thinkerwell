@@ -172,6 +172,10 @@ export function mergeProgress(device: LessonProgress, file: LessonProgress): Les
   if (device.wordsOpened || file.wordsOpened) {
     merged.wordsOpened = [...new Set([...(device.wordsOpened ?? []), ...(file.wordsOpened ?? [])])].sort((a, b) => a - b);
   }
+  // "Give me a hint": the most steps opened on either side.
+  if (device.hintsOpened || file.hintsOpened) {
+    merged.hintsOpened = mergeIndexed(device.hintsOpened ?? {}, file.hintsOpened ?? {}, Math.max);
+  }
   return merged;
 }
 
