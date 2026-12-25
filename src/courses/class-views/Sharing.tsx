@@ -213,9 +213,9 @@ function WorkList({ learner, access, courses, i18n }: { learner: ViewLearner; ac
             <p className="small tw-cv-work-course" {...contentLang}>
               {course.title}
             </p>
-            <h4 className="h4" {...contentLang}>
+            <h3 className="h4" {...contentLang}>
               {flat.number}. {flat.title}
-            </h4>
+            </h3>
             {score ? <p>{t('classViews.work.quickCheck', { right: score.data.right, total: score.data.total })}</p> : null}
             {answers ? (
               <AnswerList
@@ -246,7 +246,7 @@ function WorkList({ learner, access, courses, i18n }: { learner: ViewLearner; ac
         const quiz = content?.getQuiz?.(section.id);
         parts.push(
           <section key={`check-${section.id}`} className="tw-cv-work-item">
-            <h4 className="h4">{i18n.tx('classViews.work.sectionCheck', { section: <span {...contentLang}>{section.title}</span> })}</h4>
+            <h3 className="h4">{i18n.tx('classViews.work.sectionCheck', { section: <span {...contentLang}>{section.title}</span> })}</h3>
             {score ? <p>{t('classViews.work.checkScore', { latest: score.data.latest, total: score.data.total, best: score.data.best, bestTotal: score.data.bestTotal })}</p> : null}
             {answers ? (
               <AnswerList
