@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { fakeSpeechRecognition, recognitionLog } from './speechFake';
+import { storedSetting } from './storedSetting';
 
 // Settings for this device (phase 6): reachable from the header menu at
 // every width, "Save data" turns the videos off, and "Check this device"
@@ -10,27 +11,6 @@ async function openSettingsFromHeader(page: Page): Promise<void> {
   const menuButton = page.getByRole('button', { name: 'Open navigation menu' });
   if (await menuButton.isVisible()) await menuButton.click();
   await page.getByRole('link', { name: 'Settings', exact: true }).click();
-}
-
-/** One device setting as stored on the device (settings.saveData, settings.speechCheck, ...). */
-async function storedSetting(page: Page, key: string): Promise<unknown> {
-  return page.evaluate(
-    (name) =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open('thinkerwell');
-        open.onerror = () => reject(new Error('IndexedDB open failed'));
-        open.onsuccess = () => {
-          const db = open.result;
-          const get = db.transaction('settings').objectStore('settings').get('device');
-          get.onsuccess = () => {
-            db.close();
-            resolve((get.result as Record<string, unknown> | undefined)?.[name]);
-          };
-          get.onerror = () => reject(new Error('IndexedDB read failed'));
-        };
-      }),
-    key,
-  );
 }
 
 test('Settings is in the header menu, apart from the five main links', async ({ page }) => {

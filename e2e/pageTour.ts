@@ -4,6 +4,7 @@ import { expect, type Page } from '@playwright/test';
 import { COURSES } from '../src/content/courses';
 import { FAKE_KEY, FAKE_ORG, standInForClasses } from './classesFake';
 import { finishLessonViaReflect, L10, nextButton } from './lessonHelpers';
+import { storedSetting } from './storedSetting';
 import { uiPattern, uiText, type TestLocale, type UiParams, type UiText } from './uiText';
 import { fakeVoices } from './voiceFake';
 
@@ -610,6 +611,7 @@ export const pageTour: TourStop[] = [
     go: async (page, { ui }) => {
       await openPath(page, '/settings', ui('pages.settings.title'));
       await page.getByLabel(ui('suggestions.settings.show')).check();
+      await expect.poll(() => storedSetting(page, 'suggestions')).toBe(true);
       await page.goto('/lesson/towns-near-rivers/read?part=check');
       const question = page.locator('.tw-question').first();
       await question.getByRole('button', { name: ui('suggestions.hint.first') }).click();
