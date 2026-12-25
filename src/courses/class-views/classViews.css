@@ -829,3 +829,144 @@ textarea.tw-cv-input {
     break-inside: avoid;
   }
 }
+
+/* What a class shares (Sharing.tsx): one row per kind, its switch at the end. */
+.tw-cv-switches {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-cv-switches > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-4);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--line);
+}
+
+.tw-cv-switch-text {
+  flex: 1 1 200px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+
+.tw-cv-switch-state {
+  font-weight: 700;
+}
+
+.tw-cv-switch {
+  min-block-size: var(--target-min);
+  padding-inline: var(--space-2);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tw-cv-switch-track {
+  box-sizing: border-box;
+  inline-size: 48px;
+  block-size: 28px;
+  padding: 3px;
+  display: flex;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-pill);
+  background: var(--paper);
+}
+
+.tw-cv-switch-knob {
+  inline-size: 18px;
+  block-size: 18px;
+  border-radius: var(--radius-pill);
+  background: var(--ink);
+}
+
+.tw-cv-switch[aria-checked='true'] .tw-cv-switch-track {
+  justify-content: flex-end;
+  background: var(--ink);
+}
+
+.tw-cv-switch[aria-checked='true'] .tw-cv-switch-knob {
+  background: var(--paper);
+}
+
+.tw-cv-switches .tw-cv-confirm {
+  flex: 1 1 100%;
+}
+
+.tw-cv-work,
+.tw-cv-work-list,
+.tw-cv-work-item {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+.tw-cv-work:not(:empty) {
+  margin-block-start: 16px;
+}
+
+.tw-cv-work > .tw-btn {
+  align-self: flex-start;
+}
+
+.tw-cv-work p,
+.tw-cv-work-item h2 {
+  margin: 0;
+}
+
+.tw-cv-work-item {
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--line);
+}
+
+.tw-cv-answers {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.tw-cv-answers li,
+.tw-cv-answer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.tw-cv-verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--retry);
+  font-weight: 700;
+}
+
+.tw-cv-verdict.is-right {
+  color: var(--correct);
+}
+
+.tw-cv-words {
+  margin: 0;
+}
+
+.tw-cv-words blockquote {
+  margin: var(--space-2) 0 0;
+  padding-inline-start: var(--space-3);
+  border-inline-start: 3px solid var(--line-strong);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}

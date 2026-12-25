@@ -13,6 +13,7 @@ import {
   type ClassSession,
   type ClassSummary,
   type ImpactSnapshot,
+  type LearnerWork,
   type OrgSummary,
   type PilotChange,
   type PilotPlan,
@@ -25,6 +26,7 @@ import {
   type UsageStats,
   type ViewLearner,
 } from '../../src/classes/protocol.js';
+import { SHARE_KINDS, type SharedData, type ShareKind } from '../../src/classes/sharing.js';
 
 export interface Runner {
   query<T = Record<string, unknown>>(text: string, params?: readonly unknown[]): Promise<T[]>;
@@ -82,6 +84,7 @@ export interface OpenClass {
   classId: string;
   className: string;
   orgName: string;
+  shares: ShareKind[];
 }
 
 export interface ClassesDb {
@@ -107,6 +110,10 @@ export interface ClassesDb {
   renameClass(classId: string, name: string): Promise<void>;
   /** Takes a learner out of a class: deletes everything about them and remembers only the id. */
   removeFromClass(classId: string, learnerId: string): Promise<boolean>;
+  /** Switches one kind of sharing on or off for a class; off deletes what its learners shared of it. Returns what is on now. */
+  setSharing(classId: string, kind: ShareKind, on: boolean, now: Date): Promise<ShareKind[]>;
+  /** What one learner of this class shares, only of the kinds the class has on; null if they aren't in it. */
+  learnerWork(classId: string, learnerId: string): Promise<LearnerWork | null>;
 
   createOrg(name: string, keyHash: string): Promise<string>;
   setOrgKey(orgId: string, keyHash: string): Promise<boolean>;
@@ -133,6 +140,8 @@ const n = (value: unknown): number => Number(value ?? 0);
 const iso = (value: unknown): string | null => (value === null || value === undefined ? null : new Date(value as string).toISOString());
 const day = (value: unknown): string => (value instanceof Date ? value.toISOString() : String(value)).slice(0, 10);
 const dayOrNull = (value: unknown): string | null => (value === null || value === undefined ? null : day(value));
+/** A text[] of kinds, in the usual order. */
+const kindsFrom = (value: unknown): ShareKind[] => SHARE_KINDS.filter((kind) => Array.isArray(value) && value.includes(kind));
 const countOrNull = (value: unknown): number | null => (value === null || value === undefined ? null : Number(value));
 
 /**
@@ -188,13 +197,15 @@ export function classesDb(db: Runner): ClassesDb {
         id: string;
         name: string;
         org_name: string;
+        kinds: unknown;
       }>(
-        `select c.id::text as id, c.name, o.name as org_name from cv_classes c join cv_orgs o on o.id = c.org_id
+        `select c.id::text as id, c.name, o.name as org_name, s.kinds from cv_classes c join cv_orgs o on o.id = c.org_id
+         left join cv_class_sharing s on s.class_id = c.id
          where c.code = $1 and not c.archived and o.enabled`,
         [code],
       );
       const row = rows[0];
-      return row ? { classId: row.id, className: row.name, orgName: row.org_name } : null;
+      return row ? { classId: row.id, className: row.name, orgName: row.org_name, shares: kindsFrom(row.kinds) } : null;
     },
 
     async learnerState(id) {
@@ -246,6 +257,23 @@ export function classesDb(db: Runner): ClassesDb {
           if (d > today || d < earliest) continue;
           await tx.query(`insert into cv_active_days (learner_id, day) values ($1, $2::date) on conflict do nothing`, [learner.id, d]);
         }
+        await tx.query(
+          `insert into cv_learner_sharing (learner_id, kinds) values ($1, array(select jsonb_array_elements_text($2::jsonb)))
+           on conflict (learner_id) do update set kinds = excluded.kinds`,
+          [learner.id, learner.agreed ?? []],
+        );
+        await tx.query(`delete from cv_shared_work where learner_id = $1`, [learner.id]);
+        // Read inside the transaction and held until its end, so a switch turned off meanwhile deletes after this, never before.
+        const [sharing] = await tx.query<{ kinds: unknown }>(`select kinds from cv_class_sharing where class_id = $1 for share`, [classId]);
+        const allowed = kindsFrom(sharing?.kinds).filter((kind) => learner.agreed?.includes(kind));
+        const shared = (learner.shared ?? []).filter((item) => allowed.includes(item.kind));
+        if (shared.length > 0) {
+          await tx.query(
+            `insert into cv_shared_work (learner_id, kind, scope, item_id, data)
+             select $1::uuid, x.kind, x.scope, x.id, x.data from jsonb_to_recordset($2::jsonb) as x(kind text, scope text, id text, data jsonb)`,
+            [learner.id, shared],
+          );
+        }
       });
     },
 
@@ -290,16 +318,16 @@ export function classesDb(db: Runner): ClassesDb {
 
     async classDetail(classId, withNames) {
       const classes = await db.query<Record<string, unknown>>(
-        `select c.id::text as id, c.name, c.code, c.created_at, c.archived, o.name as org_name
-         from cv_classes c join cv_orgs o on o.id = c.org_id where c.id = $1`,
+        `select c.id::text as id, c.name, c.code, c.created_at, c.archived, o.name as org_name, s.kinds
+         from cv_classes c join cv_orgs o on o.id = c.org_id left join cv_class_sharing s on s.class_id = c.id where c.id = $1`,
         [classId],
       );
       const c = classes[0];
       if (!c) return null;
       const learners = await db.query<Record<string, unknown>>(
-        `select id::text as id, nickname, language, reading_level, joined_at, last_active_at,
-           row_number() over (order by joined_at, id) as number
-         from cv_learners where class_id = $1`,
+        `select l.id::text as id, l.nickname, l.language, l.reading_level, l.joined_at, l.last_active_at, s.kinds,
+           row_number() over (order by l.joined_at, l.id) as number
+         from cv_learners l left join cv_learner_sharing s on s.learner_id = l.id where l.class_id = $1`,
         [classId],
       );
       const progress = await db.query<Record<string, unknown>>(
@@ -325,6 +353,7 @@ export function classesDb(db: Runner): ClassesDb {
           lastActiveAt: iso(row.last_active_at),
           progress: [],
           checks: [],
+          agreed: withNames ? kindsFrom(row.kinds) : [],
         });
       }
       for (const row of progress) {
@@ -349,6 +378,7 @@ export function classesDb(db: Runner): ClassesDb {
         orgName: String(c.org_name),
         createdAt: iso(c.created_at)!,
         archived: Boolean(c.archived),
+        sharing: kindsFrom(c.kinds),
         learners: [...byId.values()].sort((a, b) => a.number - b.number),
       };
     },
@@ -380,6 +410,36 @@ export function classesDb(db: Runner): ClassesDb {
         await tx.query(`insert into cv_removed (id) values ($1) on conflict do nothing`, [learnerId]);
         return true;
       });
+    },
+
+    async setSharing(classId, kind, on, now) {
+      return db.transaction(async (tx) => {
+        await tx.query(`insert into cv_class_sharing (class_id) values ($1) on conflict do nothing`, [classId]);
+        const [row] = await tx.query<{ kinds: unknown }>(`select kinds from cv_class_sharing where class_id = $1 for update`, [classId]);
+        const old = kindsFrom(row?.kinds);
+        const kinds = SHARE_KINDS.filter((k) => (k === kind ? on : old.includes(k)));
+        await tx.query(`update cv_class_sharing set kinds = array(select jsonb_array_elements_text($2::jsonb)), updated_at = $3 where class_id = $1`, [
+          classId,
+          kinds,
+          now.toISOString(),
+        ]);
+        if (!on) {
+          await tx.query(`delete from cv_shared_work w using cv_learners l where l.id = w.learner_id and l.class_id = $1 and w.kind = $2`, [classId, kind]);
+        }
+        return kinds;
+      });
+    },
+
+    async learnerWork(classId, learnerId) {
+      const found = await db.query(`select 1 from cv_learners where id = $1 and class_id = $2`, [learnerId, classId]);
+      if (!found.length) return null;
+      const rows = await db.query<Record<string, unknown>>(
+        `select w.kind, w.scope, w.item_id, w.data from cv_shared_work w
+         join cv_class_sharing s on s.class_id = $2 and w.kind = any (s.kinds)
+         where w.learner_id = $1 order by w.kind, w.scope, w.item_id`,
+        [learnerId, classId],
+      );
+      return { learnerId, shared: rows.map((row) => ({ kind: row.kind, scope: row.scope, id: row.item_id, data: row.data }) as SharedData) };
     },
 
     async createOrg(name, keyHash) {

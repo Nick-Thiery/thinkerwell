@@ -5,10 +5,10 @@ November 2026, Nick's brief: teachers and organisations see everyone in their cl
 Decided with Nick on 19 November 2026 (before anything was built):
 
 - **Off by default.** Nothing is sent from any device until three things have happened: Thinkerwell adds an organisation that has agreed to use online classes (`/admin`), the organisation adds a class (`/program`), and a learner enters that class's code on their Home and taps **Join class** after seeing what their teacher will see. The server answers 503 until it is set up (below). Justin approves the Privacy & Child Safeguarding changes in the same pull request.
-- **What a teacher sees: name and progress.** The name the learner uses on the device (it can be a nickname), their language and reading level, which lessons and steps they finished and when, what they are working on, how many times they tried each section check, and when they were last active. Never their writing, answers, scores or recordings: the device never sends them (`snapshotFor` in `src/classes/links.ts`) and the server refuses a request that holds anything it doesn't expect (`checkSyncRequest` in `src/classes/protocol.ts`).
+- **What a teacher sees: name and progress.** The name the learner uses on the device (it can be a nickname), their language and reading level, which lessons and steps they finished and when, what they are working on, how many times they tried each section check, and when they were last active. Never recordings, and (since 25 December 2026) their scores, answers or writing only where the class switched that on and the learner agreed ("What each class shares", below): otherwise the device never sends them (`snapshotFor` in `src/classes/links.ts`) and the server refuses a request that holds anything it doesn't expect (`checkSyncRequest` in `src/classes/protocol.ts`).
 - **Secret links, no accounts.** Each organisation and each class has a link with a random key in its fragment (`/program#key=…`, `/teach#key=…`). Browsers never send a fragment to a server, and the page sends the key in an `Authorization` header. The server keeps only each key's sha256. A new link stops the old one working. Thinkerwell's own dashboard opens with `CLASSES_ADMIN_TOKEN` the same way (`/admin#key=…`).
 - **The admin dashboard is anonymous.** Counts and trends across every organisation, and any class opened with its learners numbered ("Learner 3") in the order they joined. The server never sends the dashboard a name, or even a learner's id (`classDetail(…, false)` in `api/_lib/classesDb.ts`; tested).
-- **Never a ranking.** Learners are listed in the order they joined, never by how far they've got, and no scores are shown anywhere (CLAUDE.md: no leaderboards; the class view on a device never shows scores either).
+- **Never a ranking.** Learners are listed in the order they joined, never by how far they've got, and a score is shown only inside one learner's own work, opened one learner at a time, never in a list or side by side (CLAUDE.md: no leaderboards; the class view on a device never shows scores).
 
 ## How it works
 
@@ -51,7 +51,7 @@ For Nick or Justin, once HELP for Refugees has agreed in writing to use online c
 
 **Before you start**
 
-- Agree with HELP that its teachers and its lead will see, for each learner who joins: the name on the device (it can be a nickname, or a code from the code cards: `/educators/code-cards`), which lessons and steps they finish and when, how many times they try a section check, their language and reading level. Never their writing, answers, scores or recordings. The learner sees the same list before they tap "Join this class", and the Privacy & Child Safeguarding page says it in section 3.
+- Agree with HELP that its teachers and its lead will see, for each learner who joins: the name on the device (it can be a nickname, or a code from the code cards: `/educators/code-cards`), which lessons and steps they finish and when, how many times they try a section check, their language and reading level. Agree too whether the class should share scores, answers or writing (each is off until someone switches it on). Never recordings. The learner sees the same list before they tap "Join this class", and the Privacy & Child Safeguarding page says it in section 3.
 - Have the admin link to hand: `https://thinkerwell.app/admin#key=<CLASSES_ADMIN_TOKEN>`, from the password manager. Never paste it into a chat or an email.
 
 **Steps**
@@ -81,6 +81,29 @@ The whole flow (admin, organisation, teacher, a learner joining and finishing a 
 - **New link, New teacher link, Close class and Switch off** acted on one tap. A mis-tap stopped a link someone else had, or every learner's sharing. They now ask first, like "Take out of class", and say so if they fail instead of doing nothing (`ConfirmAction.tsx`). Switching on and opening a class again still take one tap.
 - **The organisation page** says what to do first: "Add a class for each group. Each class gets a code for its learners and a link for its teacher."
 - The teacher's code note says each learner joins on **their own** Home.
+
+## What each class shares (25 December 2026)
+
+Nick's brief: organisations want different things, so "each org/class can choose what's best for them". Each class has a list, **What this class shares**, on the teacher's page (`/teach`) and on the organisation's page when a class is open (`/program`):
+
+| | |
+| --- | --- |
+| Progress | Always on: what the page always showed |
+| Scores | Quick checks (right out of total) and section checks (latest and best) |
+| Answers | What they chose for each question, and whether it was right |
+| Writing | Write, the Reflect answers, and a "think" question's answer in Read |
+
+- **Off for every class until someone chooses**, including classes made before this. Links and codes don't change: the switches belong to the class, not to its link. The teacher and the organisation's lead have the same switches, and the last change counts.
+- **Turning one on asks first**: only if the organisation has agreed, and parents or guardians have given permission where that is needed. Get that agreement in writing (Justin's rule for partners) before switching anything on.
+- **The learner is asked, on their own Home, before anything extra is sent.** Joining a class that shares more, they see the list and choose "Join and share these" or "Join and share only progress". Already in the class, they see "Your class would like to see more" with "Share these" or "Not now". They can go back to "Share only my progress" at any time. The teacher sees "Amira hasn't agreed to share: …", so an empty page is explained. Asking is not decoration: until 25 December every learner who joined was told their teacher would never see their writing.
+- **While writing is shared**, Write and Reflect say so above the box ("so your teacher can read this").
+- **Turning one off deletes** what the server had of that kind for that class. So does a learner going back to progress only, stopping sharing, or being taken out.
+- **Recordings can't be shared.** They are the voices of children, they are never uploaded (rule 1), and nothing here changes that.
+- **The admin dashboard, the impact snapshot and every report never get any of it**, and the server never sends it with the class's list: one learner's work is asked for when someone opens it (`class.work`, `program.work`).
+
+How it works: `src/classes/sharing.ts` holds the kinds, the limits and the checker both sides use. A device asks what its class shares as the app opens, about every 10 minutes and with each sync (`checkClasses`, `sharing` in the sync's answer), keeps it on the learner's link (`shares`, `agreed`, `declined` in `settings.classLinks`), and sends only what is in both. The server checks the class's list and the learner's yes again inside the same transaction. Tables: `cv_class_sharing`, `cv_learner_sharing`, `cv_shared_work`, made by the server itself like the others. The new fields are left out when there is nothing to say, so a device still on the older version of the site, or an older server, keeps working.
+
+**For an organisation that already has its link** (Friends of Thai Daughters, for example): its lead opens the link they have, opens the class, and switches on what was agreed; or the class's teacher does it on theirs. Each learner is asked the next time their device is online with Thinkerwell open.
 
 ## The monthly impact snapshot (20 November 2026)
 

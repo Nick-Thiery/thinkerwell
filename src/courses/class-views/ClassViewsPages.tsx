@@ -10,6 +10,7 @@ import { ClassView, CopyLink, ProblemNote, Typed } from './ClassView';
 import { ConfirmAction } from './ConfirmAction';
 import { SnapshotPage, SnapshotPicker, type SnapshotChoice } from './ImpactSnapshot';
 import { ChangeList, PilotReportPage, PilotSummary, SessionForm, SessionList } from './Pilot';
+import { LearnerWorkSection, SharingPanel } from './Sharing';
 import { UsageSection } from './UsageCharts';
 import type { FlatCourses } from './courses';
 import { useFlatCourses } from './courses';
@@ -71,9 +72,16 @@ export function TeacherPage() {
   return (
     <Frame eyebrow={<Typed>{detail.orgName}</Typed>} title={<Typed>{detail.name}</Typed>} intro={<ClassCodeNote code={detail.code} archived={detail.archived} i18n={i18n} />}>
       <RefreshRow onRefresh={reload} i18n={i18n} />
-      <ClassView detail={detail} courses={courses} i18n={i18n} onRemove={remove} />
+      <ClassView
+        detail={detail}
+        courses={courses}
+        i18n={i18n}
+        onRemove={remove}
+        renderWork={(learner) => <LearnerWorkSection detail={detail} learner={learner} access={{ linkKey: key }} courses={courses} i18n={i18n} />}
+      />
+      <SharingPanel detail={detail} access={{ linkKey: key }} onChanged={reload} i18n={i18n} />
       <TeacherSessions classKey={key} courses={courses} i18n={i18n} />
-      <p className="small tw-cv-note">{t('classViews.common.whatYouSee')}</p>
+      <p className="small tw-cv-note">{detail.sharing.length > 0 ? t('classViews.common.whatYouSeeShared') : t('classViews.common.whatYouSee')}</p>
       <p className="small tw-cv-note">{t('classViews.common.keepPrivate')}</p>
     </Frame>
   );
@@ -288,7 +296,7 @@ export function ProgramPage() {
       <ProgramPilot orgKey={key} courses={courses} onReport={() => setReport(true)} i18n={i18n} />
       {program.classes.length > 0 ? <UsageSection action="program.usage" linkKey={key} courses={courses} title={t('classViews.usage.programTitle')} i18n={i18n} /> : null}
       {program.classes.length > 0 ? <SnapshotPicker onOpen={setSnapshot} i18n={i18n} /> : null}
-      <p className="small tw-cv-note">{t('classViews.common.whatYouSee')}</p>
+      <p className="small tw-cv-note">{t('classViews.common.whatYouSeeOrg')}</p>
       <p className="small tw-cv-note">{t('classViews.common.keepPrivate')}</p>
     </Frame>
   );
@@ -407,7 +415,14 @@ function ProgramClass({ orgKey, classId, orgName, onBack, i18n }: { orgKey: stri
     <Frame eyebrow={<Typed>{orgName}</Typed>} title={<Typed>{detail.name}</Typed>} intro={<ClassCodeNote code={detail.code} archived={detail.archived} i18n={i18n} />}>
       {back}
       <RefreshRow onRefresh={reload} i18n={i18n} />
-      <ClassView detail={detail} courses={courses} i18n={i18n} onRemove={(learner) => act('program.removeLearner', { learnerId: learner.id })} />
+      <ClassView
+        detail={detail}
+        courses={courses}
+        i18n={i18n}
+        onRemove={(learner) => act('program.removeLearner', { learnerId: learner.id })}
+        renderWork={(learner) => <LearnerWorkSection detail={detail} learner={learner} access={{ linkKey: orgKey, classId }} courses={courses} i18n={i18n} />}
+      />
+      <SharingPanel detail={detail} access={{ linkKey: orgKey, classId }} onChanged={reload} i18n={i18n} />
       <section className="tw-cv-section" aria-labelledby="tw-cv-manage">
         <h2 id="tw-cv-manage" className="h3">
           {t('classViews.program.manageTitle')}

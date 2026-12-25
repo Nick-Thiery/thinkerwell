@@ -32,6 +32,7 @@ import { LessonEvidence } from '../evidence/LessonEvidence';
 import { LessonDisclosure } from '../LessonDisclosure';
 import { SayItBox, useSayIt } from '../sayIt';
 import { StageActionBar } from '../StageActionBar';
+import { TeacherReadsNote } from '../TeacherReadsNote';
 import { insertStarter } from './insertStarter';
 import './WriteStage.css';
 
@@ -143,6 +144,7 @@ export function WriteStage() {
         onClick={rememberCaret}
         onBlur={rememberCaret}
       />
+      <TeacherReadsNote />
 
       <LessonDisclosure className="tw-write-help" icon="Lightbulb" summary={t('lessonPlayer.write.needHelp')} defaultOpen={planned}>
         <section className="tw-write-starters" aria-labelledby={startersTitleId}>

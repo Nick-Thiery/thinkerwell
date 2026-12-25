@@ -8,12 +8,12 @@
  *
  * With a secret link's key as `Authorization: Bearer <key>`:
  *
- *   teacher (a class's key)       GET ?action=class, ?action=class.sessions; POST class.removeLearner,
- *                                 class.addSession, class.removeSession
+ *   teacher (a class's key)       GET ?action=class, ?action=class.sessions, ?action=class.work&id=; POST class.removeLearner,
+ *                                 class.addSession, class.removeSession, class.setSharing
  *   organisation (its key)        GET ?action=program, ?action=program.class&id=, ?action=program.pilot,
  *                                 ?action=program.usage, ?action=program.snapshot; POST program.createClass,
  *                                 program.newTeacherLink, program.renameClass, program.archiveClass, program.removeLearner,
- *                                 program.removeSession
+ *                                 program.removeSession, program.setSharing; GET ?action=program.work&classId=&id=
  *   Thinkerwell (CLASSES_ADMIN_TOKEN)  GET ?action=admin, ?action=admin.org&id=, ?action=admin.class&id= (no names),
  *                                 ?action=admin.pilot&id=, ?action=admin.usage&id=, ?action=admin.snapshot;
  *                                 POST admin.createOrg, admin.newOrgLink, admin.setOrgEnabled, admin.setPilot,
@@ -37,6 +37,7 @@ import {
   cleanName,
   type SyncOutcome,
 } from '../../src/classes/protocol.js';
+import { isShareKind, type ShareKind } from '../../src/classes/sharing.js';
 import type { ClassesDb } from './classesDb.js';
 import { isCrossSite, json, readLimitedText } from './http.js';
 
@@ -180,13 +181,14 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       deps.limit.take(`bad:${connection}`, now.getTime(), Number.MAX_SAFE_INTEGER);
       return json(404, { error: 'unknown-class' });
     }
-    return json(200, { className: found.className, orgName: found.orgName });
+    return json(200, { className: found.className, orgName: found.orgName, shares: found.shares });
   }
 
   if (action === 'sync' && request.method === 'POST') {
     const sync = checkSyncRequest(body);
     if (!sync) return json(400, { error: 'invalid' });
     const results: Record<string, SyncOutcome> = {};
+    const sharing: Record<string, ShareKind[]> = {};
     for (const removal of sync.removals) {
       await db.forgetLearner(removal.id, hashKey(removal.secret));
     }
@@ -214,8 +216,9 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       }
       await db.saveLearner(open.classId, learner, hashKey(learner.secret), now);
       results[learner.id] = 'saved';
+      sharing[learner.id] = open.shares;
     }
-    return json(200, { results });
+    return json(200, { results, sharing });
   }
 
   // Everything else needs a key.
@@ -257,6 +260,18 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
       if (who.kind !== 'teacher') break;
       const learnerId = id(body.learnerId);
       return learnerId && (await db.removeFromClass(who.classId, learnerId)) ? json(200, { removed: true }) : notFound();
+    }
+    case 'GET class.work': {
+      // One learner's shared scores, answers and writing: only what the class has on and the learner said yes to.
+      if (who.kind !== 'teacher') break;
+      const learnerId = id(url.searchParams.get('id'));
+      const work = learnerId ? await db.learnerWork(who.classId, learnerId) : null;
+      return work ? json(200, work) : notFound();
+    }
+    case 'POST class.setSharing': {
+      if (who.kind !== 'teacher') break;
+      if (!isShareKind(body.kind) || typeof body.on !== 'boolean') return json(400, { error: 'invalid' });
+      return json(200, { sharing: await db.setSharing(who.classId, body.kind, body.on, now) });
     }
 
     case 'GET class.sessions': {
@@ -305,6 +320,18 @@ export async function handleClasses(request: Request, deps: ClassesDeps): Promis
     case 'GET program.class': {
       const classId = await theirClass(url.searchParams.get('id'));
       return classId ? json(200, await db.classDetail(classId, true)) : notFound();
+    }
+    case 'GET program.work': {
+      const classId = await theirClass(url.searchParams.get('classId'));
+      const learnerId = id(url.searchParams.get('id'));
+      const work = classId && learnerId ? await db.learnerWork(classId, learnerId) : null;
+      return work ? json(200, work) : notFound();
+    }
+    case 'POST program.setSharing': {
+      const classId = await theirClass(body.classId);
+      if (!classId) return notFound();
+      if (!isShareKind(body.kind) || typeof body.on !== 'boolean') return json(400, { error: 'invalid' });
+      return json(200, { sharing: await db.setSharing(classId, body.kind, body.on, now) });
     }
     case 'POST program.createClass': {
       if (who.kind !== 'program') break;

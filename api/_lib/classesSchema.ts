@@ -15,8 +15,9 @@ export const CLASSES_SCHEMA = `-- Online classes (docs/notes/online-classes.md):
 -- class, and a learner taps "Join class" with its code. What is kept about
 -- a learner: the name on their device (it may be a nickname), language,
 -- reading level, the lessons and steps they finished and when, how often
--- they tried each section check, and the days they worked. Never writing,
--- answers, scores or recordings.
+-- they tried each section check, and the days they worked. Scores, answers or
+-- writing only where the class switched that on and the learner said yes
+-- (cv_shared_work, below). Never recordings.
 --
 --   psql "$DATABASE_URL" -f db/classes.sql
 --
@@ -141,4 +142,30 @@ create table if not exists cv_sessions (
   created_at  timestamptz not null default now()
 );
 create index if not exists cv_sessions_class_idx on cv_sessions (class_id, held_on);
+
+-- What a class shares besides progress (December 2026; src/classes/sharing.ts):
+-- its scores, answers and writing switches. No row, or a kind not in it: off.
+create table if not exists cv_class_sharing (
+  class_id    uuid primary key references cv_classes (id) on delete cascade,
+  kinds       text[] not null default '{}',
+  updated_at  timestamptz not null default now()
+);
+
+-- What a learner said yes to sharing, on their own device.
+create table if not exists cv_learner_sharing (
+  learner_id  uuid primary key references cv_learners (id) on delete cascade,
+  kinds       text[] not null default '{}'
+);
+
+-- That work, kept only while the class has the kind on and the learner says
+-- yes to it: switching a kind off deletes it here for the whole class. Only
+-- the class's teacher and organisation read it; the admin dashboard never does.
+create table if not exists cv_shared_work (
+  learner_id  uuid not null references cv_learners (id) on delete cascade,
+  kind        text not null check (kind in ('scores', 'answers', 'writing')),
+  scope       text not null check (scope in ('lesson', 'section')),
+  item_id     text not null check (item_id ~ '^[a-z0-9][a-z0-9-]{0,63}$'),
+  data        jsonb not null,
+  primary key (learner_id, kind, scope, item_id)
+);
 `;

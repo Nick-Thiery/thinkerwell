@@ -35,6 +35,7 @@ const learner = (over: Partial<ViewLearner> = {}): ViewLearner => ({
   lastActiveAt: null,
   progress: [],
   checks: [],
+  agreed: [],
   ...over,
 });
 
@@ -45,6 +46,7 @@ const detail = (learners: ViewLearner[]): ClassDetail => ({
   orgName: 'Test org',
   createdAt: '2026-11-20T02:00:00Z',
   archived: false,
+  sharing: [],
   learners,
 });
 

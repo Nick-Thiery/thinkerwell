@@ -5,10 +5,11 @@ import { useI18n, withWords } from '../i18n';
 import { useLearnerSession } from '../session';
 import { getStore, onSettingsSaved, type ClassLink, type Learner } from '../storage';
 import { ApiError, lookupClass, type ApiProblem } from './client';
-import { joinClass, leaveClass } from './links';
+import { answerSharing, declineSharing, joinClass, leaveClass } from './links';
 import { normaliseClassCode } from './protocol';
+import { sharedNow, stillToAsk, type ShareKind } from './sharing';
 
-type Step = { kind: 'idle' } | { kind: 'looking' } | { kind: 'found'; code: string; className: string; orgName: string } | { kind: 'problem'; problem: ApiProblem | 'bad-code' };
+type Step = { kind: 'idle' } | { kind: 'looking' } | { kind: 'found'; code: string; className: string; orgName: string; shares: ShareKind[] } | { kind: 'problem'; problem: ApiProblem | 'bad-code' };
 
 /**
  * "Your class" on the learner's Home (docs/notes/online-classes.md): join
@@ -61,6 +62,17 @@ export default function ClassCard({ learner }: { learner: Learner }) {
 
 type T = ReturnType<typeof useI18n>['t'];
 
+/** What a class shares besides progress, in the learner's words, one line each. */
+function KindList({ kinds, t }: { kinds: readonly ShareKind[]; t: T }) {
+  return (
+    <ul className="tw-class-kinds">
+      {kinds.map((kind) => (
+        <li key={kind}>{t(`classJoin.kind.${kind}`)}</li>
+      ))}
+    </ul>
+  );
+}
+
 function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T }) {
   const [open, setOpen] = useState(false);
   const [code, setCode] = useState(learner.classCode ?? '');
@@ -77,7 +89,7 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
     setStep({ kind: 'looking' });
     try {
       const found = await lookupClass(normal);
-      setStep({ kind: 'found', code: normal, ...found });
+      setStep({ kind: 'found', code: normal, ...found, shares: found.shares ?? [] });
     } catch (error) {
       setStep({
         kind: 'problem',
@@ -86,12 +98,12 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
     }
   }
 
-  async function join() {
+  async function join(agreed: readonly ShareKind[]) {
     if (step.kind !== 'found') return;
     setJoining(true);
     try {
       const store = await getStore();
-      await joinClass(store, learner.id, step);
+      await joinClass(store, learner.id, step, new Date(), agreed);
     } finally {
       setJoining(false);
     }
@@ -118,10 +130,23 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
           </span>
         </p>
         <p>{t('classJoin.whatTeacherSees', { name: learner.name })}</p>
-        <p className="small">{t('classJoin.whatTheyDontSee')}</p>
+        {step.shares.length > 0 ? (
+          <>
+            <p>{t('classJoin.alsoShares')}</p>
+            <KindList kinds={step.shares} t={t} />
+            <p className="small">{t('classJoin.yourChoice')}</p>
+          </>
+        ) : (
+          <p className="small">{t('classJoin.whatTheyDontSee')}</p>
+        )}
         <div className="tw-class-actions">
-          <Button variant="secondary" icon="Check" onClick={() => void join()} disabled={joining}>
-            {t('classJoin.join')}
+          {step.shares.length > 0 ? (
+            <Button variant="secondary" icon="Check" onClick={() => void join(step.shares)} disabled={joining}>
+              {t('classJoin.joinAll')}
+            </Button>
+          ) : null}
+          <Button variant="secondary" icon={step.shares.length > 0 ? undefined : 'Check'} onClick={() => void join([])} disabled={joining}>
+            {step.shares.length > 0 ? t('classJoin.joinProgress') : t('classJoin.join')}
           </Button>
           <Button variant="ghost" onClick={() => setStep({ kind: 'idle' })}>
             {t('classJoin.cancel')}
@@ -158,6 +183,10 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
 
 function Sharing({ link, learnerId, t }: { link: ClassLink; learnerId: string; t: T }) {
   const [asking, setAsking] = useState(false);
+  const shared = sharedNow(link);
+  const wanted = stillToAsk(link);
+  // Said "Not now", or only progress: they can still change their mind.
+  const refused = (link.shares ?? []).filter((kind) => link.declined?.includes(kind) && !shared.includes(kind));
   return (
     <>
       <p className="tw-class-name">
@@ -166,7 +195,47 @@ function Sharing({ link, learnerId, t }: { link: ClassLink; learnerId: string; t
           {link.orgName}
         </span>
       </p>
-      <p className="small">{t('classJoin.sharing')}</p>
+      {shared.length > 0 ? (
+        <>
+          <p className="small">{t('classJoin.sharingProgress')}</p>
+          <p className="small">{t('classJoin.sharingMore')}</p>
+          <KindList kinds={shared} t={t} />
+          <p className="small">{t('classJoin.neverRecordings')}</p>
+        </>
+      ) : (
+        <p className="small">{t('classJoin.sharing')}</p>
+      )}
+      {wanted.length > 0 ? (
+        // The class has something on that this learner hasn't been asked about: nothing of it is sent until they say yes.
+        <div className="tw-class-confirm" role="group" aria-label={t('classJoin.askMore')}>
+          <p>
+            <strong>{t('classJoin.askMore')}</strong>
+          </p>
+          <KindList kinds={wanted} t={t} />
+          <p className="small">{t('classJoin.yourChoice')}</p>
+          <div className="tw-class-actions">
+            <Button variant="secondary" icon="Check" onClick={() => void getStore().then((store) => answerSharing(store, learnerId, 'all'))}>
+              {t('classJoin.shareThese')}
+            </Button>
+            <Button variant="ghost" onClick={() => void getStore().then((store) => declineSharing(store, learnerId))}>
+              {t('classJoin.cancel')}
+            </Button>
+          </div>
+        </div>
+      ) : refused.length > 0 && !asking ? (
+        <div className="tw-class-confirm">
+          <p className="small">{t('classJoin.notShared')}</p>
+          <KindList kinds={refused} t={t} />
+          <Button variant="ghost" onClick={() => void getStore().then((store) => answerSharing(store, learnerId, 'all'))}>
+            {t('classJoin.shareThese')}
+          </Button>
+        </div>
+      ) : null}
+      {shared.length > 0 && !asking ? (
+        <Button variant="ghost" onClick={() => void getStore().then((store) => answerSharing(store, learnerId, 'progress'))}>
+          {t('classJoin.onlyProgress')}
+        </Button>
+      ) : null}
       {asking ? (
         <div className="tw-class-confirm">
           <p>{t('classJoin.stopQuestion')}</p>

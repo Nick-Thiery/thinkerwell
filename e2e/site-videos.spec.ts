@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { expect, test, type Page } from '@playwright/test';
+import { storedSetting } from './storedSetting';
 
 // Thinkerwell's own videos (src/pages/siteVideo/, docs/notes/site-videos.md):
 // on About, For educators and For organisations, played from this site's
@@ -161,6 +162,7 @@ test('with Save data on, only the written version shows and no video is offered'
   await expect(saveData).toBeEnabled();
   await saveData.check();
   await expect(saveData).toBeChecked();
+  await expect.poll(() => storedSetting(page, 'saveData')).toBe(true);
 
   const requested = videoRequests(page);
   await page.goto('/organisations');
