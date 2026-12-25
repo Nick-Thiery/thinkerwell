@@ -43,4 +43,17 @@ export const COURSE_SECTION_LOOKS = {
     'revolutions-and-industry': { tone: 'culture', icon: 'Users' },
     'war-and-independence-world': { tone: 'civics', icon: 'Scale' },
   },
+  'east-asian-history': {
+    'early-east-asia': { tone: 'history', icon: 'Sprout' },
+    'han-and-yamato': { tone: 'geography', icon: 'Map' },
+    'tang-silla-heian': { tone: 'culture', icon: 'BookOpen' },
+    'song-and-yuan': { tone: 'civics', icon: 'Globe' },
+    'ming-and-joseon': { tone: 'history', icon: 'Landmark' },
+    'edo-and-qing': { tone: 'geography', icon: 'Package' },
+    'treaties-and-meiji': { tone: 'culture', icon: 'Scale' },
+    'republic-and-empire': { tone: 'civics', icon: 'Users' },
+    'war-in-east-asia': { tone: 'history', icon: 'Map' },
+    'postwar-east-asia': { tone: 'geography', icon: 'Landmark' },
+    'east-asia-to-2000': { tone: 'culture', icon: 'BookOpen' },
+  },
 } as const;

@@ -48,7 +48,7 @@ describe('the list of teacher guides', () => {
 describe('the other courses’ teacher guides', () => {
   it('lists every course in the course choice’s order, each with its lesson count and its own sections', async () => {
     renderAt();
-    const names = ['Exploring Our World', 'Digital World', 'Southeast Asia Through Time', 'Art, Architecture and Society', 'World Geography: People and Places', 'World History: People and Power'];
+    const names = ['Exploring Our World', 'Digital World', 'Southeast Asia Through Time', 'Art, Architecture and Society', 'World Geography: People and Places', 'World History: People and Power', 'East Asian History'];
     await screen.findByRole('heading', { level: 2, name: 'Art, Architecture and Society' });
     expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(names);
     const dw = screen.getByRole('region', { name: 'Digital World' });
@@ -76,6 +76,7 @@ describe('the other courses’ teacher guides', () => {
       '#art-architecture-society',
       '#world-geography',
       '#world-history',
+      '#east-asian-history',
     ]);
   });
 });

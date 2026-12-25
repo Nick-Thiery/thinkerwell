@@ -13,6 +13,7 @@ const LESSONS = {
   'art-architecture-society': { id: 'aas-01-art-and-context', last: 'aas-16-evidence-and-interpretation' },
   'world-geography': { id: 'wg-02-maps-scale-and-purpose', last: 'wg-20-explaining-connected-places' },
   'world-history': { id: 'wh-21', last: 'wh-40' },
+  'east-asian-history': { id: 'eah-01', last: 'eah-55' },
 } as const;
 
 async function waitUntilOfflineReady(page: Page): Promise<void> {

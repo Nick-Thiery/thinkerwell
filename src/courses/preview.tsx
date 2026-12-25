@@ -24,6 +24,7 @@ const LOADERS: Readonly<Record<string, () => Promise<PreviewCourseModule>>> = {
   'southeast-asia-through-time': () => import('./southeast-asia-through-time/index').then((module) => module.course),
   'art-architecture-society': () => import('./art-architecture-society/index').then((module) => module.course),
   'world-history': () => import('./world-history/index').then((module) => module.course),
+  'east-asian-history': () => import('./east-asian-history/index').then((module) => module.course),
   'world-geography': () => import('./world-geography/index').then((module) => module.course),
 };
 

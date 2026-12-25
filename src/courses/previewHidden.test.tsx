@@ -46,7 +46,7 @@ describe('a course that is not open', () => {
     const nav = within(choice);
     await user.click(nav.getByRole('button', { name: 'Change course' }));
     expect(nav.queryByRole('link', { name: 'Digital World' })).not.toBeInTheDocument();
-    expect(nav.getAllByRole('link')).toHaveLength(5);
+    expect(nav.getAllByRole('link')).toHaveLength(6);
   });
 
   it('turns on at its hidden address, saved for this device, and then shows in the choice', async () => {

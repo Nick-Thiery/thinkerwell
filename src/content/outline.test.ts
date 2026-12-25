@@ -10,9 +10,9 @@ import { openCourseIds, platformTotals, roundedDownToTen } from './platformCount
 describe('the courses’ outline', () => {
   it('has every lesson of the other courses, organised into sections, matching the catalog', async () => {
     const outlines = await loadCourseOutlines();
-    expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history']);
+    expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history', 'east-asian-history']);
     for (const [id, outline] of Object.entries(outlines)) {
-      expect(outline.sections).toHaveLength(id === 'world-history' ? 8 : 4);
+      expect(outline.sections).toHaveLength(id === 'east-asian-history' ? 11 : id === 'world-history' ? 8 : 4);
       expect(outline.lessons.map((lesson) => lesson.id)).toEqual(courseSummaries[id]!.lessonIds);
       expect(outline.sections.flatMap((section) => section.lessons)).toEqual(outline.lessons.map((lesson) => lesson.number));
     }
@@ -20,7 +20,7 @@ describe('the courses’ outline', () => {
 
   it('says which sections have a check: every section of the courses beside Our World', async () => {
     const outlines = await loadCourseOutlines();
-    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society', 'world-geography', 'world-history']) {
+    for (const id of ['southeast-asia-through-time', 'digital-world', 'art-architecture-society', 'world-geography', 'world-history', 'east-asian-history']) {
       expect(outlines[id]!.sections.every((section) => (section.checkQuestions ?? 0) > 0), id).toBe(true);
     }
   });
@@ -53,10 +53,10 @@ describe('the courses’ outline', () => {
 });
 
 describe('the platform’s size', () => {
-  it('is 131 lessons in 6 courses, so the visitor home says “Over 130”', () => {
-    expect(openCourseIds()).toHaveLength(6);
+  it('is 186 lessons in 7 courses, so the visitor home says “Over 180”', () => {
+    expect(openCourseIds()).toHaveLength(7);
     const totals = platformTotals(24);
-    expect(totals).toEqual({ lessons: 131, courses: 6 });
-    expect(roundedDownToTen(totals.lessons)).toBe(130);
+    expect(totals).toEqual({ lessons: 186, courses: 7 });
+    expect(roundedDownToTen(totals.lessons)).toBe(180);
   });
 });

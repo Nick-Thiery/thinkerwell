@@ -22,6 +22,7 @@ const COURSE_DESCRIPTIONS: Readonly<Record<string, MessageKey>> = {
   'art-architecture-society': 'pages.home.dashboard.courseDescriptions.artArchitecture',
   'world-geography': 'pages.home.dashboard.courseDescriptions.worldGeography',
   'world-history': 'pages.home.dashboard.courseDescriptions.worldHistory',
+  'east-asian-history': 'pages.home.dashboard.courseDescriptions.eastAsianHistory',
 };
 
 // The offline count reads what is kept on the device (the Cache API, the course list): loaded after the first paint, so a first visit doesn't download it.

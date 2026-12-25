@@ -3,6 +3,7 @@ import { STAGES_WITHOUT_WATCH } from '../../content/stages';
 import { digitalWorld, digitalWorldIn } from '../digital-world/content';
 import { artArchitecture, artArchitectureIn } from '../art-architecture-society/content';
 import { southeastAsia, southeastAsiaIn } from '../southeast-asia-through-time/content';
+import { eastAsianHistory, eastAsianHistoryIn } from '../east-asian-history/content';
 import { worldHistory, worldHistoryIn } from '../world-history/content';
 
 // The preview courses in Indonesian and Malay (content/courses/<id>/<code>/,
@@ -94,6 +95,40 @@ describe('the Persian relay lesson’s comparison image', () => {
     for (const key of ['alt', 'caption'] as const) {
       expect(translated[key]).toBeTruthy();
       expect(translated[key]).not.toBe(english[key]);
+    }
+  });
+});
+
+describe('East Asian History', () => {
+  it.each(['en', 'id', 'ms', 'vi', 'th'])('offers both readings, a local picture and two checked questions per lesson in %s', (code) => {
+    const content = code === 'en' ? eastAsianHistory : eastAsianHistoryIn(code);
+    expect(content?.getLessons()).toHaveLength(55);
+    expect(content?.getSections()).toHaveLength(11);
+    for (const section of content!.getSections()) {
+      const quiz = content!.getQuiz?.(section.id);
+      const original = eastAsianHistory.getQuiz?.(section.id);
+      expect(quiz?.questions).toHaveLength(10);
+      expect(quiz?.questions.map((q) => q.options.map((o) => o.correct))).toEqual(original?.questions.map((q) => q.options.map((o) => o.correct)));
+      for (const number of section.lessons) {
+        expect(quiz?.questions.filter((q) => q.lesson === number)).toHaveLength(2);
+        const id = 'eah-' + String(number).padStart(2, '0');
+        const lesson = content!.getLesson(id)!;
+        expect(lesson.section).toBe(section.id);
+        expect(content!.stagesFor(lesson)).toEqual(STAGES_WITHOUT_WATCH);
+        expect(lesson.read.sections).toHaveLength(2);
+        expect(lesson.read.glossary).toHaveLength(4);
+        expect(lesson.sources.length).toBeGreaterThan(0);
+        expect(lesson.visual).not.toBeNull();
+        const picture = content!.getVisualUrl(lesson.visual!.src);
+        expect(picture).toBeTruthy();
+        if (code === 'en') continue;
+        const english = eastAsianHistory.getLesson(id)!;
+        expect(picture).not.toBe(eastAsianHistory.getVisualUrl(english.visual.src));
+        lesson.read.sections.forEach((part, i) => {
+          expect(part.text).not.toBe(english.read.sections[i]?.text);
+          expect(part.simpler).not.toBe(english.read.sections[i]?.simpler);
+        });
+      }
     }
   });
 });

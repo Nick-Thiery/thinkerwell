@@ -89,6 +89,7 @@ export function OrganisationsPage() {
             southeastAsia: courseSummaries['southeast-asia-through-time']?.lessons ?? 0,
             art: courseSummaries['art-architecture-society']?.lessons ?? 0,
             worldHistory: courseSummaries['world-history']?.lessons ?? 0,
+            eastAsianHistory: courseSummaries['east-asian-history']?.lessons ?? 0,
             geography: courseSummaries['world-geography']?.lessons ?? 0,
           })}</p>
       </section>

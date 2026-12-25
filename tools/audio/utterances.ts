@@ -69,8 +69,8 @@ export interface LanguageUtterances {
   /** The recordings' language: "en", or a translated lessons' language ("id", "vi"). */
   lang: string;
   /**
-   * True when learners can choose the language (src/i18n/locales.ts). A language that is
-   * not ready (a hidden preview such as Vietnamese) is recorded only when asked for, and
+   * True for tracks recorded by default. A pending course or language is still exported,
+   * can be recorded explicitly with --course and --lang, and
    * `npm run check:audio` checks it only once it has recordings (./check.ts).
    */
   ready?: boolean;
@@ -216,7 +216,9 @@ export function courseUtterances(root = ROOT): CourseUtterances[] {
     return courseLanguages(course, root).map(({ lang, ready }) => ({
       course: course.id,
       lang,
-      ready,
+      // East Asian History is available with device speech while its tracks are being
+      // recorded. As soon as a track exists the normal audio checks apply to all of it.
+      ready: ready && course.id !== 'east-asian-history',
       normaliser: NORMALISER_VERSION,
       sections: lessonSections(lang, lessonsIn(lang, english, root, course), course),
     }));
