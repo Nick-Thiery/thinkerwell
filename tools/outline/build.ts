@@ -173,16 +173,18 @@ export function buildCredits(root: string): CourseCredits {
     const lessons: CreditLesson[] = [];
     for (const name of lessonFiles(dir)) {
       const lesson = readJson<RawLesson>(path.join(dir, 'lessons', name));
-      const titles: Record<string, string> = { en: lesson.title };
-      const sources: Record<string, CreditSource[]> = { en: lesson.sources.map(({ label, url }) => ({ label, url })) };
+      const sources: CreditSource[] = lesson.sources.map(({ label, url }) => ({ label, url }));
+      const sourceLabels: Record<string, Array<string | null>> = {};
       for (const code of TRANSLATED) {
         const file = path.join(dir, code, 'lessons', name);
         if (!existsSync(file)) continue;
-        const translated = readJson<{ title?: string; sources?: Array<{ label: string }> }>(file);
-        if (translated.title) titles[code] = translated.title;
+        const translated = readJson<{ sources?: Array<{ label: string }> }>(file);
         // A translated lesson lists the same sources, in the same order, with its own labels.
         if (translated.sources && translated.sources.length === lesson.sources.length) {
-          sources[code] = lesson.sources.map((source, index) => ({ label: translated.sources![index]!.label, url: source.url }));
+          sourceLabels[code] = lesson.sources.map((source, index) => {
+            const { label } = translated.sources![index]!;
+            return label === source.label ? null : label;
+          });
         }
       }
       const pictures: CreditPictureRecord[] = [];
@@ -196,8 +198,8 @@ export function buildCredits(root: string): CourseCredits {
         id: lesson.id,
         number: lesson.number,
         section: lesson.section,
-        titles,
         sources,
+        sourceLabels,
         video: lesson.watch ? { youtubeId: lesson.watch.youtubeId, title: lesson.watch.title, channel: lesson.watch.channel } : null,
         pictures,
       });

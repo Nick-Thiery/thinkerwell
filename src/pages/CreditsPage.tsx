@@ -341,6 +341,7 @@ export function CreditsPage() {
   const others: CreditsCourse[] = credits && outlines
     ? COURSES.filter((course) => course.id !== DEFAULT_COURSE_ID && credits[course.id] && outlines[course.id]).map((course) => {
         const lessons = credits[course.id]!;
+        const lessonTitles = new Map(outlines[course.id]!.lessons.map((lesson) => [lesson.id, lesson.titles]));
         const summary = courseSummaries[course.id];
         return {
           id: course.id,
@@ -355,16 +356,19 @@ export function CreditsPage() {
             tone: section.look.tone,
             lessons: lessons
               .filter((lesson) => lesson.section === section.id)
-              .map((lesson) => ({
-                id: lesson.id,
-                number: lesson.number,
-                title: outlineText(lesson.titles),
-                sources: lesson.sources[contentLocale.code] ?? lesson.sources.en ?? [],
-                labelsInLanguage: Boolean(lesson.sources[contentLocale.code]),
-                video: lesson.video,
-                localKey: null,
-                pictures: lesson.pictures,
-              })),
+              .map((lesson) => {
+                const labels = lesson.sourceLabels[contentLocale.code];
+                return {
+                  id: lesson.id,
+                  number: lesson.number,
+                  title: outlineText(lessonTitles.get(lesson.id) ?? { en: lesson.id }),
+                  sources: labels ? lesson.sources.map((source, index) => ({ ...source, label: labels[index] ?? source.label })) : lesson.sources,
+                  labelsInLanguage: Boolean(labels),
+                  video: lesson.video,
+                  localKey: null,
+                  pictures: lesson.pictures,
+                };
+              }),
           })),
         };
       })

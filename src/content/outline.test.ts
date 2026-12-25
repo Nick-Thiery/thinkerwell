@@ -52,6 +52,23 @@ describe('the courses’ outline', () => {
   });
 });
 
+describe('the credits records', () => {
+  it('keep no title and no address twice: titles are the outline’s, and a translation has only its labels', async () => {
+    const [credits, outlines] = await Promise.all([loadCourseCredits(), loadCourseOutlines()]);
+    for (const [id, lessons] of Object.entries(credits)) {
+      expect(lessons.map((lesson) => lesson.id)).toEqual(outlines[id]!.lessons.map((lesson) => lesson.id));
+      for (const lesson of lessons) {
+        expect(lesson).not.toHaveProperty('titles');
+        for (const labels of Object.values(lesson.sourceLabels)) {
+          expect(labels, lesson.id).toHaveLength(lesson.sources.length);
+          expect(labels.some((label) => label?.startsWith('http')), lesson.id).toBe(false);
+        }
+      }
+    }
+    expect(Object.keys(credits['east-asian-history']![0]!.sourceLabels).sort()).toEqual(['id', 'km', 'ms', 'th', 'vi']);
+  });
+});
+
 describe('the platform’s size', () => {
   it('is 186 lessons in 7 courses, so the visitor home says “Over 180”', () => {
     expect(openCourseIds()).toHaveLength(7);
