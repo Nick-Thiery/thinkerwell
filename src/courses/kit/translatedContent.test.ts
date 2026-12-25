@@ -100,7 +100,7 @@ describe('the Persian relay lesson’s comparison image', () => {
 });
 
 describe('East Asian History', () => {
-  it.each(['en', 'id', 'ms', 'vi', 'th'])('offers both readings, a local picture and two checked questions per lesson in %s', (code) => {
+  it.each(['en', 'id', 'ms', 'vi', 'th', 'km'])('offers both readings, a local picture and two checked questions per lesson in %s', (code) => {
     const content = code === 'en' ? eastAsianHistory : eastAsianHistoryIn(code);
     expect(content?.getLessons()).toHaveLength(55);
     expect(content?.getSections()).toHaveLength(11);

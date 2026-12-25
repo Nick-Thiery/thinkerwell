@@ -172,6 +172,7 @@ describe('preview courses', () => {
       'id/world-history',
       'km/art-architecture-society',
       'km/digital-world',
+      'km/east-asian-history',
       'km/southeast-asia-through-time',
       'km/world-history',
       'ms/art-architecture-society',
@@ -191,7 +192,7 @@ describe('preview courses', () => {
       'vi/world-history',
     ]);
     // Every ready language has recordings, except Khmer's other courses until its voice is approved (`recordings: false`).
-    expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km']);
+    expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km', 'km']);
     for (const track of tracks.filter((t) => t.course === 'east-asian-history')) {
       const keys = track.sections.map((section) => section.key);
       expect(keys).toHaveLength(220);

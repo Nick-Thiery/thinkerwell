@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { indonesianNumber, indonesianOrdinal, khmerNumber, malayNumber, malayOrdinal, speechInput } from './normalise';
+import { sayNamesInEnglish, sayNamesInMalay } from './eastAsianNames';
 import { listenUtterances } from './utterances';
 
 describe('indonesianNumber', () => {
@@ -212,9 +213,24 @@ describe('speechInput, Vietnamese', () => {
 });
 
 describe('the Korean alphabet example', () => {
-  it.each(['en', 'id', 'ms', 'vi', 'th'])('keeps the name and the first syllable audible in %s', (lang) => {
-    expect(speechInput('한글', lang).toLowerCase()).toBe(lang === 'th' ? 'ฮันกึล' : 'hangul');
-    expect(speechInput('한', lang).toLowerCase()).toBe(lang === 'th' ? 'ฮัน' : 'han');
+  const said: Record<string, [string, string]> = { th: ['ฮันกึล', 'ฮัน'], km: ['ហង់គើល', 'ហាន់'] };
+  it.each(['en', 'id', 'ms', 'vi', 'th', 'km'])('keeps the name and the first syllable audible in %s', (lang) => {
+    const [name, syllable] = said[lang] ?? ['hangul', 'han'];
+    expect(speechInput('한글', lang).toLowerCase()).toBe(name);
+    expect(speechInput('한', lang).toLowerCase()).toBe(syllable);
+  });
+});
+
+describe("East Asian History's names", () => {
+  it('go to the English voice with their sounds, longest name first', () => {
+    expect(sayNamesInEnglish('Zheng He left Nanjing.')).toBe('[Zheng He](/ʤˌʌŋ hˈʌ/) left Nanjing.');
+    expect(sayNamesInEnglish('He met Goguryeo’s envoys.')).toBe('He met [Goguryeo](/ɡˌOɡˈuɹjʌ/)’s envoys.');
+    expect(sayNamesInEnglish('Qing rule and the Sun')).toBe('Qing rule and the Sun');
+  });
+
+  it('are spelled for the Indonesian and Malay voices, before q becomes k', () => {
+    expect(speechInput(sayNamesInMalay('Dinasti Qing dan Xi’an'), 'id')).toBe('Dinasti Cing dan Syi-an');
+    expect(sayNamesInMalay('Syanghai, Qingdao')).toBe('Syanghai, Cingtao');
   });
 });
 
