@@ -180,26 +180,15 @@ Each row is a snapshot. Dates use the Common Era. The gaps between rows vary.
 
 ## Language review and Listen
 
-The Indonesian, Malaysian Malay, Thai and Vietnamese lessons are AI-assisted drafts. Ask educators who use each language to read both levels, check names, units and dates, and try the questions before classroom rollout. The links retain the English bibliographic labels. The teaching notes in English include the full unit review activities.
+The Indonesian, Malaysian Malay, Thai, Vietnamese and Khmer lessons are AI-assisted drafts. Ask educators who use each language to read both levels, check names, units and dates, and try the questions before classroom rollout. The links retain the English bibliographic labels. The teaching notes in English include the full unit review activities.
 
-Listen uses the existing device voice where available until full recordings are added. This change does not include MP3s or change any published recording. Each language exports 220 sections (55 lessons × two parts × two reading levels). The batch helper uses the current voice configuration, sentence breaks, pronunciation processing and cache from [the audio pipeline](../../../docs/notes/recorded-audio.md).
+Listen plays recordings of all 55 lessons in English, Indonesian, Malay, Thai and Vietnamese: 220 files for each language (55 lessons × two parts × two reading levels). In Khmer it uses the device's voice until a Khmer speaker has approved the recording voice. Names are given to the voices as they sound (`tools/audio/eastAsianNames.ts`). Details: [recorded audio](../../../docs/notes/recorded-audio.md), "East Asian History".
 
-Once the wording is reviewed, run these commands at the repository root with the normal audio environment. Set `lang` to one of `en`, `id`, `ms`, `th` or `vi`. Run the export again after any text change.
-
-```sh
-lang=en
-npm run audio:export -- .audio-cache/export.json
-sh scripts/audio/python.sh scripts/audio/east_asian_history_batch.py --lang "$lang" --check-only
-for unit in 1 2 3 4 5 6 7 8 9 10 11; do
-  sh scripts/audio/python.sh scripts/audio/east_asian_history_batch.py --lang "$lang" --unit "$unit" || break
-done
-```
-
-After all eleven batches succeed, assemble and verify that language. Repeating a batch reuses completed sentences.
+After any change to the reading text, record what changed and check it. Only changed sentences are spoken again if the sentence cache is still on the computer.
 
 ```sh
-npm run audio:generate -- --course east-asian-history --lang "$lang"
+npm run audio:generate -- --course east-asian-history --lang en   # and id, ms, th, vi
 npm run check:audio
 ```
 
-Review the audio, timings and index together. The audio checker verifies a language as soon as its manifest entry exists. When all five are recorded, remove the pending flag for this course in `tools/audio/utterances.ts` and update the readiness assertion in its test.
+To record one unit at a time, use `scripts/audio/east_asian_history_batch.py --lang <code> --unit <1–11>` first.

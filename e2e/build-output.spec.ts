@@ -126,7 +126,11 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // before): its messages, lessons and section checks (a 105 kB chunk), Noto Sans Khmer in four weights (96 kB), its 24
 // lesson pictures (50 kB), and the other courses' Khmer titles, credits and words in the shared records (about 35 kB).
 // None of it reaches a first visit (docs/notes/slow-internet.md, "Khmer on").
-const PRECACHE_BUDGET = 1_872_000;
+// Raised to 1,880 kB on 25 December 2026 for East Asian History (measured 1,876.7 kB): its 55 lessons' titles and
+// sources, 11 section checks' skills and its interface words, in six languages, for the guides, Credits and Home.
+// It first measured 1,894.8 kB; the credits records then stopped repeating every title and source address in
+// each language, which took off 18 kB (docs/notes/slow-internet.md, "East Asian History").
+const PRECACHE_BUDGET = 1_880_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
@@ -184,8 +188,8 @@ const PRECACHE_BUDGET = 1_872_000;
 // the site's one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page loads
 // names the Suggestions' small chunks (0.3 kB). Their words and code are lazily loaded (docs/notes/slow-internet.md).
 // The seventh course adds its catalogue entry and navigation metadata. Measured
-// 234.2 kB on Node 22. See the East Asian History note in docs/notes/slow-internet.md.
-const FIRST_VISIT_HOME_BUDGET = 235_000;
+// 234.0 kB (234,001 bytes) on Node 22, once merged with Khmer. See "East Asian History" in docs/notes/slow-internet.md.
+const FIRST_VISIT_HOME_BUDGET = 234_500;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 

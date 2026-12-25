@@ -1,6 +1,6 @@
 # Thinkerwell: product notes
 
-Last updated 9 December 2026.
+Last updated 25 December 2026.
 
 ## What it is
 
@@ -294,7 +294,7 @@ Nick asked for Thai across the whole platform, with the most accurate, human-sou
 
 ## Khmer (24 December 2026)
 
-Children's Future International, a learning centre in Battambang, asked for Khmer; Justin and Nick agreed. It is translated in full by AI (the interface and all six courses) with a second AI reader, and offered while native-speaker review is in progress, like Vietnamese and Thai (`docs/translation/km/README.md`). **Describe it to partners as a full draft that a Khmer speaker is still to check.** Listen has recordings of Exploring Our World only; the other courses are recorded once a Khmer speaker has approved the voice (`docs/notes/recorded-audio.md`, "Khmer").
+Children's Future International, a learning centre in Battambang, asked for Khmer; Justin and Nick agreed. It is translated in full by AI (the interface and all six courses then on the site; East Asian History followed on 25 December) with a second AI reader, and offered while native-speaker review is in progress, like Vietnamese and Thai (`docs/translation/km/README.md`). **Describe it to partners as a full draft that a Khmer speaker is still to check.** Listen has recordings of Exploring Our World only; the other courses are recorded once a Khmer speaker has approved the voice (`docs/notes/recorded-audio.md`, "Khmer").
 
 ## Open source (22 December 2026)
 
