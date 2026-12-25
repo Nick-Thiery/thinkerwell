@@ -1,0 +1,200 @@
+{
+  "$comment": "The optional starting check (docs/content/PERSONALIZATION_SPEC.md, section 0, part 7): 8 questions, 2 per skill, each on a short made-up example. No right or wrong is shown to learners; the answers only feed Suggestions on this device. Translations: content/<code>/start/check.json, the same ids, skills and correct options.",
+  "questions": [
+    {
+      "id": "start-01",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "ក្រុងប្រឌិតមួយ",
+        "body": "មនុស្សជាច្រើននៅ Hillside ដាំបន្លែ។ ពួកគេលក់បន្លែដែលលើស នៅផ្សាររៀងរាល់សប្តាហ៍។"
+      },
+      "question": "តើពាក្យ “លើស” នៅទីនេះមានន័យដូចម្តេច?",
+      "options": [
+        {
+          "text": "ច្រើនជាងអ្វីដែលពួកគេត្រូវការ",
+          "correct": true
+        },
+        {
+          "text": "ស្រស់ខ្លាំង",
+          "correct": false
+        },
+        {
+          "text": "តូចពេក មិនអាចបរិភោគបាន",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-02",
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "text",
+        "title": "សាលារៀនប្រឌិតមួយ",
+        "body": "សាលានេះមានច្បាប់មួយ៖ ក្មេងតូចជាងគេបានបរិភោគមុន។ គ្រប់គ្នាធ្វើតាមច្បាប់នេះ សូម្បីតែគ្រូ។"
+      },
+      "question": "តើពាក្យ “ច្បាប់” នៅទីនេះមានន័យដូចម្តេច?",
+      "options": [
+        {
+          "text": "អ្វីដែលគ្រប់គ្នាយល់ព្រមធ្វើ",
+          "correct": true
+        },
+        {
+          "text": "អាហារមួយប្រភេទ",
+          "correct": false
+        },
+        {
+          "text": "កន្លែងសម្រាប់បរិភោគអាហារ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-03",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "ភូមិប្រឌិតមួយ",
+        "body": "កាលពីយូរមកហើយ អ្នកភូមិ Riverbend បានរើផ្ទះឡើងទៅលើភ្នំ។ រៀងរាល់ឆ្នាំ ទន្លេបានជន់លិចដីទំនាប។ នៅលើភ្នំ ផ្ទះរបស់ពួកគេមិនលិចទឹកទេ។"
+      },
+      "question": "ហេតុអ្វីបានជាអ្នកភូមិរើផ្ទះ?",
+      "options": [
+        {
+          "text": "ដើម្បីការពារផ្ទះពីទឹកជំនន់",
+          "correct": true
+        },
+        {
+          "text": "ដើម្បីនៅជិតទន្លេជាងមុន",
+          "correct": false
+        },
+        {
+          "text": "ព្រោះនៅលើភ្នំមានហាងច្រើនជាង",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-04",
+      "skill": "understand",
+      "stimulus": {
+        "type": "text",
+        "title": "ផ្សារប្រឌិតមួយ",
+        "body": "នៅផ្សារថ្ងៃអាទិត្យ មនុស្សដោះដូររបស់គ្នា។ Ana យកពងមាន់ដូរនំប៉័ង។ Tomas យកកន្ត្រកដែលគាត់ធ្វើ ដូរផ្លែឈើខ្លះ។ គ្មាននរណាប្រើលុយទេ។"
+      },
+      "question": "តើគំនិតសំខាន់គឺអ្វី?",
+      "options": [
+        {
+          "text": "មនុស្សនៅផ្សារដោះដូរទំនិញដោយមិនប្រើលុយ",
+          "correct": true
+        },
+        {
+          "text": "Ana មិនចូលចិត្តពងមាន់",
+          "correct": false
+        },
+        {
+          "text": "Tomas មិនចេះធ្វើកន្ត្រក",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-05",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "ប្រភពប្រឌិតពីរអំពីសាលា Hilltop",
+        "items": [
+          "រូបថតមួយដែលមានចំណងជើងថា “សាលា Hilltop ឆ្នាំ 1990” បង្ហាញសាលាតូចមួយដែលមានក្មេងប្រហែល 20 នាក់។",
+          "សំបុត្រមួយពីឆ្នាំ 1990 សរសេរថា៖ “សាលា Hilltop បានបើកនៅឆ្នាំនេះ។”"
+        ]
+      },
+      "question": "តើអ្នកអាចនិយាយអ្វីបាន ដោយប្រើប្រភពទាំងពីរ?",
+      "options": [
+        {
+          "text": "នៅឆ្នាំ 1990 សាលា Hilltop ទើបបើកថ្មី ហើយតូច",
+          "correct": true
+        },
+        {
+          "text": "ក្មេងគ្រប់រូបចូលចិត្តទៅសាលានេះ",
+          "correct": false
+        },
+        {
+          "text": "សាលា Hilltop នៅតែបើកសព្វថ្ងៃ",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-06",
+      "skill": "evidence",
+      "stimulus": {
+        "type": "text",
+        "title": "ពែងប្រឌិតមួយនៅក្នុងសារមន្ទីរ",
+        "body": "ពែងចាស់មួយមានស្នាមប្រេះ។ មាននរណាម្នាក់បានបិទស្នាមប្រេះនោះដោយកាវ។"
+      },
+      "question": "តើប្រយោគណាជាអ្វីដែលអ្នកអាចមើលឃើញ មិនមែនជាការស្មាន?",
+      "options": [
+        {
+          "text": "ពែងនេះមានស្នាមប្រេះដែលគេបានបិទដោយកាវ",
+          "correct": true
+        },
+        {
+          "text": "ម្ចាស់ពែងស្រឡាញ់ពែងនេះ",
+          "correct": false
+        },
+        {
+          "text": "ក្មេងម្នាក់បានធ្វើឱ្យពែងបែក",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-07",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "បញ្ហាប្រឌិតមួយ",
+        "body": "នៅក្រុងតូចមួយ ផ្លូវតែមួយគត់ទៅសាលារៀនងងឹតខ្លាំងនៅពេលយប់។ អ្នករៀនខ្លះដើរទៅផ្ទះយប់។"
+      },
+      "question": "តើជំហានដំបូងល្អបំផុតដើម្បីជួយគឺអ្វី?",
+      "options": [
+        {
+          "text": "សួរអ្នកដែលប្រើផ្លូវនោះថា អ្វីអាចជួយបាន",
+          "correct": true
+        },
+        {
+          "text": "បិទសាលារៀន",
+          "correct": false
+        },
+        {
+          "text": "ប្រាប់អ្នករៀនឱ្យដើរលឿនជាងមុន",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "start-08",
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "ការបង្ហោះប្រឌិតមួយ",
+        "body": "ការបង្ហោះមួយសរសេរថា៖ “ថ្ងៃស្អែកគ្លីនិកបិទ។” វាគ្មានឈ្មោះ គ្មានកាលបរិច្ឆេទ ហើយមានរូបថតចាស់មួយ។"
+      },
+      "question": "តើអ្នកគួរធ្វើអ្វី មុនពេលអ្នកចែករំលែកវា?",
+      "options": [
+        {
+          "text": "ពិនិត្យមើលថានរណាបង្ហោះវា ហើយបង្ហោះពេលណា",
+          "correct": true
+        },
+        {
+          "text": "ចែករំលែកវាឱ្យលឿន ដើម្បីឱ្យគ្រប់គ្នាដឹង",
+          "correct": false
+        },
+        {
+          "text": "ដាក់រូបថតរបស់អ្នកបន្ថែមលើវា",
+          "correct": false
+        }
+      ]
+    }
+  ]
+}

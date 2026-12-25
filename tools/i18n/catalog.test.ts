@@ -35,8 +35,8 @@ describe('the real message files', () => {
     for (const key of Object.keys(readNotes())) expect(keys.has(key), key).toBe(true);
   });
 
-  it('has the Indonesian and Malay translations, and the Vietnamese preview', () => {
-    expect(translatedCodes()).toEqual(['id', 'ms', 'th', 'vi']);
+  it('has the five translations', () => {
+    expect(translatedCodes()).toEqual(['id', 'km', 'ms', 'th', 'vi']);
   });
 });
 

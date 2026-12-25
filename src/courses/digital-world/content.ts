@@ -76,7 +76,7 @@ const byLanguage = translatedContents(
     translations: import.meta.glob('../../../content/courses/digital-world/*/{course.json,lessons/*.json,quizzes/*.json}', { eager: true, import: 'default' }),
     translatedPictures: {},
   },
-  ['id', 'ms', 'vi', 'th'],
+  ['id', 'ms', 'vi', 'th', 'km'],
   options,
 );
 

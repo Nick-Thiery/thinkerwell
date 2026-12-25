@@ -14,7 +14,8 @@ docs/notes/recorded-audio.md.
 1. Synthesis. Each piece is spoken on its own (English: Kokoro-82M, voice
    af_heart, speed 0.92; Indonesian: Meta's MMS-TTS, facebook/mms-tts-ind;
    Malay: MMS-TTS, facebook/mms-tts-zlm;
-   Vietnamese: VieNeu-TTS v3 Turbo, a preset voice) and kept in
+   Vietnamese: VieNeu-TTS v3 Turbo, a preset voice; Thai: MakHam; Khmer: a
+   VITS voice trained on DDD-Cambodia's recordings) and kept in
    .audio-cache/<lang>/ under a hash of the voice and what it was given to say. A piece already there isn't spoken again, so a stopped
    run carries on where it was, and a lesson edit records only what changed.
 2. Assembly. Each section (one lesson, one reading level, one part) becomes
@@ -133,6 +134,18 @@ VOICES = {
         "voice": os.environ.get("AUDIO_TH_VOICE") or "newvoice_female",
         "speed": 1.0,
         "sampleRate": 24000,
+    },
+    # Khmer: a VITS voice trained on DDD-Cambodia's open recordings (CC BY-SA 4.0, credited on /credits), read
+    # straight from Khmer letters with onnxruntime on the CPU. The clearest of four compared on 24 December 2026
+    # by a Khmer speech recogniser (docs/notes/recorded-audio.md, "Khmer"); no Khmer speaker has chosen it yet.
+    "km": {
+        "engine": "vits-onnx-khmer",
+        "model": "sengtha/khmer-tts-female-v2",
+        "modelRevision": "c6fde511a839c4f20cdce96e2a35735d493030d2",
+        "file": "khmer_tts_v3.onnx",
+        "licence": "CC-BY-SA-4.0",
+        "voice": "female",
+        "sampleRate": 22050,
     },
 }
 
@@ -397,6 +410,39 @@ class MakHam:
         return np.concatenate(out[:-1])
 
 
+class KhmerVits:
+    """Khmer: sengtha/khmer-tts-female-v2, a character-level VITS model, ONNX on the CPU. No phonemiser."""
+
+    def __init__(self) -> None:
+        import onnxruntime as ort
+        from huggingface_hub import hf_hub_download
+
+        v = VOICES["km"]
+        model, meta = (hf_hub_download(v["model"], name, revision=v["modelRevision"]) for name in (v["file"], "tts_meta.json"))
+        about = json.loads(Path(meta).read_text(encoding="utf-8"))
+        self.ids = {ch: i for i, ch in enumerate(about["vocab"])}
+        self.blank = self.ids[about["blank"]]
+        self.rate = v["sampleRate"]
+        assert about["sample_rate"] == self.rate, about["sample_rate"]
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = THREADS
+        self.session = ort.InferenceSession(model, options, providers=["CPUExecutionProvider"])
+
+    def check(self, text: str) -> None:
+        """Fails on anything the voice can't say: Latin letters and digits are in its alphabet but come out as noise."""
+        bad = {ch for ch in text if ch not in self.ids or re.match(r"[A-Za-z0-9%/]", ch)}
+        if bad:
+            raise ValueError(f"The Khmer voice can't say {sorted(bad)} in {text!r}: write it out in tools/audio/normalise.ts")
+
+    def say(self, text: str) -> np.ndarray:
+        self.check(text)
+        tokens = [self.blank]
+        for ch in text:
+            tokens += [self.ids[ch], self.blank]
+        wave = self.session.run(None, {"x": np.array([tokens], dtype=np.int64), "x_lengths": np.array([len(tokens)], dtype=np.int64)})[0]
+        return np.asarray(wave, dtype=np.float32).reshape(-1)
+
+
 def engine_for(lang: str):
     if lang == "en":
         return Kokoro()
@@ -404,6 +450,8 @@ def engine_for(lang: str):
         return VieNeu()
     if lang == "th":
         return MakHam()
+    if lang == "km":
+        return KhmerVits()
     return Mms(lang)
 
 

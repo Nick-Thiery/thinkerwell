@@ -32,7 +32,7 @@ describe('LanguageChoice', () => {
     expect(container).toBeEmptyDOMElement();
   });
 
-  it('offers English, Indonesian, Malay and Vietnamese today, each by its own name', () => {
+  it('offers English, Indonesian, Malay, Vietnamese, Thai and Khmer today, each by its own name', () => {
     render(
       <I18nProvider>
         <LanguageChoice label="Your language" value="en" onChange={() => undefined} />
@@ -45,6 +45,7 @@ describe('LanguageChoice', () => {
       ['Bahasa Melayu', 'ms'],
       ['Tiếng Việt', 'vi'],
       ['ไทย', 'th'],
+      ['ខ្មែរ', 'km'],
     ]);
   });
 

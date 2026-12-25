@@ -292,6 +292,10 @@ See the "Needs a decision" list in the lesson review page and `docs/content/REVI
 
 Nick asked for Thai across the whole platform, with the most accurate, human-sounding free Thai voice for Listen. Thai is translated in full by AI (the interface and all four courses), back-checked by a second AI pass, and offered to everyone while native-speaker review is in progress, like Vietnamese (`docs/translation/th/README.md`). Listen's Thai recordings use MakHam (Kokoro-82M retrained for Thai, Apache-2.0), female voice, chosen from samples unless the team picks another (`docs/notes/recorded-audio.md`, "Thai").
 
+## Khmer (24 December 2026)
+
+Children's Future International, a learning centre in Battambang, asked for Khmer; Justin and Nick agreed. It is translated in full by AI (the interface and all six courses) with a second AI reader, and offered while native-speaker review is in progress, like Vietnamese and Thai (`docs/translation/km/README.md`). **Describe it to partners as a full draft that a Khmer speaker is still to check.** Listen has recordings of Exploring Our World only; the other courses are recorded once a Khmer speaker has approved the voice (`docs/notes/recorded-audio.md`, "Khmer").
+
 ## Open source (22 December 2026)
 
 **Decision (Justin and Nick): the code is MIT and the words of the lessons are CC BY 4.0.** The repository was already public, but without a licence nobody could legally reuse it. Now other organisations may translate and adapt the lessons with credit, and Thinkerwell can tell funders that its work is open. The name, mascot, pictures, videos and recordings are not covered; they can be added later, but a licence once given can't be taken back. AGPL was the stricter alternative for the code. What is covered, file by file: `LICENSE-CONTENT.md`.

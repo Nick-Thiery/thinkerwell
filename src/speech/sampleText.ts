@@ -10,4 +10,5 @@ export const LISTEN_SAMPLES: Readonly<Record<string, string>> = {
   ms: 'Inilah suara yang membacakan pelajaran.',
   vi: 'Đây là giọng đọc các bài học cho bạn nghe.',
   th: 'นี่คือเสียงที่อ่านบทเรียนให้คุณฟัง',
+  km: 'នេះគឺជាសំឡេងដែលអានមេរៀនឱ្យអ្នកស្តាប់។',
 };

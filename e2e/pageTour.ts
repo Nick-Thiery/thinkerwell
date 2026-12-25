@@ -411,7 +411,7 @@ export const pageTour: TourStop[] = [
     name: 'credits',
     go: async (page, { ui }) => {
       await page.getByRole('link', { name: ui('pages.about.creditsLinkCta') }).click();
-      await expect(page.locator('h1')).toHaveText(ui('pages.credits.title'));
+      await expect(page.locator('h1')).toHaveText(ui('creditsPage.title'));
     },
   },
   {

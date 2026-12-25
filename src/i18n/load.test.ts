@@ -37,8 +37,8 @@ describe('loadLocale', () => {
     expect(loadedLocale('de')).toBeUndefined();
   });
 
-  it('finds a message file for Indonesian and Malay, and Vietnamese', () => {
-    expect(messageFileCodes()).toEqual(['id', 'ms', 'th', 'vi']);
+  it('finds a message file for every translated language', () => {
+    expect(messageFileCodes()).toEqual(['id', 'km', 'ms', 'th', 'vi']);
   });
 
   it("loads Indonesian's messages together with its translated lessons, section checks and pictures", async () => {

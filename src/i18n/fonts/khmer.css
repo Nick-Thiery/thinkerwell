@@ -1,0 +1,65 @@
+/*
+ * Khmer: Noto Sans Khmer (SIL Open Font License 1.1, self-hosted from
+ * @fontsource/noto-sans-khmer), in every weight the site uses.
+ *
+ * Loaded by src/i18n/fonts/index.ts only while a language with the 'khmer'
+ * font key is shown (src/i18n/locales.ts), and precached only once such a
+ * language is ready (vite.config.ts). Nothing here downloads for an English
+ * visit. As for Thai (thai.css), only the Khmer letters are added to the
+ * site's own two families with unicode-range, so Latin letters, digits and
+ * the design tokens stay as they are. It has no italic; browsers slant it.
+ */
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("@fontsource/noto-sans-khmer/files/noto-sans-khmer-khmer-400-normal.woff2") format("woff2");
+  unicode-range: U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("@fontsource/noto-sans-khmer/files/noto-sans-khmer-khmer-500-normal.woff2") format("woff2");
+  unicode-range: U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible Next";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url("@fontsource/noto-sans-khmer/files/noto-sans-khmer-khmer-700-normal.woff2") format("woff2");
+  unicode-range: U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC;
+}
+
+@font-face {
+  font-family: "Funnel Display";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url("@fontsource/noto-sans-khmer/files/noto-sans-khmer-khmer-500-normal.woff2") format("woff2");
+  unicode-range: U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC;
+}
+
+@font-face {
+  font-family: "Funnel Display";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url("@fontsource/noto-sans-khmer/files/noto-sans-khmer-khmer-600-normal.woff2") format("woff2");
+  unicode-range: U+1780-17FF,U+19E0-19FF,U+200B-200D,U+25CC;
+}
+
+/*
+ * Khmer stacks letters below the line and signs above it (ស្ត្រី), so every
+ * text needs more room between lines than English does.
+ */
+:is(.hero, .display, .h1, .h2, .h3, .eyebrow):lang(km) {
+  letter-spacing: normal;
+  line-height: 1.5;
+}

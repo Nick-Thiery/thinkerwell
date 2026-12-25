@@ -122,7 +122,11 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // Raised to 1,584 kB on 22 December 2026 for "Give me a hint" (measured 1,580.5 kB, 1,568.6 kB before): two short
 // hints for each of Exploring Our World's 48 quick-check questions, in five languages. Lesson text has to be in the
 // offline copy (docs/notes/slow-internet.md, "Give me a hint").
-const PRECACHE_BUDGET = 1_584_000;
+// Raised to 1,872 kB on 24 December 2026 because Khmer is offered (ready: true; measured 1,868.3 kB, 1,580.5 kB
+// before): its messages, lessons and section checks (a 105 kB chunk), Noto Sans Khmer in four weights (96 kB), its 24
+// lesson pictures (50 kB), and the other courses' Khmer titles, credits and words in the shared records (about 35 kB).
+// None of it reaches a first visit (docs/notes/slow-internet.md, "Khmer on").
+const PRECACHE_BUDGET = 1_872_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language

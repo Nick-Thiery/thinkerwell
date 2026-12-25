@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { indonesianNumber, indonesianOrdinal, malayNumber, malayOrdinal, speechInput } from './normalise';
+import { indonesianNumber, indonesianOrdinal, khmerNumber, malayNumber, malayOrdinal, speechInput } from './normalise';
 import { listenUtterances } from './utterances';
 
 describe('indonesianNumber', () => {
@@ -208,5 +208,33 @@ describe('speechInput, Vietnamese', () => {
         }
       }
     }
+  });
+});
+
+describe('Khmer', () => {
+  const say = (text: string) => speechInput(text, 'km');
+
+  it('says numbers in Khmer words', () => {
+    expect(khmerNumber(0)).toBe('សូន្យ');
+    expect(khmerNumber(16)).toBe('ដប់ប្រាំមួយ');
+    expect(khmerNumber(45)).toBe('សែសិបប្រាំ');
+    expect(khmerNumber(1945)).toBe('មួយពាន់ប្រាំបួនរយសែសិបប្រាំ');
+    expect(khmerNumber(75_000)).toBe('ប្រាំពីរម៉ឺនប្រាំពាន់');
+    expect(khmerNumber(300_000)).toBe('បីសែន');
+    expect(khmerNumber(8_000_000)).toBe('ប្រាំបីលាន');
+    expect(say('ប្រហែល 1,000 ឆ្នាំ')).toBe('ប្រហែល មួយពាន់ ឆ្នាំ');
+    expect(say('2.5 គីឡូម៉ែត្រ')).toBe('ពីរចុចប្រាំ គីឡូម៉ែត្រ');
+    expect(say('មេរៀនទី 4')).toBe('មេរៀនទីបួន');
+  });
+
+  it('spells the names the lessons keep in Latin letters, and drops quotation marks', () => {
+    expect(say('“Mina L.” នៅ Riverstone។')).toBe('មីណា អិល នៅ រីវើស្តូន។');
+    expect(say('Hana និង Ana')).toBe('ហាណា និង អាណា');
+  });
+
+  it('leaves nothing in the lessons that the voice can’t say', () => {
+    const khmer = listenUtterances().find((language) => language.lang === 'km')!;
+    expect(khmer.sections.length).toBeGreaterThan(0);
+    for (const section of khmer.sections) for (const piece of section.pieces) expect(piece.speak, piece.text).not.toMatch(/[0-9A-Za-zÀ-ÿ“”‘’%&/]/);
   });
 });
