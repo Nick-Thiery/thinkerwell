@@ -130,7 +130,9 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // sources, 11 section checks' skills and its interface words, in six languages, for the guides, Credits and Home.
 // It first measured 1,894.8 kB; the credits records then stopped repeating every title and source address in
 // each language, which took off 18 kB (docs/notes/slow-internet.md, "East Asian History").
-const PRECACHE_BUDGET = 1_880_000;
+// Raised to 1,884 kB on 25 December 2026 (measured 1,880.0 kB) for the written versions of three more site videos in
+// six languages, which "Read instead" shows offline; the videos and their stills are never precached.
+const PRECACHE_BUDGET = 1_884_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
