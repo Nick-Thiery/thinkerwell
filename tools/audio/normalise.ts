@@ -333,6 +333,9 @@ function normaliseThai(text: string): string {
 
 /** What the recording voice for `lang` ("en", "id", "ms", "vi", "th") is given for `text`. */
 export function speechInput(text: string, lang: string): string {
+  // The Korean writing lesson shows the blocks themselves. These voices need
+  // their sounds before accent removal splits a block into individual jamo.
+  text = text.replace(/한글/g, lang === 'th' ? 'ฮันกึล' : 'Hangul').replace(/한/g, lang === 'th' ? 'ฮัน' : 'han');
   if (lang === 'id') return normaliseIndonesian(text);
   if (lang === 'ms') return normaliseMalay(text);
   if (lang === 'vi') return normaliseVietnamese(text);

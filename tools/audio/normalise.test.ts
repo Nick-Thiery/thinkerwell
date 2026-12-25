@@ -210,3 +210,10 @@ describe('speechInput, Vietnamese', () => {
     }
   });
 });
+
+describe('the Korean alphabet example', () => {
+  it.each(['en', 'id', 'ms', 'vi', 'th'])('keeps the name and the first syllable audible in %s', (lang) => {
+    expect(speechInput('한글', lang).toLowerCase()).toBe(lang === 'th' ? 'ฮันกึล' : 'hangul');
+    expect(speechInput('한', lang).toLowerCase()).toBe(lang === 'th' ? 'ฮัน' : 'han');
+  });
+});
