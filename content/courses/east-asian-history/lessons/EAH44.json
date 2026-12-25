@@ -1,0 +1,140 @@
+{
+  "id": "eah-44",
+  "oldId": null,
+  "number": 44,
+  "section": "war-in-east-asia",
+  "title": "The Pacific War",
+  "essentialQuestion": "Why did the distance between islands matter so much during the Pacific War?",
+  "learningGoal": "Use the order and location of battles to explain a problem of supplying an island base.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Where did ships need to carry fuel as the Allies moved closer to Japan in 1945?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The Pacific War",
+        "sources": [
+          {
+            "caption": "December 1941",
+            "details": [
+              "Japan attacked Hawaii and landed troops in Malaya."
+            ]
+          },
+          {
+            "caption": "June 1942",
+            "details": [
+              "US forces sank four carriers at Midway in the Pacific."
+            ]
+          },
+          {
+            "caption": "Spring 1945",
+            "details": [
+              "Supply ships reached Okinawa south of Japan’s main islands."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Two dates across one ocean",
+        "text": "In December 1941 Japan widened the war already under way in China. Japanese aircraft attacked the US naval base at Pearl Harbor in Hawaii on 7 December, local time. Across the Pacific, it was already 8 December in Malaya when Japanese troops landed on its coast. The different dates can hide how close in time these attacks were. The United States entered the war. Japanese forces moved south through Malaya towards Singapore, a British base at the tip of the peninsula. On 15 February 1942 the British commander there surrendered. Japan now controlled a major port on the sea route between the Indian and Pacific oceans.",
+        "simpler": "Japan was at war in China. In December 1941 it struck across the Pacific. Planes hit the US base at Pearl Harbor in Hawaii on 7 December. In Malaya, troops from Japan landed on 8 December. The clocks and dates differed across the sea. The two attacks came close in time. The US joined the war. Troops moved south through Malaya. On 15 February 1942 the British gave up Singapore."
+      },
+      {
+        "heading": "What a ship could carry",
+        "text": "In June 1942, US forces sank four Japanese aircraft carriers at the Battle of Midway. A carrier gave planes a place to land and take off far from shore. Losing four at once weakened Japan’s ability to strike across the ocean. Over the next three years, Allied forces advanced across the Pacific. In the spring of 1945 they reached Okinawa, south of Japan’s main islands. Merchant ships brought fuel and other supplies to the forces there. Think about two ships carrying equal loads at the same speed. The ship on the longer route would need more days to return for a second load. Each delay could leave an island base short of supplies.",
+        "simpler": "In June 1942 US forces sank four Japanese aircraft carriers at Midway. Planes could fly from these ships. Their loss made it harder to strike far from land. Allied forces moved across the Pacific. In 1945 they reached Okinawa. Ships brought fuel and other supplies there. A long trip took more time. A ship on a long route might take weeks to bring the next load."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "base",
+        "definition": "A place where troops or ships get support and supplies.",
+        "example": "Singapore was a British base."
+      },
+      {
+        "word": "aircraft carriers",
+        "definition": "Ships with space for planes to take off and land.",
+        "example": "Four Japanese aircraft carriers sank at Midway."
+      },
+      {
+        "word": "fuel",
+        "definition": "A substance that provides energy to run an engine.",
+        "example": "Ships brought fuel to Okinawa."
+      },
+      {
+        "word": "route",
+        "definition": "A path from one place to another.",
+        "example": "The longer route took more time."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "How could a longer sea route leave a base short of fuel even if each ship carried the same amount?",
+    "sentenceStarters": [
+      "At first ...",
+      "The next change came when ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A ship on the longer route would take more days to reach the base and sail back. It could make fewer trips in a month than a ship on a short route. If the base used fuel each day, the first load might run out before a new one arrived."
+  },
+  "speak": {
+    "partnerTask": "Put the fall of Singapore, the Battle of Midway and the fighting on Okinawa in order. Ask a partner which detail best supports your account.",
+    "independentTask": "Put the fall of Singapore, the Battle of Midway and the fighting on Okinawa in order. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What else would you need to know before comparing two supply routes?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 44."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Singapore · 2  Okinawa · 3  Midway · 4  Pearl Harbor",
+    "alt": "1  Singapore · 2  Okinawa · 3  Midway · 4  Pearl Harbor",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH44.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Columbia University · Pearl Harbor and the Pacific War",
+      "url": "https://afe.easia.columbia.edu/special/japan_1900_power.htm"
+    },
+    {
+      "label": "National Army Museum · The Far East campaign",
+      "url": "https://www.nam.ac.uk/explore/far-east-campaign"
+    },
+    {
+      "label": "National WWII Museum · Battle of Midway",
+      "url": "https://www.nationalww2museum.org/war/topics/battle-of-midway"
+    },
+    {
+      "label": "US Naval History and Heritage Command · Action at Okinawa",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/n/naval-armed-guard-service-in-world-war-ii/action-at-okinawa.html"
+    }
+  ],
+  "sensitiveNotes": [
+    "Keep the focus on geography and transport. Do not ask learners to plan attacks or act out a battle."
+  ],
+  "educatorNotes": [
+    "Mark Hawaii, Malaya, Singapore, Midway and Okinawa on a Pacific map. Compare the two local dates in December. They do not place the landings a full day after the air attack."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

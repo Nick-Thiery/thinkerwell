@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 945 500" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Hong Kong and Macao</title>
+<desc id="desc">1  Macao · 2  Hong Kong · 3  Guangzhou</desc>
+<defs>
+<clipPath id="area">
+<rect width="500" height="500" rx="22"/>
+</clipPath>
+</defs>
+<g clip-path="url(#area)">
+<rect width="500" height="500" fill="#cce9ef"/>
+<path fill="#f3e9cc" stroke="#8c836b" stroke-width="1.4" d="M313,315 304,304 304,301 311,300 318,305 316,312 313,315M231,236 221,227 213,222 210,216 218,216 230,230 231,236M129,400 125,395 124,387 122,384 128,379 130,373 138,374 141,376 133,384 132,397 129,400M113,392 98,394 102,387 113,382 113,392M286,312 267,311 266,308 271,303 292,295 287,303 286,312M497,223 486,227 478,242 464,242 440,228 426,233 416,243 404,247 401,253 396,256 383,255 378,239 370,237 362,245 356,255 357,268 350,268 340,261 330,259 321,267 324,272 323,278 328,281 329,287 324,290 323,296 321,301 304,293 291,289 278,291 274,287 273,282 287,274 288,271 278,268 265,257 255,240 243,230 238,222 234,200 234,192 238,185 225,189 215,195 217,203 215,211 201,215 203,222 214,232 216,241 229,259 229,286 234,293 229,311 205,319 200,321 193,329 178,331 170,313 159,325 156,350 153,354 146,358 134,349 115,361 105,373 94,367 84,358 87,352 85,347 81,344 76,345 80,369 76,374 69,377 55,374 34,363 23,362 21,373 14,381 8,382 2,381 -10,395 -10,-10 510,-10 510,227 497,223"/>
+</g>
+<path d="M26 70L40 20L54 70L40 60Z" fill="#153c4a"/>
+<circle cx="228" cy="314" r="22" fill="#174a61" stroke="white" stroke-width="3"/>
+<text x="228" y="324" text-anchor="middle" fill="white" font-size="28" font-weight="700">1</text>
+<circle cx="546" cy="155" r="21" fill="#174a61"/>
+<text x="546" y="165" fill="white" font-weight="700" font-size="28" text-anchor="middle">1</text>
+<text x="583" y="165" font-size="30" font-weight="600" fill="#183747">Macao</text>
+<circle cx="308" cy="300" r="22" fill="#843d1d" stroke="white" stroke-width="3"/>
+<text x="308" y="310" text-anchor="middle" fill="white" font-size="28" font-weight="700">2</text>
+<circle cx="546" cy="250" r="21" fill="#843d1d"/>
+<text x="546" y="260" fill="white" font-weight="700" font-size="28" text-anchor="middle">2</text>
+<text x="583" y="260" font-size="30" font-weight="600" fill="#183747">Hong Kong</text>
+<circle cx="192" cy="186" r="22" fill="#165c46" stroke="white" stroke-width="3"/>
+<text x="192" y="196" text-anchor="middle" fill="white" font-size="28" font-weight="700">3</text>
+<circle cx="546" cy="345" r="21" fill="#165c46"/>
+<text x="546" y="355" fill="white" font-weight="700" font-size="28" text-anchor="middle">3</text>
+<text x="583" y="355" font-size="30" font-weight="600" fill="#183747">Guangzhou</text>
+</svg>

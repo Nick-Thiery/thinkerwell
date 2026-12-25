@@ -1,0 +1,134 @@
+{
+  "id": "eah-02",
+  "oldId": null,
+  "number": 2,
+  "section": "early-east-asia",
+  "title": "Shang cities and oracle bones",
+  "essentialQuestion": "What can a crack in a bone tell us about a king’s worries?",
+  "learningGoal": "Read a Shang inscription and separate a concern about crops from the outcome.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which find gives us the court’s own words?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Shang cities and oracle bones",
+        "sources": [
+          {
+            "caption": "Anyang",
+            "details": [
+              "Building traces mark a late Shang capital."
+            ]
+          },
+          {
+            "caption": "Fu Hao’s tomb",
+            "details": [
+              "Buried goods show skilled craft work."
+            ]
+          },
+          {
+            "caption": "Oracle bones",
+            "details": [
+              "Two claims ask if Di harmed a crop."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A city beneath the ground",
+        "text": "At Anyang in northern China, marks in the soil trace the outlines of buildings. Some belonged to a capital of the late Shang dynasty. A dynasty is a line of rulers from one family. The Shang ruled from about 1600 to 1046 BCE. In the last centuries of their rule, workers at Anyang made vessels from bronze. They poured hot metal into shaped moulds. Many fine objects went into the tomb of Fu Hao, a member of the royal family. These finds tell us that the court could call on the work of skilled people. To find out what worried that court, we can turn to a different kind of find.",
+        "simpler": "The Shang dynasty ruled from about 1600 to 1046 BCE. A dynasty is a line of rulers. They come from one family. Anyang was a late Shang capital. People there made pots from bronze. They poured hot metal into moulds. Fu Hao belonged to the royal family. Her tomb held fine goods. These finds show the skill of the makers."
+      },
+      {
+        "heading": "A question in two parts",
+        "text": "A diviner used heat to make cracks in an ox bone or a turtle shell. The king or his diviner read the cracks as signs. They sought help over harvests and battles. Some oracle bones still bear words cut into their surface. One translated claim reads, “It is Di who is harming our harvest.” The matching claim says that Di, a powerful spirit, was not harming it. The two lines give us two possible answers to one question. Was Di to blame for trouble with the crop? The court wanted to know. Neither line tells us how much grain the farmers finally brought in.",
+        "simpler": "A diviner used heat to crack bones or shells. The king or diviner read the cracks as signs. They asked about crops and battles. Some bones bear words. One claim says Di was harming the harvest. Di was a powerful spirit. A second claim says Di was not to blame. The court wanted to know which was true. We still lack a count of the grain."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "dynasty",
+        "definition": "A series of rulers from the same family.",
+        "example": "A Shang king belonged to a dynasty."
+      },
+      {
+        "word": "bronze",
+        "definition": "A metal made by mixing copper with another metal, often tin.",
+        "example": "A worker made a bronze pot."
+      },
+      {
+        "word": "diviner",
+        "definition": "A person who looks for answers in signs.",
+        "example": "A diviner studied cracks in a bone."
+      },
+      {
+        "word": "harvest",
+        "definition": "The crop that people gather when it is ready.",
+        "example": "A poor harvest could mean less grain."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "What did the court want to know, and what is missing from the two claims?",
+    "sentenceStarters": [
+      "The source tells us ...",
+      "It leaves open the question of ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The court asked if Di was harming the harvest. The two claims give opposite answers. We cannot tell how much grain the farmers gathered. To answer that question we would need a different kind of record, such as a list of grain collected after the harvest."
+  },
+  "speak": {
+    "partnerTask": "Restate the two claims as a single question and describe who wanted an answer. Ask a partner which detail best supports your account.",
+    "independentTask": "Restate the two claims as a single question and describe who wanted an answer. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What might you learn from a list of grain stores that the bone cannot tell you?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 2."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Anyang",
+    "alt": "1  Anyang",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH02.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "UNESCO · Yin Xu at Anyang",
+      "url": "https://whc.unesco.org/en/list/1114/"
+    },
+    {
+      "label": "Columbia University · Oracle-bone inscriptions of the late Shang dynasty",
+      "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-oracle-bone-general.htm"
+    },
+    {
+      "label": "UNESCO · Chinese oracle-bone inscriptions",
+      "url": "https://www.unesco.org/en/memory-world/chinese-oracle-bone-inscriptions"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use the paired statements numbered 22A and 22B in the Columbia reading. Let pupils describe how the court sought answers without asking them to judge a belief."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

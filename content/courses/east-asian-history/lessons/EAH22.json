@@ -1,0 +1,134 @@
+{
+  "id": "eah-22",
+  "oldId": null,
+  "number": 22,
+  "section": "ming-and-joseon",
+  "title": "Joseon Korea and King Sejong",
+  "essentialQuestion": "How could a new alphabet help people write words they already knew?",
+  "learningGoal": "Explain the problem Sejong described and show how letters fit into a block.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which clue shows how the new script works?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Joseon Korea and King Sejong",
+        "sources": [
+          {
+            "caption": "1392",
+            "details": [
+              "Yi Seong-gye became king of a new dynasty."
+            ]
+          },
+          {
+            "caption": "1446",
+            "details": [
+              "Sejong presented the alphabet to the public."
+            ]
+          },
+          {
+            "caption": "한",
+            "details": [
+              "Three letters fit in a single block."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A king explains his aim",
+        "text": "The Joseon dynasty replaced Goryeo in 1392, when a military leader called Yi Seong-gye became king. He moved the capital to Hanyang, the site of Seoul today. At court, scholars wrote important texts in classical Chinese. Writing this way took years of study. A person who spoke Korean well might still find it hard to put a message on paper. King Sejong, the fourth Joseon king, developed a new alphabet in 1443. In 1446 he published a book to explain it. The introduction to his book describes a particular difficulty for ordinary people. In this account, the sounds of Korean differ from those of Chinese, so people struggle to express their ideas in writing. The king wanted letters they could learn with ease.",
+        "simpler": "In 1392 Yi Seong-gye became king. He set up the Joseon dynasty. His new capital was Hanyang. Today this is Seoul. At court, people wrote in a form of Chinese. It took years to learn. King Sejong saw a problem. People spoke Korean. Many could not write what they wanted to say. He wanted to give them letters they could learn with ease."
+      },
+      {
+        "heading": "Look inside a block",
+        "text": "The alphabet is now called Hangul. Consider the arrangement of the letters in the Korean name for the alphabet, 한글. The name contains two separate blocks, one for each syllable, or beat of sound. Look at the first block, 한. The sign on the left stands for h. The mark on its right gives the sound a. The letter below them adds n. Together they spell han. A reader can find the same letters in other words. The king's book tells us why he wanted a new script. To learn who used it, we would need other evidence, such as letters sent between people.",
+        "simpler": "The king developed an alphabet in 1443. In 1446 he shared it in a book. We call it Hangul. Look at its name, 한글. It has two blocks. Each block is one beat of sound, or syllable. The first block is 한. Look for h on the left. Next to it is a. Below them is n. The three letters spell han. The king told us his aim. Old letters between friends could show who used the script."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "alphabet",
+        "definition": "A set of letters used to write a language.",
+        "example": "Hangul is an alphabet."
+      },
+      {
+        "word": "syllable",
+        "definition": "One beat of sound in a word.",
+        "example": "The name Hangul has two syllables."
+      },
+      {
+        "word": "block",
+        "definition": "A group of letters that fit together in one space.",
+        "example": "One block spells han."
+      },
+      {
+        "word": "script",
+        "definition": "A system of marks for writing.",
+        "example": "People used the new script to write Korean."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "What problem did Sejong want to solve, and how did his letters help?",
+    "sentenceStarters": [
+      "The source tells us ...",
+      "It leaves open the question of ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Many people could speak Korean but found it hard to write their words in the script used at court. Sejong wanted to make it easier for people to put their own thoughts on paper. In Hangul, a writer could take letters for sounds and join them into a block like han."
+  },
+  "speak": {
+    "partnerTask": "Show where the three sounds in han fit in one block, or describe their positions. Ask a partner which detail best supports your account.",
+    "independentTask": "Show where the three sounds in han fit in one block, or describe their positions. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could a letter written by a shopkeeper tell us that the king’s book cannot?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 22."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "1392. Yi Seong-gye became king of a new dynasty. 1446. Sejong presented the alphabet to the public. 한. Three letters fit in a single block.",
+    "alt": "1392. Yi Seong-gye became king of a new dynasty. 1446. Sejong presented the alphabet to the public. 한. Three letters fit in a single block.",
+    "caption": "How could a new alphabet help people write words they already knew?",
+    "src": "visuals/EAH22.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "The Met · Art of the Korean Renaissance",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Art_of_the_Korean_Renaissance_1400_1600.pdf#page=78"
+    },
+    {
+      "label": "MIT · Hangul syllable blocks",
+      "url": "https://web.mit.edu/pennjam/korean/handouts/01_hangul_handout.pdf#page=1"
+    },
+    {
+      "label": "UNESCO · Hunminjeongum manuscript",
+      "url": "https://www.unesco.org/en/memory-world/hunminjeongum-manuscript"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Tap out two beats for Han and gul. Accept a spoken account if the Korean letters are missing on a device. The preface is paraphrased here."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "id": "eah-19",
+  "oldId": null,
+  "number": 19,
+  "section": "song-and-yuan",
+  "title": "Two fleets sail for Japan",
+  "essentialQuestion": "Can a storm alone explain why two invasions failed?",
+  "learningGoal": "Use the order of fighting, building and bad weather to test an explanation.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which defence could affect the second landing but not the first?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Two fleets sail for Japan",
+        "sources": [
+          {
+            "caption": "1274",
+            "details": [
+              "A fleet crosses from Korea to Kyushu."
+            ]
+          },
+          {
+            "caption": "Between attacks",
+            "details": [
+              "Defenders build a wall at Hakata Bay."
+            ]
+          },
+          {
+            "caption": "1281",
+            "details": [
+              "A storm wrecks ships after fighting has begun."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Across the strait in 1274",
+        "text": "The Mongol ruler Kublai Khan wanted Japan to accept his authority. When the government in Kamakura refused, he sent an invasion fleet from Korea in 1274. The ships crossed the strait towards Kyushu, the large island in south-west Japan. The invaders landed near Hakata Bay and faced warriors sent to defend the coast. One of those warriors was Takezaki Suenaga. He later ordered a set of painted scrolls telling the story of his part in the fighting. The invaders withdrew to their ships and left. Accounts differ over how much the wind affected this first retreat. A picture of a warrior in battle can show the danger on land without settling what happened at sea.",
+        "simpler": "Kublai Khan wanted Japan to accept his rule. Japan refused. In 1274 he sent a fleet from Korea. The ships crossed a strait to Kyushu. Troops landed near Hakata Bay. Takezaki Suenaga helped defend the coast. He later had scrolls painted about the fighting. The troops left. How much did wind affect their retreat? Historians disagree."
+      },
+      {
+        "heading": "A wall and a storm in 1281",
+        "text": "Before the next attack, defenders built a stone wall along parts of Hakata Bay. In 1281 one force sailed from Korea and another from southern China. The plan depended on the two forces meeting. The wall and the defenders made landing difficult. Warriors also attacked the invaders at sea. Each day that troops stayed aboard meant more food and water used up, far from the ports where supplies could be replaced. Then a typhoon struck, wrecking many ships. The storm helps explain the losses. To explain why so many troops were still at sea when it hit, we also need to look at the defence.",
+        "simpler": "Defenders built a wall at Hakata Bay. In 1281 ships came from Korea and southern China. The two groups had to meet. The wall made it hard to land. Warriors also fought at sea. Troops on ships still needed food and water. A typhoon struck. It wrecked many ships. The fighting had begun well before the storm. Both mattered to the result."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "fleet",
+        "definition": "A group of ships travelling or working together.",
+        "example": "A fleet set out from Korea."
+      },
+      {
+        "word": "strait",
+        "definition": "A narrow stretch of water between two lands.",
+        "example": "The ships crossed a strait."
+      },
+      {
+        "word": "retreat",
+        "definition": "A move away from a fight.",
+        "example": "The first attack ended in retreat."
+      },
+      {
+        "word": "typhoon",
+        "definition": "A powerful tropical storm in the western Pacific.",
+        "example": "A typhoon damaged the ships."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Why would a history of the second invasion need to describe events before the typhoon?",
+    "sentenceStarters": [
+      "At first ...",
+      "The next change came when ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The wall made it hard for troops to land at Hakata Bay. The defenders also fought at sea. While the invaders waited on their ships they kept using up supplies. The typhoon wrecked many ships, but the fighting and the wall help explain why so many troops were still on the water."
+  },
+  "speak": {
+    "partnerTask": "Trace the two routes towards Kyushu in 1281 and describe one problem a delay would cause. Ask a partner which detail best supports your account.",
+    "independentTask": "Trace the two routes towards Kyushu in 1281 and describe one problem a delay would cause. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What might Suenaga choose to show if he wanted others to know about his own service?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 19."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Happo · 2  Tsushima · 3  Hakata · 4  Ningbo",
+    "alt": "1  Happo · 2  Tsushima · 3  Hakata · 4  Ningbo",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH19.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Princeton University · Scrolls and maps of the invasions",
+      "url": "https://digital.princeton.edu/mongol-invasions/"
+    },
+    {
+      "label": "University of Colorado Boulder · Assessing the invasion accounts",
+      "url": "https://www.colorado.edu/ptea-curriculum/media/106#page=8"
+    },
+    {
+      "label": "Cambridge University Press · Naval power of the Yuan dynasty",
+      "url": "https://www.cambridge.org/core/books/abs/sea-in-history-the-medieval-world/naval-power-of-the-yuan-dynasty/2A2D97633E7F9594800AFBA3183E4ACE"
+    }
+  ],
+  "sensitiveNotes": [
+    "Keep the discussion on the historical evidence. Learners can use dates and place names instead of describing violence. Do not ask for personal experiences."
+  ],
+  "educatorNotes": [
+    "Use the non-graphic route description. The scrolls were commissioned by a participant and later altered. Do not assume an equally decisive storm in both attacks."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}
