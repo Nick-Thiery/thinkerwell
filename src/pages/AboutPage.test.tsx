@@ -96,7 +96,7 @@ describe('AboutPage', () => {
     expect(screen.queryByRole('button', { name: 'Watch the video' })).not.toBeInTheDocument();
     // The written version and the data it uses stay one quiet line away.
     expect(screen.getByRole('button', { name: 'Read instead' })).toBeVisible();
-    expect(screen.getByText('Uses about 9 MB of data.')).toBeInTheDocument();
+    expect(screen.getByText('Uses about 8 MB of data.')).toBeInTheDocument();
     expect(container.querySelector('video')).toBeNull();
   });
 

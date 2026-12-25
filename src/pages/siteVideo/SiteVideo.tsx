@@ -60,6 +60,20 @@ function focusIsHere(root: HTMLElement | null): boolean {
   return !active || active === document.body || Boolean(root?.contains(active));
 }
 
+/**
+ * The picture under the play button: a still from the video, a small file
+ * of its own (under 25 kB, never precached, fetched only as it scrolls near).
+ * Offline, or if it can't load, the mascot the site already has.
+ */
+function Poster({ src }: { src: string }) {
+  const [failed, setFailed] = useState(false);
+  return failed ? (
+    <img className="tw-sitevideo-mascot" src={MASCOT_SRC} alt="" width={422} height={423} />
+  ) : (
+    <img className="tw-sitevideo-still" src={src} alt="" width={800} height={450} loading="lazy" decoding="async" onError={() => setFailed(true)} />
+  );
+}
+
 export interface SiteVideoProps {
   video: SiteVideoId;
   /** 'secondary' where the page already has its one ink primary button. */
@@ -75,6 +89,13 @@ export interface SiteVideoProps {
    * the written version is still one tap away.
    */
   compact?: boolean;
+  /**
+   * compact, with the title over the picture and one line about it under the
+   * title: for several videos in a row (./SiteVideoRow.tsx). With Save data on
+   * or offline it stays small, with "Read instead", rather than opening the
+   * whole written version of every video on the page.
+   */
+  titled?: boolean;
 }
 
 /**
@@ -82,7 +103,7 @@ export interface SiteVideoProps {
  * with the same promises as a lesson's Watch step (CLAUDE.md):
  *
  * - Nothing of the video downloads until "Watch the video" is tapped; the
- *   poster is drawn here from the mascot already on the site. The tap
+ *   poster is a small still of its own (Poster above). The tap
  *   starts it (it never plays by itself), with captions on: the page's
  *   language's subtitles where there are some (Indonesian), else English.
  * - "Read instead" shows what the video says, in the reader's language.
@@ -95,8 +116,9 @@ export interface SiteVideoProps {
  *   costs nothing to anyone who doesn't watch it. Its words are in the
  *   offline copy with this code, so "Read instead" works offline.
  */
-export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, headingLevel = 3, compact = false }: SiteVideoProps) {
+export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, headingLevel = 3, compact = false, titled = false }: SiteVideoProps) {
   const WrittenHeading = headingLevel === 2 ? 'h2' : 'h3';
+  const TitleHeading = WrittenHeading;
   // The videos' words (`siteVideo` in en.json and id.json) load with this
   // code, not with the app (src/i18n/lazyGroups.ts): a first visit to the
   // home page never downloads the transcripts.
@@ -106,8 +128,8 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
   const video = SITE_VIDEOS[id];
   const title = t(video.title);
 
-  const [view, setView] = useState<View>(() => (deviceIsOffline() ? 'written' : 'poster'));
-  const [reason, setReason] = useState<WrittenReason | null>(() => (deviceIsOffline() ? 'offline' : null));
+  const [view, setView] = useState<View>(() => (deviceIsOffline() && !titled ? 'written' : 'poster'));
+  const [reason, setReason] = useState<WrittenReason | null>(() => (deviceIsOffline() && !titled ? 'offline' : null));
   /** Bumped on every tap of Watch, so a retry makes a fresh player and a fresh timer. */
   const [attempt, setAttempt] = useState(0);
   const [loaded, setLoaded] = useState(false);
@@ -120,7 +142,7 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
   const writtenId = useId();
 
   // Save data can't be overridden here: no player, whatever the state says.
-  const shownView: View = saveData ? 'written' : view;
+  const shownView: View = saveData ? (titled && view !== 'written' ? 'poster' : 'written') : view;
   const shownReason: WrittenReason | null = saveData ? 'save-data' : reason;
 
   // Move focus after the view changes, so it never sits on a removed button.
@@ -278,10 +300,17 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
         </div>
       ) : compact ? (
         <div className="tw-sitevideo-compact">
-          <div className="tw-sitevideo-frame">
+          {titled ? (
+            <>
+              <TitleHeading className="tw-sitevideo-row-title">{title}</TitleHeading>
+              <p className="tw-sitevideo-row-blurb">{t(video.blurb)}</p>
+            </>
+          ) : null}
+          {/* With Save data on (only `titled` gets here then) the picture would offer a video that isn't there. */}
+          {saveData ? null : <div className="tw-sitevideo-frame">
             {player ?? (
               <button type="button" className="tw-sitevideo-poster" onClick={watchVideo} aria-label={t('siteVideo.playLabel', { title })}>
-                <img className="tw-sitevideo-mascot" src={MASCOT_SRC} alt="" width={422} height={423} />
+                <Poster src={video.poster} />
                 <span className="tw-video-play" aria-hidden="true">
                   <Icon name="Play" size={34} />
                 </span>
@@ -292,7 +321,7 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
                 </span>
               </button>
             )}
-          </div>
+          </div>}
           <div className="tw-sitevideo-quiet">
             <button type="button" className="tw-sitevideo-link" onClick={readInstead}>
               <Icon name="BookOpen" size={20} />
@@ -304,7 +333,7 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
                 {t('siteVideo.closeVideo')}
               </button>
             ) : (
-              <span className="small tw-sitevideo-data">{t('siteVideo.dataUse', { mb: video.megabytes })}</span>
+              <span className="small tw-sitevideo-data">{saveData ? t('siteVideo.saveDataTitle') : t('siteVideo.dataUse', { mb: video.megabytes })}</span>
             )}
           </div>
           {/* The video is in English; say so when the page isn't. */}
@@ -321,7 +350,7 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
           onWatch={watchVideo}
           onReadInstead={readInstead}
           watching={shownView === 'player'}
-          posterArt={<img className="tw-sitevideo-mascot" src={MASCOT_SRC} alt="" width={422} height={423} />}
+          posterArt={<Poster src={video.poster} />}
           player={player ?? undefined}
           actions={
             shownView === 'player' ? (

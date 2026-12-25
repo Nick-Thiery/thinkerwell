@@ -26,12 +26,13 @@ describe('EducatorsPage', () => {
     expect(document.querySelector('a[href^="#"]')).toBeNull();
   });
 
-  it('is a short start page: running a session, materials, this device, resources for a group, then questions', () => {
+  it('is a short start page: running a session, short videos, materials, this device, resources for a group, then questions', () => {
     renderAt();
     const order = screen.getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent);
     expect(order).toEqual([
       'What you need',
       'Run a session',
+      'Short videos',
       'Teaching materials',
       'On this device',
       'Resources for your group',
@@ -43,7 +44,7 @@ describe('EducatorsPage', () => {
     expect(screen.queryAllByRole('link', { name: /^Teacher guide for Lesson/ })).toHaveLength(0);
   });
 
-  it('says how to run a session in three short steps, with the overview video folded away', () => {
+  it('says how to run a session in three short steps', () => {
     renderAt();
     const how = screen.getByRole('region', { name: 'Run a session' });
     expect(within(how).getAllByRole('listitem').map((item) => item.querySelector('.h3')?.textContent)).toEqual([
@@ -51,8 +52,15 @@ describe('EducatorsPage', () => {
       'Read, respond and discuss',
       'Reflect together',
     ]);
-    const fold = within(how).getByText('Watch a one-minute overview (optional)').closest('details')!;
-    expect(fold).not.toHaveAttribute('open');
+  });
+
+  it('offers three short videos, each with a written version, and downloads none of them', () => {
+    renderAt();
+    const row = screen.getByRole('region', { name: 'Short videos' });
+    expect(within(row).getAllByRole('heading', { level: 3 }).map((title) => title.textContent)).toEqual(['Run a session', 'Follow your class online', 'A tutor on the device']);
+    expect(within(row).getAllByRole('button', { name: /^Play the video: / })).toHaveLength(3);
+    expect(within(row).getAllByRole('button', { name: 'Read instead' })).toHaveLength(3);
+    expect(document.querySelector('video')).toBeNull();
   });
 
   it('links the teaching materials and the tools for this device', () => {

@@ -17,8 +17,7 @@ import { Button, Icon, type IconName } from '../components/ds';
 import { useContent } from '../content/useContent';
 import { useI18n } from '../i18n';
 import './EducatorsPage.css';
-import { LessonDisclosure } from './lesson/LessonDisclosure';
-import { SiteVideo } from './siteVideo/SiteVideo';
+import { SiteVideoRow } from './siteVideo/SiteVideoRow';
 
 /**
  * For educators (docs/screens/Educators.dc.html), a short start page
@@ -157,11 +156,9 @@ export function EducatorsPage() {
             <span>{t('pages.educators.step3Body')}</span>
           </li>
         </ol>
-        {/* "Run a session", shown in about a minute: folded away, and nothing downloads before the tap. */}
-        <LessonDisclosure icon="Play" summary={t('pages.educators.overview')} className="tw-edu-fold">
-          <SiteVideo video="session" watchVariant="secondary" wide />
-        </LessonDisclosure>
       </section>
+
+      <SiteVideoRow videos={['session', 'online', 'tutor']} className="tw-edu-section" />
 
       <div className="tw-edu-cards">
         <section aria-labelledby="materials-title" className="tw-edu-card">

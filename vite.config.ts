@@ -884,6 +884,8 @@ function offline(): Plugin[] {
         'images/thinkerwell-mascot-yellow-background.png',
         'social-card.png',
         'images/partner-*.png',
+        // Stills from Thinkerwell's own videos: only on pages that offer them, and the mascot stands in offline.
+        'images/posters/**',
         ...languagePrecacheIgnores(messageFileCodes()),
         // Preview courses: only devices that turned one on load it (src/courses/build.ts).
         ...PREVIEW_PRECACHE_IGNORES,

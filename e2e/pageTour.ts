@@ -66,6 +66,8 @@ export async function settle(page: Page): Promise<void> {
     await Promise.all(
       Array.from(document.images)
         .filter((img) => !img.complete)
+        // A picture that loads only as it scrolls near (a video's still) would never finish down the page: ask for it now.
+        .map((img) => Object.assign(img, { loading: 'eager' }))
         .map((img) => new Promise((resolve) => img.addEventListener('load', resolve, { once: true }))),
     );
   });

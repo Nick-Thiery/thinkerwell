@@ -18,6 +18,16 @@
   display: block;
 }
 
+/* A still from the video fills the frame, under the play button. */
+.tw-sitevideo-still {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .tw-sitevideo .tw-video-player video {
   position: absolute;
   inset: 0;
@@ -247,4 +257,58 @@
 .tw-sitevideo-compact-note {
   margin: 0;
   padding-inline: var(--space-1);
+}
+
+/* A few videos side by side ("Short videos"): one column on a phone. */
+.tw-sitevideo-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+.tw-sitevideo-section > p {
+  margin: 0;
+}
+
+.tw-sitevideo-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--space-6) var(--space-5);
+  margin-block-start: var(--space-3);
+}
+
+/* One being read takes the whole width, so its lines stay easy to read. */
+.tw-sitevideo-row > .tw-sitevideo:has(.tw-sitevideo-written) {
+  grid-column: 1 / -1;
+}
+
+/* Pictures line up along the row, however long each title is. */
+.tw-sitevideo-row .tw-sitevideo-compact {
+  block-size: 100%;
+}
+
+.tw-sitevideo-row .tw-sitevideo-row-blurb {
+  flex: 1;
+}
+
+.tw-sitevideo-row-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+
+.tw-sitevideo-row-blurb {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+@media print {
+  .tw-sitevideo-section {
+    display: none;
+  }
 }
