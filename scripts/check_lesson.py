@@ -99,6 +99,8 @@ def learner_strings(L):
         out.append(("check question", c.get("question", "")))
         for o in c.get("options", []) or []:
             out.append(("check feedback", o.get("feedback", "")))
+        for x in c.get("hints", []) or []:
+            out.append(("check hint", x))
     w = L.get("write", {})
     out.append(("write prompt", w.get("prompt", "")))
     out.append(("write example", w.get("example", "")))
@@ -222,6 +224,33 @@ def train_model_errors(a):
         n = len(r.get("test") or [])
         if exp.get("of") != n or exp.get("right") != n - len(wrong) or exp.get("wrong") != wrong:
             errs.append(f'activity round "{r.get("id")}" expects {exp.get("right")} of {exp.get("of")}, but the model gets {n - len(wrong)} of {n} (wrong: {", ".join(wrong) or "none"})')
+    return errs
+
+
+def hint_errors(i, c, parts):
+    """A choice question's "Give me a hint": two short steps, neither with the right answer in it, and the part to read again."""
+    hints = c.get("hints")
+    if hints is None:
+        return ["checks[%d]: hintPart without hints" % i] if "hintPart" in c else []
+    errs = []
+    if not isinstance(hints, list) or len(hints) != 2:
+        return [f"checks[{i}].hints: need exactly 2, found {len(hints) if isinstance(hints, list) else hints!r}"]
+    if c.get("hintPart") not in range(1, parts + 1):
+        errs.append(f"checks[{i}].hintPart must be one of the lesson's {parts} reading parts")
+    right = [o.get("text", "") for o in c.get("options") or [] if o.get("correct") is True]
+    # The right answer's words that no other option and not the question itself uses: a hint must not say most of them.
+    shared = {w.lower() for w in words(c.get("question", ""))}
+    for o in c.get("options") or []:
+        if o.get("correct") is not True:
+            shared |= {w.lower() for w in words(o.get("text", ""))}
+    telling = {w.lower() for r in right for w in words(r) if len(w) > 3} - shared
+    for j, x in enumerate(hints):
+        n = len(words(x))
+        if not 5 <= n <= 30:
+            errs.append(f"checks[{i}].hints[{j}] is {n} words (need 5–30)")
+        said = telling & {w.lower() for w in words(x)}
+        if any(r.strip(" .").lower() in x.lower() for r in right) or (len(telling) > 1 and len(said) > len(telling) / 2):
+            errs.append(f"checks[{i}].hints[{j}] gives the answer away: {', '.join(sorted(said)) or right[0]}")
     return errs
 
 
@@ -412,6 +441,7 @@ def check(path):
                     warns.append(f'checks[{i}] correct feedback should start "Yes."')
                 elif not o.get("correct") and not fb.startswith("Not quite."):
                     warns.append(f'checks[{i}].options[{j}] wrong feedback should start "Not quite."')
+            errs += hint_errors(i, c, len(secs))
             if re.search(r"\bnot\b", c.get("question", ""), re.I) and re.search(r"\bNOT\b|which .* not", c.get("question", ""), re.I):
                 warns.append(f"checks[{i}]: avoid negative questions")
         elif c.get("type") == "think":

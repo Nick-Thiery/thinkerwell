@@ -134,7 +134,12 @@
             "correct": false,
             "feedback": "Not quite. A notebook is a thing you can touch, so it is a good. Look for useful work a person does."
           }
-        ]
+        ],
+        "hints": [
+          "You can touch a good. A service is work that a person does for you.",
+          "For each answer, ask: could I put this in a bag?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -156,7 +161,12 @@
             "correct": false,
             "feedback": "Not quite. Leo wanted to swap his fish. Read the part about Leo again. What did the rice seller want?"
           }
-        ]
+        ],
+        "hints": [
+          "In barter, two people swap. What must be true for both of them?",
+          "You know what Leo wanted. Now think about the other person."
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

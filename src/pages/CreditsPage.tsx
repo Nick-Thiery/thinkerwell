@@ -17,7 +17,7 @@
  * It reads the lessons (useContent), so it lives in the teacher pages'
  * chunk with the teacher guides, which read them too.
  */
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useFullPageTitle } from '../app/usePageTitle';
 import { Icon, type IconName } from '../components/ds';
 import { getLesson } from '../content';
@@ -29,7 +29,8 @@ import { useCourseCredits, useCourseOutlines } from '../content/outline';
 import type { CreditedPicture, CreditPictureRecord, CreditSource, CreditVideo } from '../content/outlineTypes';
 import type { ApprovedLocalVideo } from '../content/schema';
 import { useContent } from '../content/useContent';
-import { useI18n, type MessageKey } from '../i18n';
+import { useI18n, withWords, type MessageKey } from '../i18n';
+import words from 'virtual:thinkerwell/messages/creditsPage';
 import { LOCALES, readyLocales } from '../i18n/locales';
 import './CreditsPage.css';
 import { SECTION_ICONS } from './course/sectionIcons';
@@ -40,12 +41,13 @@ const UN_SDG_URL = 'https://www.un.org/sustainabledevelopment';
 const OFL_URL = 'https://openfontlicense.org';
 
 const FONT_KEYS: readonly MessageKey[] = [
-  'pages.credits.fontFunnel',
-  'pages.credits.fontAtkinson',
-  'pages.credits.fontEczar',
-  'pages.credits.fontVazirmatn',
-  'pages.credits.fontBeVietnam',
-  'pages.credits.fontSarabun',
+  'creditsPage.fontFunnel',
+  'creditsPage.fontAtkinson',
+  'creditsPage.fontEczar',
+  'creditsPage.fontVazirmatn',
+  'creditsPage.fontBeVietnam',
+  'creditsPage.fontSarabun',
+  'creditsPage.fontNotoKhmer',
 ];
 
 /** The open-source libraries that reach the browser (package.json; licences from each package). */
@@ -67,21 +69,21 @@ const SOFTWARE: ReadonlyArray<{ name: string; licence: string; url: string }> = 
  */
 const VOICES = [
   {
-    key: 'pages.credits.voiceEnglish',
+    key: 'creditsPage.voiceEnglish',
     model: 'Kokoro-82M',
     url: 'https://huggingface.co/hexgrad/Kokoro-82M',
     licence: 'Apache License 2.0',
     licenceUrl: 'https://www.apache.org/licenses/LICENSE-2.0',
   },
   {
-    key: 'pages.credits.voiceIndonesian',
+    key: 'creditsPage.voiceIndonesian',
     model: 'MMS-TTS (facebook/mms-tts-ind)',
     url: 'https://huggingface.co/facebook/mms-tts-ind',
     licence: 'Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)',
     licenceUrl: 'https://creativecommons.org/licenses/by-nc/4.0/',
   },
   {
-    key: 'pages.credits.voiceMalay',
+    key: 'creditsPage.voiceMalay',
     model: 'MMS-TTS (facebook/mms-tts-zlm)',
     url: 'https://huggingface.co/facebook/mms-tts-zlm',
     licence: 'Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)',
@@ -90,7 +92,7 @@ const VOICES = [
   {
     // VieNeu-TTS v3 Turbo, its codec (MOSS Audio Tokenizer Nano) and sea-g2p
     // are all Apache-2.0, which asks for the licence and the origin to be kept.
-    key: 'pages.credits.voiceVietnamese',
+    key: 'creditsPage.voiceVietnamese',
     model: 'VieNeu-TTS v3 Turbo',
     url: 'https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo',
     licence: 'Apache License 2.0',
@@ -98,18 +100,32 @@ const VOICES = [
   },
   {
     // MakHam (Kokoro-82M retrained for Thai) and PyThaiTTS, both Apache-2.0.
-    key: 'pages.credits.voiceThai',
+    key: 'creditsPage.voiceThai',
     model: 'MakHam (Kokoro-82M Thai)',
     url: 'https://huggingface.co/pythainlp/MakHamTTS',
     licence: 'Apache License 2.0',
     licenceUrl: 'https://www.apache.org/licenses/LICENSE-2.0',
   },
+  {
+    // The voice and the DDD-Cambodia recordings it was trained on are both CC BY-SA 4.0, which asks for credit.
+    key: 'creditsPage.voiceKhmer',
+    model: 'khmer-tts-female-v2',
+    url: 'https://huggingface.co/sengtha/khmer-tts-female-v2',
+    licence: 'Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)',
+    licenceUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  },
 ] as const satisfies ReadonlyArray<{ key: MessageKey; model: string; url: string; licence: string; licenceUrl: string }>;
 
 const SECTIONS = ['sources', 'videos', 'pictures', 'fonts', 'software', 'voices', 'translation'] as const;
 
+/** The page's own words, loaded with it (src/i18n/lazyGroups.ts), under the app's. */
+function useCreditsWords() {
+  const parent = useI18n();
+  return useMemo(() => withWords(parent, words), [parent]);
+}
+
 function ExternalLink({ href, children }: { href: string; children: ReactNode }) {
-  const { t } = useI18n();
+  const { t } = useCreditsWords();
   return (
     <a href={href} target="_blank" rel="noreferrer">
       {children}
@@ -198,7 +214,7 @@ interface CreditsCourse {
  * section with none, too.
  */
 function CourseTree({ course, kind, render }: { course: CreditsCourse; kind: 'sources' | 'videos' | 'pictures'; render: (lesson: CreditsLesson) => ReactNode }) {
-  const { t } = useI18n();
+  const { t } = useCreditsWords();
   const sections = course.sections
     .map((section) => ({ section, items: section.lessons.map((lesson) => ({ lesson, node: render(lesson) })).filter((item) => item.node !== null) }))
     .filter((entry) => entry.items.length > 0);
@@ -242,14 +258,14 @@ function CourseTree({ course, kind, render }: { course: CreditsCourse; kind: 'so
 
 /** One picture's credit: who made it, when, where it is held, its licence and what was changed. */
 function PictureCreditLine({ record }: { record: CreditPictureRecord }) {
-  const { t, tx, englishLang } = useI18n();
-  const slot = t(record.slot === 'visual' ? 'pages.credits.pictureFirst' : 'pages.credits.pictureSecond');
+  const { t, tx, englishLang } = useCreditsWords();
+  const slot = t(record.slot === 'visual' ? 'creditsPage.pictureFirst' : 'creditsPage.pictureSecond');
   const credit: CreditedPicture | null = record.credit;
-  if (!credit) return <li>{t('pages.credits.pictureOriginal', { slot })}</li>;
+  if (!credit) return <li>{t('creditsPage.pictureOriginal', { slot })}</li>;
   return (
     <li className="tw-credits-picture">
       <span>
-        {tx('pages.credits.pictureWork', {
+        {tx('creditsPage.pictureWork', {
           slot,
           title: <span {...englishLang}>{credit.title}</span>,
           creator: <span {...englishLang}>{credit.creator}</span>,
@@ -257,11 +273,11 @@ function PictureCreditLine({ record }: { record: CreditPictureRecord }) {
         })}
       </span>
       {credit.institution ? (
-        <span className="small tw-credits-muted">{tx('pages.credits.pictureHeldBy', { institution: <span {...englishLang}>{credit.institution}</span> })}</span>
+        <span className="small tw-credits-muted">{tx('creditsPage.pictureHeldBy', { institution: <span {...englishLang}>{credit.institution}</span> })}</span>
       ) : null}
-      <ExternalLink href={credit.sourceUrl}>{t('pages.credits.pictureRecord')}</ExternalLink>
+      <ExternalLink href={credit.sourceUrl}>{t('creditsPage.pictureRecord')}</ExternalLink>
       <span className="small">
-        {tx('pages.credits.pictureLicence', {
+        {tx('creditsPage.pictureLicence', {
           licence: credit.licenceUrl ? (
             <ExternalLink href={credit.licenceUrl}>
               <span {...englishLang}>{credit.licence}</span>
@@ -271,18 +287,18 @@ function PictureCreditLine({ record }: { record: CreditPictureRecord }) {
           ),
         })}
       </span>
-      <span className="small tw-credits-muted">{tx('pages.credits.pictureChanges', { changes: <span {...englishLang}>{credit.changes}</span> })}</span>
+      <span className="small tw-credits-muted">{tx('creditsPage.pictureChanges', { changes: <span {...englishLang}>{credit.changes}</span> })}</span>
     </li>
   );
 }
 
 export function CreditsPage() {
-  const { t, tx, contentLang, contentLocale, englishLang } = useI18n();
+  const { t, tx, contentLang, contentLocale, englishLang } = useCreditsWords();
   const content = useContent();
   const { credits, failed: creditsFailed } = useCourseCredits();
   const { outlines } = useCourseOutlines();
   const localVideoLists = useLocalVideoLists();
-  const title = t('pages.credits.title');
+  const title = t('creditsPage.title');
   useFullPageTitle(t('seo.credits.title'));
 
   const rangeOf = (numbers: readonly number[]): string => {
@@ -355,7 +371,7 @@ export function CreditsPage() {
     : [];
   const courses = [ourWorld, ...others];
 
-  const lessonHeading = (lesson: CreditsLesson) => <h4 className="tw-credits-lesson-heading">{tx('pages.credits.lessonHeading', { number: lesson.number, title: lesson.title })}</h4>;
+  const lessonHeading = (lesson: CreditsLesson) => <h4 className="tw-credits-lesson-heading">{tx('creditsPage.lessonHeading', { number: lesson.number, title: lesson.title })}</h4>;
 
   return (
     <div className="tw-credits-page">
@@ -363,19 +379,19 @@ export function CreditsPage() {
         <h1 className="h1" tabIndex={-1}>
           {title}
         </h1>
-        <p className="body-lg">{t('pages.credits.intro')}</p>
+        <p className="body-lg">{t('creditsPage.intro')}</p>
         <nav aria-labelledby="credits-contents" className="tw-credits-contents">
           <h2 id="credits-contents" className="eyebrow">
-            {t('pages.credits.contents')}
+            {t('creditsPage.contents')}
           </h2>
           <ul role="list">
             {SECTIONS.map((id) => (
               <li key={id}>
-                <a href={`#credits-${id}`}>{t(`pages.credits.${id}Title`)}</a>
+                <a href={`#credits-${id}`}>{t(`creditsPage.${id}Title`)}</a>
               </li>
             ))}
           </ul>
-          <h3 className="eyebrow tw-credits-contents-courses">{t('pages.credits.coursesContents')}</h3>
+          <h3 className="eyebrow tw-credits-contents-courses">{t('creditsPage.coursesContents')}</h3>
           <ul role="list">
             {COURSES.filter((course) => course.id === DEFAULT_COURSE_ID || course.open).map((course) => {
               const found = courses.find((c) => c.id === course.id);
@@ -393,9 +409,9 @@ export function CreditsPage() {
 
       <section aria-labelledby="credits-sources" className="tw-credits-card">
         <h2 id="credits-sources" className="h2">
-          {t('pages.credits.sourcesTitle')}
+          {t('creditsPage.sourcesTitle')}
         </h2>
-        <p>{t('pages.credits.sourcesBody')}</p>
+        <p>{t('creditsPage.sourcesBody')}</p>
         {courses.map((course) => (
           <CourseTree
             key={course.id}
@@ -425,9 +441,9 @@ export function CreditsPage() {
 
       <section aria-labelledby="credits-videos" className="tw-credits-card">
         <h2 id="credits-videos" className="h2">
-          {t('pages.credits.videosTitle')}
+          {t('creditsPage.videosTitle')}
         </h2>
-        <p>{t('pages.credits.videosBody')}</p>
+        <p>{t('creditsPage.videosBody')}</p>
         {courses.map((course) => (
           <CourseTree
             key={course.id}
@@ -439,11 +455,11 @@ export function CreditsPage() {
               const key = lesson.localKey;
               return (
                 <>
-                  <span className="tw-credits-video-lesson">{tx('pages.credits.lessonHeading', { number: lesson.number, title: lesson.title })}</span>
+                  <span className="tw-credits-video-lesson">{tx('creditsPage.lessonHeading', { number: lesson.number, title: lesson.title })}</span>
                   <ExternalLink href={`https://www.youtube.com/watch?v=${encodeURIComponent(video.youtubeId)}`}>
                     <span {...englishLang}>{video.title}</span>
                   </ExternalLink>
-                  <span className="small tw-credits-muted">{tx('pages.credits.videoBy', { channel: <span {...englishLang}>{video.channel}</span> })}</span>
+                  <span className="small tw-credits-muted">{tx('creditsPage.videoBy', { channel: <span {...englishLang}>{video.channel}</span> })}</span>
                   {key
                     ? localVideoLists.map((list) => {
                         const local = list.videos.get(key);
@@ -456,7 +472,7 @@ export function CreditsPage() {
                               <span lang={list.code}>{local.title}</span>
                             </ExternalLink>
                             <span className="small tw-credits-muted">
-                              {tx('pages.credits.videoBy', {
+                              {tx('creditsPage.videoBy', {
                                 // The publisher, linked to its channel when the entry gives it (docs/notes/local-language-videos.md).
                                 channel: local.channelUrl ? (
                                   <ExternalLink href={local.channelUrl}>
@@ -480,9 +496,9 @@ export function CreditsPage() {
 
       <section aria-labelledby="credits-pictures" className="tw-credits-card">
         <h2 id="credits-pictures" className="h2">
-          {t('pages.credits.picturesTitle')}
+          {t('creditsPage.picturesTitle')}
         </h2>
-        <p>{t('pages.credits.picturesBody')}</p>
+        <p>{t('creditsPage.picturesBody')}</p>
         {courses.map((course) => (
           <CourseTree
             key={course.id}
@@ -502,39 +518,39 @@ export function CreditsPage() {
             }
           />
         ))}
-        <h3 className="h3">{t('pages.credits.goalsTitle')}</h3>
-        <p>{t('pages.credits.goalsBody')}</p>
-        <p className="small tw-credits-muted">{t('pages.credits.goalsStatement')}</p>
+        <h3 className="h3">{t('creditsPage.goalsTitle')}</h3>
+        <p>{t('creditsPage.goalsBody')}</p>
+        <p className="small tw-credits-muted">{t('creditsPage.goalsStatement')}</p>
         <p>
-          <ExternalLink href={UN_SDG_URL}>{t('pages.credits.goalsLink')}</ExternalLink>
+          <ExternalLink href={UN_SDG_URL}>{t('creditsPage.goalsLink')}</ExternalLink>
         </p>
       </section>
 
       <div className="tw-credits-grid tw-credits-more">
         <section aria-labelledby="credits-fonts" className="tw-credits-card">
           <h2 id="credits-fonts" className="h2">
-            {t('pages.credits.fontsTitle')}
+            {t('creditsPage.fontsTitle')}
           </h2>
-          <p>{t('pages.credits.fontsBody')}</p>
+          <p>{t('creditsPage.fontsBody')}</p>
           <ul>
             {FONT_KEYS.map((key) => (
               <li key={key}>{t(key)}</li>
             ))}
           </ul>
           <p>
-            <ExternalLink href={OFL_URL}>{t('pages.credits.fontsLicenceLink')}</ExternalLink>
+            <ExternalLink href={OFL_URL}>{t('creditsPage.fontsLicenceLink')}</ExternalLink>
           </p>
         </section>
 
         <section aria-labelledby="credits-software" className="tw-credits-card">
           <h2 id="credits-software" className="h2">
-            {t('pages.credits.softwareTitle')}
+            {t('creditsPage.softwareTitle')}
           </h2>
-          <p>{t('pages.credits.softwareBody')}</p>
+          <p>{t('creditsPage.softwareBody')}</p>
           <ul>
             {SOFTWARE.map((item) => (
               <li key={item.name}>
-                {tx('pages.credits.softwareItem', {
+                {tx('creditsPage.softwareItem', {
                   name: (
                     <ExternalLink href={item.url}>
                       <span {...englishLang}>{item.name}</span>
@@ -549,9 +565,9 @@ export function CreditsPage() {
 
         <section aria-labelledby="credits-voices" className="tw-credits-card">
           <h2 id="credits-voices" className="h2">
-            {t('pages.credits.voicesTitle')}
+            {t('creditsPage.voicesTitle')}
           </h2>
-          <p>{t('pages.credits.voicesBody')}</p>
+          <p>{t('creditsPage.voicesBody')}</p>
           <ul>
             {VOICES.map((voice) => (
               <li key={voice.model}>
@@ -574,12 +590,13 @@ export function CreditsPage() {
 
         <section aria-labelledby="credits-translation" className="tw-credits-card">
           <h2 id="credits-translation" className="h2">
-            {t('pages.credits.translationTitle')}
+            {t('creditsPage.translationTitle')}
           </h2>
-          <p>{t('pages.credits.translationBody')}</p>
-          <p>{t('pages.credits.translationBodyMalay')}</p>
-          <p>{t('pages.credits.translationBodyVietnamese')}</p>
-          <p>{t('pages.credits.translationBodyThai')}</p>
+          <p>{t('creditsPage.translationBody')}</p>
+          <p>{t('creditsPage.translationBodyMalay')}</p>
+          <p>{t('creditsPage.translationBodyVietnamese')}</p>
+          <p>{t('creditsPage.translationBodyThai')}</p>
+          <p>{t('creditsPage.translationBodyKhmer')}</p>
         </section>
       </div>
     </div>

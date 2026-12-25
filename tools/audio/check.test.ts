@@ -152,7 +152,7 @@ describe('a language that is not ready (Vietnamese, a hidden preview)', () => {
 });
 
 describe('preview courses', () => {
-  it('keep each course and all five narration languages apart from Our World', async () => {
+  it('keep each course and every narration language apart from Our World', async () => {
     const { courseUtterances, listenUtterances, SKIPPED_COURSES } = await import('./utterances.ts');
     expect(SKIPPED_COURSES).toEqual(['world-geography']);
     for (const language of listenUtterances()) {
@@ -170,6 +170,10 @@ describe('preview courses', () => {
       'id/east-asian-history',
       'id/southeast-asia-through-time',
       'id/world-history',
+      'km/art-architecture-society',
+      'km/digital-world',
+      'km/southeast-asia-through-time',
+      'km/world-history',
       'ms/art-architecture-society',
       'ms/digital-world',
       'ms/east-asian-history',
@@ -186,7 +190,8 @@ describe('preview courses', () => {
       'vi/southeast-asia-through-time',
       'vi/world-history',
     ]);
-    expect(tracks.every((track) => track.ready === (track.course !== 'east-asian-history'))).toBe(true);
+    // Every ready language has recordings, except Khmer's other courses until its voice is approved (`recordings: false`).
+    expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km']);
     for (const track of tracks.filter((t) => t.course === 'east-asian-history')) {
       const keys = track.sections.map((section) => section.key);
       expect(keys).toHaveLength(220);

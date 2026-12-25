@@ -411,7 +411,7 @@ export const pageTour: TourStop[] = [
     name: 'credits',
     go: async (page, { ui }) => {
       await page.getByRole('link', { name: ui('pages.about.creditsLinkCta') }).click();
-      await expect(page.locator('h1')).toHaveText(ui('pages.credits.title'));
+      await expect(page.locator('h1')).toHaveText(ui('creditsPage.title'));
     },
   },
   {
@@ -602,6 +602,19 @@ export const pageTour: TourStop[] = [
     go: async (page, { ui }) => {
       await openPath(page, '/certificate/course', ui('certificates.coursePageTitle'));
       await expect(page.getByText(ui('certificates.guest'))).toBeVisible();
+    },
+  },
+  {
+    // Last, because it turns Suggestions on for the device: "Give me a hint", both steps open.
+    name: 'lesson: quick check with hints (Suggestions on)',
+    go: async (page, { ui }) => {
+      await openPath(page, '/settings', ui('pages.settings.title'));
+      await page.getByLabel(ui('suggestions.settings.show')).check();
+      await page.goto('/lesson/towns-near-rivers/read?part=check');
+      const question = page.locator('.tw-question').first();
+      await question.getByRole('button', { name: ui('suggestions.hint.first') }).click();
+      await question.getByRole('button', { name: ui('suggestions.hint.next') }).click();
+      await expect(question.getByText(ui('suggestions.hint.step', { n: 2, total: 2 }))).toBeVisible();
     },
   },
 ];

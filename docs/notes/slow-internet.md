@@ -330,6 +330,16 @@ With every card in ("My words" too), a first visit to the home page grows by 0.7
 
 21 December 2026. The optional starting check (`/start-check`, `src/suggestions/StartingCheckPage.tsx`) adds its page and its 8 questions in five languages (`content/start/check.json` and each translated copy) to the lessons chunk, the Home offer as a small chunk of its own, and its answer key to the Suggestions' shared code. Everything has to work offline, so it is all precached: the precache grows from 1,559.1 kB to 1,568.6 kB with Brotli, and the budget in `e2e/build-output.spec.ts` goes from 1,562 kB to 1,572 kB. Its words are in the lazily loaded `suggestions` group, so a first visit doesn't change.
 
+### Give me a hint
+
+22 December 2026. "Give me a hint" (`read.checks[i].hints`, `src/suggestions/QuestionHints.tsx`) adds two short hints to each of Exploring Our World's 48 quick-check questions, in English, Indonesian, Malay, Vietnamese and Thai: 480 short texts. They are part of the lessons, so they have to work offline: the precache grows from 1,568.6 kB to 1,580.5 kB with Brotli, nearly all of it this text, and the budget in `e2e/build-output.spec.ts` goes from 1,572 kB to 1,584 kB. A first visit to the home page is 233.9 kB, still under its 234.0 kB budget (the card's rules in the one stylesheet, and one merge rule), so the next thing added to a first visit has to make room for itself.
+
+### Khmer on
+
+24 December 2026. Khmer was added and offered (`ready: true`), so its files joined the precache: 1,580.5 kB to 1,868.3 kB with Brotli (+288 kB; the budget in `e2e/build-output.spec.ts` goes from 1,584 kB to 1,872 kB). Parts: its messages, Exploring Our World's lessons and section checks (a 105 kB chunk), Noto Sans Khmer in four weights (96 kB, already compressed), its 24 lesson pictures (50 kB), and the other courses' Khmer titles, credits and words in the build records and shared chunks (about 35 kB). It costs more than Thai (216 kB) because Khmer's letters need larger font files. Every device now keeps six languages offline though it uses one or two: before a seventh is added, translated languages should be kept offline only once chosen (worker code that is not written yet).
+
+A first visit to the home page went to 234.7 kB with Khmer's few new words in en.json, over its 234.0 kB budget. Rather than raise it, the Credits page's words (`creditsPage`, before `pages.credits`) became a lazily loaded group (`src/i18n/lazyGroups.ts`), since only that page shows them.
+
 ### East Asian History
 
 The seventh course adds 55 lessons in 11 units. The home page needs the course name and identifiers to show progress. The offline copy also includes titles, check summaries and source credits so teachers can browse guides and credits before saving the course.

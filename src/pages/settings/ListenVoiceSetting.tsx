@@ -62,6 +62,7 @@ const RECORDED_VOICE: Readonly<Record<string, string>> = {
   ms: 'MMS-TTS (Meta)',
   vi: 'VieNeu-TTS (Ngọc Huyền)',
   th: 'MakHam (Kokoro Thai)',
+  km: 'khmer-tts-female-v2',
 };
 
 /** A voice's value in the select: what the browser calls it. */
@@ -75,6 +76,7 @@ const NO_VOICE: Readonly<Record<string, { recorded: MessageKey; none: MessageKey
   ms: { recorded: 'pages.settings.listenVoice.noVoiceMalayRecorded', none: 'pages.settings.listenVoice.noVoiceMalay' },
   vi: { recorded: 'pages.settings.listenVoice.noVoiceVietnameseRecorded', none: 'pages.settings.listenVoice.noVoiceVietnamese' },
   th: { recorded: 'pages.settings.listenVoice.noVoiceThaiRecorded', none: 'pages.settings.listenVoice.noVoiceThai' },
+  km: { recorded: 'pages.settings.listenVoice.noVoiceKhmerRecorded', none: 'pages.settings.listenVoice.noVoiceKhmer' },
 };
 
 export function ListenVoiceSetting({ deviceSettings }: { deviceSettings: DeviceSettingsState }) {

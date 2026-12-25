@@ -139,10 +139,10 @@ test.describe('nothing extra for English', () => {
     await expect(page.locator('h1')).toHaveText(L10.title);
     await page.goto('/settings');
     await expect(page.locator('h1')).toBeVisible();
-    expect(requests.filter((url) => /\/assets\/(locales|pseudo|fonts-arabic|fonts-vietnamese)\//.test(url))).toEqual([]);
+    expect(requests.filter((url) => /\/assets\/(locales|pseudo|fonts-arabic|fonts-vietnamese|fonts-thai|fonts-khmer)\//.test(url))).toEqual([]);
   });
 
-  test('the offline copy holds Indonesian, Malay, Vietnamese and Thai and their fonts, and no test language, no language not ready and no Arabic font', async ({ request }) => {
+  test('the offline copy holds Indonesian, Malay, Vietnamese, Thai and Khmer and their fonts, and no test language, no language not ready and no Arabic font', async ({ request }) => {
     const worker = await (await request.get('/sw.js')).text();
     expect(worker).toContain('index.html');
     expect(worker).toMatch(/assets\/locales\/id\//);
@@ -151,7 +151,9 @@ test.describe('nothing extra for English', () => {
     expect(worker).toMatch(/assets\/fonts-vietnamese\//);
     expect(worker).toMatch(/assets\/locales\/th\//);
     expect(worker).toMatch(/assets\/fonts-thai\//);
-    expect(worker).not.toMatch(/assets\/(locales\/(?!id\/|ms\/|vi\/|th\/)|pseudo|fonts-arabic)/);
+    expect(worker).toMatch(/assets\/locales\/km\//);
+    expect(worker).toMatch(/assets\/fonts-khmer\//);
+    expect(worker).not.toMatch(/assets\/(locales\/(?!id\/|ms\/|vi\/|th\/|km\/)|pseudo|fonts-arabic)/);
     expect(worker).not.toMatch(/vazirmatn/i);
   });
 

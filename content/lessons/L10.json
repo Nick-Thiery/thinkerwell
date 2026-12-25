@@ -153,7 +153,12 @@
             "correct": false,
             "feedback": "Not quite. Crops always need water. The first section says farmers take river water to their fields."
           }
-        ]
+        ],
+        "hints": [
+          "Farmers need good soil. How can a river change the soil?",
+          "Think about what stays on the land after the water goes down."
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -175,7 +180,12 @@
             "correct": true,
             "feedback": "Yes. In the rainy season, the river sometimes floods the land at the River site."
           }
-        ]
+        ],
+        "hints": [
+          "A risk is something bad that could happen. First check which answers are true of the River site.",
+          "Think about the rainy season. What can happen to a river then?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

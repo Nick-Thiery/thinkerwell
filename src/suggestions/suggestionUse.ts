@@ -1,4 +1,4 @@
-import type { Learner } from '../storage/types';
+import type { Learner, LessonProgress } from '../storage/types';
 
 /**
  * How the Suggestions are used on this device, for the class page: counts
@@ -15,10 +15,15 @@ export interface SuggestionUse {
   declined: number;
   /** Words in learners' My words that have come back for review at least once. */
   wordsPractised: number;
+  /** Steps of "Give me a hint" opened. */
+  hintsOpened: number;
 }
 
-export function suggestionUse(learners: readonly Pick<Learner, 'suggestions' | 'words' | 'startingCheck'>[]): SuggestionUse {
-  const use: SuggestionUse = { startingChecks: 0, taken: 0, declined: 0, wordsPractised: 0 };
+export function suggestionUse(
+  learners: readonly Pick<Learner, 'suggestions' | 'words' | 'startingCheck'>[],
+  progress: readonly Pick<LessonProgress, 'hintsOpened'>[] = [],
+): SuggestionUse {
+  const use: SuggestionUse = { startingChecks: 0, taken: 0, declined: 0, wordsPractised: 0, hintsOpened: 0 };
   for (const learner of learners) {
     if (learner.startingCheck) use.startingChecks++;
     for (const answer of Object.values(learner.suggestions ?? {})) {
@@ -27,10 +32,11 @@ export function suggestionUse(learners: readonly Pick<Learner, 'suggestions' | '
     }
     use.wordsPractised += Object.keys(learner.words ?? {}).length;
   }
+  for (const record of progress) for (const steps of Object.values(record.hintsOpened ?? {})) use.hintsOpened += steps;
   return use;
 }
 
 /** True when there is anything to count. */
 export function anyUse(use: SuggestionUse): boolean {
-  return use.startingChecks + use.taken + use.declined + use.wordsPractised > 0;
+  return use.startingChecks + use.taken + use.declined + use.wordsPractised + use.hintsOpened > 0;
 }

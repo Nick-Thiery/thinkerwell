@@ -218,6 +218,14 @@ export interface LessonProgress {
    * as the words opened on either side.
    */
   wordsOpened?: number[];
+  /**
+   * How many steps of "Give me a hint" were opened per quick-check question
+   * (by its index in read.checks, like checkAnswers). Optional; no
+   * migration. A question right the first time with a hint open tells the
+   * learner model nothing either way (src/suggestions/observations.ts). In
+   * the work file, merged as the larger number.
+   */
+  hintsOpened?: Record<number, number>;
 }
 
 /** One go at a section check. */

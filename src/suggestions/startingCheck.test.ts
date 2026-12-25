@@ -14,8 +14,8 @@ describe('the starting check content', () => {
     expect(() => startingCheckFileSchema.parse(files[path])).not.toThrow();
   });
 
-  it('is translated into Indonesian, Malay, Vietnamese and Thai', () => {
-    expect(translated.map(([path]) => path.split('/')[3]).sort()).toEqual(['id', 'ms', 'th', 'vi']);
+  it('is translated into Indonesian, Malay, Vietnamese, Thai and Khmer', () => {
+    expect(translated.map(([path]) => path.split('/')[3]).sort()).toEqual(['id', 'km', 'ms', 'th', 'vi']);
   });
 
   it.each(translated)('%s keeps the English ids, skills, right options and example shapes', (_path, file) => {

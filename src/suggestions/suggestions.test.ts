@@ -174,6 +174,15 @@ describe('skills from saved work', () => {
     ]);
   });
 
+  it('leaves out a question right the first time with a hint open, but still counts one that was missed', () => {
+    const progress = [lesson('l2', 1, [right, wrong], { hintsOpened: { 0: 1, 1: 2 } })];
+    expect(observationsFrom(progress, [], content).map((o) => [o.skill, o.correct])).toEqual([['understand', false]]);
+    const read = { completedAt: '2026-12-10T03:00:00.000Z', readLevel: 'standard' as const };
+    expect(readingResultsFrom([lesson('l2', 1, [right, wrong], { ...read, hintsOpened: { 0: 1 } })])).toMatchObject([{ answered: 1, rightFirstTime: 0 }]);
+    // Every question right with help: nothing to go on, so the lesson is left out.
+    expect(readingResultsFrom([lesson('l2', 1, [right, right], { ...read, hintsOpened: { 0: 1, 1: 1 } })])).toEqual([]);
+  });
+
   it('Leila: evidence often tricky, so look again at the lesson where she last missed it, and practise it in a lesson not done yet', () => {
     const progress = [lesson('l1', 1, [wrong, right]), lesson('l2', 2, [right, right]), lesson('l3', 3, [wrong, right]), lesson('l4', 6, [wrong, second])];
     const model = learnerModel({ progress, quizzes: [quiz({ h1: 1, h2: 2 })], content, readingLevel: 'standard' });

@@ -71,7 +71,7 @@ const byLanguage = translatedContents(
       import: 'default',
     }),
   },
-  ['id', 'ms', 'vi', 'th'],
+  ['id', 'ms', 'vi', 'th', 'km'],
   options,
 );
 

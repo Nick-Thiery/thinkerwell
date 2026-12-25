@@ -281,7 +281,7 @@
         "privacyNote": "Your work stays on this device.",
         "languageLabel": "Your language",
         "languageSummary": "Change language",
-        "languageHelper": "Buttons and instructions show in this language. In Indonesian, Malay, Vietnamese and Thai, the lessons do too. In other languages they stay in English, so you can practise it.",
+        "languageHelper": "Buttons and instructions show in this language. In Indonesian, Malay, Vietnamese, Thai and Khmer, the lessons do too. In other languages they stay in English, so you can practise it.",
         "privacyNotePilot": "Your writing and recordings stay on this device. If you use a learner code for a study, Thinkerwell also counts how you use it. It never gets your name.",
         "thenChoose": "Then choose a course from your home page."
       },
@@ -317,7 +317,7 @@
         "noJournalYet": "Nothing saved yet. Your writing and reflections show up here once you start.",
         "latestEntry": "{stage} · {course}",
         "languageTitle": "Your language",
-        "languageHelp": "Buttons and instructions show in this language. In Indonesian, Malay, Vietnamese and Thai, the lessons do too. In other languages they stay in English, so you can practise it.",
+        "languageHelp": "Buttons and instructions show in this language. In Indonesian, Malay, Vietnamese, Thai and Khmer, the lessons do too. In other languages they stay in English, so you can practise it.",
         "languageSaveFailed": "That didn't save. Try again.",
         "progressTitle": "Your progress",
         "progressCount": {
@@ -834,8 +834,8 @@
         "title": "Language",
         "label": "Language on this device",
         "labelLearner": "Language for {name}",
-        "help": "Everything shows in this language at once: buttons, instructions and, in Indonesian, Malay, Vietnamese and Thai, the lessons too. It is kept for this device, for the first page and anyone who hasn't chosen who's learning.",
-        "helpLearner": "Everything shows in this language at once: buttons, instructions and, in Indonesian, Malay, Vietnamese and Thai, the lessons too. It is kept for {name}, and changes back when someone else is chosen."
+        "help": "Everything shows in this language at once: buttons, instructions and, in Indonesian, Malay, Vietnamese, Thai and Khmer, the lessons too. It is kept for this device, for the first page and anyone who hasn't chosen who's learning.",
+        "helpLearner": "Everything shows in this language at once: buttons, instructions and, in Indonesian, Malay, Vietnamese, Thai and Khmer, the lessons too. It is kept for {name}, and changes back when someone else is chosen."
       },
       "offline": {
         "title": "Offline and data",
@@ -865,7 +865,8 @@
           "id": "Voice for Indonesian lessons",
           "ms": "Voice for Malay lessons",
           "vi": "Voice for Vietnamese lessons",
-          "th": "Voice for Thai lessons"
+          "th": "Voice for Thai lessons",
+          "km": "Voice for Khmer lessons"
         },
         "recordedWith": "Listen plays recordings made with {voice}.",
         "deviceVoice": "Device voice, when there's no recording",
@@ -885,6 +886,8 @@
         "noVoiceVietnameseRecorded": "This device has no Vietnamese voice. Listen still plays the recordings, but can't read a part whose recording isn't on this device while there's no internet. The steps below add a voice.",
         "noVoiceThai": "This device has no Thai voice yet, so Listen can't read Thai lessons. The steps below add one.",
         "noVoiceThaiRecorded": "This device has no Thai voice. Listen still plays the recordings, but can't read a part whose recording isn't on this device while there's no internet. The steps below add a voice.",
+        "noVoiceKhmer": "This device has no Khmer voice, so Listen can't read Khmer lessons. An Android device can add one with the steps below.",
+        "noVoiceKhmerRecorded": "This device has no Khmer voice. Listen still plays the recordings, but can't read a part whose recording isn't on this device while there's no internet. An Android device can add a voice with the steps below.",
         "better": {
           "title": "Get a clearer voice",
           "intro": "Most devices can download better voices for free. Voices can be large, so use good Wi-Fi. Then open this page again and choose the new voice.",
@@ -895,7 +898,7 @@
           },
           "android": {
             "name": "Android tablet or phone",
-            "steps": "Open Settings and search for text-to-speech. Next to Preferred engine, tap the settings button, then Install voice data. Choose English, Indonesian, Malay, Vietnamese or Thai, then download a voice."
+            "steps": "Open Settings and search for text-to-speech. Next to Preferred engine, tap the settings button, then Install voice data. Choose English, Indonesian, Malay, Vietnamese, Thai or Khmer, then download a voice."
           },
           "windows": {
             "name": "Windows laptop",
@@ -1083,56 +1086,6 @@
       "creditsLinkTitle": "Credits and sources",
       "creditsLinkBody": "The sources behind every lesson, and the videos, fonts, pictures and software Thinkerwell uses.",
       "creditsLinkCta": "See the credits"
-    },
-    "credits": {
-      "title": "Credits and sources",
-      "intro": "Thinkerwell is built on the work of many people and organisations. Thank you to all of them. This page lists the sources behind the lessons of every course, the videos they show, the pictures and images, and the fonts and software the site is made with.",
-      "contents": "On this page",
-      "sourcesTitle": "Lesson sources",
-      "sourcesBody": "The facts in each lesson come from these sources. The lessons are written in our own words.",
-      "lessonHeading": "Lesson {number}: {title}",
-      "videosTitle": "Videos",
-      "videosBody": "Each lesson can show one short video. The videos were made by these YouTube channels, not by Thinkerwell. They play from YouTube, and only when a learner taps play.",
-      "videoBy": "By {channel}",
-      "picturesTitle": "Pictures and design",
-      "picturesBody": "The Thinkerwell mascot, the site's design and the pictures drawn for the lessons were made for Thinkerwell. The photographs, artworks and maps in some lessons are not: they come from museums, archives and Wikimedia Commons. Each one is listed below by course and lesson, with who made it, where it is held, its licence and what Thinkerwell changed.",
-      "goalsTitle": "UN Sustainable Development Goals icons",
-      "goalsBody": "The goal icons on the About page are from the United Nations, used as its guidelines allow. Thinkerwell is not endorsed by the United Nations.",
-      "goalsStatement": "The content of this publication has not been approved by the United Nations and does not reflect the views of the United Nations or its officials or Member States.",
-      "goalsLink": "The UN Sustainable Development Goals website",
-      "fontsTitle": "Fonts",
-      "fontsBody": "Thinkerwell uses these free fonts, each under the SIL Open Font License 1.1:",
-      "fontFunnel": "Funnel Display, by the Funnel Project Authors (headings)",
-      "fontAtkinson": "Atkinson Hyperlegible Next, by the Atkinson Hyperlegible Next Project Authors (most text)",
-      "fontEczar": "Eczar, by the Eczar Project Authors (the Thinkerwell name)",
-      "fontVazirmatn": "Vazirmatn, by the Vazirmatn Project Authors (Arabic letters, only when a language written in them is shown)",
-      "fontBeVietnam": "Be Vietnam Pro, by the Be Vietnam Pro Project Authors (Vietnamese letters, only while Vietnamese is shown)",
-      "fontSarabun": "Sarabun, by Cadson Demak (Thai letters, only while Thai is shown)",
-      "fontsLicenceLink": "Read the SIL Open Font License",
-      "softwareTitle": "Software",
-      "softwareBody": "The site is built with these free, open-source tools:",
-      "softwareItem": "{name} ({licence})",
-      "voicesTitle": "Listen's voices",
-      "voicesBody": "Listen plays recordings made for Thinkerwell from the lesson text with these free text-to-speech voices. A computer made them, not a person, and the voices themselves were not changed.",
-      "voiceEnglish": "English lessons: {model} by hexgrad, voice Heart, under the {licence}.",
-      "voiceIndonesian": "Bahasa Indonesia lessons: {model} by Meta, part of Massively Multilingual Speech, under the {licence}. This licence allows only non-commercial use. Thinkerwell is free, and uses it only that way.",
-      "voiceMalay": "Bahasa Melayu lessons: {model} by Meta, part of Massively Multilingual Speech, under the {licence}. This licence allows only non-commercial use. Thinkerwell is free, and uses it only that way.",
-      "voiceVietnamese": "Tiếng Việt lessons: {model} by Phạm Nguyễn Ngọc Bảo, voice Ngọc Huyền, with the MOSS Audio Tokenizer Nano by OpenMOSS and sea-g2p, all under the {licence}.",
-      "voiceThai": "ภาษาไทย lessons: {model} by PyThaiNLP, female voice, with PyThaiTTS, both under the {licence}.",
-      "translationTitle": "Translation",
-      "translationBody": "The Bahasa Indonesia version was first drafted with the help of AI. Native speakers are checking it.",
-      "translationBodyVietnamese": "The Tiếng Việt version was drafted with the help of AI too, from the English, and checked by AI by translating it back into English. It is waiting for native speakers to check it.",
-      "translationBodyThai": "The ภาษาไทย version was drafted with the help of AI too, from the English, and checked by AI by translating it back into English. It is waiting for native speakers to check it.",
-      "translationBodyMalay": "The Bahasa Melayu version was drafted with the help of AI too, from the English, and checked by translating it back into English. It is waiting for native speakers to check it.",
-      "coursesContents": "By course",
-      "pictureFirst": "First picture",
-      "pictureSecond": "Second picture",
-      "pictureOriginal": "{slot}: made for Thinkerwell.",
-      "pictureWork": "{slot}: “{title}”, {creator}, {created}.",
-      "pictureHeldBy": "Held by {institution}.",
-      "pictureRecord": "See the original record or file",
-      "pictureLicence": "Licence: {licence}",
-      "pictureChanges": "Changes: {changes}"
     },
     "placeholder": "This page is coming soon.",
     "guides": {
@@ -1910,6 +1863,59 @@
     },
     "honeypot": "Leave this empty"
   },
+  "creditsPage": {
+    "title": "Credits and sources",
+    "intro": "Thinkerwell is built on the work of many people and organisations. Thank you to all of them. This page lists the sources behind the lessons of every course, the videos they show, the pictures and images, and the fonts and software the site is made with.",
+    "contents": "On this page",
+    "sourcesTitle": "Lesson sources",
+    "sourcesBody": "The facts in each lesson come from these sources. The lessons are written in our own words.",
+    "lessonHeading": "Lesson {number}: {title}",
+    "videosTitle": "Videos",
+    "videosBody": "Each lesson can show one short video. The videos were made by these YouTube channels, not by Thinkerwell. They play from YouTube, and only when a learner taps play.",
+    "videoBy": "By {channel}",
+    "picturesTitle": "Pictures and design",
+    "picturesBody": "The Thinkerwell mascot, the site's design and the pictures drawn for the lessons were made for Thinkerwell. The photographs, artworks and maps in some lessons are not: they come from museums, archives and Wikimedia Commons. Each one is listed below by course and lesson, with who made it, where it is held, its licence and what Thinkerwell changed.",
+    "goalsTitle": "UN Sustainable Development Goals icons",
+    "goalsBody": "The goal icons on the About page are from the United Nations, used as its guidelines allow. Thinkerwell is not endorsed by the United Nations.",
+    "goalsStatement": "The content of this publication has not been approved by the United Nations and does not reflect the views of the United Nations or its officials or Member States.",
+    "goalsLink": "The UN Sustainable Development Goals website",
+    "fontsTitle": "Fonts",
+    "fontsBody": "Thinkerwell uses these free fonts, each under the SIL Open Font License 1.1:",
+    "fontFunnel": "Funnel Display, by the Funnel Project Authors (headings)",
+    "fontAtkinson": "Atkinson Hyperlegible Next, by the Atkinson Hyperlegible Next Project Authors (most text)",
+    "fontEczar": "Eczar, by the Eczar Project Authors (the Thinkerwell name)",
+    "fontVazirmatn": "Vazirmatn, by the Vazirmatn Project Authors (Arabic letters, only when a language written in them is shown)",
+    "fontBeVietnam": "Be Vietnam Pro, by the Be Vietnam Pro Project Authors (Vietnamese letters, only while Vietnamese is shown)",
+    "fontSarabun": "Sarabun, by Cadson Demak (Thai letters, only while Thai is shown)",
+    "fontNotoKhmer": "Noto Sans Khmer, by the Noto Project Authors (Khmer letters, only while Khmer is shown)",
+    "fontsLicenceLink": "Read the SIL Open Font License",
+    "softwareTitle": "Software",
+    "softwareBody": "The site is built with these free, open-source tools:",
+    "softwareItem": "{name} ({licence})",
+    "voicesTitle": "Listen's voices",
+    "voicesBody": "Listen plays recordings made for Thinkerwell from the lesson text with these free text-to-speech voices. A computer made them, not a person, and the voices themselves were not changed.",
+    "voiceEnglish": "English lessons: {model} by hexgrad, voice Heart, under the {licence}.",
+    "voiceIndonesian": "Bahasa Indonesia lessons: {model} by Meta, part of Massively Multilingual Speech, under the {licence}. This licence allows only non-commercial use. Thinkerwell is free, and uses it only that way.",
+    "voiceMalay": "Bahasa Melayu lessons: {model} by Meta, part of Massively Multilingual Speech, under the {licence}. This licence allows only non-commercial use. Thinkerwell is free, and uses it only that way.",
+    "voiceVietnamese": "Tiếng Việt lessons: {model} by Phạm Nguyễn Ngọc Bảo, voice Ngọc Huyền, with the MOSS Audio Tokenizer Nano by OpenMOSS and sea-g2p, all under the {licence}.",
+    "voiceThai": "ภาษาไทย lessons: {model} by PyThaiNLP, female voice, with PyThaiTTS, both under the {licence}.",
+    "voiceKhmer": "ភាសាខ្មែរ lessons: {model} by Sengtha, female voice, trained on DDD-Cambodia's open Khmer speech recordings, under the {licence}.",
+    "translationTitle": "Translation",
+    "translationBody": "The Bahasa Indonesia version was first drafted with the help of AI. Native speakers are checking it.",
+    "translationBodyVietnamese": "The Tiếng Việt version was drafted with the help of AI too, from the English, and checked by AI by translating it back into English. It is waiting for native speakers to check it.",
+    "translationBodyThai": "The ภาษาไทย version was drafted with the help of AI too, from the English, and checked by AI by translating it back into English. It is waiting for native speakers to check it.",
+    "translationBodyKhmer": "The ភាសាខ្មែរ version was drafted with the help of AI too, from the English. It is waiting for native speakers to check it.",
+    "translationBodyMalay": "The Bahasa Melayu version was drafted with the help of AI too, from the English, and checked by translating it back into English. It is waiting for native speakers to check it.",
+    "coursesContents": "By course",
+    "pictureFirst": "First picture",
+    "pictureSecond": "Second picture",
+    "pictureOriginal": "{slot}: made for Thinkerwell.",
+    "pictureWork": "{slot}: “{title}”, {creator}, {created}.",
+    "pictureHeldBy": "Held by {institution}.",
+    "pictureRecord": "See the original record or file",
+    "pictureLicence": "Licence: {licence}",
+    "pictureChanges": "Changes: {changes}"
+  },
   "southeastAsia": {
     "switch": {
       "onBody": "This device now shows Southeast Asia Through Time, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
@@ -1959,7 +1965,7 @@
       "device1": "Saved work. Profiles, preferences, progress, journal responses and the latest speaking recording stay in the browser’s storage on the device (IndexedDB, with a few small settings in local storage). Nothing is uploaded, unless a learner joins an online class (above).",
       "device2": "Listen. It reads lessons aloud with recordings delivered with the site, or with a voice already on the device. No lesson text or learner writing is sent to a voice service.",
       "device3": "Record yourself. The microphone is used only when a learner taps Start. The clip stays on the device and is never uploaded.",
-      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. An optional short starting check helps choose where to begin; its answers stay on the device with the learner's work and are never marked right or wrong. No language model is used and nothing is sent anywhere.",
+      "device4": "Suggestions. Where an educator turns them on in Settings, Thinkerwell suggests a reading level and lessons to look at again, and brings back key words a learner opened for a short review, all worked out on the device from what the learner did. A quick-check question can show hints written ahead of time by our team; how many were opened is kept on the device with the learner's work. An optional short starting check helps choose where to begin; its answers stay on the device with the learner's work and are never marked right or wrong. No language model is used and nothing is sent anywhere.",
       "device5": "AI. No AI service receives learner information. The pretend tool in the Digital World course gives pre-written answers."
     },
     "services": {
@@ -2439,6 +2445,13 @@
       "guideTitle": "Another way to explain it",
       "guideIntro": "If the reading didn't work for some learners, try this comparison. Where Suggestions are on in Settings, learners see it after a tricky quick check."
     },
+    "hint": {
+      "first": "Give me a hint",
+      "next": "Another hint",
+      "step": "Hint {n} of {total}",
+      "part": "Read Part {n} again",
+      "guideTitle": "Hints to give, one at a time:"
+    },
     "words": {
       "title": "Words to practise",
       "prompt": "Word {n} of {total}. Do you remember what it means?",
@@ -2454,7 +2467,7 @@
     "settings": {
       "title": "Suggestions",
       "show": "Show suggestions to learners",
-      "help": "Suggests a reading level, lessons to look at again, words to practise and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
+      "help": "Suggests a reading level, lessons to look at again, words to practise, hints for quick-check questions and another way to explain a tricky idea, from each learner's own work. It's all worked out on this device and nothing is sent anywhere. Learners can always say no thanks."
     },
     "hints": {
       "show": "Show suggestions",
@@ -2515,6 +2528,10 @@
       "declined": {
         "one": "{count} suggestion declined",
         "other": "{count} suggestions declined"
+      },
+      "hints": {
+        "one": "{count} hint opened",
+        "other": "{count} hints opened"
       },
       "words": {
         "one": "{count} word practised in My words",

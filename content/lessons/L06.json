@@ -144,7 +144,12 @@
             "correct": false,
             "feedback": "Not quite. The reading names places far from the sea too, like the Andes mountains. Look again at the first part."
           }
-        ]
+        ],
+        "hints": [
+          "The reading names some places where people grew crops. Try to find them.",
+          "Count the places. Are they close together or far apart?"
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -166,7 +171,12 @@
             "correct": true,
             "feedback": "Yes. With extra food in store, some people could make pots, cloth or tools instead of farming."
           }
-        ]
+        ],
+        "hints": [
+          "A surplus is extra food. What can people do with food they do not eat today?",
+          "In Harapan Valley, one family makes pots. How does that family get its food?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

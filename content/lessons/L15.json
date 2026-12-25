@@ -132,7 +132,12 @@
             "correct": false,
             "feedback": "Not quite. The owner got the bag as a gift and still has it. Look at the seller's note."
           }
-        ]
+        ],
+        "hints": [
+          "Look for something a person in the evidence really says.",
+          "For each answer, ask: who told us this? If nobody did, it is a guess."
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -154,7 +159,12 @@
             "correct": true,
             "feedback": "Yes. A strong label uses evidence from the people who made and used the object."
           }
-        ]
+        ],
+        "hints": [
+          "The label “Everyday carrying bag” is true. What does it leave out?",
+          "How could a museum find out about the memory and the skill?"
+        ],
+        "hintPart": 3
       },
       {
         "type": "think",

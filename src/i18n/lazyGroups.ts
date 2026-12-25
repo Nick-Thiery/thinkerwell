@@ -32,6 +32,8 @@ export const LAZY_MESSAGE_GROUPS = [
   'classViews',
   // The contact form (src/pages/contact/ContactPage.tsx, /contact), in the Educators chunk.
   'contact',
+  // Credits and sources (src/pages/CreditsPage.tsx, /credits), in the Educators chunk.
+  'creditsPage',
   // Privacy & Child Safeguarding (src/pages/privacy/PrivacyPage.tsx, /privacy-and-safeguarding), in the Educators chunk.
   'privacy',
   // What every preview course's pages share (src/courses/kit/): the draft banner, the course choice, the switch page.

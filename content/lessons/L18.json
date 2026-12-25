@@ -127,7 +127,12 @@
             "correct": false,
             "feedback": "Not quite. The poster does not show every street. Look for something you can see."
           }
-        ]
+        ],
+        "hints": [
+          "An observation is something anyone can check by looking.",
+          "For each answer, try to point to it on the poster."
+        ],
+        "hintPart": 1
       },
       {
         "type": "choice",
@@ -149,7 +154,12 @@
             "correct": false,
             "feedback": "Not quite. The rock art shows herds of cattle. Look again at the part about rock art."
           }
-        ]
+        ],
+        "hints": [
+          "Which animals does the rock art show? What do those animals need to live?",
+          "Now compare that with the land today. What must have changed?"
+        ],
+        "hintPart": 2
       },
       {
         "type": "think",

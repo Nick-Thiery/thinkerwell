@@ -188,6 +188,19 @@ export const choiceCheckSchema = z
     skill: z.enum(QUIZ_SKILLS).optional(),
     question: text,
     options: z.array(choiceOptionSchema).length(3),
+    /**
+     * "Give me a hint" (PERSONALIZATION_SPEC.md, section 0, part 8): two
+     * steps, each a bit more helpful, neither giving the answer away.
+     * Written ahead of time by the content team, never made up on the
+     * device. Shown only by Suggestions, one per tap, and in the teacher guide.
+     */
+    hints: z.array(text).length(2).optional(),
+    /** The reading part (from 1) worth another look, offered after the last hint. */
+    hintPart: z.number().int().min(1).max(3).optional(),
+  })
+  .refine((c) => (c.hints === undefined) === (c.hintPart === undefined), {
+    message: 'hints and hintPart go together',
+    path: ['hintPart'],
   })
   .refine((c) => c.options.filter((o) => o.correct).length === 1, {
     message: 'a choice check needs exactly one correct option',

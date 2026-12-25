@@ -82,7 +82,7 @@ describe('Art, Architecture and Society in Indonesian and Malay', () => {
 });
 
 describe('the Persian relay lesson’s comparison image', () => {
-  it.each(['id', 'ms', 'vi', 'th'])('keeps the photo and credit but localises its caption and alt text in %s', (code) => {
+  it.each(['id', 'ms', 'vi', 'th', 'km'])('keeps the photo and credit but localises its caption and alt text in %s', (code) => {
     const english = worldHistory.getLesson('wh-06')?.secondVisual;
     const content = worldHistoryIn(code);
     const translated = content?.getLesson('wh-06')?.secondVisual;

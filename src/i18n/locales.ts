@@ -32,9 +32,9 @@ export type Direction = 'ltr' | 'rtl';
  * (src/i18n/fonts/vietnamese.css), because the site's two fonts lack most of
  * Vietnamese's letters (ơ, ư and every dotted or hooked vowel). 'thai' adds
  * Sarabun's Thai letters to the site's two families (src/i18n/fonts/thai.css),
- * the way 'arabic' does.
+ * the way 'arabic' does, and 'khmer' Noto Sans Khmer's (khmer.css).
  */
-export type FontKey = 'latin' | 'arabic' | 'vietnamese' | 'thai';
+export type FontKey = 'latin' | 'arabic' | 'vietnamese' | 'thai' | 'khmer';
 
 export interface LocaleDefinition {
   /** BCP 47 tag: <html lang>, the message file's name and the Intl locale. */
@@ -110,6 +110,13 @@ export const LOCALES: readonly LocaleDefinition[] = [
   // Nick's instruction, docs/translation/th/), offered while native-speaker
   // review is in progress, like Vietnamese.
   { code: 'th', englishName: 'Thai', endonym: 'ไทย', dir: 'ltr', font: 'thai', ready: true, content: true, speechLang: 'th-TH' },
+  // Khmer: asked for by a partner in Cambodia (24 December 2026, Justin and
+  // Nick; docs/translation/km/). Drafted by AI, and offered while
+  // native-speaker review is in progress, like Vietnamese and Thai. Our World
+  // is recorded; the other courses wait until a Khmer speaker has approved
+  // the voice (docs/notes/recorded-audio.md, "Khmer"), then `recordings`
+  // goes and they are recorded.
+  { code: 'km', englishName: 'Khmer', endonym: 'ខ្មែរ', dir: 'ltr', font: 'khmer', ready: true, content: true, speechLang: 'km-KH', recordings: false },
 ];
 
 /**

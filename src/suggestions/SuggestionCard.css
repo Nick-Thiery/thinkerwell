@@ -79,6 +79,43 @@
   max-inline-size: 68ch;
 }
 
+/* "Give me a hint" (./QuestionHints.tsx): a question's own hints, inside its card. */
+.tw-hints {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-items: flex-start;
+}
+
+.tw-hints-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  align-self: stretch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-hints-step {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--lavender);
+  border-radius: var(--radius-lg);
+  background: var(--lavender-wash);
+}
+
+.tw-hints-step p {
+  margin: 0;
+  max-inline-size: 68ch;
+}
+
+.tw-hints-label {
+  font-weight: 700;
+}
+
 /* The starting check (./StartingCheckPage.tsx): its intro and end screens; its questions use the section check's layout (tw-quiz-*). */
 .tw-start-check {
   display: flex;

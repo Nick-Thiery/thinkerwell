@@ -14,7 +14,7 @@ You may share, print, translate and adapt the lessons, for any purpose, if you c
 
 > From Thinkerwell (thinkerwell.app), CC BY 4.0. Translated into Khmer and shortened.
 
-The Indonesian, Malay, Vietnamese and Thai translations were drafted by AI, and native speakers are still reviewing them. Have someone who speaks the language check a translation before you use it.
+The Indonesian, Malay, Vietnamese, Thai and Khmer translations were drafted by AI, and native speakers are still reviewing them. Have someone who speaks the language check a translation before you use it.
 
 Words quoted from another author or source inside a lesson keep that author's or source's own terms.
 
@@ -28,7 +28,7 @@ These keep their own terms, and being in this repository gives no permission to 
 | Thinkerwell's own diagrams and pictures | SVG files in `content/` | All rights reserved for now |
 | Thinkerwell's videos | `public/video/` | All rights reserved for now |
 | Photos, maps and artworks from museums, Wikimedia Commons and others | JPEG and PNG files in `content/courses/*/visuals/` | Each picture's own licence, given in its lesson's file and on the [Credits page](https://thinkerwell.app/credits) |
-| Recorded voices | `public/audio/` | All rights reserved for now. The Indonesian and Malay recordings are also limited to non-commercial use, because Meta's MMS-TTS models are CC BY-NC 4.0. |
+| Recorded voices | `public/audio/` | All rights reserved for now. The Indonesian and Malay recordings are also limited to non-commercial use, because Meta's MMS-TTS models are CC BY-NC 4.0. The Khmer voice (sengtha/khmer-tts-female-v2) is CC BY-SA 4.0 and is credited on the Credits page. |
 | The UN Sustainable Development Goal icons | `public/images/sdg-*`, `docs/design-system/assets/sdg-*` | The United Nations' own terms |
 | Partner organisations' logos | `public/images/partner-*`, `docs/design-system/assets/partner-*` | Each organisation's own, used with its permission |
 | Photos of the founders | `public/images/`, `docs/design-system/assets/` | All rights reserved |

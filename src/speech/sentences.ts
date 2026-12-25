@@ -72,8 +72,25 @@ function splitThai(text: string, ranges: TextRange[]): TextRange[] {
   });
 }
 
+// Khmer ends a sentence with a khan (។, or ៕ at the end of a text), and a question with "?". Its spaces only separate
+// phrases. A browser's own splitter may not know the khan, so Khmer is split here, the same in every browser.
+const KHMER_SENTENCE_BREAK = /[។៕?]+["'”’)\]]*\s*/g;
+
+function splitKhmer(text: string): TextRange[] {
+  const out: TextRange[] = [];
+  let from = 0;
+  for (const match of text.matchAll(KHMER_SENTENCE_BREAK)) {
+    const end = match.index + match[0].length;
+    out.push({ start: from, end });
+    from = end;
+  }
+  if (from < text.length) out.push({ start: from, end: text.length });
+  return out;
+}
+
 /** Sentence ranges within one paragraph's text (relative to it), before trimming. */
 function splitSentences(text: string): TextRange[] {
+  if (/[\u1780-\u17FF]/.test(text)) return splitKhmer(text);
   return splitThai(text, splitLatinSentences(text));
 }
 
