@@ -454,6 +454,8 @@ export const pageTour: TourStop[] = [
       await expect(page.getByRole('button', { name: ui('classViews.learner.remove') }).first()).toBeVisible();
       // What the class shares besides progress: a switch asking first, and a learner's work open.
       await page.getByRole('switch', { name: ui('classViews.sharing.writing') }).click();
+      // The second learner is the one who agreed; the first shows that they haven't.
+      await page.locator('.tw-cv-details summary').nth(1).click();
       await page.getByRole('button', { name: ui('classViews.work.open') }).first().click();
       await expect(page.locator('.tw-cv-work-item').first()).toBeVisible();
     },
