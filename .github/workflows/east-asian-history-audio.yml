@@ -1,0 +1,113 @@
+name: Record East Asian History readings
+
+on:
+  push:
+    branches: [audio/east-asian-history-render]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: east-asian-history-recording-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        language: [en, id, ms, th, vi]
+        unit: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set up the course and the existing voice models
+        env:
+          LANGUAGE: ${{ matrix.language }}
+        run: |
+          npm ci --ignore-scripts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy==2.4.4' 'soundfile==0.14.0'
+          case "$LANGUAGE" in
+            en|id|ms)
+              python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==2.14.1'
+              python -m pip install 'transformers==5.18.0'
+              if [ "$LANGUAGE" = en ]; then
+                python -m pip install 'kokoro==0.9.4' 'misaki[en]==0.9.4'
+                python -m pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+              fi
+              ;;
+            th) python -m pip install 'pythaitts==1.0.0' pythainlp 'onnxruntime==1.31.0' huggingface_hub ;;
+            vi) python -m pip install 'vieneu==3.8.3' 'sea-g2p==0.10.0' 'onnxruntime==1.31.0' soxr huggingface_hub ;;
+          esac
+      - name: Record this part of the course
+        env:
+          LANGUAGE: ${{ matrix.language }}
+          UNIT: ${{ matrix.unit }}
+          AUDIO_THREADS: 2
+          OMP_NUM_THREADS: 2
+          OPENBLAS_NUM_THREADS: 1
+        run: |
+          npm run audio:export -- .audio-cache/export.json
+          python scripts/audio/east_asian_history_part.py "$LANGUAGE" "$UNIT"
+          tar -C .audio-cache/part -cf "reading-${LANGUAGE}-${UNIT}.tar" "$LANGUAGE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: east-asian-history-${{ matrix.language }}-${{ matrix.unit }}
+          path: reading-${{ matrix.language }}-${{ matrix.unit }}.tar
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 2
+
+  assemble:
+    needs: record
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: east-asian-history-*
+          path: .audio-cache/parts
+          merge-multiple: true
+      - name: Assemble and verify all five languages
+        env:
+          AUDIO_PYTHON: python
+        run: |
+          npm ci --ignore-scripts
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install 'numpy==2.4.4' 'soundfile==0.14.0'
+          for part in .audio-cache/parts/*.tar; do tar -C .audio-cache -xf "$part"; done
+          rm -r .audio-cache/parts
+          npm run audio:generate -- --course east-asian-history --lang en --lang id --lang ms --lang th --lang vi
+          npm run check:audio
+      - name: Keep the assembled recordings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: assembled
+          path: |
+            public/audio/*/east-asian-history
+            src/audio/courseRecordings.json
+            tools/audio/manifest.json
+          retention-days: 5
