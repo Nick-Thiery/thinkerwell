@@ -1,7 +1,9 @@
+import { existsSync } from 'node:fs';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { I18nProvider } from '../../i18n';
+import { LOCALES } from '../../i18n/locales';
 import en from '../../i18n/messages/en.json';
 import { deleteAllData, getStore } from '../../storage';
 import { SiteVideo, SITE_VIDEO_TIMEOUT_MS } from './SiteVideo';
@@ -44,15 +46,15 @@ describe('SiteVideo', () => {
   it('shows a poster drawn here, and downloads nothing of the video before the tap', () => {
     const { container } = render(<SiteVideo video="explore" />);
     expect(screen.getByRole('heading', { level: 3, name: 'Explore your world' })).toBeInTheDocument();
-    expect(screen.getByText('1:52')).toBeInTheDocument();
+    expect(screen.getByText('1:07')).toBeInTheDocument();
     expect(screen.getByText('English captions')).toBeInTheDocument();
-    expect(screen.getByText('Uses about 9 MB of data.')).toBeInTheDocument();
+    expect(screen.getByText('Uses about 8 MB of data.')).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Watch the video' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Read instead' })).toBeInTheDocument();
     expect(videoElement(container)).toBeNull();
-    // Only the mascot, which the site already has; nothing from /video/.
+    // Only the still, a small picture of its own; nothing from /video/.
     expect(container.innerHTML).not.toContain('/video/');
-    expect(container.querySelector('.tw-video-poster img')).toHaveAttribute('src', '/images/thinkerwell-mascot-transparent.png');
+    expect(container.querySelector('.tw-video-poster img')).toHaveAttribute('src', '/images/posters/explore-your-world-v6.webp');
   });
 
   it('plays the site’s own file on the tap, with English captions on, and closes again', async () => {
@@ -103,12 +105,11 @@ describe('SiteVideo', () => {
     expect(videoElement(container)).not.toBeNull();
   });
 
-  it('gives every video a paragraph for each of its messages, English captions and Indonesian and Malay subtitles', () => {
+  it('gives every video a paragraph for each of its messages, and names its files after one version', () => {
     for (const video of Object.values(SITE_VIDEOS)) {
       expect(video.words.length).toBeGreaterThan(0);
       expect(video.src).toMatch(/^\/video\/[a-z0-9-]+-v\d+\.mp4$/);
       expect(video.captions).toBe(video.src.replace(/\.mp4$/, '.en.vtt'));
-      expect(video.subtitles).toEqual({ id: video.src.replace(/\.mp4$/, '.id.vtt'), ms: video.src.replace(/\.mp4$/, '.ms.vtt') });
     }
   });
 
@@ -222,8 +223,8 @@ describe('SiteVideo compact (About)', () => {
   it('is the picture alone: a play button named with the title, the length, and one quiet line', () => {
     const { container } = render(<SiteVideo video="explore" compact />);
     const poster = screen.getByRole('button', { name: 'Play the video: Explore your world' });
-    expect(poster.querySelector('img')).toHaveAttribute('src', '/images/thinkerwell-mascot-transparent.png');
-    expect(screen.getByText('1:52')).toBeInTheDocument();
+    expect(poster.querySelector('img')).toHaveAttribute('src', '/images/posters/explore-your-world-v6.webp');
+    expect(screen.getByText('1:07')).toBeInTheDocument();
     // No "Optional" tag, title, captions line, blurb or "Watch the video" button.
     expect(screen.queryByText('Optional')).not.toBeInTheDocument();
     expect(screen.queryByRole('heading')).not.toBeInTheDocument();
@@ -232,7 +233,7 @@ describe('SiteVideo compact (About)', () => {
     expect(screen.queryByRole('button', { name: 'Watch the video' })).not.toBeInTheDocument();
     // "Read instead" and the data it uses are still there.
     expect(screen.getByRole('button', { name: 'Read instead' })).toBeInTheDocument();
-    expect(screen.getByText('Uses about 9 MB of data.')).toBeInTheDocument();
+    expect(screen.getByText('Uses about 8 MB of data.')).toBeInTheDocument();
     expect(videoElement(container)).toBeNull();
     expect(container.innerHTML).not.toContain('/video/');
   });
@@ -249,7 +250,7 @@ describe('SiteVideo compact (About)', () => {
     expect(video.querySelector('track[kind="captions"]')).toHaveAttribute('default');
     expect(play).toHaveBeenCalledTimes(1);
     expect(video).toHaveFocus();
-    expect(screen.queryByText('Uses about 9 MB of data.')).not.toBeInTheDocument();
+    expect(screen.queryByText('Uses about 8 MB of data.')).not.toBeInTheDocument();
 
     await user.click(screen.getByRole('button', { name: 'Close the video' }));
     expect(videoElement(container)).toBeNull();
@@ -272,5 +273,32 @@ describe('SiteVideo compact (About)', () => {
     await settingsRead();
     expect(screen.getByText('Videos are off to save data.')).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Play the video/ })).not.toBeInTheDocument();
+  });
+
+  it('shows the mascot where the still can’t load (offline)', () => {
+    const { container } = render(<SiteVideo video="session" />);
+    fireEvent.error(container.querySelector('.tw-sitevideo-still')!);
+    expect(container.querySelector('.tw-video-poster img')).toHaveAttribute('src', '/images/thinkerwell-mascot-transparent.png');
+  });
+
+  it('in a row, stays small with Save data on: its title, that videos are off, and "Read instead"', async () => {
+    await (await getStore()).updateSettings({ saveData: true });
+    const { container } = render(<SiteVideo video="tutor" compact titled />);
+    expect(await screen.findByText('Videos are off to save data.')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 3, name: 'A tutor on the device' })).toBeInTheDocument();
+    expect(container.querySelector('img')).toBeNull();
+    expect(screen.queryByRole('button', { name: /Play the video|Watch the video/ })).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole('button', { name: 'Read instead' }));
+    expect(screen.getByText(en.siteVideo.tutor.p1)).toBeInTheDocument();
+    expect(screen.getByText(en.siteVideo.tutor.sources)).toBeInTheDocument();
+  });
+
+  it('has subtitles in every language offered besides English, and a poster and captions of the same version', () => {
+    for (const video of Object.values(SITE_VIDEOS)) {
+      expect(Object.keys(video.subtitles).sort()).toEqual(LOCALES.filter((l) => l.ready && l.code !== 'en').map((l) => l.code).sort());
+      const name = /^\/video\/(.+)\.mp4$/.exec(video.src)![1]!;
+      expect([video.captions, ...Object.values(video.subtitles)].every((file) => file.startsWith(`/video/${name}.`))).toBe(true);
+      for (const file of [video.src, video.captions, ...Object.values(video.subtitles), video.poster]) expect(existsSync(`public${file}`), file).toBe(true);
+    }
   });
 });

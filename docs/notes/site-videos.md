@@ -4,6 +4,27 @@ Branch `site-videos`. Built on 9 October 2026.
 
 Three short videos about Thinkerwell itself, made by the team (not lesson videos, which stay YouTube embeds): **Explore your world** (1:52, why Thinkerwell exists and what is in it) on About (in a card headed "See Thinkerwell in action", beside the UN goals: no "Optional" tag or video title, the picture is the play button, and "Read instead" with the data it uses is one quiet line under it), **Run a session** (1:09, a session with a group from start to finish) on For educators under "How a session works" and on For organisations under "What Thinkerwell is", and **Set up a device** (1:19, the setup checklist step by step, from the real pages) on "Set up this device" between the introduction and the steps, on screen only. All are in English with English captions, and every word of each is on the page as its written version, in the reader's language.
 
+## New set, December 2026 (what is on the site now)
+
+Nick's request of 25 December 2026: every site video again in the livelier style of the 22 December promos (museum objects from the lessons cut out like stickers, full-frame brand colours with turning rays, big words that land as they are said, cuts on the beat), and the newer ones on the pages where they help. This section replaces what the rest of this page says about which videos there are, their lengths, file names, subtitles and posters; how `SiteVideo` behaves is unchanged unless it says so here.
+
+| Video | File | Length | Where |
+| --- | --- | --- | --- |
+| Explore your world | `explore-your-world-v6` | 1:07 | About |
+| Thinkerwell for your organisation (new) | `for-organisations-v1` | 0:55 | For organisations, under "What Thinkerwell is" |
+| Run a session | `run-a-session-v3` | 0:50 | "Short videos" on For educators and For organisations |
+| Follow your class online (new) | `follow-your-class-v1` | 0:44 | "Short videos", both pages |
+| A tutor on the device (new) | `adaptive-tutor-v1` | 1:02 | "Short videos", both pages |
+| Set up a device | `set-up-a-device-v3` | 0:56 | Set up this device |
+
+- **"Short videos"** (`SiteVideoRow.tsx`): three side by side, one under another on a phone, each `compact titled` (its title and a line about it, the picture as the play button, "Read instead"). It replaces the Educators page's folded "Watch a one-minute overview". With Save data on, or offline, a row's videos stay small, with "Read instead", instead of opening three written versions.
+- **Posters** are now a still from each video (`public/images/posters/<name>.webp`, 800×450, under 25 kB), fetched as it scrolls near, never precached, not at all with Save data on; the mascot stands in when one can't load. This replaces decision 3 below: with several videos on one page, one mascot picture on each said nothing about which was which.
+- **Subtitles in every language offered** (Indonesian, Malay, Vietnamese, Thai, Khmer), from the same words as the written versions, AI-drafted and flagged in each language's `ui.json` notes.
+- **Numbers**: a video says a number only if adding more keeps it true (Nick, 22 December). These say no count of lessons, courses or languages at all: they show them. Dated, sourced figures are fine: UNHCR Malaysia (checked 25 December 2026), UNICEF and ITU 2020 (32%), Reisman 2012, and the tutor's simulation study, which says "simulated learners" aloud and on screen.
+- **What they promise is what the site does.** "Follow your class online" and the organisation video show the switches of `online-classes.md` ("What each class shares"): change the video if they change. Names, class and organisation in them are made up, and marked "Sample data".
+- **Pictures** in them are public domain: The Met (Moche bottle, Tang camel, astrolabe of 1291, Maya vessel, jug, dishes and others), Raden Saleh, Hokusai, Bruegel, the Bodleian's Codex Mendoza, the Rijksmuseum's View of Banda Neira, and USGS Landsat.
+- **The files before these** (`explore-your-world-v5`, `run-a-session-v2`, `set-up-a-device-v2`) stay one release for devices still on the older version; v3, v4 and v1 were removed.
+
 ## What was built
 
 - **The files** are the site's own, in `public/video/`: `explore-your-world-v5.mp4` (8.1 MB), `run-a-session-v2.mp4` (4.4 MB) and `set-up-a-device-v2.mp4` (4.6 MB), 1280 × 720 H.264 (High, level 4.0) with AAC at 112 kb/s, "fast start" so playback begins before the download ends, a WebVTT captions file each (`<name>.en.vtt`), made from the narration's word timings, and Indonesian subtitles (`<name>.id.vtt`). The name carries a version (`-v5`): the files are sent with a year-long immutable cache header (`vercel.json`, like `/audio/`), so a changed video gets a new name, never the same one. `.vtt` is sent as `text/vtt`. The masters, the Remotion project that renders them and the captions script are in the team's video project, not in this repository.

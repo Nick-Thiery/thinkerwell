@@ -32,6 +32,7 @@ import { useI18n, withWords, type MessageKey } from '../i18n';
 import words from 'virtual:thinkerwell/messages/organisationsPage';
 import './OrganisationsPage.css';
 import { SiteVideo } from './siteVideo/SiteVideo';
+import { SiteVideoRow } from './siteVideo/SiteVideoRow';
 
 const GET: readonly MessageKey[] = [
   'organisationsPage.get1',
@@ -98,8 +99,8 @@ export function OrganisationsPage() {
           })}</p>
       </section>
 
-      {/* "Run a session": what a session with a group looks like. */}
-      <SiteVideo video="session" wide />
+      {/* What an organisation gets, in under a minute. */}
+      <SiteVideo video="organisation" wide />
 
       <div className="tw-org-pair">
         <section aria-labelledby="org-get" className="tw-org-card">
@@ -129,6 +130,8 @@ export function OrganisationsPage() {
           </ul>
         </section>
       </div>
+
+      <SiteVideoRow videos={['session', 'online', 'tutor']} className="tw-org-card" />
 
       <section aria-labelledby="org-privacy" className="tw-org-card">
         <h2 id="org-privacy" className="h2">

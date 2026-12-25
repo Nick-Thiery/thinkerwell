@@ -27,6 +27,7 @@
   .tw-org-page > .tw-org-contact,
   .tw-org-page > .tw-org-who,
   .tw-org-page > .tw-sitevideo,
+  .tw-org-page > .tw-sitevideo-section,
   .tw-org-page > [aria-labelledby='org-what'] {
     grid-column: 1 / -1;
   }

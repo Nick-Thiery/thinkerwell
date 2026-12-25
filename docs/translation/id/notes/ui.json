@@ -3846,7 +3846,7 @@
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
   },
   "organisationsPage.whatBody": {
-    "source": "Four courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu and Tiếng Việt). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu or Tiếng Việt. Lessons work offline once a course is saved on the device; the optional videos need the internet.",
+    "source": "Seven courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. World Geography: People and Places: {geography} lessons about how places, people and environments are connected. World History: People and Power offers {worldHistory} lessons from early migrations to global trade. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย and ភាសាខ្មែរ). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet. East Asian History has {eastAsianHistory} lessons from early settlements to 2000.",
     "flag": true,
     "note": "Public copy update (October 2026, from Justin's copy guide): drafted by AI, not yet reviewed. October 2026: the English now names Malay too (Bahasa Melayu was added); the Indonesian was changed to match by the session that added Malay. 11 November 2026: the English now names Vietnamese too and the translation was changed to match; the earlier back-translation was dropped as out of date."
   },
@@ -5094,52 +5094,36 @@
     "back": "Explore your world"
   },
   "siteVideo.explore.blurb": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Two minutes on why we built Thinkerwell and what's in it.",
-    "back": "Two minutes about why we built Thinkerwell and what's in it."
+    "source": "Just over a minute on why we built Thinkerwell and what's in it.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p1": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Every learner deserves the chance to explore the world they live in. But across Southeast Asia, many youth face barriers to education. In Myanmar, about 3.8 million people are displaced inside their own country. In Malaysia, refugee children can't attend government schools. And in East Asia and the Pacific, one in three school-age children had no internet at home.",
-    "back": "Every learner has the right to the chance to explore the world they live in. But across Southeast Asia, many youth face barriers in education. In Myanmar, about 3.8 million people are displaced inside their own country. In Malaysia, refugee children can't go to state schools. And in East Asia and the Pacific, one in three school-age children don't have internet at home."
+    "source": "Who is this? Where was it going? What did it measure? Good questions open up the world. Every learner deserves the chance to ask them.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p2": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Where schools are stretched, lessons often stick to the basics: reading, maths, and skills for a job. Those matter. But there's little room left for the skills that open up the world: thinking critically, communicating with evidence, and taking other perspectives.",
-    "back": "In schools where everything is limited, lessons often cover only the basics: reading, maths and skills for working. All of that is important. But only a little room is left for the skills that open up the world: thinking critically, communicating with evidence, and understanding other people's points of view."
+    "source": "But in Malaysia, refugee children can't attend government schools. And in East Asia and the Pacific, one in three school-age children had no internet at home.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p3": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Research backs this up. In a Stanford study, students who learned history by questioning real sources grew more in historical thinking, reading, and knowledge than students in regular classes.",
-    "back": "Research supports this. In a Stanford study, students who learned history by questioning original sources grew faster in historical thinking, reading and knowledge than students in ordinary classes."
+    "source": "So we built Thinkerwell. Free lessons in social studies and beyond. History. Geography. Art. Civics. And the digital world. Learners explore objects, maps and photos. They write. They talk it through. And they reflect.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p4": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed. 'IPS dan lebih dari itu' renders 'social studies and beyond' (the motto); check it reads naturally, and keep it the same in explore.p6 and session.p6. Changed 11 October 2026: the last words now say lessons work offline 'in several languages' (was 'in English and Bahasa Indonesia'), so the line stays true as languages are added; that part is an AI draft too.",
-    "source": "That's why we built Thinkerwell: free lessons in social studies and beyond, for youth facing barriers to education. Our first course, Exploring Our World, has 24 lessons in history, geography, culture, and civic life, and every lesson has five steps: read, write, speak, watch and reflect. Every reading has a simpler version and can be read aloud, and lessons work offline, in several languages.",
-    "back": "That's why we built Thinkerwell: free lessons about social studies and more than that, for youth facing barriers in education. Our first course, Exploring Our World, has 24 lessons about history, geography, culture and community life, and every lesson has five steps: read, write, speak, watch and reflect. Every reading has an easier version and can be read aloud, and lessons can be used without the internet, in English and Indonesian."
+    "source": "In a Stanford study, students who questioned real sources grew more in reading, knowledge, and historical thinking.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p5": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Thinkerwell doesn't replace teachers. It lightens their load, with a ready-made guide for every lesson, plus answer keys and printables.",
-    "back": "Thinkerwell doesn't replace teachers. Thinkerwell lightens their tasks, with a ready-to-use guide for every lesson, plus answer keys and material that can be printed."
+    "source": "The lessons come in several languages, with a simpler version of every reading. And they keep working when the internet doesn't. Thinkerwell doesn't replace teachers. It gives them a ready-made guide for every lesson.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.p6": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed. The first sentence is the About page's mission, word for word (pages.about.missionBody); keep the two the same.",
-    "source": "Our goal is to help learners ask questions, grow their critical thinking skills, explore diverse perspectives, and share their own ideas. Thinkerwell. Social studies and beyond. Explore your world.",
-    "back": "Our goal is to help learners ask questions, develop critical thinking skills, explore diverse points of view and share their own ideas. Thinkerwell. Social studies and more than that. Explore your world."
+    "source": "Social studies and beyond. Thinkerwell. Explore your world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.explore.sources": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Sources: UNHCR (2026); UNICEF and ITU (2020); Reisman, Stanford (2012).",
-    "back": "Sources: UNHCR (2026); UNICEF and ITU (2020); Reisman, Stanford (2012)."
+    "source": "Sources: UNHCR Malaysia (2026); UNICEF and ITU (2020); Reisman, Stanford (2012).",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.title": {
     "flag": true,
@@ -5148,46 +5132,32 @@
     "back": "Running a session"
   },
   "siteVideo.session.blurb": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "A Thinkerwell lesson with a group, from start to finish, in about a minute.",
-    "back": "One Thinkerwell lesson with a group, from start to end, in about one minute."
+    "source": "A lesson with a group, from start to finish, in under a minute.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p1": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed. Uses 'Anda': it speaks to teachers and staff.",
-    "source": "You don't need accounts, passwords or a big budget to run a Thinkerwell lesson. Here's a session, from start to finish.",
-    "back": "You don't need accounts, passwords or big funds to run a Thinkerwell lesson. This is one session, from start to end."
+    "source": "Running a session? You don't need accounts, passwords, or a big budget.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p2": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Before the first session, set up each tablet or laptop once, with the checklist under For educators. Thinkerwell saves the lessons on the device, so they work without the internet.",
-    "back": "Before the first session, set up each tablet or laptop once, with the checklist in the For educators part. Thinkerwell stores the lessons on the device, so the lessons can still be used without the internet."
+    "source": "Set up each device once, and save your lessons. After that, they work without the internet. Learners share a device. Each one taps their name, and their work is kept apart.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p3": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Learners can share a device. Each one taps their name, and their work stays on that device.",
-    "back": "Learners can take turns using one device. Each one taps their name, and their work stays saved on that device."
+    "source": "Pick any lesson. Its teacher guide has a plan, the answers, and notes on sensitive topics.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p4": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Pick any lesson. Its teacher guide has a plan for 30 or 45 minutes, with the answers. Then learners work through five steps. They read, in standard or simpler English. They write. They talk it through with a partner. They watch a short video, or read it instead. And they reflect.",
-    "back": "Choose any lesson. Its teacher guide has a plan for 30 or 45 minutes, complete with the answers. Then learners work on five steps. They read, in standard English or the easier version. They write. They talk about it with a friend. They watch a short video, or read its written version. And they reflect."
+    "source": "Then learners read. They write. They talk it through with a partner. And they reflect. Some lessons add a short video. There's always a written version, for when the internet is slow.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p5": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Afterwards, see where every learner is up to. There are no scores, just lessons finished. No devices that day? Every lesson and teacher guide prints in black and white.",
-    "back": "After that, see how far each learner has got. There are no marks, only lessons finished. No devices that day? Every lesson and teacher guide can be printed in black and white."
+    "source": "Afterwards, see where every learner is up to. No devices that day? Every lesson prints in black and white.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.session.p6": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations). Drafted by AI, not yet reviewed.",
-    "source": "Thinkerwell is free, with no ads. Social studies and beyond. Everything for teachers is at thinkerwell.app, under For educators.",
-    "back": "Thinkerwell is free, without ads. Social studies and more than that. Everything teachers need is at thinkerwell.app, in the For educators part."
+    "source": "It's all under For educators. Thinkerwell. Explore your world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.title": {
     "flag": true,
@@ -5202,40 +5172,28 @@
     "back": "The checklist, step by step, in about one minute."
   },
   "siteVideo.setup.p1": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed. 'Untuk pendidik' and 'Siapkan perangkat ini' are the menu's and the page's own names (nav.educators, pages.setup.title); keep them matching.",
-    "source": "Before the first session, set up each laptop or tablet once. Here's how. Open thinkerwell.app, tap For educators, then Set up this device. The checklist says which steps are already done on this device.",
-    "back": "Before the first session, set up each laptop or tablet once. Here's how. Open thinkerwell.app, tap For educators, then Set up this device. That checklist shows which steps are already done on this device."
+    "source": "Before your first session, set up each laptop or tablet once. It takes six steps. Open Thinkerwell, tap For educators, then Set up a device. The checklist shows what's already done.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.p2": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed.",
-    "source": "First, add Thinkerwell to the home screen, so it opens like an app. The checklist shows the steps for your kind of device. On an iPad, this also stops Safari deleting saved work.",
-    "back": "First, add Thinkerwell to the home screen, so it opens like an app. The checklist shows the steps for your kind of device. On an iPad, this also prevents Safari deleting saved work."
+    "source": "One. Add Thinkerwell to the home screen. On an iPad, this also stops Safari deleting saved work.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.p3": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed. 'Amankan hasil kerja' is the button's own name (pages.setup.storage.button); keep them matching.",
-    "source": "Then open Thinkerwell from its icon, with the internet on, and keep it open while the lessons are saved. After that, every lesson works offline. Next, tap Keep work safe, so the browser keeps learners' work, even when space runs low.",
-    "back": "Then open Thinkerwell from its icon, with the internet on, and leave it open until the lessons are saved. After that, every lesson can be used without the internet. Next, tap Keep work safe, so the browser keeps storing learners' work, even when storage space is nearly full."
+    "source": "Two. Keep it open, with the internet on, while the lessons save. Using other courses? Save those in Settings. Three. Tap Keep work safe, so learners' work stays, even when space runs low.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.p4": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed.",
-    "source": "Add the learners who use the device. Each one gets a tile on the home page. Using code cards? Learners type their code as their name.",
-    "back": "Add the learners who use that device. Each one gets a tile on the home page. Using code cards? Learners type their code as their name."
+    "source": "Four. Add your learners. A nickname or a code works too. Five. Choose the voice that reads aloud.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.p5": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed. 'Ucapkan' and 'Periksa perangkat ini' are Settings' own names (pages.settings.sayIt.title, pages.settings.sayIt.checkDevice); keep them matching.",
-    "source": "In Settings, you can choose the voice that reads lessons aloud. Do the speech check last: under Say it, tap Check this device.",
-    "back": "In Settings, you can choose the voice that reads the lessons aloud. Do the speech check last: in the Say it part, tap Check this device."
+    "source": "Six. Check speech to text. Do this one last.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "siteVideo.setup.p6": {
-    "flag": true,
-    "note": "New in October 2026: Thinkerwell's own videos (About, For educators, For organisations, the setup checklist). Drafted by AI, not yet reviewed. 'IPS dan lebih dari itu' renders the motto 'Social studies and beyond', as in siteVideo.explore.p6 and siteVideo.session.p6: keep all three the same.",
-    "source": "Before you reset a device or give it back, save everyone's work to a file, and load it on the next one. The checklist prints on one page, so you can tick it off on paper. Thinkerwell. Social studies and beyond.",
-    "back": "Before you reset a device or return it, save everyone's work to a file, then load it on the next device. This checklist can be printed on one page, so you can tick it off on paper. Thinkerwell. Social studies and more than that."
+    "source": "Before you reset a device, save everyone's work to a file, and load it on the next one. Now you're ready. Thinkerwell. Explore your world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   },
   "pages.settings.listenVoice.voiceFor.ms": {
     "flag": true,
@@ -5719,11 +5677,6 @@
     "source": "Set up a device",
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
   },
-  "pages.educators.overview": {
-    "back": "Watch a one-minute overview (optional)",
-    "source": "Watch a one-minute overview (optional)",
-    "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
-  },
   "pages.educators.materialsTitle": {
     "back": "Teaching materials",
     "source": "Teaching materials",
@@ -6027,7 +5980,7 @@
     "flag": "October 2026, from a check of the pilot pages: clearer wording, or no mention of videos now that Indonesian and Malay lessons have no Watch step. Drafted by AI with no second AI review: check."
   },
   "pages.teacherGuide.planOtherLanguages": {
-    "source": "In Bahasa Indonesia, Bahasa Melayu and Tiếng Việt, a lesson has no Watch step unless it has a video in that language. Open this guide in that language to see its plan.",
+    "source": "In Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย and ភាសាខ្មែរ, a lesson has no Watch step unless it has a video in that language. Open this guide in that language to see its plan.",
     "flag": true,
     "note": "11 November 2026: the English now names Vietnamese too and the translation was changed to match; the earlier back-translation was dropped as out of date."
   },
@@ -6979,5 +6932,113 @@
   "classViews.work.notQuite": {
     "source": "Not quite",
     "flag": "New on 25 December 2026: what each class shares. Drafted by AI with no back-translation: check."
+  },
+  "siteVideo.organisation.title": {
+    "source": "Thinkerwell for your organisation",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.blurb": {
+    "source": "What your learners and teachers get, in under a minute.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p1": {
+    "source": "A room. A few shared tablets. Internet that comes and goes. That's enough to open up the world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p2": {
+    "source": "Thinkerwell gives your learners free lessons in history, geography, art, civics and the digital world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p3": {
+    "source": "Learners share a device by tapping their name. No accounts. No passwords. Readings have a simpler version, can be read aloud, and come in several languages.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p4": {
+    "source": "Teachers get a ready-made guide for every lesson. No devices today? Print it.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p5": {
+    "source": "Want to follow progress? Each class gets its own online dashboard. You choose what it shows. Progress only, or scores, answers and writing too. Learners are asked first, and voice recordings never leave the device.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.organisation.p6": {
+    "source": "It's free, and we'll help you set it up. Thinkerwell. Explore your world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.title": {
+    "source": "Follow your class online",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.blurb": {
+    "source": "Class codes, the dashboard, and choosing what your class shares.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p1": {
+    "source": "Want to see how your class is doing, from any device? Your organisation gets a code for each class. Learners choose Join a class, and type it in.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p2": {
+    "source": "Before they join, they see what their teacher will see.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p3": {
+    "source": "Then open your private link. See what each learner is working on, and which lessons they've finished.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p4": {
+    "source": "Need more? Switch on scores, answers, or writing. Each learner is asked before anything extra is shared.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p5": {
+    "source": "After each session, note what went well, and what got in the way.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.online.p6": {
+    "source": "No rankings. No voice recordings. And learners can stop sharing at any time. Ask us to set up your class. Thinkerwell. Explore your world.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.title": {
+    "source": "A tutor on the device",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.blurb": {
+    "source": "How suggestions help each learner. They are off until you turn them on in Settings.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p1": {
+    "source": "One teacher. A few shared tablets. And every learner at a different place. So we built an adaptive tutor that runs entirely on the device. No internet. No accounts. No chatbot.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p2": {
+    "source": "When a question goes wrong, it explains the idea another way. It works out which skills are tricky, and finds the next lesson to practise them.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p3": {
+    "source": "New words come back the next day, then days later, then weeks later, until they stick. When the reading gets hard, it offers a simpler version. The learner always decides.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p4": {
+    "source": "And the teacher gets a short hint. Never a score.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p5": {
+    "source": "We tested it on four thousand simulated learners. It caught eighty-one percent of the moments someone needed help. Simple rules caught sixty-seven, at best.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.p6": {
+    "source": "Personal learning, for the places that usually go without it. Thinkerwell.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.tutor.sources": {
+    "source": "Source: Thinkerwell simulation study, December 2026. Simulated learners, not real ones.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.rowTitle": {
+    "source": "Short videos",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
+  },
+  "siteVideo.rowBody": {
+    "source": "About a minute each. Every one can be read instead.",
+    "flag": "New on 25 December 2026: the new videos. Drafted by AI with no back-translation: check. The same words are the subtitles in public/video/."
   }
 }
