@@ -1,0 +1,134 @@
+{
+  "id": "eah-12",
+  "oldId": null,
+  "number": 12,
+  "section": "tang-silla-heian",
+  "title": "The Tang capital and its travellers",
+  "essentialQuestion": "Why did people with different aims use the same roads and ports?",
+  "learningGoal": "Reconstruct Hyecho’s journey and place it in time beside the An Lushan rebellion.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How many years separated the start of Hyecho’s journey and the start of the rebellion?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The Tang capital and its travellers",
+        "sources": [
+          {
+            "caption": "Around 724",
+            "details": [
+              "Hyecho sets out from China."
+            ]
+          },
+          {
+            "caption": "755",
+            "details": [
+              "An Lushan leads a rebellion."
+            ]
+          },
+          {
+            "caption": "763",
+            "details": [
+              "The Tang defeat the rebels."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A market in Chang’an",
+        "text": "At the capital of Tang China, a visitor could find fine glass, silver vessels and wine made from grapes. How had such different goods reached the same city? Chang’an, now called Xi’an, stood at the eastern end of busy routes across Central Asia. During the Tang dynasty, from 618 to 907, merchants brought goods from distant places to its markets. Local craftspeople studied new designs and made their own versions. A grid of straight streets separated the neighbourhoods of the capital. Among the people who used those streets were officials on missions for rulers, translators who helped them speak to one another and monks travelling in search of Buddhist teachings.",
+        "simpler": "Chang’an was a capital of Tang China. The Tang ruled from 618 to 907. Straight streets formed a grid. Markets sold glass, silver goods and grape wine. Merchants brought goods from far away. Local makers tried out new designs. Monks and officials also used the roads. People who knew more than one language helped visitors talk to each other."
+      },
+      {
+        "heading": "A monk’s journey",
+        "text": "Around 724, a young monk from Korea named Hyecho set out from China. He was a pilgrim who wanted to visit places linked to the life of the Buddha. His journey by sea and land took him to India and as far west as Iran before he returned to northern China. Parts of his account survive. Put that journey on a timeline beside the year 755. In that year a Tang general named An Lushan began a rebellion. The fighting reached Chang’an itself. The Tang defeated the rebels by 763, but the cost of the fighting and the growing power of regional commanders weakened the court. Hyecho had made his journey decades before the crisis.",
+        "simpler": "Around 724 a Korean monk set out from China. His name was Hyecho. He was a pilgrim. He wished to see places linked to the Buddha. He went to India and as far as Iran. He came back to northern China. Years later a general named An Lushan led a rebellion. It began in 755. Fighting reached Chang’an. The Tang won in 763, but the court lost power."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "grid",
+        "definition": "A pattern of lines crossing each other to make blocks.",
+        "example": "The streets formed a grid."
+      },
+      {
+        "word": "merchants",
+        "definition": "People who buy and sell goods.",
+        "example": "Merchants took glass to Chang’an."
+      },
+      {
+        "word": "pilgrim",
+        "definition": "A person who travels to a place important to their faith.",
+        "example": "A pilgrim visited sites in India."
+      },
+      {
+        "word": "rebellion",
+        "definition": "A fight against those who rule.",
+        "example": "The rebellion reached the capital."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Why might a merchant and Hyecho travel along part of the same route for different reasons?",
+    "sentenceStarters": [
+      "The source tells us ...",
+      "It leaves open the question of ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A merchant could take a glass vessel to a market and hope to sell it there. Hyecho wanted to see places linked to the Buddha in India. Both needed routes between places where they could find food and a way to travel. The same road could serve both trade and religious travel."
+  },
+  "speak": {
+    "partnerTask": "Trace China, India, Iran and northern China in order and place the journey before or after the rebellion. Ask a partner which detail best supports your account.",
+    "independentTask": "Trace China, India, Iran and northern China in order and place the journey before or after the rebellion. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What question about the road might a merchant ask that a pilgrim might also ask?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 12."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Chang’an · 2  Guangzhou · 3  Varanasi · 4  Kucha",
+    "alt": "1  Chang’an · 2  Guangzhou · 3  Varanasi · 4  Kucha",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH12.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Smithsonian · Chang’an and the Silk Road",
+      "url": "https://asia.si.edu/whats-on/exhibitions/center-of-the-world/"
+    },
+    {
+      "label": "Smithsonian · Hyecho, an eighth-century Buddhist pilgrim",
+      "url": "https://asia-archive.si.edu/exhibition/hyecho-an-eighth-century-buddhist-pilgrim/"
+    },
+    {
+      "label": "Columbia University · The An Lushan rebellion",
+      "url": "https://video.afe.easia.columbia.edu/playlist/tang-poets-du-fu/china-the-an-lushan-rebellion/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Allow about 31 years between the two starting points. Use a broad route for Hyecho, since parts of his account are missing. Avoid implying that every traveller began in Chang’an."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

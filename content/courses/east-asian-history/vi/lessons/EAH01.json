@@ -1,0 +1,107 @@
+{
+  "title": "Những nơi định cư đầu tiên ở Đông Á",
+  "essentialQuestion": "Một làng không có ruộng vẫn có thể tồn tại bằng cách nào?",
+  "learningGoal": "So sánh cách kiếm thức ăn ở hai lưu vực sông và trên quần đảo Nhật Bản.",
+  "evidence": {
+    "question": "Nơi nào cho thấy dấu vết trồng trọt?",
+    "cards": [
+      {
+        "title": "Những nơi định cư đầu tiên ở Đông Á",
+        "sources": [
+          {
+            "caption": "Hoàng Hà",
+            "details": [
+              "Dân miền bắc trồng kê."
+            ]
+          },
+          {
+            "caption": "Trường Giang",
+            "details": [
+              "Dân miền nam trồng lúa ở đất ẩm."
+            ]
+          },
+          {
+            "caption": "Bắc Nhật Bản",
+            "details": [
+              "Người Jōmon đánh cá, săn thú và hái nhặt."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Hai dòng sông chảy về phía đông",
+        "text": "Từ lâu trước năm 1600 TCN, người dân trồng kê gần Hoàng Hà ở miền bắc Trung Quốc. Xa hơn về phía nam, họ trồng lúa ở vùng đất ẩm ven Trường Giang. Cả hai sông đều chảy về phía đông. Vượt Hoàng Hải là tới bán đảo Triều Tiên, xa hơn nữa là quần đảo Nhật Bản. Phía nam Hoàng Hải là biển Hoa Đông. Đây là tên gọi trên bản đồ ngày nay.",
+        "simpler": "Trước năm 1600 TCN, dân ven Hoàng Hà trồng kê. Phía nam có lúa ở Trường Giang. Hai sông chảy về đông. Qua Hoàng Hải là bán đảo Triều Tiên. Xa hơn là Nhật Bản. Biển Hoa Đông nằm ở phía nam Hoàng Hải."
+      },
+      {
+        "heading": "Thức ăn từ rừng và biển",
+        "text": "Ở miền bắc Nhật Bản, dấu tích nhà ở cho thấy người Jōmon từng sống trong làng. Gần vịnh và rừng, họ có thể đánh cá, săn thú và hái nhặt hạt theo mùa. Khi một nguồn thức ăn khan hiếm, nguồn khác có thể dồi dào. Họ thay đổi nơi kiếm ăn mà vẫn ở nhà cũ. Xương cá hay vỏ hạt cho ta biết thêm về bữa ăn của họ.",
+        "simpler": "Dân làng Jōmon ở bắc Nhật Bản đánh cá gần vịnh. Họ săn thú và hái nhặt hạt trong rừng. Thức ăn thay đổi theo mùa. Họ vẫn sống ở nhà cũ. Xương cá cho thấy họ ăn gì."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kê",
+        "definition": "Cây lương thực có hạt nhỏ.",
+        "example": "Người ta trồng kê ở phía bắc."
+      },
+      {
+        "word": "bán đảo",
+        "definition": "Vùng đất ba mặt giáp nước và một mặt nối với đất liền.",
+        "example": "Triều Tiên là một bán đảo."
+      },
+      {
+        "word": "làng",
+        "definition": "Nơi nhiều gia đình sống gần nhau.",
+        "example": "Làng nằm gần rừng."
+      },
+      {
+        "word": "hái nhặt",
+        "definition": "Thu gom thức ăn có sẵn trong tự nhiên.",
+        "example": "Họ hái nhặt hạt vào mùa thu."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Vì sao làng Jōmon có thể sống qua nhiều mùa mà không cần ruộng?",
+    "sentenceStarters": [
+      "Manh mối đầu tiên là ...",
+      "Điều này cho thấy ..."
+    ],
+    "example": "Vịnh có cá, rừng có hạt. Khi một loại thức ăn ít đi, người dân tìm loại khác. Họ có thể sống quanh năm ở cùng một nơi."
+  },
+  "speak": {
+    "partnerTask": "Vẽ hai sông và hai biển rồi tả đường từ Trung Quốc đến Nhật Bản. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "Vẽ hai sông và hai biển rồi tả đường từ Trung Quốc đến Nhật Bản. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Xương cá trong ngôi nhà cổ cho biết thêm điều gì?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 1."
+  },
+  "visual": {
+    "alt": "Bản đồ · Những nơi định cư đầu tiên ở Đông Á · 1  Hoàng Hà · 2  Trường Giang · 3  Bán đảo Triều Tiên · 4  Bắc Nhật Bản",
+    "caption": "Bản đồ dùng đường bờ biển ngày nay. Các số đánh dấu địa điểm, không chỉ biên giới hay trình tự."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · UNESCO · Jōmon sites in northern Japan"
+    },
+    {
+      "label": "Nguồn 2 · Jōmon World Heritage Office · Archaeological sites"
+    },
+    {
+      "label": "Nguồn 3 · Current Anthropology · Early agriculture in China"
+    }
+  ],
+  "educatorNotes": [
+    "Đặt hướng bắc ở trên, Hoàng Hà trên Trường Giang. Ghi Hoàng Hải ở phía tây bán đảo, biển Hoa Đông ở phía nam. Vùng trồng trọt không có ranh giới cố định."
+  ]
+}

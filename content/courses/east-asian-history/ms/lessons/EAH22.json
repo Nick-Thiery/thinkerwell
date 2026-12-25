@@ -1,0 +1,107 @@
+{
+  "title": "Joseon dan Raja Sejong",
+  "essentialQuestion": "Bagaimanakah abjad baharu membantu orang menulis kata yang mereka kenal?",
+  "learningGoal": "Terangkan masalah menurut Sejong dan susunan huruf dalam satu blok.",
+  "evidence": {
+    "question": "Petunjuk manakah menunjukkan cara aksara berfungsi baharu?",
+    "cards": [
+      {
+        "title": "Joseon dan Raja Sejong",
+        "sources": [
+          {
+            "caption": "1392",
+            "details": [
+              "Yi Seong-gye menjadi raja dinasti baharu."
+            ]
+          },
+          {
+            "caption": "1446",
+            "details": [
+              "Sejong memperkenalkan abjad kepada rakyat."
+            ]
+          },
+          {
+            "caption": "한",
+            "details": [
+              "Tiga huruf membentuk satu blok."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Sang raja menerangkan tujuannya",
+        "text": "Dinasti Joseon menggantikan Goryeo pada 1392 ketika pemimpin ketenteraan Yi Seong-gye menjadi raja. Ia memindahkan ibu kota ke Hanyang, kini Seoul. Cendekiawan istana menulis manuskrip penting dalam bahasa Cina klasik. Perlu bertahun-tahun untuk mempelajarinya. Penutur bahasa Korea yang fasih pun mungkin sukar menulis mesej. Sejong, raja keempat Joseon, mengembangkan abjad baharu pada 1443. Dalam pendahuluan bukunya yang terbit pada 1446, ia menerangkan bahawa perbezaan bunyi bahasa Korea dan Cina menyukarkan rakyat menyampaikan idea secara tertulis. Ia ingin huruf yang mudah dipelajari.",
+        "simpler": "Yi Seong-gye menubuhkan Joseon pada 1392. Ibu kotanya Hanyang, kini Seoul. Tulisan Cina di istana sukar dipelajari. Banyak penutur bahasa Korea kesukaran menulis. Raja Sejong ingin membantu. Ia mengembangkan abjad baharu pada 1443 dan menerangkannya dalam buku pada 1446."
+      },
+      {
+        "heading": "Isi satu blok",
+        "text": "Abjad ini kini bernama Hangul. Lihat namanya dalam bahasa Korea, 한글. Ada dua blok, masing-masing mewakili satu suku kata. Pada blok pertama, 한, tanda di kiri melambangkan h, di kanan a dan di bawah n. Bersama-sama menjadi han. Huruf yang sama muncul dalam kata lain. Buku raja menerangkan tujuannya. Untuk mengetahui siapakah yang menggunakan aksara ini, kita memerlukan bukti seperti surat peribadi.",
+        "simpler": "Namanya Hangul, ditulis 한글. Ada dua blok. Setiap blok mewakili satu suku kata. Pada 한, h di kiri, a di kanan dan n di bawah. Bunyinya han. Surat lama boleh menunjukkan siapakah yang menggunakan aksara itu."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "abjad",
+        "definition": "Kumpulan huruf untuk menulis bahasa.",
+        "example": "Hangul adalah abjad."
+      },
+      {
+        "word": "suku kata",
+        "definition": "Satu ketukan bunyi dalam kata.",
+        "example": "Hangul mempunyai dua suku kata."
+      },
+      {
+        "word": "blok",
+        "definition": "Kumpulan huruf dalam satu ruang.",
+        "example": "Satu blok berbunyi han."
+      },
+      {
+        "word": "aksara",
+        "definition": "Sistem tanda untuk menulis.",
+        "example": "Orang menulis dengan aksara baharu."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Masalah apakah yang ingin diatasi Sejong? Bagaimanakah hurufnya membantu?",
+    "sentenceStarters": [
+      "Sumber ini memberitahu kita ...",
+      "Kita masih belum tahu ..."
+    ],
+    "example": "Ramai orang boleh berbahasa Korea tetapi sukar menulis dengan aksara istana. Sejong ingin mereka mudah menuliskan idea sendiri. Huruf Hangul mewakili bunyi dan boleh disusun menjadi blok seperti han."
+  },
+  "speak": {
+    "partnerTask": "Tunjukkan atau terangkan kedudukan tiga bunyi dalam han. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
+    "independentTask": "Tunjukkan atau terangkan kedudukan tiga bunyi dalam han. Kamu boleh bertutur, menggunakan bahasa isyarat atau menulis."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang boleh diketahui dari surat pedagang yang tidak diterangkan buku raja?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 22."
+  },
+  "visual": {
+    "alt": "1392. Yi Seong-gye menjadi raja dinasti baharu. 1446. Sejong memperkenalkan abjad kepada rakyat. 한. Tiga huruf membentuk satu blok.",
+    "caption": "Bagaimanakah abjad baharu membantu orang menulis kata yang mereka kenal?"
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · The Met · Art of the Korean Renaissance"
+    },
+    {
+      "label": "Sumber 2 · MIT · Hangul syllable blocks"
+    },
+    {
+      "label": "Sumber 3 · UNESCO · Hunminjeongum manuscript"
+    }
+  ],
+  "educatorNotes": [
+    "Ketukkan dua suku kata Han dan gul. Terima penjelasan lisan bila peranti tidak memaparkan huruf Korea. Pendahuluan diringkas dengan kata sendiri."
+  ]
+}

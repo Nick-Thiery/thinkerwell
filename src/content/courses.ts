@@ -124,6 +124,17 @@ export const COURSES: readonly CourseDefinition[] = [
     messages: 'worldHistory',
     sectionIds: ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'war-and-independence-world'],
   },
+  {
+    id: 'east-asian-history',
+    dir: 'courses/east-asian-history',
+    discipline: 'history',
+    preview: true,
+    open: true,
+    icon: 'BookOpen',
+    lessonIdPrefix: 'eah-',
+    messages: 'eastAsianHistory',
+    sectionIds: ['early-east-asia', 'han-and-yamato', 'tang-silla-heian', 'song-and-yuan', 'ming-and-joseon', 'edo-and-qing', 'treaties-and-meiji', 'republic-and-empire', 'war-in-east-asia', 'postwar-east-asia', 'east-asia-to-2000'],
+  },
 ];
 
 /** The courses every device shows (`open`), Our World first, then the others in order. */

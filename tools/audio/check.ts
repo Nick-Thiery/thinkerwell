@@ -221,6 +221,10 @@ function main(): void {
       console.log(`${lang}/${course}: ${recorded.files} recordings match the lessons (${(recorded.bytes / 1e6).toFixed(1)} MB).`);
     }
   }
+  const pending = courses
+    .filter((track) => track.ready === false && !manifest?.courses?.[track.course]?.[track.lang])
+    .map(({ course, lang }) => `${lang}/${course}`);
+  if (pending.length) console.log(`Exported tracks awaiting recording (device voice where available) — ${pending.join(', ')}.`);
   if (SKIPPED_COURSES.length) console.log(`Not recorded, on purpose (preview courses; Listen uses the device's voice): ${SKIPPED_COURSES.join(', ')}.`);
 }
 

@@ -1,0 +1,140 @@
+{
+  "id": "eah-49",
+  "oldId": null,
+  "number": 49,
+  "section": "postwar-east-asia",
+  "title": "The Great Leap Forward and famine",
+  "essentialQuestion": "How could a report of a large harvest leave people with too little food?",
+  "learningGoal": "Distinguish a grain target, a reported harvest and the food left after collection.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How many sacks remain on paper and how many remain in the store?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The Great Leap Forward and famine",
+        "sources": [
+          {
+            "caption": "Report",
+            "details": [
+              "The made-up village reports ten sacks."
+            ]
+          },
+          {
+            "caption": "Harvest",
+            "details": [
+              "The fields yield six sacks in this example."
+            ]
+          },
+          {
+            "caption": "Collection",
+            "details": [
+              "The state takes five of those six sacks."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Who decided what to grow?",
+        "text": "In the early years of the People’s Republic of China, land reform gave many farming families plots once held by landlords. The government then pressed farmers to join groups that worked the land together. In 1958 Mao Zedong launched a drive called the Great Leap Forward. Its aim was to make farm and factory output rise very fast. Many groups were combined into large units called people’s communes. A commune could include thousands of households. Leaders set high targets for grain. At the same time, officials moved workers from farming to industrial tasks. With fewer hands in the fields, getting the crops in could be harder.",
+        "simpler": "Land reform gave many farmers plots to work. Then China’s leaders pushed farmers to work in groups. In 1958 Mao Zedong began the Great Leap Forward. He wanted more goods from farms and factories. Small groups joined to form large communes. Leaders set high targets for grain. Some workers left the fields for other tasks. This left fewer hands for farm work."
+      },
+      {
+        "heading": "Three figures for one crop",
+        "text": "A target was a goal. The harvest was what people actually gathered. Some local officials reported far more than the fields had produced to please their superiors. The state collected grain from the farms. If leaders believed the reports, they could take too much and leave little to eat. Consider a made-up example. A village reports ten sacks but grows only six. Collectors take five. On paper five sacks remain. In the store there is just one. Falling output and heavy grain collection both helped cause a widespread famine from 1959 to 1961. Millions died. By 1962 leaders had begun to change course, giving smaller farm teams more responsibility.",
+        "simpler": "A target is a goal. The harvest is the crop people bring in. Some officials said farms grew more than they did. The state took grain from farms. Think of a made-up case. A farm claims ten sacks but grows six. The state takes five. The report suggests five are left. In fact just one is left. Smaller crops and high grain demands helped cause a famine from 1959 to 1961. Millions died. By 1962 small farm teams had more say."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "communes",
+        "definition": "Large groups that organised work and shared resources in rural China.",
+        "example": "Many communes included several villages."
+      },
+      {
+        "word": "grain",
+        "definition": "Seeds of food crops such as wheat and rice.",
+        "example": "Workers put the grain in sacks."
+      },
+      {
+        "word": "harvest",
+        "definition": "The crop gathered from the fields.",
+        "example": "The harvest was smaller than the report claimed."
+      },
+      {
+        "word": "famine",
+        "definition": "A severe shortage of food across an area that leads to widespread hunger and death.",
+        "example": "Famine spread as people ran out of food."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Why could a leader who trusted the village report make a harmful decision?",
+    "sentenceStarters": [
+      "At first ...",
+      "The next change came when ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The report says ten sacks of grain came in. If the state took five, a leader might expect the village to keep half the crop. The harvest was only six sacks, so taking five left just one for the village. A check on the real harvest could have shown the gap."
+  },
+  "speak": {
+    "partnerTask": "Explain how a target differs from a harvest and a report. Ask a partner which detail best supports your account.",
+    "independentTask": "Explain how a target differs from a harvest and a report. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which two records could you compare to check how much food stayed in a village?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 49."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Report. The made-up village reports ten sacks. Harvest. The fields yield six sacks in this example. Collection. The state takes five of those six sacks.",
+    "alt": "Report. The made-up village reports ten sacks. Harvest. The fields yield six sacks in this example. Collection. The state takes five of those six sacks.",
+    "caption": "How could a report of a large harvest leave people with too little food?",
+    "src": "visuals/EAH49.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Columbia University · Chronology of the People’s Republic under Mao",
+      "url": "https://afe.easia.columbia.edu/special/china_1950_prc_timeline.htm"
+    },
+    {
+      "label": "University of Minnesota AgEcon Search · Rural institutions and change",
+      "url": "https://ageconsearch.umn.edu/record/23197/files/aer263.pdf#page=13"
+    },
+    {
+      "label": "Li and Yang · The Great Leap Forward",
+      "url": "https://www3.nd.edu/~nmark/ChinaCourse/TheWeeks/Li_Yang_GLF_JPE.pdf#page=2"
+    },
+    {
+      "label": "Princeton University · Grain reports and the Great Famine",
+      "url": "https://economics.princeton.edu/working-papers/information-distortion-in-hierarchical-organizations-a-study-of-chinas-great-famine/"
+    }
+  ],
+  "sensitiveNotes": [
+    "Give a brief warning about hunger and loss. Avoid asking about access to food or simulating a ration exercise. A learner can work only on the distinction between a goal and a record."
+  ],
+  "educatorNotes": [
+    "The sacks are a made-up arithmetic example, not historical figures or a claim that all collections used one formula. Look for an actual harvest record and a collection record. Weather and local conditions also varied."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "eah-47",
+  "oldId": null,
+  "number": 47,
+  "section": "postwar-east-asia",
+  "title": "The Chinese Civil War and 1949",
+  "essentialQuestion": "Why would a map drawn in late 1949 need labels for two governments?",
+  "learningGoal": "Locate Beijing, Taipei and Kinmen and describe who governed each place in late 1949.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which islands would you label with Taipei even though they lie close to the mainland?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The Chinese Civil War and 1949",
+        "sources": [
+          {
+            "caption": "Beijing",
+            "details": [
+              "Mao announced the People’s Republic of China here."
+            ]
+          },
+          {
+            "caption": "Taipei",
+            "details": [
+              "The Republic of China moved its central offices here."
+            ]
+          },
+          {
+            "caption": "Kinmen",
+            "details": [
+              "Nationalist forces held these islands near the mainland."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "The alliance comes apart",
+        "text": "For much of the war against Japan, Chinese Nationalists and Communists had fought a common enemy. Their armies had stayed separate. In 1945, after Japan surrendered, Chiang Kai-shek of the Nationalist Party and Mao Zedong of the Communist Party met for talks. One difficult question was how to bring their armed forces under a single command. The talks failed to secure lasting peace. By 1946, a civil war was being fought on a large scale again. The Nationalists held many cities at first. The Communists drew support from many rural communities. They also gained weapons left by Japanese forces in Manchuria. A series of victories put major cities in Communist hands.",
+        "simpler": "The Nationalists and Communists both fought Japan. Each had its own army. In 1945 Japan gave up the fight. Chiang Kai-shek and Mao Zedong met for talks. Could their troops share one command? The talks failed to keep the peace. By 1946 civil war had spread again. Many rural groups backed the Communists. Their forces won key battles and took cities."
+      },
+      {
+        "heading": "Two centres of government",
+        "text": "On 1 October 1949, Mao stood above a square in Beijing and announced the founding of the People’s Republic of China. By the end of the year, its government controlled most of the mainland. The Nationalist government of the Republic of China moved its central offices to Taipei on the island of Taiwan. It had already begun administering Taiwan after Japanese rule ended in 1945. Now look at Kinmen, a group of islands close to the mainland coast. In October 1949 Nationalist troops defeated a Communist landing there. Kinmen stayed under the government based in Taipei. Even a narrow strip of water could separate places under different governments.",
+        "simpler": "On 1 October 1949 Mao spoke in Beijing. He announced the People’s Republic of China. It soon held most of the mainland. The Republic of China had run Taiwan since 1945. In 1949 it moved its main offices to Taipei on Taiwan. Kinmen lies near the mainland coast. In October its Nationalist troops beat back a landing. Kinmen stayed under the government in Taipei."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "command",
+        "definition": "The power to direct a group of troops.",
+        "example": "The two armies lacked a single command."
+      },
+      {
+        "word": "civil war",
+        "definition": "Fighting within a country between groups seeking power or control.",
+        "example": "The talks failed to prevent civil war."
+      },
+      {
+        "word": "mainland",
+        "definition": "The main area of land beside nearby islands.",
+        "example": "Kinmen lies close to the mainland."
+      },
+      {
+        "word": "coast",
+        "definition": "The part of the land that meets the sea.",
+        "example": "Ships sailed along the coast."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Why do both 1945 and 1949 matter when tracing the Republic of China government’s move to Taiwan?",
+    "sentenceStarters": [
+      "The source tells us ...",
+      "It leaves open the question of ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "In 1945 Japanese rule in Taiwan ended and the Republic of China began to run the island. In 1949 the Communists won control of much of the mainland. The Republic of China then moved its central offices to Taipei, a city in a place it already governed. The two dates mark different steps in that move."
+  },
+  "speak": {
+    "partnerTask": "Draw a simple coast and two islands, then explain where you would put the labels Beijing, Taipei and Kinmen. Ask a partner which detail best supports your account.",
+    "independentTask": "Draw a simple coast and two islands, then explain where you would put the labels Beijing, Taipei and Kinmen. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "How might a map that shows only the largest island hide part of the story?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 47."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Beijing · 2  Taipei · 3  Kinmen",
+    "alt": "1  Beijing · 2  Taipei · 3  Kinmen",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH47.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "US Office of the Historian · The Chinese Revolution of 1949",
+      "url": "https://history.state.gov//milestones/1945-1952/chinese-rev"
+    },
+    {
+      "label": "Ohio State University · The establishment of the People’s Republic of China",
+      "url": "https://origins.osu.edu/read/establishment-peoples-republic-china"
+    },
+    {
+      "label": "Taiwan Ministry of Foreign Affairs · Historical chronology",
+      "url": "https://www.taiwan.gov.tw/images/ufile/file20160929134443584.pdf#page=13"
+    },
+    {
+      "label": "Bureau of Cultural Heritage · Kinmen battlefield history",
+      "url": "https://twh.boch.gov.tw/Taiwan/intro.aspx?id=18&lang=en_us"
+    }
+  ],
+  "sensitiveNotes": [
+    "Keep the question tied to 1949. Never ask learners to take a position on national identity or present borders."
+  ],
+  "educatorNotes": [
+    "Label Beijing on the mainland, Taipei on Taiwan and Kinmen near the mainland coast. Use distinct labels for each government in December 1949. Control on that date does not establish a present legal claim."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

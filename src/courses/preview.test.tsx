@@ -33,7 +33,7 @@ describe('the courses every device shows', () => {
     expect(nav.getAllByRole('link')[0]).toHaveAttribute('aria-current', 'page');
     const fields = [
       ['Social studies foundations', ['/course']],
-      ['History', ['/course/southeast-asia-through-time', '/course/world-history']],
+      ['History', ['/course/southeast-asia-through-time', '/course/world-history', '/course/east-asian-history']],
       ['Geography', ['/course/world-geography']],
       ['Arts and culture', ['/course/art-architecture-society']],
       ['Technology and society', ['/course/digital-world']],
@@ -51,9 +51,10 @@ describe('the courses every device shows', () => {
   it('marks the course on screen in the choice on another course’s map', async () => {
     const user = userEvent.setup();
     renderAt('/course/southeast-asia-through-time');
-    const choice = await screen.findByRole('navigation', { name: 'Courses' });
+    // The first visit to a lazy course compiles its readings and translations in Vitest.
+    const choice = await screen.findByRole('navigation', { name: 'Courses' }, { timeout: 12_000 });
     await user.click(within(choice).getByRole('button', { name: 'Change course', expanded: false }));
-    expect(within(choice).getAllByRole('link')).toHaveLength(6);
+    expect(within(choice).getAllByRole('link')).toHaveLength(7);
     expect(screen.getByRole('link', { name: 'Southeast Asia Through Time' })).toHaveAttribute('aria-current', 'page');
     expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeInTheDocument();
   });
@@ -68,7 +69,7 @@ describe('the courses every device shows', () => {
     expect(nav.queryByRole('link', { current: 'page' })).not.toBeInTheDocument();
     const history = within(nav.getByRole('list', { name: 'History' }));
     await user.click(history.getByRole('link', { name: 'World History: People and Power' }));
-    expect(await screen.findByRole('heading', { level: 1, name: 'World History: People and Power' })).toBeInTheDocument();
+    expect(await screen.findByRole('heading', { level: 1, name: 'World History: People and Power' }, { timeout: 12_000 })).toBeInTheDocument();
     expect(router.state.location.pathname).toBe('/course/world-history');
     expect(screen.getByRole('button', { name: 'Change course', expanded: false })).toBeInTheDocument();
   });
@@ -176,7 +177,7 @@ describe('the session', () => {
         <Probe />
       </LearnerSessionProvider>,
     );
-    const all = 'digital-world,southeast-asia-through-time,art-architecture-society,world-geography,world-history';
+    const all = 'digital-world,southeast-asia-through-time,art-architecture-society,world-geography,world-history,east-asian-history';
     expect(await screen.findByTestId('courses')).toHaveTextContent(all);
     await user.click(screen.getByRole('button', { name: 'off' }));
     expect(screen.getByTestId('courses')).toHaveTextContent(all);

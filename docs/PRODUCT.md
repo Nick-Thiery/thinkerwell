@@ -1,10 +1,10 @@
 # Thinkerwell: product notes
 
-Last updated 9 December 2026.
+Last updated 25 December 2026.
 
 ## What it is
 
-Thinkerwell offers 131 lessons across six free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12) and World History: People and Power (40). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
+Thinkerwell offers 186 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12), World History: People and Power (40) and East Asian History (55). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.
@@ -294,7 +294,7 @@ Nick asked for Thai across the whole platform, with the most accurate, human-sou
 
 ## Khmer (24 December 2026)
 
-Children's Future International, a learning centre in Battambang, asked for Khmer; Justin and Nick agreed. It is translated in full by AI (the interface and all six courses) with a second AI reader, and offered while native-speaker review is in progress, like Vietnamese and Thai (`docs/translation/km/README.md`). **Describe it to partners as a full draft that a Khmer speaker is still to check.** Listen has recordings of Exploring Our World only; the other courses are recorded once a Khmer speaker has approved the voice (`docs/notes/recorded-audio.md`, "Khmer").
+Children's Future International, a learning centre in Battambang, asked for Khmer; Justin and Nick agreed. It is translated in full by AI (the interface and all six courses then on the site; East Asian History followed on 25 December) with a second AI reader, and offered while native-speaker review is in progress, like Vietnamese and Thai (`docs/translation/km/README.md`). **Describe it to partners as a full draft that a Khmer speaker is still to check.** Listen has recordings of Exploring Our World only; the other courses are recorded once a Khmer speaker has approved the voice (`docs/notes/recorded-audio.md`, "Khmer").
 
 ## Open source (22 December 2026)
 

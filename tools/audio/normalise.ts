@@ -384,6 +384,10 @@ function normaliseKhmer(text: string): string {
 
 /** What the recording voice for `lang` ("en", "id", "ms", "vi", "th", "km") is given for `text`. */
 export function speechInput(text: string, lang: string): string {
+  // The Korean writing lesson shows the blocks themselves. These voices need
+  // their sounds before accent removal splits a block into individual jamo.
+  const [name, syllable] = lang === 'th' ? ['ฮันกึล', 'ฮัน'] : lang === 'km' ? ['ហង់គើល', 'ហាន់'] : ['Hangul', 'han'];
+  text = text.replace(/한글/g, name).replace(/한/g, syllable);
   if (lang === 'id') return normaliseIndonesian(text);
   if (lang === 'ms') return normaliseMalay(text);
   if (lang === 'vi') return normaliseVietnamese(text);

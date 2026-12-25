@@ -1,0 +1,107 @@
+{
+  "title": "Joseon và vua Sejong",
+  "essentialQuestion": "Bảng chữ cái mới giúp người dân viết lời họ đã biết ra sao?",
+  "learningGoal": "Giải thích khó khăn Sejong nêu và cách ghép chữ thành khối.",
+  "evidence": {
+    "question": "Chi tiết nào cho thấy cách viết chữ mới?",
+    "cards": [
+      {
+        "title": "Joseon và vua Sejong",
+        "sources": [
+          {
+            "caption": "1392",
+            "details": [
+              "Yi Seong-gye lên ngôi."
+            ]
+          },
+          {
+            "caption": "1446",
+            "details": [
+              "Sejong công bố bảng chữ cái."
+            ]
+          },
+          {
+            "caption": "한",
+            "details": [
+              "Ba chữ ghép thành một khối."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mục đích của nhà vua",
+        "text": "Năm 1392, tướng Yi Seong-gye lên ngôi, lập triều Joseon thay Goryeo và dời đô đến Hanyang, tức Seoul ngày nay. Triều đình dùng Hán văn, phải học nhiều năm. Người nói thạo tiếng Hàn vẫn có thể khó viết lời mình. Sejong, vua thứ tư của Joseon, hoàn thành bảng chữ cái năm 1443 và công bố năm 1446. Lời tựa giải thích rằng âm tiếng Hàn khác tiếng Trung, khiến nhiều người khó viết ý mình. Vua muốn tạo chữ dễ học.",
+        "simpler": "Năm 1392, Yi Seong-gye lập Joseon. Kinh đô mới là Hanyang. Hán văn khó học. Nhiều người nói được tiếng Hàn nhưng khó viết. Vua Sejong làm xong bảng chữ cái năm 1443 rồi công bố năm 1446."
+      },
+      {
+        "heading": "Nhìn vào một khối chữ",
+        "text": "Hệ chữ ấy nay gọi là Hangul. Hãy xem tên 한글. Hai khối tương ứng với hai âm tiết. Trong khối đầu 한, bên trái là chữ ghi âm h, bên phải là a, phía dưới là n. Ba chữ hợp thành han và có thể dùng lại trong từ khác. Lời tựa cho biết ý định của vua. Muốn biết ai đã dùng chữ mới, có thể tìm những bức thư người dân gửi nhau.",
+        "simpler": "Hệ chữ này gọi là Hangul. Tên 한글 có hai khối. Mỗi khối ghi một âm tiết. Trong 한, h ở trái, a ở phải và n ở dưới. Ba chữ đọc là han. Thư cũ có thể cho biết ai dùng chữ này."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "bảng chữ cái",
+        "definition": "Tập hợp chữ dùng để viết một ngôn ngữ.",
+        "example": "Hangul là bảng chữ cái."
+      },
+      {
+        "word": "âm tiết",
+        "definition": "Một tiếng phát ra trong lời nói.",
+        "example": "Hangul có hai âm tiết."
+      },
+      {
+        "word": "khối",
+        "definition": "Nhóm chữ ghép trong cùng một ô.",
+        "example": "Khối đầu ghi han."
+      },
+      {
+        "word": "hệ chữ",
+        "definition": "Các ký hiệu dùng để ghi ngôn ngữ.",
+        "example": "Người dân dùng hệ chữ mới."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Sejong muốn giải quyết khó khăn gì và chữ mới giúp ra sao?",
+    "sentenceStarters": [
+      "Nguồn tư liệu cho biết ...",
+      "Điều chưa rõ là ..."
+    ],
+    "example": "Người nói tiếng Hàn khó viết ý mình bằng chữ triều đình dùng. Sejong muốn người dân dễ viết hơn. Hangul cho phép ghép các chữ ghi âm vào khối như han."
+  },
+  "speak": {
+    "partnerTask": "Chỉ hoặc mô tả vị trí ba âm trong han. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "Chỉ hoặc mô tả vị trí ba âm trong han. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Thư của người bán hàng cho biết gì mà lời tựa không nói?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 22."
+  },
+  "visual": {
+    "alt": "1392. Yi Seong-gye lên ngôi. 1446. Sejong công bố bảng chữ cái. 한. Ba chữ ghép thành một khối.",
+    "caption": "Bảng chữ cái mới giúp người dân viết lời họ đã biết ra sao?"
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · The Met · Art of the Korean Renaissance"
+    },
+    {
+      "label": "Nguồn 2 · MIT · Hangul syllable blocks"
+    },
+    {
+      "label": "Nguồn 3 · UNESCO · Hunminjeongum manuscript"
+    }
+  ],
+  "educatorNotes": [
+    "Gõ hai nhịp han và gul. Nếu thiết bị thiếu phông chữ Hàn, cho phép tả bằng lời. Lời tựa được diễn ý."
+  ]
+}

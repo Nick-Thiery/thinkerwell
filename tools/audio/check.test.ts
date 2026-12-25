@@ -162,33 +162,49 @@ describe('preview courses', () => {
     expect(tracks.map((track) => `${track.lang}/${track.course}`).sort()).toEqual([
       'en/art-architecture-society',
       'en/digital-world',
+      'en/east-asian-history',
       'en/southeast-asia-through-time',
       'en/world-history',
       'id/art-architecture-society',
       'id/digital-world',
+      'id/east-asian-history',
       'id/southeast-asia-through-time',
       'id/world-history',
       'km/art-architecture-society',
       'km/digital-world',
+      'km/east-asian-history',
       'km/southeast-asia-through-time',
       'km/world-history',
       'ms/art-architecture-society',
       'ms/digital-world',
+      'ms/east-asian-history',
       'ms/southeast-asia-through-time',
       'ms/world-history',
       'th/art-architecture-society',
       'th/digital-world',
+      'th/east-asian-history',
       'th/southeast-asia-through-time',
       'th/world-history',
       'vi/art-architecture-society',
       'vi/digital-world',
+      'vi/east-asian-history',
       'vi/southeast-asia-through-time',
       'vi/world-history',
     ]);
     // Every ready language has recordings, except Khmer's other courses until its voice is approved (`recordings: false`).
-    expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km']);
+    expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km', 'km']);
+    for (const track of tracks.filter((t) => t.course === 'east-asian-history')) {
+      const keys = track.sections.map((section) => section.key);
+      expect(keys).toHaveLength(220);
+      for (let number = 1; number <= 55; number++) {
+        const id = 'eah-' + String(number).padStart(2, '0');
+        for (const level of ['standard', 'simpler']) {
+          for (const part of [1, 2]) expect(keys).toContain(`${id}/${level}/${part}`);
+        }
+      }
+    }
     for (const track of tracks) {
-      const prefixes: Record<string, string> = { 'digital-world': 'dw-', 'southeast-asia-through-time': 'sat-', 'art-architecture-society': 'aas-', 'world-history': 'wh-' };
+      const prefixes: Record<string, string> = { 'digital-world': 'dw-', 'southeast-asia-through-time': 'sat-', 'art-architecture-society': 'aas-', 'world-history': 'wh-', 'east-asian-history': 'eah-' };
       const prefix = prefixes[track.course];
       expect(prefix).toBeDefined();
       expect(track.sections.every((section) => section.key.startsWith(prefix!))).toBe(true);

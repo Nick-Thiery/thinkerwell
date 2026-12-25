@@ -25,6 +25,7 @@ import { COURSES, DEFAULT_COURSE_ID, type CourseDefinition } from '../../src/con
 import { LOCALES } from '../../src/i18n/locales.ts';
 import { LISTEN_SAMPLES } from '../../src/speech/sampleText.ts';
 import { listenPieces, sentenceRanges, visibleSectionText } from '../../src/speech/sentences.ts';
+import { sayNamesInEnglish, sayNamesInMalay } from './eastAsianNames.ts';
 import { NORMALISER_VERSION, speechInput } from './normalise.ts';
 
 export const ROOT = path.resolve(import.meta.dirname, '..', '..');
@@ -69,8 +70,8 @@ export interface LanguageUtterances {
   /** The recordings' language: "en", or a translated lessons' language ("id", "vi"). */
   lang: string;
   /**
-   * True when learners can choose the language (src/i18n/locales.ts). A language that is
-   * not ready (a hidden preview such as Vietnamese) is recorded only when asked for, and
+   * True for tracks recorded by default. A pending course or language is still exported,
+   * can be recorded explicitly with --course and --lang, and
    * `npm run check:audio` checks it only once it has recordings (./check.ts).
    */
   ready?: boolean;
@@ -153,12 +154,20 @@ function lessonsIn(lang: string, english: Map<string, Lesson>, root: string, cou
   });
 }
 
-function sectionOf(lang: string, key: string, label: string, texts: readonly string[], gaps: readonly PieceGap[]): SectionUtterances {
+/** What the voice is given for a piece of a course: East Asian History's names are spelled out for it (./eastAsianNames.ts). */
+function courseSpeech(text: string, lang: string, courseId: string): string {
+  if (courseId !== 'east-asian-history') return speechInput(text, lang);
+  if (lang === 'en') return sayNamesInEnglish(speechInput(text, lang));
+  if (lang === 'id' || lang === 'ms') return speechInput(sayNamesInMalay(text), lang);
+  return speechInput(text, lang);
+}
+
+function sectionOf(lang: string, key: string, label: string, texts: readonly string[], gaps: readonly PieceGap[], courseId = ''): SectionUtterances {
   return {
     key,
     label,
     hash: piecesHash(texts),
-    pieces: texts.map((text, i) => ({ text, hash: textHash(text), speak: text ? speechInput(text, lang) : '', after: gaps[i]! })),
+    pieces: texts.map((text, i) => ({ text, hash: textHash(text), speak: text ? courseSpeech(text, lang, courseId) : '', after: gaps[i]! })),
   };
 }
 
@@ -182,7 +191,7 @@ function lessonSections(lang: string, lessons: readonly Lesson[], course: Course
         });
         const part = index + 1;
         const number = String(lesson.number).padStart(2, '0');
-        sections.push(sectionOf(lang, `${lesson.id}/${level}/${part}`, `${prefix}${number} part ${part}, ${level}`, texts, gaps));
+        sections.push(sectionOf(lang, `${lesson.id}/${level}/${part}`, `${prefix}${number} part ${part}, ${level}`, texts, gaps, course.id));
       }
     });
   }

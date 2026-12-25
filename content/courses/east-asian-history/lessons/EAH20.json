@@ -1,0 +1,139 @@
+{
+  "id": "eah-20",
+  "oldId": null,
+  "number": 20,
+  "section": "song-and-yuan",
+  "title": "The shipwreck off Sinan",
+  "essentialQuestion": "How can a wooden tag tell us where a ship was going?",
+  "learningGoal": "Distinguish where a bottle was made, where it sank and where its ship was probably bound.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Which place is a likely destination rather than a known find site?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "The shipwreck off Sinan",
+        "sources": [
+          {
+            "caption": "Longquan",
+            "details": [
+              "Potters make a bottle in China."
+            ]
+          },
+          {
+            "caption": "Sinan",
+            "details": [
+              "The ship sinks off Korea."
+            ]
+          },
+          {
+            "caption": "Hakata",
+            "details": [
+              "Tags point to a likely destination in Japan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A bottle on the seabed",
+        "text": "A green celadon bottle in the National Museum of Korea came from a kiln at Longquan in China. Divers found it among the remains of a ship near Sinan, off the south-west coast of Korea. Had the ship reached its intended port? The bottle alone gives no answer. A pot can travel a long way from the workshop where it was made. Researchers compared the mix of pottery on the wreck with finds at several Chinese ports. The closest match suggests the ship probably left from the port now called Ningbo. To find out where the crew hoped to go, look at something much smaller than a bottle.",
+        "simpler": "A kiln at Longquan in China made a green bottle. Divers found it on a wreck near Sinan. This lies off the south-west coast of Korea. Was Korea the end of the trip? The bottle cannot tell us. Experts looked at the other pots too. They compared them with finds at ports in China. The ship likely left from Ningbo."
+      },
+      {
+        "heading": "Names on the cargo",
+        "text": "The ship carried wooden tags tied to its cargo. A date on some tags points to 1323. Several bear the name of Tōfukuji, a temple in Kyoto. Others name places in or near Hakata, a port in Japan. Taken together, these clues suggest a merchant ship heading towards Hakata with goods for buyers in Japan. They give us no certain reason for the sinking. Just forty-two years earlier, ships carrying troops had attacked the same coast. By 1323, merchants were moving thousands of pots across those waters. The Yuan dynasty still ruled China during this voyage. Later, rebellions spread, and in 1368 a rebel leader named Zhu Yuanzhang founded the Ming dynasty as Yuan rule in China ended.",
+        "simpler": "Wooden tags marked the cargo. Some give a date in 1323. Some name a temple in Kyoto. Others point to Hakata in Japan. The ship was likely heading for that port. We cannot tell why it sank from these tags. In 1281 troops had attacked the same coast. Now traders carried pots. The Yuan still ruled China. Rebels later rose up. In 1368 Zhu Yuanzhang founded the Ming dynasty."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kiln",
+        "definition": "A very hot oven for making pottery.",
+        "example": "The kiln heated the bottle."
+      },
+      {
+        "word": "wreck",
+        "definition": "What remains of a damaged or sunken ship.",
+        "example": "Divers found pottery on the wreck."
+      },
+      {
+        "word": "cargo",
+        "definition": "Goods carried by a ship or other vehicle.",
+        "example": "The cargo included many pots."
+      },
+      {
+        "word": "port",
+        "definition": "A place on the water where ships load or unload goods.",
+        "example": "Hakata was a port in Japan."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "How do the bottle and the tags support different parts of the voyage?",
+    "sentenceStarters": [
+      "One reason was ...",
+      "The evidence for this is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The bottle came from Longquan, so it tells us where one item was made. Divers found the wreck off Korea. The tags add the names of places in Japan. They suggest that the ship was meant to reach Hakata. The objects can help us trace the voyage without explaining what made the ship sink."
+  },
+  "speak": {
+    "partnerTask": "Compare the voyages towards Hakata in 1281 and 1323 using a date, a place and a purpose for each. Ask a partner which detail best supports your account.",
+    "independentTask": "Compare the voyages towards Hakata in 1281 and 1323 using a date, a place and a purpose for each. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What new find would make you rethink the ship’s destination?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 20."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Longquan · 2  Ningbo · 3  Sinan · 4  Hakata",
+    "alt": "1  Longquan · 2  Ningbo · 3  Sinan · 4  Hakata",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH20.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "National Museum of Korea · Celadon bottle from Sinan",
+      "url": "https://www.museum.go.kr/ENG/contents/E0402000000.do?relicId=1598&schM=view&searchId=search"
+    },
+    {
+      "label": "Journal of Korean Art and Archaeology · Sinan shipwreck collection",
+      "url": "https://www.ijkaa.org/assets/pdf/102/journal-5-0-105.pdf#page=3"
+    },
+    {
+      "label": "Archaeological Research in Asia · The likely departure port",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352226719301102"
+    },
+    {
+      "label": "Smithsonian · The founding of the Ming",
+      "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-dynasty/ming-dynasty/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Mark Ningbo and Hakata as likely ports and Sinan as the find site. A temple in Kyoto could receive goods through a different city. A shipping label does not prove delivery.",
+    "Unit review. Explain how the same waters carried war fleets and merchant ships within fifty years. Use two dates and name the ports or coasts involved."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}

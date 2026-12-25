@@ -1,0 +1,107 @@
+{
+  "title": "Bốn cửa ngõ của Nhật Bản",
+  "essentialQuestion": "Điều gì vẫn vượt biển khi tướng quân hạn chế đi lại?",
+  "learningGoal": "Ghép bốn nơi với đối tác và phân biệt hạn chế đi lại với cấm mọi giao thương.",
+  "evidence": {
+    "question": "Trong Satsuma, Tsushima và Matsumae, hai nơi nào cách xa nhau nhất theo hướng bắc nam?",
+    "cards": [
+      {
+        "title": "Bốn cửa ngõ của Nhật Bản",
+        "sources": [
+          {
+            "caption": "Nagasaki",
+            "details": [
+              "Người Trung Quốc và Hà Lan mang hàng đến."
+            ]
+          },
+          {
+            "caption": "Tsushima",
+            "details": [
+              "Đảo nối Triều Tiên với Nhật Bản."
+            ]
+          },
+          {
+            "caption": "Hai nơi khác",
+            "details": [
+              "Satsuma liên hệ Ryukyu, Matsumae liên hệ Ainu."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Giao thương có quy định",
+        "text": "Thập niên 1630, chính quyền Tokugawa cấm hầu hết người Nhật ra nước ngoài bằng đường biển và đặt quy định nghiêm ngặt cho tàu ngoại quốc. Tuy vậy, ở bến cảng Nagasaki vẫn có tàu từ Trung Quốc và thương nhân Hà Lan. Người Hà Lan buôn bán ở Dejima, đảo nhân tạo nhỏ trong vịnh. Sách cũng theo hàng hóa lên bờ. Người đọc có thể học khoa học qua sách Hà Lan ngay tại Nhật Bản. Nagasaki là một cửa ngõ do quan của tướng quân quản lý.",
+        "simpler": "Thập niên 1630, hầu hết người Nhật không được ra nước ngoài bằng tàu. Bến cảng Nagasaki vẫn đón tàu Trung Quốc. Người Hà Lan buôn bán ở đảo Dejima. Sách cũng qua cửa ngõ này."
+      },
+      {
+        "heading": "Ba lãnh chúa và láng giềng",
+        "text": "Đảo Tsushima nằm giữa Triều Tiên và Nhật Bản. Lãnh chúa ở đó giúp tổ chức chuyến thăm của sứ giả Triều Tiên, người mang thông điệp giữa hai chính quyền. Xa hơn về nam, Satsuma giữ liên lạc với Ryukyu. Sứ đoàn từ vương quốc đảo này đến Edo. Ở phía bắc, Matsumae nằm ở nam đảo Hokkaido ngày nay, quản lý giao thương với người Ainu. Hãy giữ sơ đồ bốn nơi để so sánh với lúc tàu Mỹ đến vào thập niên 1850.",
+        "simpler": "Sứ giả Triều Tiên qua Tsushima mang lời nhắn. Satsuma ở nam liên hệ với Ryukyu. Sứ đoàn Ryukyu tới Edo. Phía bắc, Matsumae giao thương với người Ainu. Chỉ nhìn Nagasaki sẽ bỏ sót ba đường này."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "cửa ngõ",
+        "definition": "Nơi người hoặc hàng hóa đi qua.",
+        "example": "Nagasaki là cửa ngõ buôn bán."
+      },
+      {
+        "word": "bến cảng",
+        "definition": "Vùng nước kín gió cho tàu neo đậu.",
+        "example": "Tàu ghé bến cảng."
+      },
+      {
+        "word": "sứ giả",
+        "definition": "Người thay mặt chính quyền giao thiệp.",
+        "example": "Sứ giả chuyển lời."
+      },
+      {
+        "word": "sứ đoàn",
+        "definition": "Nhóm được cử đi giao thiệp.",
+        "example": "Sứ đoàn tới Edo."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Vì sao vẫn có buôn bán và thăm viếng khi người Nhật bị hạn chế ra biển?",
+    "sentenceStarters": [
+      "Nguồn tư liệu cho biết ...",
+      "Điều chưa rõ là ..."
+    ],
+    "example": "Quy định hạn chế người Nhật ra nước ngoài nhưng vẫn cho một số tàu đi vào. Người Hà Lan mang sách tới Nagasaki. Lãnh chúa Tsushima giúp sứ giả Triều Tiên đến Nhật Bản."
+  },
+  "speak": {
+    "partnerTask": "Kể tên từng cửa ngõ và một thứ đi qua đó. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "Kể tên từng cửa ngõ và một thứ đi qua đó. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Nếu chỉ xem sách Hà Lan, nhà sử học dễ bỏ sót gì?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 27."
+  },
+  "visual": {
+    "alt": "Bản đồ · Bốn cửa ngõ của Nhật Bản · 1  Nagasaki · 2  Tsushima · 3  Satsuma · 4  Matsumae",
+    "caption": "Bản đồ dùng đường bờ biển ngày nay. Các số đánh dấu địa điểm, không chỉ biên giới hay trình tự."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · University of Colorado Boulder · The four gateways"
+    },
+    {
+      "label": "Nguồn 2 · Nippon.com · Foreign relations in early modern Japan"
+    },
+    {
+      "label": "Nguồn 3 · Japan Tourism Agency · Dejima"
+    }
+  ],
+  "educatorNotes": [
+    "Giữ bảng bốn hàng cho bài 33. Matsumae ở bắc, Satsuma ở nam. Bốn cửa ngõ có vai trò khác nhau."
+  ]
+}

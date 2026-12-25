@@ -169,6 +169,13 @@ Nick's call (2 November 2026): Digital World and Southeast Asia Through Time get
 
 - **Art, Architecture and Society** (8 November 2026, no `CHECK:` warnings): 120 files per language (English 30.5 MB, 127 min; Indonesian 43.1 MB, 179 min; Malay 38.0 MB, 158 min), another 112 MB in the repository and the deployment, none of it precached. It sat in `SKIPPED_COURSES` (`tools/audio/utterances.ts`) until its English and translations were settled; that list is empty now. With two threads on two cores, English took about 1 h 40 min, Indonesian about 1 h 30 min and Malay about 1 h.
 
+- **East Asian History** (25 December 2026): 220 files per language in five languages: English 30.9 MB, 129 min; Indonesian 32.4 MB, 135 min; Malay 30.5 MB, 127 min; Thai 24.3 MB, 101 min; Vietnamese 19.4 MB, 80 min (1,100 files, 137.5 MB, 9 h 32 min in all). None of it is precached. Khmer waits for its voice to be approved, like the other courses.
+  - **Names.** The voices misread many Chinese, Korean and Japanese names: English said "Goguryeo" as "gog-yuri-ay-oh", and Indonesian said "Qing" as "King". `tools/audio/eastAsianNames.ts` gives each name's sounds to Kokoro (`[Goguryeo](/ɡˌOɡˈuɹjʌ/)`) and an Indonesian and Malay spelling to the MMS voices ("Cing"), for this course only. The screen keeps the lesson's spelling. **When a lesson gains a new name, add it there and record again.** The sounds were chosen by an AI and are for speakers of the languages to check.
+  - **Thai.** Listen no longer stops at the space before ๆ or inside ค.ศ. (`src/speech/sentences.ts`). No other course's sentences changed.
+  - **Vietnamese** needs `tokenizers` below 1.0 (`scripts/audio/requirements.txt`): 1.0 breaks VieNeu 3.8.3.
+  - **How.** On GitHub's machines, one job for each unit and language (`scripts/audio/east_asian_history_part.py`; the one-off workflow is on the branches `audio/east-asian-history-render` and `-render-2`), about half an hour in all.
+  - **Checked** by `npm run check:audio`, and by a speech recogniser (`openai/whisper-small`) on the first half minute of six files: the words match the text, names included. No person has listened to them yet.
+
 ## Vietnamese
 
 Pipeline built in October 2026 on the `vietnamese-preview` branch; Vietnamese offered to everyone on 11 November 2026 (`ready: true`), and **recorded for all four courses on 18 November 2026** on Nick's instruction ("find an open-source free model and put it in"), with the model and settings below, while the translation still waits for a native speaker's review. Until then Listen read Vietnamese only with a voice on the device (`recordings: false` in `src/i18n/locales.ts`, now removed).

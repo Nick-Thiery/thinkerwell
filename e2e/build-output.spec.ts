@@ -126,7 +126,11 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // before): its messages, lessons and section checks (a 105 kB chunk), Noto Sans Khmer in four weights (96 kB), its 24
 // lesson pictures (50 kB), and the other courses' Khmer titles, credits and words in the shared records (about 35 kB).
 // None of it reaches a first visit (docs/notes/slow-internet.md, "Khmer on").
-const PRECACHE_BUDGET = 1_872_000;
+// Raised to 1,880 kB on 25 December 2026 for East Asian History (measured 1,876.7 kB): its 55 lessons' titles and
+// sources, 11 section checks' skills and its interface words, in six languages, for the guides, Credits and Home.
+// It first measured 1,894.8 kB; the credits records then stopped repeating every title and source address in
+// each language, which took off 18 kB (docs/notes/slow-internet.md, "East Asian History").
+const PRECACHE_BUDGET = 1_880_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
@@ -183,7 +187,9 @@ const PRECACHE_BUDGET = 1_872_000;
 // the storage code every page shares gained the merge rules for answers to suggestions and "My words" (0.2 kB),
 // the site's one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page loads
 // names the Suggestions' small chunks (0.3 kB). Their words and code are lazily loaded (docs/notes/slow-internet.md).
-const FIRST_VISIT_HOME_BUDGET = 234_000;
+// The seventh course adds its catalogue entry and navigation metadata. Measured
+// 234.0 kB (234,001 bytes) on Node 22, once merged with Khmer. See "East Asian History" in docs/notes/slow-internet.md.
+const FIRST_VISIT_HOME_BUDGET = 234_500;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 
@@ -264,6 +270,8 @@ const SOUTHEAST_ASIA = ['Southeast Asia Through Time is new. A historian', 'SAT0
 const ART_ARCHITECTURE = ['Art, Architecture and Society is new. An art historian', 'AAS-01-A'];
 // World Geography: People and Places, the fourth: the same rule.
 const WORLD_GEOGRAPHY = ['A geography teacher still needs to check its facts', 'WG-01-A'];
+// Distinctive reading passages must remain in the on-demand course files.
+const EAST_ASIAN_HISTORY = ['people grew small grains called millet near the Yellow River', 'At some early sites in northern Japan'];
 
 // Vietnamese is offered since 11 November 2026 (ready: true, docs/notes/languages.md), like Indonesian and Malay: its
 // messages, lessons and pictures are built into assets/locales/vi/ and its font into assets/fonts-vietnamese/, and
@@ -298,7 +306,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect(urls.filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of urls.filter((u) => TEXT.test(u))) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY, ...EAST_ASIAN_HISTORY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   const origin = new URL(baseURL ?? 'http://localhost').origin;
@@ -314,7 +322,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect([...firstVisit].filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of [...firstVisit].filter((u) => TEXT.test(u) || u === '/')) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY, ...EAST_ASIAN_HISTORY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   // The words are real: with the preview on, they arrive from assets/preview/.
@@ -350,11 +358,9 @@ test('the pilot measurement collector is not in a first visit, nor in a lesson w
     expect(text.includes('/api/events'), `${url} knows the endpoint`).toBe(false);
   }
 
-  // The collector is a file of its own in the offline copy, so an educator can switch sharing on offline.
+  // Nor in the offline copy: collection is paused for everyone and its switch in Settings is gone, so it never runs.
   const urls = await precacheList(request);
-  const collector = urls.filter((url) => /measurementCollector-/.test(url));
-  expect(collector).toHaveLength(1);
-  expect((await sentSize(request, collector[0]!)).body.toString('utf8')).toContain('/api/events');
+  expect(urls.filter((url) => /measurementCollector-/.test(url))).toEqual([]);
 });
 
 // Local-language videos (docs/notes/local-language-videos.md): a language's own videos file is a small chunk of its own

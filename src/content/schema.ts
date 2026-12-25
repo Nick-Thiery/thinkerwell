@@ -917,6 +917,17 @@ export const worldHistoryLessonSchema = worldGeographyLessonSchema.extend({
 });
 export type WorldHistoryLesson = z.infer<typeof worldHistoryLessonSchema>;
 
+// The same two reading levels and optional comparison picture as World History.
+export const EAST_ASIAN_HISTORY_SECTION_IDS = ['early-east-asia', 'han-and-yamato', 'tang-silla-heian', 'song-and-yuan', 'ming-and-joseon', 'edo-and-qing', 'treaties-and-meiji', 'republic-and-empire', 'war-in-east-asia', 'postwar-east-asia', 'east-asia-to-2000'] as const;
+export type EastAsianHistorySectionId = (typeof EAST_ASIAN_HISTORY_SECTION_IDS)[number];
+const eastAsianHistorySection = z.enum(EAST_ASIAN_HISTORY_SECTION_IDS);
+export const eastAsianHistoryCourseFileSchema = courseFileSchema.extend({
+  sections: z.array(sectionSchema.extend({ id: eastAsianHistorySection })).length(EAST_ASIAN_HISTORY_SECTION_IDS.length),
+});
+export type EastAsianHistoryCourseFile = z.infer<typeof eastAsianHistoryCourseFileSchema>;
+export const eastAsianHistoryLessonSchema = worldHistoryLessonSchema.extend({ section: eastAsianHistorySection });
+export type EastAsianHistoryLesson = z.infer<typeof eastAsianHistoryLessonSchema>;
+
 /** Each course's course.json and lesson schemas, by course id (src/content/courses.ts). */
 export const COURSE_SCHEMAS = {
   'our-world': { course: courseFileSchema, lesson: lessonSchema },
@@ -924,6 +935,7 @@ export const COURSE_SCHEMAS = {
   'southeast-asia-through-time': { course: southeastAsiaCourseFileSchema, lesson: southeastAsiaLessonSchema },
   'art-architecture-society': { course: artCourseFileSchema, lesson: artLessonSchema },
   'world-history': { course: worldHistoryCourseFileSchema, lesson: worldHistoryLessonSchema },
+  'east-asian-history': { course: eastAsianHistoryCourseFileSchema, lesson: eastAsianHistoryLessonSchema },
   'world-geography': { course: worldGeographyCourseFileSchema, lesson: worldGeographyLessonSchema },
 } as const;
 export type CourseSchemaId = keyof typeof COURSE_SCHEMAS;
@@ -1109,5 +1121,6 @@ export const COURSE_QUIZ_SCHEMAS = {
   'southeast-asia-through-time': quizFileSchema.extend({ section: z.enum(SOUTHEAST_ASIA_SECTION_IDS) }),
   'art-architecture-society': quizFileSchema.extend({ section: z.enum(ART_SECTION_IDS) }),
   'world-history': quizFileSchema.extend({ section: worldHistorySection }),
+  'east-asian-history': quizFileSchema.extend({ section: eastAsianHistorySection }),
   'world-geography': quizFileSchema.extend({ section: z.enum(WORLD_GEOGRAPHY_SECTION_IDS) }),
 } as const;

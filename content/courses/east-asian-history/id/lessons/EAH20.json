@@ -1,0 +1,111 @@
+{
+  "title": "Kapal karam di lepas pantai Sinan",
+  "essentialQuestion": "Bagaimana label kayu menunjukkan tujuan kapal?",
+  "learningGoal": "Bedakan tempat pembuatan botol, lokasi kapal karam dan kemungkinan tujuannya.",
+  "evidence": {
+    "question": "Tempat mana yang merupakan dugaan tujuan, bukan lokasi penemuan?",
+    "cards": [
+      {
+        "title": "Kapal karam di lepas pantai Sinan",
+        "sources": [
+          {
+            "caption": "Longquan",
+            "details": [
+              "Perajin membuat botol di Tiongkok."
+            ]
+          },
+          {
+            "caption": "Sinan",
+            "details": [
+              "Kapal tenggelam di lepas pantai Korea."
+            ]
+          },
+          {
+            "caption": "Hakata",
+            "details": [
+              "Label menunjukkan kemungkinan tujuan di Jepang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Botol di dasar laut",
+        "text": "Botol seladon hijau di Museum Nasional Korea berasal dari tungku Longquan di Tiongkok. Penyelam menemukannya di bangkai kapal dekat Sinan, lepas pantai barat daya Korea. Apakah kapal sudah tiba di pelabuhan tujuan? Botol saja tidak menjawabnya. Keramik bisa menempuh perjalanan jauh dari bengkel pembuatnya. Peneliti membandingkan campuran jenis keramik di kapal dengan temuan di beberapa pelabuhan Tiongkok. Kemiripan terbesar menunjukkan kapal mungkin berangkat dari Ningbo. Benda yang lebih kecil memberi petunjuk tentang tujuannya.",
+        "simpler": "Tungku di Longquan, Tiongkok, menghasilkan botol hijau. Penyelam menemukannya di bangkai kapal dekat Sinan, Korea barat daya. Apakah Korea tujuannya? Botol saja tidak memberi jawaban. Perbandingan keramik dengan temuan di pelabuhan menunjukkan kapal mungkin berangkat dari Ningbo."
+      },
+      {
+        "heading": "Nama pada muatan",
+        "text": "Label kayu menandai muatan kapal. Beberapa mencantumkan tanggal pada 1323. Sejumlah label menyebut Tōfukuji, kuil di Kyoto. Lainnya menyebut tempat di sekitar Hakata, pelabuhan Jepang. Kapal dagang kemungkinan menuju Hakata membawa barang bagi pembeli Jepang. Label tidak memastikan penyebab kapal karam. Empat puluh dua tahun sebelumnya, kapal perang menyerang pantai yang sama. Kini pedagang membawa ribuan keramik. Yuan masih memerintah Tiongkok. Setelah pemberontakan meluas, Zhu Yuanzhang mendirikan dinasti Ming pada 1368 dan pemerintahan Yuan di Tiongkok berakhir.",
+        "simpler": "Label kayu pada muatan menyebut 1323, kuil di Kyoto dan daerah Hakata. Kapal mungkin menuju pelabuhan Hakata di Jepang. Penyebab karam belum pasti. Pada 1281 pasukan menyerang pantai itu. Kini pedagang membawa keramik. Yuan masih berkuasa. Setelah pemberontakan, Zhu Yuanzhang mendirikan Ming pada 1368."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tungku",
+        "definition": "Ruang pemanas bersuhu tinggi untuk membakar keramik.",
+        "example": "Botol dipanaskan dalam tungku."
+      },
+      {
+        "word": "bangkai kapal",
+        "definition": "Sisa kapal yang rusak atau tenggelam.",
+        "example": "Penyelam menemukan keramik di bangkai kapal."
+      },
+      {
+        "word": "muatan",
+        "definition": "Barang yang dibawa kendaraan.",
+        "example": "Muatan kapal termasuk keramik."
+      },
+      {
+        "word": "pelabuhan",
+        "definition": "Tempat kapal memuat atau membongkar barang.",
+        "example": "Hakata adalah pelabuhan Jepang."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apa perbedaan petunjuk dari botol dan label?",
+    "sentenceStarters": [
+      "Salah satu alasannya adalah ...",
+      "Buktinya adalah ..."
+    ],
+    "example": "Botol dibuat di Longquan, sedangkan kapal ditemukan di lepas pantai Korea. Nama tempat Jepang pada label menunjukkan kemungkinan tujuan Hakata. Kita dapat menelusuri pelayaran tanpa mengetahui penyebab kapal karam."
+  },
+  "speak": {
+    "partnerTask": "Bandingkan pelayaran menuju Hakata pada 1281 dan 1323 dengan tanggal, tempat dan tujuan. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
+    "independentTask": "Bandingkan pelayaran menuju Hakata pada 1281 dan 1323 dengan tanggal, tempat dan tujuan. Kamu bisa berbicara, menggunakan bahasa isyarat atau menulis."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Temuan apa yang bisa membuatmu menilai ulang tujuan kapal?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 20."
+  },
+  "visual": {
+    "alt": "Peta · Kapal karam di lepas pantai Sinan · 1  Longquan · 2  Ningbo · 3  Sinan · 4  Hakata",
+    "caption": "Peta dengan garis pantai masa kini. Angka menandai tempat, bukan batas atau urutan kejadian."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Museum of Korea · Celadon bottle from Sinan"
+    },
+    {
+      "label": "Sumber 2 · Journal of Korean Art and Archaeology · Sinan shipwreck collection"
+    },
+    {
+      "label": "Sumber 3 · Archaeological Research in Asia · The likely departure port"
+    },
+    {
+      "label": "Sumber 4 · Smithsonian · The founding of the Ming"
+    }
+  ],
+  "educatorNotes": [
+    "Tandai Ningbo dan Hakata sebagai kemungkinan pelabuhan dan Sinan sebagai lokasi temuan. Kuil Kyoto bisa menerima barang melalui kota lain. Label tidak membuktikan barang tiba.",
+    "Tinjauan unit. Bagaimana armada perang dan kapal dagang melintasi perairan yang sama dalam rentang lima puluh tahun? Gunakan dua tahun dan sebutkan pelabuhan atau pantai yang dilalui."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "id": "eah-17",
+  "oldId": null,
+  "number": 17,
+  "section": "song-and-yuan",
+  "title": "Japan’s first shogunate",
+  "essentialQuestion": "How could an emperor in Kyoto and a warrior in Kamakura both hold power?",
+  "learningGoal": "Explain how the Genpei War led to a government run by warriors.",
+  "estimatedMinutes": [
+    30,
+    40
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Did Yoritomo win the war before or after receiving his title?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Japan’s first shogunate",
+        "sources": [
+          {
+            "caption": "1185",
+            "details": [
+              "The Minamoto defeat the Taira."
+            ]
+          },
+          {
+            "caption": "1192",
+            "details": [
+              "The emperor gives Yoritomo a military title."
+            ]
+          },
+          {
+            "caption": "1333",
+            "details": [
+              "The Kamakura warrior government ends."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Two families compete",
+        "text": "A landholder in medieval Japan might live far from the fields that supplied an income. Someone nearby had to guard the land and make sure that dues arrived. Warriors known as samurai could serve a powerful family by protecting its interests. The most successful warrior families gathered many followers. Two such families, the Taira and the Minamoto, fought for control of the country in the Genpei War. The fighting lasted from 1180 to 1185 and ended in a Minamoto victory. Their leader, Minamoto no Yoritomo, had built a base at Kamakura in eastern Japan. The emperor and his court still lived far to the west in Kyoto.",
+        "simpler": "A landholder might live far from his fields. He needed people to guard them. Warriors called samurai could serve a powerful family. Two families fought in the Genpei War. They were the Taira and the Minamoto. The war lasted from 1180 to 1185. The Minamoto won. Their leader was Minamoto no Yoritomo. His base was Kamakura in the east. The emperor lived in Kyoto. His court was far to the west of this base."
+      },
+      {
+        "heading": "Two centres of authority",
+        "text": "In 1192 the emperor gave Yoritomo the title of shogun, a military commander. We call the warrior government he led a shogunate. Its officials could place a steward on an estate to help manage the land and collect dues. Other warriors kept order in the provinces. Yoritomo could therefore reward his followers with important jobs and count on their service. The imperial court still granted titles and carried out ceremonies. Some lands remained under the influence of nobles and temples. If you want to know who held power, ask who could appoint a warrior or grant a title. The answers could point to different cities. The Kamakura shogunate lasted until 1333.",
+        "simpler": "In 1192 the emperor named Yoritomo shogun. This was a military title. His warrior government was a shogunate. It could appoint a steward to manage land. Warriors also kept order. The emperor could still give out titles. His court held ceremonies. Two cities now shared power. The Kamakura shogunate lasted until 1333."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "samurai",
+        "definition": "Warriors who served a lord or powerful family in Japan.",
+        "example": "Some samurai guarded land."
+      },
+      {
+        "word": "shogun",
+        "definition": "A military leader given a title by the emperor.",
+        "example": "Yoritomo became shogun in 1192."
+      },
+      {
+        "word": "shogunate",
+        "definition": "A warrior government led by a military commander in Japan.",
+        "example": "The shogunate had its base in Kamakura."
+      },
+      {
+        "word": "steward",
+        "definition": "Someone who manages land for another person.",
+        "example": "A steward collected dues."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "How could an emperor and a shogun both hold power in Japan?",
+    "sentenceStarters": [
+      "The source tells us ...",
+      "It leaves open the question of ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The emperor in Kyoto still gave out titles. In fact, he gave Yoritomo the title of shogun in 1192. From Kamakura the warrior government could place a steward on an estate or send warriors to keep order. The two leaders had different kinds of authority, so one could hold office alongside the other."
+  },
+  "speak": {
+    "partnerTask": "Describe the journey west from Kamakura to Kyoto and name a decision made in each city. Ask a partner which detail best supports your account.",
+    "independentTask": "Describe the journey west from Kamakura to Kyoto and name a decision made in each city. You can speak, sign or write."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could a list of stewards tell us that a list of emperors might miss?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 17."
+  },
+  "visual": {
+    "type": "map",
+    "description": "1  Kyoto · 2  Kamakura",
+    "alt": "1  Kyoto · 2  Kamakura",
+    "caption": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events.",
+    "src": "visuals/EAH17.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Columbia University · Japan and East Asia, 1000 to 1450",
+      "url": "https://afe.easia.columbia.edu/main_pop/kpct/kp_1000-1450ce.htm"
+    },
+    {
+      "label": "Columbia University · The Kamakura government",
+      "url": "https://afe.easia.columbia.edu/ps/japan/kamakura_bakufu.pdf"
+    },
+    {
+      "label": "Princeton University Art Museum · Kamakura period",
+      "url": "https://static.artmuseum.princeton.edu/asian-art/japan/timeline"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Compare military control and court authority without presenting either as absolute. Distinguish victory in 1185 from the grant of the title in 1192."
+  ],
+  "changes": [
+    "Original Thinkerwell East Asian History lesson."
+  ]
+}
