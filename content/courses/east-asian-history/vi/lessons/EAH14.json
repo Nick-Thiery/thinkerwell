@@ -1,0 +1,110 @@
+{
+  "title": "Từ Nara đến Heian",
+  "essentialQuestion": "Sơ đồ thành phố và truyện kể hé lộ gì về cung đình?",
+  "learningGoal": "So sánh sơ đồ kinh đô với một cảnh trong Truyện Genji.",
+  "evidence": {
+    "question": "Kinh đô ở đâu khi tác giả viết truyện?",
+    "cards": [
+      {
+        "title": "Từ Nara đến Heian",
+        "sources": [
+          {
+            "caption": "710",
+            "details": [
+              "Đặt kinh đô ở Nara."
+            ]
+          },
+          {
+            "caption": "794",
+            "details": [
+              "Triều đình tới Heian-kyō."
+            ]
+          },
+          {
+            "caption": "Khoảng 1000",
+            "details": [
+              "Murasaki Shikibu viết truyện cung đình."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Cung điện ở phía bắc",
+        "text": "Năm 710, triều đình Nhật Bản đặt kinh đô Heijō-kyō tại Nara ngày nay. Vẽ những đường bắc nam cắt các đường đông tây thành ô bàn cờ. Đặt cung điện ở phía bắc. Khách từ Trường An có thể nhận ra kiểu bố trí ấy. Nhật Bản cử sứ đoàn đến nhà Đường và tham khảo kinh đô của họ. Năm 794, triều đình đến Heian-kyō, nay là Kyoto. Cung điện cũng nằm ở đầu bắc các dãy phố.",
+        "simpler": "Năm 710, kinh đô Heijō-kyō ở Nara. Nhật Bản cử sứ đoàn sang nhà Đường. Phố theo ô bàn cờ như Trường An. Cung điện ở bắc. Năm 794, triều đình tới Heian-kyō, nay là Kyoto."
+      },
+      {
+        "heading": "Tiệc mừng hoa nở",
+        "text": "Khoảng năm 1000, Murasaki Shikibu viết Truyện Genji ở triều đình Heian. Người viết dùng chữ kana ghi âm tiếng Nhật để làm thơ, viết thư và kể chuyện. Trong một cảnh, hoa anh đào nở trong cung. Triều đình mở tiệc mừng. Hoàng tử, quý tộc và học giả tụ họp. Genji và những người khác dâng thơ, múa cho thiên hoàng xem. Truyện hư cấu gợi ý sở thích của người trong cung, nhưng không chứng minh bữa tiệc ấy có thật.",
+        "simpler": "Khoảng năm 1000, Murasaki Shikibu viết Truyện Genji. Chữ kana ghi âm tiếng Nhật. Trong truyện, triều đình mở tiệc mừng hoa anh đào. Mọi người làm thơ và múa. Đây là truyện hư cấu."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ô bàn cờ",
+        "definition": "Các khối tạo bởi những đường giao nhau.",
+        "example": "Phố chia thành ô bàn cờ."
+      },
+      {
+        "word": "sứ đoàn",
+        "definition": "Nhóm người đại diện cho một nước.",
+        "example": "Sứ đoàn tới Trường An."
+      },
+      {
+        "word": "kana",
+        "definition": "Chữ ghi âm tiếng Nhật.",
+        "example": "Người viết dùng kana để làm thơ."
+      },
+      {
+        "word": "hư cấu",
+        "definition": "Được sáng tác từ trí tưởng tượng.",
+        "example": "Truyện hư cấu có thể phản ánh phong tục."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Sơ đồ cho biết gì về cung điện? Cảnh tiệc thêm điều gì?",
+    "sentenceStarters": [
+      "Lúc đầu ...",
+      "Thay đổi tiếp theo diễn ra khi ..."
+    ],
+    "example": "Sơ đồ cho thấy cung điện ở đầu bắc các phố. Cảnh tiệc giúp hình dung người trong cung ngắm hoa, làm thơ và múa dù chưa chắc bữa tiệc có thật."
+  },
+  "speak": {
+    "partnerTask": "Mô tả đường đi lên phía bắc thành rồi kể lại cảnh trong cung. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "Mô tả đường đi lên phía bắc thành rồi kể lại cảnh trong cung. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Công việc của ai ít hiện ra trong truyện về tiệc hoàng gia?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 14."
+  },
+  "visual": {
+    "alt": "Bản đồ · Từ Nara đến Heian · 1  Nara · 2  Heian",
+    "caption": "Bản đồ dùng đường bờ biển ngày nay. Các số đánh dấu địa điểm, không chỉ biên giới hay trình tự."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · The Metropolitan Museum of Art · Kyoto and its city plan"
+    },
+    {
+      "label": "Nguồn 2 · Columbia University · Kana and The Tale of Genji"
+    },
+    {
+      "label": "Nguồn 3 · Project Gutenberg · Japanese Literature, The Tale of Genji"
+    },
+    {
+      "label": "Nguồn 4 · Nara National Research Institute · Palace and city plan"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng cảnh tiệc hoa để tách nhận xét về vị trí và sở thích. Sinh hoạt trong cung không đại diện cho cả thành."
+  ]
+}

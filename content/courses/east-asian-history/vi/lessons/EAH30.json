@@ -1,0 +1,108 @@
+{
+  "title": "Một trường làng ở Joseon",
+  "essentialQuestion": "Hai bức tranh cho biết gì về học tập và lao động?",
+  "learningGoal": "Dùng chi tiết trong tranh Kim Hong-do để giải thích nơi trẻ em có thể học.",
+  "evidence": {
+    "question": "Chi tiết nào đặt việc học bên việc làm?",
+    "cards": [
+      {
+        "title": "Một trường làng ở Joseon",
+        "sources": [
+          {
+            "caption": "Cuối thế kỷ XVIII",
+            "details": [
+              "Kim Hong-do vẽ đời sống Joseon."
+            ]
+          },
+          {
+            "caption": "Trường làng",
+            "details": [
+              "Học trò quay lưng về thầy."
+            ]
+          },
+          {
+            "caption": "Dệt chiếu",
+            "details": [
+              "Trẻ cầm sách gần người làm việc."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một học trò quay lưng",
+        "text": "Trong tranh Trường làng, một học trò quay lưng về phía thầy đội mũ vuông. Cậu có vẻ buồn. Bạn học ngồi gần đó. Kim Hong-do vẽ rõ nét mặt nhưng ít tả căn phòng. Ta dễ tưởng tượng nguyên nhân cậu khóc nhưng khó chứng minh. Cuối thế kỷ XVIII, nghệ thuật Joseon phục hồi sau các cuộc xâm lược. Học giả vẫn dùng Hán văn, còn nhà văn cũng kể chuyện bằng Hangul. Gương mặt cậu không cho biết cậu học hệ chữ nào.",
+        "simpler": "Một học trò buồn quay lưng về thầy đội mũ vuông. Kim Hong-do vẽ cảnh này cuối thế kỷ XVIII. Học giả dùng Hán văn. Người ta cũng viết truyện bằng Hangul. Ta chưa rõ cậu học hệ chữ nào."
+      },
+      {
+        "heading": "Học bên người đang làm việc",
+        "text": "Trong tranh Dệt chiếu cùng tập tranh, một người xe sợi, người kia dệt chiếu. Bên cạnh là đứa trẻ cầm sách. Việc đọc và làm cùng hiện ra trong một gia đình. Những bức khác có cảnh đập lúa, người buôn có lẽ đang từ chợ về và đấu vật. Họa sĩ chỉ chọn vài khoảnh khắc. Hai bức tranh giúp so sánh nơi học nhưng không cho biết bao nhiêu trẻ em Joseon được đến trường.",
+        "simpler": "Trong cùng tập tranh có cảnh một người xe sợi, một người dệt chiếu. Đứa trẻ cầm sách gần đó. Trẻ có thể học ở nhà và ở trường. Còn có cảnh làm ruộng, buôn bán và đấu vật. Chưa rõ bao nhiêu trẻ đến trường."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "học trò",
+        "definition": "Trẻ học với thầy cô.",
+        "example": "Một học trò quay lưng."
+      },
+      {
+        "word": "hệ chữ",
+        "definition": "Các dấu dùng để ghi một ngôn ngữ.",
+        "example": "Hangul là một hệ chữ."
+      },
+      {
+        "word": "tập tranh",
+        "definition": "Nhiều bức tranh được giữ cùng nhau.",
+        "example": "Tập tranh có cảnh làm ruộng."
+      },
+      {
+        "word": "xe sợi",
+        "definition": "Xoắn những xơ nhỏ thành sợi dài.",
+        "example": "Một người xe sợi bên khung dệt."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hai bức tranh gợi ý trẻ học ở đâu?",
+    "sentenceStarters": [
+      "Một lý do là ...",
+      "Bằng chứng là ..."
+    ],
+    "example": "Trong Trường làng, cậu bé ở cạnh thầy và bạn. Trong Dệt chiếu, trẻ cầm sách bên hai người lớn làm việc. Có thể trẻ học ở nhà lẫn trong lớp."
+  },
+  "speak": {
+    "partnerTask": "Tả một chi tiết nhìn thấy và nêu hai cách giải thích. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "Tả một chi tiết nhìn thấy và nêu hai cách giải thích. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Sổ ghi danh giúp trả lời câu hỏi nào về trường làng?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 30."
+  },
+  "visual": {
+    "alt": "Cuối thế kỷ XVIII. Kim Hong-do vẽ đời sống Joseon. Trường làng. Học trò quay lưng về thầy. Dệt chiếu. Trẻ cầm sách gần người làm việc.",
+    "caption": "Hai bức tranh cho biết gì về học tập và lao động?"
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · National Museum of Korea · A Village School"
+    },
+    {
+      "label": "Nguồn 2 · National Museum of Korea · Weaving a Mat"
+    },
+    {
+      "label": "Nguồn 3 · The Met · Korea, 1600 to 1800"
+    }
+  ],
+  "educatorNotes": [
+    "Tách điều thấy khỏi suy luận. Cuốn sách gợi ý học ở nhà nhưng không chứng minh mọi trẻ em đều đến trường.",
+    "Ôn tập. Dựa vào chuyến đi của một thương nhân, học trò hoặc viên quan để mô tả một cộng đồng Đông Á vào thế kỷ XVIII. Nêu một địa điểm và hai chi tiết."
+  ]
+}

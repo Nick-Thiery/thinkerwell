@@ -1,0 +1,111 @@
+{
+  "title": "Tàu đắm ngoài khơi Sinan",
+  "essentialQuestion": "Thẻ gỗ cho biết đích đến của tàu ra sao?",
+  "learningGoal": "Phân biệt nơi làm bình, nơi tàu chìm và nơi tàu có thể định đến.",
+  "evidence": {
+    "question": "Nơi nào là đích dự đoán, khác với nơi tìm thấy tàu?",
+    "cards": [
+      {
+        "title": "Tàu đắm ngoài khơi Sinan",
+        "sources": [
+          {
+            "caption": "Long Tuyền",
+            "details": [
+              "Thợ làm bình tại Trung Quốc."
+            ]
+          },
+          {
+            "caption": "Sinan",
+            "details": [
+              "Tàu chìm ngoài khơi Triều Tiên."
+            ]
+          },
+          {
+            "caption": "Hakata",
+            "details": [
+              "Thẻ gợi ý một đích đến ở Nhật Bản."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Chiếc bình dưới biển",
+        "text": "Một bình men ngọc xanh ở Bảo tàng Quốc gia Hàn Quốc được làm tại lò gốm Long Tuyền ở Trung Quốc. Thợ lặn tìm thấy bình trong xác tàu ngoài khơi Sinan, tây nam bán đảo Triều Tiên. Bình có thể đi xa nơi sản xuất nên chưa cho biết tàu có tới đích không. Khi so sánh các loại gốm trong tàu với hiện vật ở nhiều cảng Trung Quốc, các nhà nghiên cứu nhận thấy tàu có lẽ xuất phát từ Ninh Ba.",
+        "simpler": "Bình xanh được làm ở lò gốm Long Tuyền, Trung Quốc. Thợ lặn tìm thấy bình trong xác tàu gần Sinan ở Triều Tiên. So sánh các loại gốm cho thấy tàu có thể rời Ninh Ba."
+      },
+      {
+        "heading": "Tên trên hàng hóa",
+        "text": "Thẻ gỗ buộc vào hàng hóa ghi mốc năm 1323. Một số thẻ mang tên chùa Tōfukuji ở Kyoto, số khác ghi nơi gần hoặc trong cảng Hakata. Có lẽ tàu chở hàng tới Hakata cho khách Nhật Bản. Thẻ không cho biết chắc vì sao tàu chìm. Chỉ 42 năm trước, tàu chở quân đã đánh bờ biển ấy. Năm 1323, hàng nghìn món gốm đi qua vùng biển này. Khi ấy nhà Nguyên còn cai trị Trung Quốc. Sau nhiều cuộc nổi dậy, Chu Nguyên Chương lập nhà Minh năm 1368.",
+        "simpler": "Thẻ gỗ buộc hàng hóa ghi năm 1323, tên chùa ở Kyoto và địa điểm vùng cảng Hakata. Tàu có lẽ đi Nhật Bản. Chưa rõ vì sao tàu chìm. Năm 1281 từng có tàu chiến ở đây. Năm 1368 nhà Minh thay nhà Nguyên."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "lò gốm",
+        "definition": "Nơi nung đồ đất.",
+        "example": "Bình ra khỏi lò gốm."
+      },
+      {
+        "word": "xác tàu",
+        "definition": "Phần còn lại của tàu bị nạn.",
+        "example": "Thợ lặn tìm thấy xác tàu."
+      },
+      {
+        "word": "hàng hóa",
+        "definition": "Đồ vật được vận chuyển để bán.",
+        "example": "Thẻ buộc vào hàng hóa."
+      },
+      {
+        "word": "cảng",
+        "definition": "Nơi tàu dừng để bốc dỡ hàng.",
+        "example": "Hakata là một cảng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bình và thẻ giúp dựng lại những phần nào của hành trình?",
+    "sentenceStarters": [
+      "Một lý do là ...",
+      "Bằng chứng là ..."
+    ],
+    "example": "Bình cho biết nơi sản xuất là Long Tuyền. Xác tàu ở ngoài khơi Triều Tiên. Thẻ ghi tên các nơi ở Nhật Bản nên tàu có thể định tới Hakata. Nguyên nhân chìm vẫn chưa rõ."
+  },
+  "speak": {
+    "partnerTask": "So sánh năm, địa điểm và mục đích hai chuyến đi tới Hakata năm 1281 và 1323. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
+    "independentTask": "So sánh năm, địa điểm và mục đích hai chuyến đi tới Hakata năm 1281 và 1323. Bạn có thể nói, dùng ngôn ngữ ký hiệu hoặc viết."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Phát hiện mới nào có thể khiến em nghĩ lại về đích đến?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 20."
+  },
+  "visual": {
+    "alt": "Bản đồ · Tàu đắm ngoài khơi Sinan · 1  Longquan · 2  Ninh Ba · 3  Sinan · 4  Hakata",
+    "caption": "Bản đồ dùng đường bờ biển ngày nay. Các số đánh dấu địa điểm, không chỉ biên giới hay trình tự."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · National Museum of Korea · Celadon bottle from Sinan"
+    },
+    {
+      "label": "Nguồn 2 · Journal of Korean Art and Archaeology · Sinan shipwreck collection"
+    },
+    {
+      "label": "Nguồn 3 · Archaeological Research in Asia · The likely departure port"
+    },
+    {
+      "label": "Nguồn 4 · Smithsonian · The founding of the Ming"
+    }
+  ],
+  "educatorNotes": [
+    "Đánh dấu cảng dự đoán Ninh Ba và Hakata, nơi phát hiện Sinan. Chùa Kyoto có thể nhận hàng qua thành phố khác. Thẻ không chứng minh hàng đã giao.",
+    "Ôn tập. Vì sao trong vòng năm mươi năm cả hạm đội chiến tranh lẫn thuyền buôn đều qua vùng biển này? Nêu hai mốc thời gian cùng các cảng hoặc bờ biển liên quan."
+  ]
+}
