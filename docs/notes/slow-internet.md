@@ -329,3 +329,9 @@ With every card in ("My words" too), a first visit to the home page grows by 0.7
 ### Starting check
 
 21 December 2026. The optional starting check (`/start-check`, `src/suggestions/StartingCheckPage.tsx`) adds its page and its 8 questions in five languages (`content/start/check.json` and each translated copy) to the lessons chunk, the Home offer as a small chunk of its own, and its answer key to the Suggestions' shared code. Everything has to work offline, so it is all precached: the precache grows from 1,559.1 kB to 1,568.6 kB with Brotli, and the budget in `e2e/build-output.spec.ts` goes from 1,562 kB to 1,572 kB. Its words are in the lazily loaded `suggestions` group, so a first visit doesn't change.
+
+### East Asian History
+
+The seventh course adds 55 lessons in 11 units. The home page needs the course name and identifiers to show progress. The offline copy also includes titles, check summaries and source credits so teachers can browse guides and credits before saving the course.
+
+The Node 22 production build measured 234,242 bytes on a first visit and 1,591,077 bytes in the precache using the Brotli measurement in `e2e/build-output.spec.ts`. The limits are 235,000 and 1,595,000 bytes respectively. The lesson text, checks and maps remain under `assets/preview/east-asian-history/`. They load when the course is opened or saved. The build tests look for distinctive sentences from the opening lesson to catch any accidental inclusion in a first visit or the precache.

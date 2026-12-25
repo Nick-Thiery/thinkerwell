@@ -119,7 +119,9 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // "Suggestions"): the cards and the learner model in lazily loaded chunks, the other courses' check skills in the
 // build-time outline, and the Suggestions' words in five languages (a lazily loaded group). Nothing of it reaches
 // a first visit.
-const PRECACHE_BUDGET = 1_572_000;
+// East Asian History adds an offline outline and source credits for 55 lessons
+// in five languages. Measured 1,591.1 kB. Passages and maps still load on demand.
+const PRECACHE_BUDGET = 1_595_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
@@ -176,7 +178,9 @@ const PRECACHE_BUDGET = 1_572_000;
 // the storage code every page shares gained the merge rules for answers to suggestions and "My words" (0.2 kB),
 // the site's one stylesheet the cards' rules (0.1 kB), and the first page's list of what each lazy page loads
 // names the Suggestions' small chunks (0.3 kB). Their words and code are lazily loaded (docs/notes/slow-internet.md).
-const FIRST_VISIT_HOME_BUDGET = 234_000;
+// The seventh course adds its catalogue entry and navigation metadata. Measured
+// 234.2 kB on Node 22. See the East Asian History note in docs/notes/slow-internet.md.
+const FIRST_VISIT_HOME_BUDGET = 235_000;
 
 const TEXT = /\.(html|js|css|svg|json|webmanifest)$/;
 
@@ -257,6 +261,8 @@ const SOUTHEAST_ASIA = ['Southeast Asia Through Time is new. A historian', 'SAT0
 const ART_ARCHITECTURE = ['Art, Architecture and Society is new. An art historian', 'AAS-01-A'];
 // World Geography: People and Places, the fourth: the same rule.
 const WORLD_GEOGRAPHY = ['A geography teacher still needs to check its facts', 'WG-01-A'];
+// Distinctive reading passages must remain in the on-demand course files.
+const EAST_ASIAN_HISTORY = ['people grew small grains called millet near the Yellow River', 'At some early sites in northern Japan'];
 
 // Vietnamese is offered since 11 November 2026 (ready: true, docs/notes/languages.md), like Indonesian and Malay: its
 // messages, lessons and pictures are built into assets/locales/vi/ and its font into assets/fonts-vietnamese/, and
@@ -291,7 +297,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect(urls.filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of urls.filter((u) => TEXT.test(u))) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY, ...EAST_ASIAN_HISTORY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   const origin = new URL(baseURL ?? 'http://localhost').origin;
@@ -307,7 +313,7 @@ test('no preview course content or code is precached or reaches a first visit', 
   expect([...firstVisit].filter((url) => url.includes('/preview/'))).toEqual([]);
   for (const url of [...firstVisit].filter((u) => TEXT.test(u) || u === '/')) {
     const text = (await sentSize(request, url)).body.toString('utf8');
-    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
+    for (const marker of [...DIGITAL_WORLD, ...SOUTHEAST_ASIA, ...ART_ARCHITECTURE, ...WORLD_GEOGRAPHY, ...EAST_ASIAN_HISTORY]) expect(text.includes(marker), `${url} has "${marker}"`).toBe(false);
   }
 
   // The words are real: with the preview on, they arrive from assets/preview/.

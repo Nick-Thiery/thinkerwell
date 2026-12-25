@@ -53,7 +53,11 @@ def main() -> None:
     parser.add_argument('--lang', choices=LANGUAGES, required=True)
     parser.add_argument('--unit', type=int, choices=range(1, 12))
     parser.add_argument('--check-only', action='store_true')
+    parser.add_argument('--threads', type=int, default=2, help='CPU threads for this batch')
     args = parser.parse_args()
+    if args.threads < 1:
+        parser.error('--threads must be positive')
+    generate.THREADS = args.threads
     sections = sections_for(args.lang, generate.CACHE / 'export.json')
     if args.check_only:
         print(f'{args.lang}  {len(sections)} sections ready to record')
