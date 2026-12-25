@@ -52,8 +52,9 @@ export function paragraphRanges(text: string): TextRange[] {
   return ranges;
 }
 
-// Thai writes no full stop: a space between two Thai letters ends a sentence or a clause.
-const THAI_SENTENCE_BREAK = /(?<=[\u0E00-\u0E7F])\s+(?=[\u0E00-\u0E7F])/g;
+// Thai writes no full stop: a space between two Thai letters ends a sentence or a clause, except before ๆ, the mark
+// that repeats the word before it ("ต่าง ๆ"), and before ค.ศ. or พ.ศ. ("ใน ค.ศ. 718").
+const THAI_SENTENCE_BREAK = /(?<=[\u0E00-\u0E7F])\s+(?=[\u0E00-\u0E7F])(?!ๆ|[คพ]\.)/g;
 
 /** Splits each range that has Thai in it at the spaces between Thai letters (other text is left as it is). */
 function splitThai(text: string, ranges: TextRange[]): TextRange[] {
@@ -125,6 +126,8 @@ const NOT_A_SENTENCE_END =
   /(?:^|[\s("“‘])(?:Mr|Mrs|Ms|Dr|Prof|St|Mt|Sr|Jr|Capt|Gen|Rev|Bpk|Sdr|Sdri|Ir|Hj|vs|approx|[Ee]\.g|[Ii]\.e)\.["'”’)\]]*\s*$/;
 /** "No." ends a sentence, unless a number follows ("No. 5"). */
 const NUMBER_SIGN = /(?:^|\s)No\.\s*$/;
+/** Thai's year abbreviations, ค.ศ. (CE) and พ.ศ. (Buddhist era): neither full stop ends a sentence. */
+const THAI_ERA = /[คพ]\.(?:ศ\.)?\s*$/;
 
 /** Joins a piece that ends with one of those to the piece after it. */
 function joinAbbreviations(text: string, pieces: TextRange[]): TextRange[] {
@@ -134,7 +137,7 @@ function joinAbbreviations(text: string, pieces: TextRange[]): TextRange[] {
     if (last) {
       const before = text.slice(last.start, last.end);
       const after = text.slice(piece.start, piece.end);
-      if (NOT_A_SENTENCE_END.test(before) || (NUMBER_SIGN.test(before) && /^\s*\d/.test(after))) {
+      if (NOT_A_SENTENCE_END.test(before) || THAI_ERA.test(before) || (NUMBER_SIGN.test(before) && /^\s*\d/.test(after))) {
         last.end = piece.end;
         continue;
       }

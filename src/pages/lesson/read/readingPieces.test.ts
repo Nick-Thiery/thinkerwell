@@ -176,3 +176,16 @@ describe('listenPieces', () => {
     }
   });
 });
+
+describe('Thai marks that end no sentence', () => {
+  const split = (text: string) => sentenceRanges(text).map((r) => text.slice(r.start, r.end));
+
+  it('keep ๆ with the word it repeats', () => {
+    expect(split('แคว้นต่าง ๆ สู้รบกัน')).toEqual(['แคว้นต่าง ๆ', 'สู้รบกัน']);
+  });
+
+  it('keep ค.ศ. whole and with its year', () => {
+    expect(split('ค.ศ. 184 กลุ่มกบฏบุกเมือง')).toEqual(['ค.ศ. 184 กลุ่มกบฏบุกเมือง']);
+    expect(split('น้ำฝนไหลลงได้ ใน ค.ศ. 718 คนงานย้ายอาคาร')).toEqual(['น้ำฝนไหลลงได้', 'ใน ค.ศ. 718 คนงานย้ายอาคาร']);
+  });
+});
