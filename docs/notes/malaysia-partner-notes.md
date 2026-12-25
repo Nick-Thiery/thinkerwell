@@ -28,7 +28,7 @@ The Malay was **drafted by AI and cross-checked by AI. No native speaker has rea
 
 **Who.** At least one reader who is Malaysian and a fluent Malay writer, ideally a teacher or a person who works with children aged 10 to 17. For Lesson 4, one reader from each faith it names, ideally Malaysian. The Malay terms for faiths and for God matter more in Malaysia than in Indonesia (`docs/translation/ms/README.md`).
 
-**What first (small and quick).** The documents families sign and read: `pages.consentForm`, `pages.pilotStudy`, `pages.infoSheet` and `pages.codeCards` in `src/i18n/messages/ms.json` (about 100 strings), then `pages.organisations` and `pages.setup` (about 110 more). The interface-only spreadsheet is enough for this: `npm run i18n:export -- ms` (`docs/TRANSLATING.md`), then `npm run i18n:import -- ms <file.csv>`.
+**What first (small and quick).** The documents families sign and read: `pages.consentForm`, `pages.pilotStudy`, `pages.infoSheet` and `pages.codeCards` in `src/i18n/messages/ms.json` (about 100 strings), then `organisationsPage` and `pages.setup` (about 110 more). The interface-only spreadsheet is enough for this: `npm run i18n:export -- ms` (`docs/TRANSLATING.md`), then `npm run i18n:import -- ms <file.csv>`.
 
 **What next (the whole thing).** The review spreadsheet with the interface, the 24 lessons, the pictures and the four section checks:
 

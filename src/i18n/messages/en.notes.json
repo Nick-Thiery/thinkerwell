@@ -241,7 +241,7 @@
   "pages.journal.pieceCount": "{count} pieces of writing; {lessons} is pages.journal.lessonCount, already written (\"3 lessons\"). The form is chosen by {count}.",
   "pages.journal.savedToday": "Under a journal entry. Short.",
   "pages.lesson.title": "The browser tab's title. {number} is the lesson number, {stage} a step's name.",
-  "pages.organisations.getInTouch": "A button to the contact page (/contact), at the top and bottom of For organisations.",
+  "organisationsPage.getInTouch": "A button to the contact page (/contact), at the top and bottom of For organisations.",
   "pages.sectionCheck.factPrivatePilot": "Shown instead of pages.sectionCheck.factPrivate, for a learner whose results are shared with the pilot. By code means HLP-01, not by name.",
   "pages.sectionCheck.factQuestions": "{count} questions; {range} is a range of lesson numbers.",
   "pages.sectionCheck.fromLesson": "{number} is a lesson number; {question} the lesson's question, in English.",
@@ -411,5 +411,12 @@
   "pages.about.partners.ftd.name": "The organisation's own name. Keep it in English.",
   "pages.about.partners.ftd.location": "Where Friends of Thai Daughters works.",
   "pages.about.partners.ftd.description": "One sentence about Friends of Thai Daughters, written by the founders from the organisation's own website.",
-  "pages.about.partners.ftd.logoAlt": "Alt text for the organisation's logo."
+  "pages.about.partners.ftd.logoAlt": "Alt text for the organisation's logo.",
+  "classJoin.alsoShares": "Shown before joining a class that has scores, answers or writing on; a list of classJoin.kind lines follows.",
+  "classJoin.askMore": "Shown to a learner already in a class when its teacher or organisation turns something on. Nothing of it is sent until they tap classJoin.shareThese.",
+  "classJoin.yourChoice": "A learner must understand they can say no and still join. Keep it as plain as the English.",
+  "classViews.sharing.turnOnQuestion": "Asked before a class starts sharing learners' scores, answers or writing. {kind} is one of classViews.sharing.scores, .answers or .writing.",
+  "classViews.sharing.turnOffQuestion": "Asked before it stops. {kind} as in turnOnQuestion. The server's copy is deleted.",
+  "classViews.work.waiting": "{kinds} is a list made of classViews.sharing.scores, .answers and .writing.",
+  "lessonPlayer.teacherReads": "In Write and Reflect, only for a learner who agreed to share their writing with their class."
 }

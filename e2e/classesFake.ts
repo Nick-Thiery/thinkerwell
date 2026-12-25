@@ -1,4 +1,5 @@
 import type { Page, Request } from '@playwright/test';
+import { SHARE_KINDS, type SharedData, type ShareKind } from '../src/classes/sharing';
 import type { AdminStats, ClassDetail, ClassSession, PilotReport, ProgramOverview, UsageStats } from '../src/classes/protocol';
 
 // A stand-in for /api/classes (docs/notes/online-classes.md), so the class
@@ -18,7 +19,17 @@ export const FAKE_TYPED = [FAKE_CLASS, FAKE_ORG, FAKE_CODE, ...FAKE_NICKNAMES, '
 
 const ago = (days: number) => new Date(Date.now() - days * 86_400_000).toISOString();
 
-export function fakeClass(named = true): ClassDetail {
+export const FAKE_WRITING = 'Rivers carry boats, so traders came to the town.';
+/** What Amira shares once her class has it on. */
+const FAKE_WORK: SharedData[] = [
+  { kind: 'scores', scope: 'section', id: 'history', data: { latest: 7, total: 10, best: 9, bestTotal: 10 } },
+  { kind: 'scores', scope: 'lesson', id: 'towns-near-rivers', data: { right: 1, total: 2 } },
+  { kind: 'answers', scope: 'lesson', id: 'towns-near-rivers', data: { chosen: { '0': 0, '1': 1 } } },
+  { kind: 'writing', scope: 'lesson', id: 'towns-near-rivers', data: { text: FAKE_WRITING, reflections: { '0': 'Clean water makes a place good.' }, thoughts: {} } },
+  { kind: 'writing', scope: 'lesson', id: 'dw-what-ai-is', data: { text: 'A phone that finishes my words.', reflections: {}, thoughts: {} } },
+];
+
+export function fakeClass(named = true, sharing: ShareKind[] = []): ClassDetail {
   return {
     id: '7c9e6679-7425-40de-944b-e07fc1f90ae7',
     name: FAKE_CLASS,
@@ -26,6 +37,7 @@ export function fakeClass(named = true): ClassDetail {
     orgName: FAKE_ORG,
     createdAt: ago(30),
     archived: false,
+    sharing,
     learners: FAKE_NICKNAMES.map((nickname, i) => ({
       id: named ? `0000000${i}-1111-4111-8111-111111111111` : `learner-${i + 1}`,
       name: named ? nickname : null,
@@ -65,6 +77,7 @@ export function fakeClass(named = true): ClassDetail {
           : []),
       ],
       checks: [{ sectionId: 'history', attempts: 2 }],
+      agreed: named && i === 1 ? ['scores', 'answers', 'writing'] : [],
     })),
   };
 }
@@ -248,8 +261,9 @@ function fakeSnapshot(orgName: string | null, month: string | null) {
   };
 }
 
-export async function standInForClasses(page: Page): Promise<Request[]> {
+export async function standInForClasses(page: Page, startsWith: readonly ShareKind[] = []): Promise<Request[]> {
   const seen: Request[] = [];
+  let sharing: ShareKind[] = [...startsWith];
   await page.route('**/api/classes**', async (route) => {
     const request = route.request();
     seen.push(request);
@@ -264,16 +278,24 @@ export async function standInForClasses(page: Page): Promise<Request[]> {
       });
     switch (action) {
       case 'lookup':
-        return url.searchParams.get('code') === FAKE_CODE ? json(200, { className: FAKE_CLASS, orgName: FAKE_ORG }) : json(404, { error: 'unknown-class' });
+        return url.searchParams.get('code') === FAKE_CODE ? json(200, { className: FAKE_CLASS, orgName: FAKE_ORG, shares: sharing }) : json(404, { error: 'unknown-class' });
       case 'sync': {
         const learners = (body.learners as Array<{ id: string }> | undefined) ?? [];
         return json(200, {
           results: Object.fromEntries(learners.map((l) => [l.id, 'saved'])),
+          sharing: Object.fromEntries(learners.map((l) => [l.id, sharing])),
         });
       }
       case 'class':
       case 'program.class':
-        return json(200, fakeClass());
+        return json(200, fakeClass(true, sharing));
+      case 'class.setSharing':
+      case 'program.setSharing':
+        sharing = SHARE_KINDS.filter((kind) => (kind === body.kind ? body.on === true : sharing.includes(kind)));
+        return json(200, { sharing });
+      case 'class.work':
+      case 'program.work':
+        return json(200, { learnerId: url.searchParams.get('id'), shared: FAKE_WORK.filter((item) => sharing.includes(item.kind)) });
       case 'admin.class':
         return json(200, fakeClass(false));
       case 'program':

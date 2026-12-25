@@ -1,8 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { deleteAllData, getStore } from '../storage';
-import { joinClass, leaveClass } from './links';
+import { answerSharing, declineSharing, joinClass, leaveClass } from './links';
 import { checkSyncRequest, type SyncRequest } from './protocol';
-import { syncClasses } from './runner';
+import { checkClasses, firstBatch, syncClasses } from './runner';
+import { sharedNow, stillToAsk, type ShareKind } from './sharing';
 
 const FOUND = {
   code: 'K7M-Q4P',
@@ -158,5 +159,83 @@ describe('online class sync', () => {
     const after = (await store.getSettings()).classLinks?.[learner.id];
     expect(after?.id).not.toBe(link.id);
     expect(after?.ended).toBeUndefined();
+  });
+});
+
+describe('sharing more than progress', () => {
+  const ALL: ShareKind[] = ['scores', 'answers', 'writing'];
+  /** The server says what the class shares, to a lookup and to a sync. */
+  function classShares(shares: ShareKind[]) {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn((_url: string, init?: RequestInit) => {
+        if (!init?.body) return Promise.resolve(new Response(JSON.stringify({ className: 'Morning group', orgName: 'HELP', shares })));
+        const body = JSON.parse(init.body as string) as SyncRequest;
+        sent.push(body);
+        return Promise.resolve(new Response(JSON.stringify({ results: answer(body), sharing: Object.fromEntries(body.learners.map((l) => [l.id, shares])) })));
+      }),
+    );
+  }
+  const linkOf = async (id: string) => (await (await getStore()).getSettings()).classLinks?.[id];
+
+  it('sends scores, answers and writing only when the learner said yes as they joined', async () => {
+    classShares(ALL);
+    const { store, learner } = await learnerWithWork();
+    await joinClass(store, learner.id, { ...FOUND, shares: ALL }, new Date(), ['scores', 'writing']);
+    await syncClasses({ now: NOW });
+    const mine = sent[0]!.learners[0]!;
+    expect(checkSyncRequest(sent[0])).not.toBeNull();
+    expect(mine.agreed).toEqual(['scores', 'writing']);
+    expect(new Set(mine.shared!.map((item) => item.kind))).toEqual(new Set(['scores', 'writing']));
+    expect(mine.shared).toContainEqual({ kind: 'scores', scope: 'section', id: 'history', data: { latest: 7, total: 10, best: 7, bestTotal: 10 } });
+    expect(mine.shared).toContainEqual({
+      kind: 'writing',
+      scope: 'lesson',
+      id: 'towns-near-rivers',
+      data: { text: 'My secret answer about rivers', reflections: { '0': 'A private reflection' }, thoughts: {} },
+    });
+    expect(stillToAsk(await linkOf(learner.id))).toEqual([]);
+  });
+
+  it('asks a learner already in the class when it switches something on, and sends none of it before they answer', async () => {
+    const { store, learner } = await learnerWithWork();
+    await joinClass(store, learner.id, FOUND);
+    classShares(['writing']);
+    await checkClasses();
+    expect(stillToAsk(await linkOf(learner.id))).toEqual(['writing']);
+    await syncClasses({ now: NOW });
+    expect(JSON.stringify(sent)).not.toContain('secret answer');
+
+    await declineSharing(store, learner.id);
+    expect(stillToAsk(await linkOf(learner.id))).toEqual([]);
+    expect(sharedNow(await linkOf(learner.id))).toEqual([]);
+
+    await answerSharing(store, learner.id, 'all');
+    expect(await syncClasses({ now: NOW })).toBe('sent');
+    expect(JSON.stringify(sent.at(-1))).toContain('secret answer');
+
+    // Back to progress only: the next send carries none of it, so the server deletes what it had.
+    await answerSharing(store, learner.id, 'progress');
+    expect(await syncClasses({ now: NOW })).toBe('sent');
+    expect(sent.at(-1)!.learners[0]).not.toHaveProperty('shared');
+    expect(sent.at(-1)!.learners[0]).not.toHaveProperty('agreed');
+  });
+
+  it('stops sending a kind the class switched off', async () => {
+    classShares(['writing']);
+    const { store, learner } = await learnerWithWork();
+    await joinClass(store, learner.id, { ...FOUND, shares: ['writing'] }, new Date(), ['writing']);
+    await syncClasses({ now: NOW });
+    classShares([]);
+    await checkClasses();
+    expect(await syncClasses({ now: NOW })).toBe('sent');
+    expect(JSON.stringify(sent.at(-1))).not.toContain('secret answer');
+  });
+
+  it('splits a class with a lot of writing into several requests, never leaving a learner out', () => {
+    const big = (n: number) => ({ snapshot: { nickname: 'x'.repeat(n) } as never });
+    expect(firstBatch([big(400_000), big(400_000)])).toHaveLength(1);
+    expect(firstBatch([big(900_000)])).toHaveLength(1);
+    expect(firstBatch(Array.from({ length: 40 }, () => big(100)))).toHaveLength(30);
   });
 });

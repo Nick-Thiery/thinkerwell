@@ -358,11 +358,9 @@ test('the pilot measurement collector is not in a first visit, nor in a lesson w
     expect(text.includes('/api/events'), `${url} knows the endpoint`).toBe(false);
   }
 
-  // The collector is a file of its own in the offline copy, so an educator can switch sharing on offline.
+  // Nor in the offline copy: collection is paused for everyone and its switch in Settings is gone, so it never runs.
   const urls = await precacheList(request);
-  const collector = urls.filter((url) => /measurementCollector-/.test(url));
-  expect(collector).toHaveLength(1);
-  expect((await sentSize(request, collector[0]!)).body.toString('utf8')).toContain('/api/events');
+  expect(urls.filter((url) => /measurementCollector-/.test(url))).toEqual([]);
 });
 
 // Local-language videos (docs/notes/local-language-videos.md): a language's own videos file is a small chunk of its own

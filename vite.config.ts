@@ -887,6 +887,9 @@ function offline(): Plugin[] {
         ...languagePrecacheIgnores(messageFileCodes()),
         // Preview courses: only devices that turned one on load it (src/courses/build.ts).
         ...PREVIEW_PRECACHE_IGNORES,
+        // The pilot measurement's collector: paused for everyone (src/measurement/paused.ts), and it only ever runs to send.
+        // Take this line out if collection is ever approved and switched on again.
+        'assets/measurementCollector-*.js',
       ],
       rollupFormat: 'iife',
       sourcemap: false,

@@ -2,16 +2,19 @@
  * Online classes (docs/notes/online-classes.md): what a device sends to
  * /api/classes and what the class views read back. Shared by the app and
  * the server (api/_lib/classes.ts), so both check the same shapes. Pure,
- * with no imports but the course list, and checked by hand: the browser
- * never runs zod.
+ * with no imports but the course list and ./sharing.ts, and checked by hand:
+ * the browser never runs zod.
  *
  * What leaves a device, and only for a learner who tapped "Join this class"
  * with a code an organisation made: the name they use on the device (it
  * may be a nickname), their language and reading level, which lessons and
  * steps they have finished and when, and how many times they tried each
- * section check. Never their writing, answers, scores or recordings.
+ * section check. Their scores, answers or writing only where the class
+ * switched that on and the learner said yes to it (./sharing.ts). Never
+ * their recordings.
  */
 import { COURSES, DEFAULT_COURSE_ID } from '../content/courses.js';
+import { checkSharedList, checkShareKinds, type SharedData, type ShareKind } from './sharing.js';
 
 /** A class's join code, made by the server: three letters or digits, a hyphen, three more ("K7M-Q4P"). */
 export const CLASS_CODE_PATTERN = /^[A-Z0-9]{3}-[A-Z0-9]{3}$/;
@@ -29,8 +32,10 @@ export const MAX_LEARNERS_PER_SYNC = 30;
 export const MAX_PROGRESS_PER_LEARNER = 200;
 export const MAX_CHECKS_PER_LEARNER = 60;
 export const MAX_DAYS_PER_LEARNER = 120;
-/** The most a sync request may be, in bytes (about 30 learners with every lesson). */
-export const MAX_SYNC_BYTES = 600_000;
+/** The most a sync request may be, in bytes (one learner with a lot of shared writing, or 30 with every lesson). */
+export const MAX_SYNC_BYTES = 2_000_000;
+/** A device starts another request once one is this big, in bytes, so a class with shared writing never reaches the limit. */
+export const SYNC_BATCH_BYTES = 600_000;
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const SECRET = /^[A-Za-z0-9_-]{32,64}$/;
@@ -68,6 +73,10 @@ export interface SyncLearner {
   checks: SyncCheck[];
   /** Days (YYYY-MM-DD, the device's calendar) on which the learner worked, since the last send. */
   days: string[];
+  /** What the learner said yes to sharing besides progress; left out when nothing. */
+  agreed?: ShareKind[];
+  /** That work, only of the kinds the class has on and the learner said yes to; left out when nothing. */
+  shared?: SharedData[];
 }
 
 /** A learner who stopped sharing, or was removed from the device: the server deletes everything about them. */
@@ -92,12 +101,16 @@ export type SyncOutcome = 'saved' | 'removed' | 'forbidden' | 'unknown-class';
 
 export interface SyncResponse {
   results: Record<string, SyncOutcome>;
+  /** For each learner saved: what their class shares now (missing from a server older than December 2026). */
+  sharing?: Record<string, ShareKind[]>;
 }
 
 /** What /api/classes?action=lookup says about a class code. */
 export interface ClassLookup {
   className: string;
   orgName: string;
+  /** What the class shares besides progress (missing from a server older than December 2026: nothing). */
+  shares?: ShareKind[];
 }
 
 // ---------------------------------------------------------------------------
@@ -123,6 +136,14 @@ export interface ViewLearner {
   lastActiveAt: string | null;
   progress: ViewProgress[];
   checks: Array<{ sectionId: string; attempts: number }>;
+  /** What they said yes to sharing besides progress. Always empty on the admin dashboard. */
+  agreed: ShareKind[];
+}
+
+/** One learner's shared work: only for their teacher and organisation, only the kinds the class has on. */
+export interface LearnerWork {
+  learnerId: string;
+  shared: SharedData[];
 }
 
 export interface ClassDetail {
@@ -132,6 +153,8 @@ export interface ClassDetail {
   orgName: string;
   createdAt: string;
   archived: boolean;
+  /** What the class shares besides progress, switched by its teacher or organisation. */
+  sharing: ShareKind[];
   learners: ViewLearner[];
 }
 
@@ -459,7 +482,7 @@ function checkCheck(value: unknown): SyncCheck | null {
 export function checkSyncLearner(value: unknown): SyncLearner | null {
   if (!value || typeof value !== 'object') return null;
   const v = value as Record<string, unknown>;
-  const allowed = new Set(['id', 'secret', 'classCode', 'nickname', 'language', 'readingLevel', 'progress', 'checks', 'days']);
+  const allowed = new Set(['id', 'secret', 'classCode', 'nickname', 'language', 'readingLevel', 'progress', 'checks', 'days', 'agreed', 'shared']);
   if (Object.keys(v).some((key) => !allowed.has(key))) return null;
   if (!isString(v.id, 36) || !UUID.test(v.id)) return null;
   if (!isString(v.secret, 64) || !SECRET.test(v.secret)) return null;
@@ -496,6 +519,10 @@ export function checkSyncLearner(value: unknown): SyncLearner | null {
     if (!isString(day, 10) || !DAY.test(day) || Number.isNaN(Date.parse(`${day}T00:00:00Z`))) return null;
     if (!days.includes(day)) days.push(day);
   }
+  const agreed = v.agreed === undefined ? [] : checkShareKinds(v.agreed);
+  const shared = v.shared === undefined ? [] : checkSharedList(v.shared);
+  // Nothing is taken that the learner didn't say yes to.
+  if (!agreed || !shared || shared.some((item) => !agreed.includes(item.kind))) return null;
   return {
     id: v.id,
     secret: v.secret,
@@ -506,6 +533,8 @@ export function checkSyncLearner(value: unknown): SyncLearner | null {
     progress,
     checks,
     days,
+    agreed,
+    shared,
   };
 }
 

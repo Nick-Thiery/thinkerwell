@@ -3,7 +3,8 @@
 import { readFileSync } from 'node:fs';
 import { PGlite } from '@electric-sql/pglite';
 import { beforeEach, describe, expect, it } from 'vitest';
-import type { AdminStats, ClassDetail, ProgramOverview, SyncLearner } from '../../src/classes/protocol.js';
+import type { AdminStats, ClassDetail, LearnerWork, ProgramOverview, SyncLearner } from '../../src/classes/protocol.js';
+import type { SharedData } from '../../src/classes/sharing.js';
 import { BAD_KEYS_PER_CONNECTION, Limiter, handleClasses, hashKey } from './classes.js';
 import { classesDb, ensureClassesSchema, type Runner } from './classesDb.js';
 import { CLASSES_SCHEMA } from './classesSchema.js';
@@ -111,7 +112,7 @@ describe('/api/classes', () => {
     await ensureClassesSchema(pgliteRunner(fresh));
     await ensureClassesSchema(pgliteRunner(fresh));
     const tables = await fresh.query<{ tablename: string }>(`select tablename from pg_tables where tablename like 'cv_%' order by 1`);
-    expect(tables.rows.map((r) => r.tablename)).toEqual(['cv_active_days', 'cv_checks', 'cv_classes', 'cv_learners', 'cv_orgs', 'cv_pilot_changes', 'cv_pilots', 'cv_progress', 'cv_removed', 'cv_sessions']);
+    expect(tables.rows.map((r) => r.tablename)).toEqual(['cv_active_days', 'cv_checks', 'cv_class_sharing', 'cv_classes', 'cv_learner_sharing', 'cv_learners', 'cv_orgs', 'cv_pilot_changes', 'cv_pilots', 'cv_progress', 'cv_removed', 'cv_sessions', 'cv_shared_work']);
   });
 
   it('answers 503 until the database and the admin key are both set', async () => {
@@ -126,6 +127,7 @@ describe('/api/classes', () => {
     expect(await ok(call('GET', `?action=lookup&code=${made.code}`))).toEqual({
       className: 'Morning group',
       orgName: 'HELP for Refugees',
+      shares: [],
     });
     expect((await call('GET', '?action=lookup&code=ZZZ-ZZZ')).status).toBe(404);
     // Keys are kept only as hashes.
@@ -415,5 +417,91 @@ describe('/api/classes', () => {
       now: () => clock,
     });
     expect(response.status).toBe(403);
+  });
+});
+
+describe('what a class shares besides progress', () => {
+  const ID = '11111111-1111-4111-8111-111111111111';
+  const SHARED: SharedData[] = [
+    { kind: 'scores', scope: 'section', id: 'history', data: { latest: 7, total: 10, best: 9, bestTotal: 10 } },
+    { kind: 'answers', scope: 'lesson', id: 'finding-out-about-the-past', data: { chosen: { '0': 2 } } },
+    { kind: 'writing', scope: 'lesson', id: 'finding-out-about-the-past', data: { text: "Rivers' boats\n\"quoted\" ភាសា", reflections: { '0': 'Water' }, thoughts: {} } },
+  ];
+  const sync = (code: string, over: Partial<SyncLearner> = {}) =>
+    ok<{ results: Record<string, string>; sharing: Record<string, string[]> }>(call('POST', '', { action: 'sync', removals: [], learners: [learner(code, over)] }));
+  const work = (key: string) => ok<LearnerWork>(call('GET', `?action=class.work&id=${ID}`, undefined, key));
+  const rows = async () => (await pg.query(`select kind from cv_shared_work order by kind`)).rows.map((row) => (row as { kind: string }).kind);
+
+  it('is nothing until someone switches it on, whatever a device sends', async () => {
+    const { made } = await setUp();
+    expect((await ok<{ shares: string[] }>(call('GET', `?action=lookup&code=${made.code}`))).shares).toEqual([]);
+    const answer = await sync(made.code, { agreed: ['scores', 'answers', 'writing'], shared: SHARED });
+    expect(answer.sharing[ID]).toEqual([]);
+    expect(await rows()).toEqual([]);
+    expect((await work(made.teacherKey)).shared).toEqual([]);
+  });
+
+  it('lets the teacher or the organisation switch each kind, on the same links and code, and keeps only what the learner agreed to', async () => {
+    const { org, made } = await setUp();
+    expect(await ok(call('POST', '', { action: 'class.setSharing', kind: 'writing', on: true }, made.teacherKey))).toEqual({ sharing: ['writing'] });
+    expect(await ok(call('POST', '', { action: 'program.setSharing', classId: made.id, kind: 'scores', on: true }, org.orgKey))).toEqual({ sharing: ['scores', 'writing'] });
+    expect((await ok<{ shares: string[] }>(call('GET', `?action=lookup&code=${made.code}`))).shares).toEqual(['scores', 'writing']);
+
+    // The learner said yes to writing only.
+    expect((await sync(made.code, { agreed: ['writing'], shared: [SHARED[2]!] })).sharing[ID]).toEqual(['scores', 'writing']);
+    expect((await work(made.teacherKey)).shared).toEqual([SHARED[2]]);
+    expect((await ok<LearnerWork>(call('GET', `?action=program.work&classId=${made.id}&id=${ID}`, undefined, org.orgKey))).shared).toEqual([SHARED[2]]);
+    const detail = await ok<ClassDetail>(call('GET', '?action=class', undefined, made.teacherKey));
+    expect(detail.sharing).toEqual(['scores', 'writing']);
+    expect(detail.learners[0]!.agreed).toEqual(['writing']);
+    // The class's page itself carries no writing: only opening one learner's work does.
+    expect(JSON.stringify(detail)).not.toContain('boats');
+    // Taking the yes back deletes it.
+    await sync(made.code);
+    expect(await rows()).toEqual([]);
+  });
+
+  it('refuses work of a kind the learner did not agree to, or in a wrong shape', async () => {
+    const { made } = await setUp();
+    const bad = [
+      { agreed: ['scores'], shared: [SHARED[2]] },
+      { agreed: ['recordings'], shared: [] },
+      { agreed: ['writing'], shared: [{ ...SHARED[2], data: { text: 'x'.repeat(10_001), reflections: {}, thoughts: {} } }] },
+      { agreed: ['writing'], shared: [SHARED[2], SHARED[2]] },
+      { agreed: ['scores'], shared: [{ ...SHARED[0], data: { latest: 7, total: 10, best: 9, bestTotal: 10, note: 'x' } }] },
+    ];
+    for (const over of bad) expect((await call('POST', '', { action: 'sync', removals: [], learners: [{ ...learner(made.code), ...over }] })).status).toBe(400);
+  });
+
+  it('deletes what was shared when a kind is switched off, for that kind and class only', async () => {
+    const { made } = await setUp();
+    for (const kind of ['scores', 'answers', 'writing']) await ok(call('POST', '', { action: 'class.setSharing', kind, on: true }, made.teacherKey));
+    await sync(made.code, { agreed: ['scores', 'answers', 'writing'], shared: SHARED });
+    expect(await rows()).toEqual(['answers', 'scores', 'writing']);
+    expect(await ok(call('POST', '', { action: 'class.setSharing', kind: 'writing', on: false }, made.teacherKey))).toEqual({ sharing: ['scores', 'answers'] });
+    expect(await rows()).toEqual(['answers', 'scores']);
+  });
+
+  it('is never shown to another class, another organisation or the admin dashboard', async () => {
+    const { org, made } = await setUp();
+    await ok(call('POST', '', { action: 'class.setSharing', kind: 'writing', on: true }, made.teacherKey));
+    await sync(made.code, { agreed: ['writing'], shared: [SHARED[2]!] });
+    const second = await ok<{ teacherKey: string }>(call('POST', '', { action: 'program.createClass', name: 'Other' }, org.orgKey));
+    expect((await call('GET', `?action=class.work&id=${ID}`, undefined, second.teacherKey)).status).toBe(404);
+    const stranger = await ok<{ orgKey: string }>(call('POST', '', { action: 'admin.createOrg', name: 'Stranger' }, ADMIN));
+    expect((await call('GET', `?action=program.work&classId=${made.id}&id=${ID}`, undefined, stranger.orgKey)).status).toBe(404);
+    expect((await call('POST', '', { action: 'program.setSharing', classId: made.id, kind: 'scores', on: true }, stranger.orgKey)).status).toBe(404);
+    const admin = await ok<ClassDetail>(call('GET', `?action=admin.class&id=${made.id}`, undefined, ADMIN));
+    expect(admin.learners[0]!.agreed).toEqual([]);
+    expect(JSON.stringify(admin)).not.toContain('boats');
+    expect((await call('GET', `?action=admin.work&id=${ID}`, undefined, ADMIN)).status).toBe(400);
+  });
+
+  it('goes with the learner when they stop sharing or are taken out', async () => {
+    const { made } = await setUp();
+    await ok(call('POST', '', { action: 'class.setSharing', kind: 'writing', on: true }, made.teacherKey));
+    await sync(made.code, { agreed: ['writing'], shared: [SHARED[2]!] });
+    await ok(call('POST', '', { action: 'sync', learners: [], removals: [{ id: ID, secret: SECRET_A }] }));
+    expect(await rows()).toEqual([]);
   });
 });

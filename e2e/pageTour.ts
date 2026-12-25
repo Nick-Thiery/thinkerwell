@@ -108,11 +108,11 @@ export const pageTour: TourStop[] = [
     // confirmation that says what the teacher will see. Nothing is joined, so nothing is sent.
     name: 'learner home: joining a class',
     go: async (page, { ui }) => {
-      await standInForClasses(page);
+      await standInForClasses(page, ['scores', 'answers', 'writing']);
       await page.getByRole('button', { name: ui('classJoin.open') }).click();
       await page.getByLabel(ui('classJoin.codeLabel')).fill('K7M-Q4P');
       await page.getByRole('button', { name: ui('classJoin.find') }).click();
-      await expect(page.getByRole('button', { name: ui('classJoin.join') })).toBeVisible();
+      await expect(page.getByRole('button', { name: ui('classJoin.joinAll') })).toBeVisible();
     },
   },
   {
@@ -440,18 +440,24 @@ export const pageTour: TourStop[] = [
     name: 'for organisations',
     go: async (page, { ui }) => {
       await page.locator('.tw-site-footer').getByRole('link', { name: ui('footer.organisations') }).click();
-      await expect(page.locator('h1')).toHaveText(ui('pages.organisations.title'));
+      await expect(page.locator('h1')).toHaveText(ui('organisationsPage.title'));
     },
   },
   {
     // Online classes' views, each opened with its secret link, against a stand-in for /api/classes.
     name: 'class view: a teacher\'s class, a learner opened',
     go: async (page, { ui }) => {
-      await standInForClasses(page);
+      await standInForClasses(page, ['scores', 'answers', 'writing']);
       await page.goto(`/teach#key=${FAKE_KEY}`);
       await expect(page.locator('.tw-cv-learner').first()).toBeVisible();
       await page.locator('.tw-cv-details summary').first().click();
       await expect(page.getByRole('button', { name: ui('classViews.learner.remove') }).first()).toBeVisible();
+      // What the class shares besides progress: a switch asking first, and a learner's work open.
+      await page.getByRole('switch', { name: ui('classViews.sharing.writing') }).click();
+      // The second learner is the one who agreed; the first shows that they haven't.
+      await page.locator('.tw-cv-details summary').nth(1).click();
+      await page.getByRole('button', { name: ui('classViews.work.open') }).first().click();
+      await expect(page.locator('.tw-cv-work-item').first()).toBeVisible();
     },
   },
   {

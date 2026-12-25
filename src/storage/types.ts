@@ -18,6 +18,7 @@
  * ./workFile.ts, the merge rules in ./mergeWork.ts, and WORK_FILE_VERSION if
  * the file's shape changes.
  */
+import type { ShareKind } from '../classes/sharing';
 import type { SectionId } from '../content/schema';
 import type { StageId } from '../content/stages';
 
@@ -384,7 +385,10 @@ export interface DeviceSettings {
  * A learner's place in an online class (docs/notes/online-classes.md), made
  * when they tap "Join this class" with a code an organisation gave them. The
  * device sends their progress to Thinkerwell's server under `id` and
- * `secret` (src/classes/runner.ts); never their writing or recordings.
+ * `secret` (src/classes/runner.ts), and their scores, answers or writing only
+ * where the class asks for it and they said yes (src/classes/sharing.ts);
+ * never their recordings. The sharing fields are optional: older records read
+ * as progress only.
  */
 export interface ClassLink {
   /** Random: what the server knows this learner by in this class (not the device's learner id). */
@@ -402,6 +406,12 @@ export interface ClassLink {
   lastSentHash?: string;
   /** Set when the teacher removed them or the class closed: nothing more is sent, and Home says so once. */
   ended?: 'removed';
+  /** What the class shares besides progress, as the server last said. */
+  shares?: ShareKind[];
+  /** What this learner said yes to sharing. */
+  agreed?: ShareKind[];
+  /** What this learner was asked to share and said "Not now" to; they aren't asked again. */
+  declined?: ShareKind[];
 }
 
 /** A change to the settings: any of them, and for the partner options only the ones that change. */

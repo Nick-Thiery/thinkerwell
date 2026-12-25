@@ -215,7 +215,8 @@
       "sectionCheckQuestion": "Mencakup Pelajaran {first}–{last}. Coba kapan saja, sesering yang kamu mau.",
       "backToCourse": "Kembali ke kursus",
       "openJournal": "Buka jurnalku"
-    }
+    },
+    "teacherReads": "Kamu membagikan tulisanmu dengan kelasmu, jadi gurumu bisa membaca ini."
   },
   "courseDisciplines": {
     "foundations": "Dasar-dasar ilmu sosial",
@@ -334,8 +335,8 @@
           "southeastAsia": "Selidiki masa lalu Asia Tenggara lewat benda, peta, foto, dan surat yang nyata.",
           "artArchitecture": "Temukan bagaimana masyarakat mengungkapkan kepercayaan, identitas, dan kekuasaan lewat seni dan bangunan.",
           "worldGeography": "Pahami lebih dalam cara kerja tempat-tempat lewat sungai, iklim, kota, sumber daya, dan hubungan global. Jelajahi studi kasus Asia Tenggara bersama perbandingan dari seluruh dunia.",
-          "eastAsianHistory": "Ikuti sejarah Tiongkok, Korea, Jepang, dan wilayah sekitarnya dari desa awal hingga tahun 2000.",
-          "worldHistory": "Telusuri perkembangan kota, penyebaran gagasan, dan perjuangan kemerdekaan melalui bukti sejarah dari berbagai belahan dunia."
+          "worldHistory": "Telusuri perkembangan kota, penyebaran gagasan, dan perjuangan kemerdekaan melalui bukti sejarah dari berbagai belahan dunia.",
+          "eastAsianHistory": "Ikuti sejarah Tiongkok, Korea, Jepang, dan wilayah sekitarnya dari desa awal hingga tahun 2000."
         },
         "courseCount": {
           "other": "{completed} dari {total} pelajaran"
@@ -509,36 +510,6 @@
       "feedbackSheetTitle": "Catatan sesi dan masukan",
       "feedbackSheetBody": "Satu lembar untuk setiap kelompok: kursus dan pelajaran apa yang dipakai, bagaimana jalannya, dan apa yang perlu diperbaiki. Diisi dengan tulisan tangan.",
       "feedbackSheetCta": "Cetak lembarnya"
-    },
-    "organisations": {
-      "title": "Pakai Thinkerwell bersama pelajar Anda",
-      "eyebrow": "Untuk lembaga belajar",
-      "intro": "Thinkerwell menyediakan kursus IPS gratis dan bahan untuk pendidik, bagi remaja di seluruh Asia Tenggara. Pakai bersama kelompok di perangkat yang dipakai bergantian, atau dalam bentuk cetak. Lihat kursus dan bahan mengajarnya, atau hubungi kami tentang memakai Thinkerwell di tempat belajar Anda.",
-      "honesty": "Thinkerwell adalah platform yang dipimpin oleh pelajar. Thinkerwell bukan lembaga amal atau organisasi nirlaba yang terdaftar.",
-      "whatTitle": "Yang ditawarkan Thinkerwell",
-      "whatBody": "Tujuh kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara dari Masa ke Masa: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, dan ภาษาไทย). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, atau ภาษาไทย. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global. Sejarah Asia Timur berisi {eastAsianHistory} pelajaran dari permukiman awal hingga tahun 2000.",
-      "getTitle": "Yang Anda dapatkan",
-      "get1": "Semua kursus gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
-      "get2": "Panduan guru untuk setiap pelajaran, kunci jawaban untuk cek bagian, dan setiap pelajaran siap dicetak.",
-      "get3": "Daftar periksa untuk menyiapkan setiap perangkat, kartu kode pelajar, dan panduan sesi satu halaman untuk staf.",
-      "get4": "Jawaban atas pertanyaan Anda, dan perubahan pada kursus berdasarkan masukan Anda.",
-      "askTitle": "Yang Anda perlukan untuk menjalankan kelompok",
-      "ask1": "Seorang pendidik atau relawan untuk memimpin setiap sesi.",
-      "ask2": "Beberapa laptop atau tablet dengan browser web. Pelajar boleh memakainya bergantian.",
-      "ask3": "Sekitar {min}–{max} menit untuk setiap pelajaran.",
-      "ask4": "Internet untuk kunjungan pertama di setiap perangkat.",
-      "privacyTitle": "Memakai Thinkerwell",
-      "privacy1": "Pelajar bisa memakai kode, bukan nama. Setiap pelajar mendapat kartu kode, seperti ABC-01, dan mengetik kode itu sebagai namanya. Hanya Anda yang menyimpan daftar pasangan kode dan nama.",
-      "privacy2": "Tanpa akun, tanpa alamat email, dan tanpa iklan. Tulisan pelajar tetap di perangkat yang mereka pakai, dan rekaman suara tidak pernah keluar dari perangkat itu.",
-      "privacyNow": "Hasil kerja pelajar tetap di perangkat yang mereka pakai. Kemajuan mereka dikirim ke Thinkerwell hanya jika organisasi Anda setuju memakai kelas online dan seorang pelajar bergabung dengan kode kelas dari gurunya: lalu guru itu melihat nama di perangkat dan pelajaran serta langkah yang diselesaikan pelajar itu, tidak pernah tulisan, jawaban, nilai, atau rekamannya. Fitur ucapan menjadi teks secara online mati kecuali staf Anda menyalakannya; jika menyala, ucapan pelajar dikirim ke layanan milik pembuat browser. Kami akan memberi tahu Anda sebelum ada hal lain yang berubah.",
-      "privacy4": "Video tidak wajib. Video diputar dari YouTube, hanya setelah pelajar mengetuk tombol putar, dan setiap video punya versi tulisan.",
-      "startTitle": "Bersiap",
-      "startBody": "Siapkan setiap perangkat sebelum sesi pertama, dan cetak yang Anda perlukan.",
-      "contactTitle": "Hubungi kami",
-      "contactBody": "Ajukan pertanyaan, atau ceritakan tentang organisasi Anda: lokasi Anda, dan kira-kira berapa pelajar yang akan memakai Thinkerwell.",
-      "getInTouch": "Hubungi kami",
-      "whoTitle": "Siapa yang menjalankan Thinkerwell?",
-      "pilotNote": "Pilot awal Thinkerwell ditujukan bagi organisasi mitra yang dipilih. Pelajaran, waktu, umpan balik, pengumpulan data apa pun, dan izin yang diperlukan disepakati langsung dengan masing-masing organisasi sebelum pilotnya dimulai."
     },
     "codeCards": {
       "title": "Kartu kode",
@@ -1891,6 +1862,36 @@
     "translationBodyThai": "Versi ภาษาไทย juga dibuat dengan bantuan AI dari bahasa Inggris, lalu diperiksa oleh AI dengan menerjemahkannya kembali ke bahasa Inggris. Versi ini menunggu pemeriksaan penutur asli.",
     "translationBodyKhmer": "Versi ភាសាខ្មែរ juga dibuat dengan bantuan AI dari bahasa Inggris. Versi ini menunggu pemeriksaan penutur asli."
   },
+  "organisationsPage": {
+    "title": "Pakai Thinkerwell bersama pelajar Anda",
+    "eyebrow": "Untuk lembaga belajar",
+    "intro": "Thinkerwell menyediakan kursus IPS gratis dan bahan untuk pendidik, bagi remaja di seluruh Asia Tenggara. Pakai bersama kelompok di perangkat yang dipakai bergantian, atau dalam bentuk cetak. Lihat kursus dan bahan mengajarnya, atau hubungi kami tentang memakai Thinkerwell di tempat belajar Anda.",
+    "honesty": "Thinkerwell adalah platform yang dipimpin oleh pelajar. Thinkerwell bukan lembaga amal atau organisasi nirlaba yang terdaftar.",
+    "whatTitle": "Yang ditawarkan Thinkerwell",
+    "whatBody": "Tujuh kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara dari Masa ke Masa: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, dan ภาษาไทย). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, atau ภาษาไทย. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global. Sejarah Asia Timur berisi {eastAsianHistory} pelajaran dari permukiman awal hingga tahun 2000.",
+    "getTitle": "Yang Anda dapatkan",
+    "get1": "Semua kursus gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
+    "get2": "Panduan guru untuk setiap pelajaran, kunci jawaban untuk cek bagian, dan setiap pelajaran siap dicetak.",
+    "get3": "Daftar periksa untuk menyiapkan setiap perangkat, kartu kode pelajar, dan panduan sesi satu halaman untuk staf.",
+    "get4": "Jawaban atas pertanyaan Anda, dan perubahan pada kursus berdasarkan masukan Anda.",
+    "askTitle": "Yang Anda perlukan untuk menjalankan kelompok",
+    "ask1": "Seorang pendidik atau relawan untuk memimpin setiap sesi.",
+    "ask2": "Beberapa laptop atau tablet dengan browser web. Pelajar boleh memakainya bergantian.",
+    "ask3": "Sekitar {min}–{max} menit untuk setiap pelajaran.",
+    "ask4": "Internet untuk kunjungan pertama di setiap perangkat.",
+    "privacyTitle": "Memakai Thinkerwell",
+    "privacy1": "Pelajar bisa memakai kode, bukan nama. Setiap pelajar mendapat kartu kode, seperti ABC-01, dan mengetik kode itu sebagai namanya. Hanya Anda yang menyimpan daftar pasangan kode dan nama.",
+    "privacy2": "Tanpa akun, tanpa alamat email, dan tanpa iklan. Tulisan pelajar tetap di perangkat yang mereka pakai, kecuali kelas online mereka minta melihatnya dan mereka setuju, dan rekaman suara tidak pernah keluar dari perangkat itu.",
+    "privacyNow": "Hasil kerja pelajar tetap di perangkat yang mereka pakai. Kemajuan mereka dikirim ke Thinkerwell hanya jika organisasi Anda setuju memakai kelas online dan seorang pelajar bergabung dengan kode kelas dari gurunya: lalu guru itu melihat nama di perangkat dan pelajaran serta langkah yang diselesaikan pelajar itu, dan nilai, jawaban, atau tulisannya hanya jika kelas itu menyalakannya dan pelajar setuju. Rekaman tidak pernah dikirim. Fitur ucapan menjadi teks secara online mati kecuali staf Anda menyalakannya; jika menyala, ucapan pelajar dikirim ke layanan milik pembuat browser. Kami akan memberi tahu Anda sebelum ada hal lain yang berubah.",
+    "privacy4": "Video tidak wajib. Video diputar dari YouTube, hanya setelah pelajar mengetuk tombol putar, dan setiap video punya versi tulisan.",
+    "startTitle": "Bersiap",
+    "startBody": "Siapkan setiap perangkat sebelum sesi pertama, dan cetak yang Anda perlukan.",
+    "contactTitle": "Hubungi kami",
+    "contactBody": "Ajukan pertanyaan, atau ceritakan tentang organisasi Anda: lokasi Anda, dan kira-kira berapa pelajar yang akan memakai Thinkerwell.",
+    "getInTouch": "Hubungi kami",
+    "whoTitle": "Siapa yang menjalankan Thinkerwell?",
+    "pilotNote": "Pilot awal Thinkerwell ditujukan bagi organisasi mitra yang dipilih. Pelajaran, waktu, umpan balik, pengumpulan data apa pun, dan izin yang diperlukan disepakati langsung dengan masing-masing organisasi sebelum pilotnya dimulai."
+  },
   "southeastAsia": {
     "switch": {
       "onBody": "Perangkat ini sekarang menampilkan Asia Tenggara dari Masa ke Masa, kursus draf tentang sejarah Asia Tenggara melalui benda, peta, foto, dan surat yang nyata. Tidak ada orang lain yang melihatnya, dan tidak ada apa pun tentangnya yang dikirim ke mana pun. Pratinjau tetap menyala sampai Anda mematikannya.",
@@ -1918,7 +1919,7 @@
     "learnersBody": "Pakai nama panggilan, jangan membagikan informasi pribadi yang sensitif, dan ingat bahwa orang lain yang memakai perangkatmu bisa melihat hasil kerjamu yang tersimpan. Kamu boleh melewati pertanyaan yang membuatmu tidak nyaman dan meminta bantuan orang dewasa yang kamu percaya.",
     "s1": {
       "title": "1. Informasi dan privasi",
-      "p1": "Profil pelajar, preferensi, kemajuan, dan jawaban jurnal disimpan di peramban pada perangkat yang dipakai. Profil di perangkat bersama tidak boleh dianggap sebagai akun yang dilindungi kata sandi. Jangan memasukkan alamat, data kontak, dokumen identitas, atau informasi sensitif tentang keluarga ke dalam kegiatan belajar. Jika seorang pelajar bergabung dengan kelas online memakai kode dari gurunya, sebagian kemajuannya dibagikan dengan kelas itu (bagian 3).",
+      "p1": "Profil pelajar, preferensi, kemajuan, dan jawaban jurnal disimpan di peramban pada perangkat yang dipakai. Profil di perangkat bersama tidak boleh dianggap sebagai akun yang dilindungi kata sandi. Jangan memasukkan alamat, data kontak, dokumen identitas, atau informasi sensitif tentang keluarga ke dalam kegiatan belajar. Jika seorang pelajar bergabung dengan kelas online memakai kode dari gurunya, sebagian kemajuannya dibagikan dengan kelas itu, dan nilai, jawaban, atau tulisannya hanya jika kelas memintanya dan pelajar setuju (bagian 3).",
       "p2": "Jika Anda menghubungi kami, kami menerima informasi yang Anda pilih untuk diberikan, seperti alamat email dan pesan Anda. Penyedia hosting situs web dan layanan eksternal juga dapat memproses informasi teknis, termasuk alamat IP dan detail peramban. Thinkerwell memakai informasi hanya untuk tujuan yang dijelaskan dalam kebijakan ini."
     },
     "s2": {
@@ -1957,7 +1958,7 @@
       "classes": {
         "name": "Kelas online Thinkerwell (hanya jika organisasi Anda menggunakannya)",
         "purpose": "Memungkinkan guru dan organisasinya melihat sejauh mana setiap pelajar di kelasnya sudah belajar. Fitur ini mati kecuali organisasi sudah menyepakatinya dengan Thinkerwell, dan pelajar hanya bergabung dengan memasukkan kode kelasnya lalu mengetuk Gabung ke kelas ini.",
-        "gets": "Untuk setiap pelajar yang bergabung: nama yang mereka pakai di perangkat (boleh nama panggilan), bahasa dan tingkat bacaan mereka, pelajaran dan langkah yang sudah mereka selesaikan dan kapan, berapa kali mereka mencoba setiap cek bagian, dan hari-hari mereka belajar. Tidak pernah tulisan, jawaban, nilai, atau rekaman mereka. Tampilan Thinkerwell sendiri menunjukkan angka-angka ini tanpa nama, begitu juga ringkasan dampak bulanan yang bisa dicetak oleh Thinkerwell dan organisasi: hanya angka, seperti berapa pelajar yang aktif serta kursus dan bahasa apa yang dipakai. Berhenti berbagi, atau guru mengeluarkan pelajar dari kelas, akan menghapusnya. Guru juga bisa mencatat sesi mereka di sana: tanggal, berapa pelajar yang datang, pelajaran yang dipakai, dan catatan singkat tentang apa yang berjalan baik dan apa yang menghambat, untuk organisasi mereka dan Thinkerwell. Formulirnya meminta guru tidak menulis nama pelajar. Thinkerwell mencatat rencana uji coba yang disepakati dengan organisasi dan apa yang diubah untuk mereka, dan organisasi melihat angka untuk kelas-kelasnya sendiri serta bisa mencetak laporan uji coba.",
+        "gets": "Untuk setiap pelajar yang bergabung: nama yang mereka pakai di perangkat (boleh nama panggilan), bahasa dan tingkat bacaan mereka, pelajaran dan langkah yang sudah mereka selesaikan dan kapan, berapa kali mereka mencoba setiap cek bagian, dan hari-hari mereka belajar. Nilai, jawaban, atau tulisan mereka ditambahkan hanya jika kelas itu menyalakannya dan pelajar setuju di perangkatnya sendiri. Semua itu hanya ditampilkan kepada guru kelas dan organisasinya, dan dihapus jika kelas mematikannya atau pelajar berhenti membagikannya. Rekaman mereka tidak pernah dikirim. Tampilan Thinkerwell sendiri menunjukkan angka-angka ini tanpa nama, begitu juga ringkasan dampak bulanan yang bisa dicetak oleh Thinkerwell dan organisasi: hanya angka, seperti berapa pelajar yang aktif serta kursus dan bahasa apa yang dipakai. Berhenti berbagi, atau guru mengeluarkan pelajar dari kelas, akan menghapusnya. Guru juga bisa mencatat sesi mereka di sana: tanggal, berapa pelajar yang datang, pelajaran yang dipakai, dan catatan singkat tentang apa yang berjalan baik dan apa yang menghambat, untuk organisasi mereka dan Thinkerwell. Formulirnya meminta guru tidak menulis nama pelajar. Thinkerwell mencatat rencana uji coba yang disepakati dengan organisasi dan apa yang diubah untuk mereka, dan organisasi melihat angka untuk kelas-kelasnya sendiri serta bisa mencetak laporan uji coba.",
         "where": "Disimpan di basis data Neon di Singapura, yang digunakan Thinkerwell melalui hosting situs webnya.",
         "link": "Kebijakan privasi Neon"
       },
@@ -2056,6 +2057,22 @@
     "keep": "Tetap berbagi",
     "ended": "Kamu sudah tidak ada di kelas {className}. Gurumu mengeluarkanmu dari kelas, atau kelasnya sudah ditutup. Pekerjaanmu masih ada di perangkat ini.",
     "endedOk": "Oke",
+    "alsoShares": "Kelas ini juga membagikan:",
+    "kind": {
+      "scores": "Nilaimu di cek cepat dan cek bagian",
+      "answers": "Jawabanmu: yang kamu pilih di cek cepat dan cek bagian",
+      "writing": "Tulisanmu: yang kamu tulis di Tulis dan Refleksi"
+    },
+    "yourChoice": "Kamu boleh menolak dan hanya membagikan kemajuanmu. Rekamanmu tidak pernah dibagikan. Kamu bisa mengubahnya kapan saja.",
+    "joinAll": "Gabung dan bagikan ini",
+    "joinProgress": "Gabung dan bagikan kemajuan saja",
+    "sharingProgress": "Gurumu bisa melihat namamu, pelajaran dan langkah yang kamu selesaikan dan kapan, percobaan cek bagianmu, serta bahasa dan tingkat bacaanmu.",
+    "sharingMore": "Gurumu juga bisa melihat:",
+    "neverRecordings": "Rekamanmu tidak pernah dibagikan.",
+    "askMore": "Kelasmu ingin melihat lebih banyak",
+    "shareThese": "Bagikan ini",
+    "notShared": "Yang tidak kamu bagikan:",
+    "onlyProgress": "Bagikan kemajuanku saja",
     "problem": {
       "bad-code": "Kode kelas terdiri dari enam huruf dan angka, seperti K7M-Q4P.",
       "not-found": "Kelas itu tidak ditemukan. Periksa kodenya dengan gurumu.",
@@ -2076,7 +2093,9 @@
       "notNow": "Nanti saja",
       "makeNewLink": "Buat tautan baru",
       "whatYouSee": "Anda melihat nama setiap pelajar, pelajaran dan langkah yang sudah mereka selesaikan dan kapan, berapa kali mereka mencoba cek bagian, serta bahasa dan tingkat bacaan mereka. Bukan tulisan, jawaban, nilai, atau rekaman mereka.",
-      "keepPrivate": "Jaga kerahasiaan tautan halaman ini: siapa pun yang memilikinya bisa melihat halaman ini."
+      "keepPrivate": "Jaga kerahasiaan tautan halaman ini: siapa pun yang memilikinya bisa melihat halaman ini.",
+      "whatYouSeeShared": "Anda melihat nama setiap pelajar, pelajaran dan langkah yang sudah mereka selesaikan dan kapan, berapa kali mereka mencoba cek bagian, serta bahasa dan tingkat bacaan mereka. Anda juga melihat yang dibagikan kelas ini, dari pelajar yang setuju. Rekaman tidak pernah dibagikan.",
+      "whatYouSeeOrg": "Anda melihat nama setiap pelajar, pelajaran dan langkah yang sudah mereka selesaikan dan kapan, berapa kali mereka mencoba cek bagian, serta bahasa dan tingkat bacaan mereka. Buka sebuah kelas untuk memilih apakah kelas itu juga membagikan nilai, jawaban, atau tulisan. Rekaman tidak pernah dibagikan."
     },
     "problem": {
       "noKey": "Halaman ini hanya terbuka dengan tautannya sendiri. Gunakan tautan yang dikirimkan kepada Anda.",
@@ -2353,14 +2372,38 @@
       "programTitle": "Bagaimana pelajar Anda memakai Thinkerwell",
       "adminTitle": "Bagaimana pelajar mereka memakai Thinkerwell",
       "intro": "Hanya angka untuk kelas-kelas ini, tanpa nama. Pelajar yang berhenti berbagi tidak dihitung."
-    }
-  },
-  "eastAsianHistory": {
-    "switch": {
-      "onBody": "Ikuti sejarah Tiongkok, Korea, Jepang, dan wilayah sekitarnya dari desa awal hingga tahun 2000.",
-      "reviewNote": "Periksa tanggal dan sumber sebelum mengajar."
     },
-    "pathNote": "Mulailah dari awal atau pilih satu masa. Bandingkan peristiwa di berbagai tempat dan gunakan bukti untuk menjelaskan perubahan."
+    "sharing": {
+      "title": "Yang dibagikan kelas ini",
+      "intro": "Pilih apa yang Anda lihat untuk kelas ini. Setiap pelajar ditanya dulu di Beranda mereka sendiri, dan Anda hanya melihat yang mereka setujui untuk dibagikan.",
+      "progress": "Kemajuan",
+      "progressHelp": "Nama, pelajaran dan langkah yang selesai, percobaan cek bagian, bahasa dan tingkat bacaan.",
+      "alwaysOn": "Selalu menyala",
+      "scores": "Nilai",
+      "scoresHelp": "Hasil mereka di cek cepat dan cek bagian.",
+      "answers": "Jawaban",
+      "answersHelp": "Yang mereka pilih di setiap pertanyaan, dan apakah itu benar.",
+      "writing": "Tulisan",
+      "writingHelp": "Yang mereka tulis di Tulis dan Refleksi.",
+      "on": "Menyala",
+      "off": "Mati",
+      "turnOnQuestion": "Nyalakan “{kind}” untuk kelas ini? Lakukan ini hanya jika organisasi Anda sudah setuju, dan orang tua atau wali sudah memberi izin jika diperlukan.",
+      "turnOffQuestion": "Matikan “{kind}” untuk kelas ini? Yang sudah dibagikan pelajar akan dihapus dari server Thinkerwell. Pekerjaan mereka tetap ada di perangkat mereka.",
+      "turnOn": "Nyalakan",
+      "turnOff": "Matikan",
+      "recordings": "Rekaman suara tidak pernah dibagikan: rekaman tetap ada di perangkat pelajar."
+    },
+    "work": {
+      "waiting": "{name} belum setuju untuk membagikan: {kinds}.",
+      "open": "Lihat pekerjaannya",
+      "hide": "Sembunyikan pekerjaannya",
+      "empty": "Belum ada yang dibagikan. Pekerjaan muncul di sini setelah perangkat pelajar terhubung ke internet lagi.",
+      "quickCheck": "Cek cepat: {right} dari {total} benar",
+      "sectionCheck": "{section}: cek bagian",
+      "checkScore": "Terbaru: {latest} dari {total}. Terbaik: {best} dari {bestTotal}.",
+      "right": "Benar",
+      "notQuite": "Belum tepat"
+    }
   },
   "worldHistory": {
     "switch": {
@@ -2501,5 +2544,12 @@
       },
       "nothing": "Belum ada saran yang dipakai."
     }
+  },
+  "eastAsianHistory": {
+    "switch": {
+      "onBody": "Ikuti sejarah Tiongkok, Korea, Jepang, dan wilayah sekitarnya dari desa awal hingga tahun 2000.",
+      "reviewNote": "Periksa tanggal dan sumber sebelum mengajar."
+    },
+    "pathNote": "Mulailah dari awal atau pilih satu masa. Bandingkan peristiwa di berbagai tempat dan gunakan bukti untuk menjelaskan perubahan."
   }
 }
