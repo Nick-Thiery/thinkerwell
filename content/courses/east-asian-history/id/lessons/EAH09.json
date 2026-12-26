@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapa sawah dan makam berbentuk lubang kunci sama-sama memerlukan kerja sama?",
+    "prompt": "Kesan apa yang mungkin dirasakan pengunjung makam saat melihat prajurit ini? Gunakan satu rincian yang terlihat. Apa yang mungkin ditafsirkan berbeda oleh pengunjung lain?",
     "sentenceStarters": [
-      "Pada awalnya ...",
-      "Perubahan berikutnya terjadi ketika ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Petani yang berbagi air perlu sepakat kapan mengairi tiap sawah. Pembangun makam mengikuti rencana bersama saat menumpuk tanah. Sawah menyediakan pangan, sedangkan makam menunjukkan besarnya usaha untuk memakamkan satu pemimpin."
+    "example": "Deretan paku di helm mengingatkanku pada kekuatan. Orang lain mungkin melihat ketenangan pada mata yang sempit. Di sini kita tidak punya kesaksian pengunjung."
   },
   "speak": {
     "partnerTask": "Jelaskan kedua sketsamu dan sebutkan satu pekerjaan yang perlu direncanakan di tiap tempat. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Terima gambar rumah dan sawah serta tampak atas makam. Tanyakan mengapa gundukan besar biasanya membutuhkan lebih banyak pekerja. Hindari mengaitkannya dengan raja tertentu."
-  ]
+    "Terima gambar rumah dan sawah serta tampak atas makam. Tanyakan mengapa gundukan besar biasanya membutuhkan lebih banyak pekerja. Hindari mengaitkannya dengan raja tertentu.",
+    "Ajak murid memberi dua tafsiran atas ciri yang sama. Bedakan pertanyaan tentang peran patung prajurit dari pertanyaan tentang identitas orang yang dimakamkan."
+  ],
+  "secondVisual": {
+    "alt": "Wajah tanah liat ini memiliki celah sempit untuk mata dan mulut. Bintik timbul berderet di helm. Garis berkotak menghiasi dada.",
+    "caption": "Di Jepang abad ke-6, orang menempatkan patung tanah liat bernama haniwa di atas gundukan makam. Patung ini menggambarkan seorang prajurit."
+  }
 }

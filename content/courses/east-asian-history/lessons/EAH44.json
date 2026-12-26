@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "How could a longer sea route leave a base short of fuel even if each ship carried the same amount?",
+    "prompt": "How might the crew use the space on deck? Compare the two ends of the ship. What would you need another view to check?",
     "sentenceStarters": [
-      "At first ...",
-      "The next change came when ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "A ship on the longer route would take more days to reach the base and sail back. It could make fewer trips in a month than a ship on a short route. If the base used fuel each day, the first load might run out before a new one arrived."
+    "example": "The planes stand close together at one end. The open space at the other end might let the crew move planes. A view from above would help me judge how much room they had. I would also compare pictures taken at different times. One photograph shows where the planes stood at one moment. The crew might need a different layout for takeoff."
   },
   "speak": {
     "partnerTask": "Put the fall of Singapore, the Battle of Midway and the fighting on Okinawa in order. Ask a partner which detail best supports your account.",
@@ -132,9 +132,28 @@
     "Keep the focus on geography and transport. Do not ask learners to plan attacks or act out a battle."
   ],
   "educatorNotes": [
-    "Mark Hawaii, Malaya, Singapore, Midway and Okinawa on a Pacific map. Compare the two local dates in December. They do not place the landings a full day after the air attack."
+    "Mark Hawaii, Malaya, Singapore, Midway and Okinawa on a Pacific map. Compare the two local dates in December. They do not place the landings a full day after the air attack.",
+    "Accept different uses of the open deck if learners cite visible details. This side view hides part of the deck. The ship is American. The four carriers lost in the reading were Japanese."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "A long ship seen from the side has a flat deck. Planes stand close together at the right. More deck is clear at the left.",
+    "alt": "A long ship seen from the side has a flat deck. Planes stand close together at the right. More deck is clear at the left.",
+    "caption": "The US Navy photographed the aircraft carrier Yorktown at sea during the Battle of Midway on 4 June 1942.",
+    "src": "visuals/EAH44-source.jpg",
+    "credit": {
+      "title": "USS Yorktown at the Battle of Midway",
+      "creator": "United States Navy",
+      "created": "4 June 1942",
+      "institution": "Naval History and Heritage Command, 80-G-21627",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USS_Yorktown_(CV-5)_underway_at_Midway_1942.jpg",
+      "licence": "Public domain (US government work)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1300 × 876 pixel JPEG for offline study."
+    }
+  }
 }

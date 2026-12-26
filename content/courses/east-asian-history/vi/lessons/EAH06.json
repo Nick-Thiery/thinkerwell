@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Vì sao tin về ngựa có ích cho vua đang tìm đồng minh?",
+    "prompt": "Theo bạn, người thợ chú trọng người cưỡi hay con ngựa hơn? Dùng một chi tiết để giải thích. Nếu còn chân ngựa, bạn có thể nhìn khác đi thế nào?",
     "sentenceStarters": [
-      "Manh mối đầu tiên là ...",
-      "Điều này cho thấy ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Kỵ sĩ Hung Nô di chuyển nhanh. Quân Hán muốn theo kịp cũng cần ngựa. Trương Khiên chưa tìm được đồng minh nhưng báo nơi có ngựa tốt để vua tính chuyến đi sau."
+    "example": "Con ngựa thu hút mình vì những nét xoắn nhiều màu chạy lên cổ. Nếu nhìn thấy chân ngựa, mình có thể dựa vào dáng chân để đoán ngựa đang chạy hay đứng yên."
   },
   "speak": {
     "partnerTask": "Vạch đường đi về phía tây và nêu lý do thương nhân đi theo một đoạn. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -105,6 +105,11 @@
     }
   ],
   "educatorNotes": [
-    "Vẽ mũi tên bắc tới thảo nguyên và tây tới Ferghana. Phân biệt mốc đầu nhà Hán năm 206 TCN với lúc Lưu Bang lên ngôi năm 202 TCN."
-  ]
+    "Vẽ mũi tên bắc tới thảo nguyên và tây tới Ferghana. Phân biệt mốc đầu nhà Hán năm 206 TCN với lúc Lưu Bang lên ngôi năm 202 TCN.",
+    "Nếu chọn người cưỡi, học sinh có thể dẫn ra bộ đồ đỏ hoặc dáng ngồi thẳng. Bức tượng không chứng minh được ngựa thật đến từ đâu."
+  ],
+  "secondVisual": {
+    "alt": "Trên bức tượng tô màu, người cưỡi ngồi thẳng lưng. Các nét xoắn nhiều màu phủ bên sườn ngựa. Dưới thân ngựa còn vài mấu ngắn.",
+    "caption": "Một người thợ thời Hán nặn ngựa và người cưỡi bằng đất sét. Bảo tàng tìm thấy dấu hiệu cho thấy tượng ngựa từng có chân bằng gỗ."
+  }
 }

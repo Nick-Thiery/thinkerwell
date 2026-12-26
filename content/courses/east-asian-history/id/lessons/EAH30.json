@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Apa yang disiratkan kedua lukisan tentang tempat belajar di Joseon?",
+    "prompt": "Apa yang bisa kita duga dari kedua lukisan tentang tempat anak belajar? Gunakan satu detail dari tiap lukisan dan jelaskan satu keterbatasan jawabanmu.",
     "sentenceStarters": [
-      "Salah satu alasannya adalah ...",
-      "Buktinya adalah ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Dalam Sekolah Desa seorang anak duduk dekat guru dan teman sekelas. Dalam Menganyam Tikar seorang anak memegang buku dekat dua orang yang bekerja. Anak mungkin belajar di rumah maupun bersama guru."
+    "example": "Di sekolah, beberapa murid duduk dekat guru dengan buku terbuka. Di lukisan lain, seorang anak memegang buku dekat dua orang dewasa yang bekerja. Anak mungkin belajar di sekolah dan di rumah. Dua lukisan ini tidak menunjukkan seberapa sering mereka melakukannya."
   },
   "speak": {
     "partnerTask": "Jelaskan satu rincian yang terlihat dan dua kemungkinan penyebabnya. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -87,8 +87,8 @@
     "completionMessage": "Kamu sudah menyelesaikan Pelajaran 30."
   },
   "visual": {
-    "alt": "Akhir 1700-an. Kim Hong-do melukis kehidupan Joseon. Sekolah Desa. Seorang murid membelakangi guru. Menganyam Tikar. Anak memegang buku dekat orang dewasa yang bekerja.",
-    "caption": "Apa yang kita pelajari tentang belajar dan bekerja dari dua lukisan?"
+    "alt": "Murid membawa buku dan duduk mengelilingi ruang kosong. Seorang murid membelakangi pria bertopi persegi dan mengangkat tangan ke wajahnya.",
+    "caption": "Dalam Sekolah Desa, Kim Hong-do tidak menggambar dinding. Ikuti arah pandangan para murid."
   },
   "sources": [
     {
@@ -103,6 +103,11 @@
   ],
   "educatorNotes": [
     "Bedakan pengamatan dari dugaan. Buku menunjukkan kemungkinan belajar di rumah. Hindari anggapan semua anak bersekolah.",
-    "Tinjauan unit. Gunakan perjalanan seorang pedagang, pelajar atau pejabat untuk menggambarkan satu masyarakat Asia Timur pada tahun 1700-an. Sebutkan satu tempat dan dua rincian."
-  ]
+    "Tinjauan unit. Gunakan perjalanan seorang pedagang, pelajar atau pejabat untuk menggambarkan satu masyarakat Asia Timur pada tahun 1700-an. Sebutkan satu tempat dan dua rincian.",
+    "Terima berbagai tafsiran tentang peran anak. Tanyakan apa yang tampak dari buku terbuka dan apa yang belum pasti. Hindari menebak kemampuan anak."
+  ],
+  "secondVisual": {
+    "alt": "Seorang dewasa memutar roda pemintal. Seorang lagi membungkuk di atas tikar yang tergulung sebagian. Seorang anak duduk di dekat mereka dengan buku terbuka.",
+    "caption": "Dalam Menganyam Tikar dari album yang sama, Kim Hong-do menempatkan anak di belakang kedua orang dewasa itu."
+  }
 }

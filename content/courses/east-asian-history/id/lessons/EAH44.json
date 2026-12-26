@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapa rute laut lebih panjang bisa membuat pangkalan kekurangan bahan bakar meski muatan tiap kapal sama?",
+    "prompt": "Bagaimana awak kapal mungkin menggunakan ruang di geladak? Bandingkan kedua ujung kapal. Apa yang perlu dilihat dari sudut lain untuk memastikannya?",
     "sentenceStarters": [
-      "Pada awalnya ...",
-      "Perubahan berikutnya terjadi ketika ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Kapal dengan rute lebih panjang perlu lebih banyak hari untuk pergi ke pangkalan dan kembali. Dalam sebulan jumlah perjalanannya lebih sedikit dibanding kapal dengan rute pendek. Jika pangkalan memakai bahan bakar tiap hari, persediaan pertama mungkin habis sebelum kiriman baru tiba."
+    "example": "Pesawat berjajar rapat di satu ujung. Ruang kosong di ujung lain mungkin dipakai awak untuk memindahkan pesawat. Foto dari atas akan membantu saya menilai luas ruang yang tersedia."
   },
   "speak": {
     "partnerTask": "Urutkan jatuhnya Singapura, Pertempuran Midway dan pertempuran di Okinawa. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -108,6 +108,11 @@
     "Pusatkan pembahasan pada geografi dan angkutan. Jangan meminta murid merencanakan serangan atau memeragakan pertempuran."
   ],
   "educatorNotes": [
-    "Tandai Hawaii, Malaya, Singapura, Midway dan Okinawa di peta Pasifik. Bandingkan tanggal setempat pada Desember. Selisih tanggal tidak berarti pendaratan terjadi sehari penuh setelah serangan udara."
-  ]
+    "Tandai Hawaii, Malaya, Singapura, Midway dan Okinawa di peta Pasifik. Bandingkan tanggal setempat pada Desember. Selisih tanggal tidak berarti pendaratan terjadi sehari penuh setelah serangan udara.",
+    "Terima berbagai dugaan tentang penggunaan ruang kosong jika didukung rincian yang terlihat. Sebagian geladak tersembunyi dari samping. Ini kapal AS. Empat kapal induk yang tenggelam dalam bacaan milik Jepang."
+  ],
+  "secondVisual": {
+    "alt": "Dari samping tampak kapal panjang dengan geladak datar. Pesawat berjajar rapat di kanan. Lebih banyak ruang kosong di kiri.",
+    "caption": "Angkatan Laut AS memotret kapal induk Yorktown di laut saat Pertempuran Midway pada 4 Juni 1942."
+  }
 }

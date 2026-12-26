@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Masalah apa yang ingin diatasi Sejong? Bagaimana hurufnya membantu?",
+    "prompt": "Bagaimana tata letak halaman membantu pembaca menemukan contoh Hangul? Gunakan dua detail dan sebutkan satu hal tentang pembaca yang tidak bisa kita ketahui dari halaman ini.",
     "sentenceStarters": [
-      "Sumber ini memberi tahu kita ...",
-      "Kita masih belum tahu ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Banyak orang bisa berbahasa Korea tetapi sulit menulis dengan aksara istana. Sejong ingin mereka mudah menuliskan gagasan sendiri. Huruf Hangul mewakili bunyi dan dapat disusun menjadi blok seperti han."
+    "example": "Garis tebal menonjol di antara goresan halus. Lingkaran dan sudut membentuk blok yang bisa saya kenali lagi di kolom lain. Saya tidak tahu berapa lama orang belajar membacanya."
   },
   "speak": {
     "partnerTask": "Tunjukkan atau jelaskan letak tiga bunyi dalam han. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Ketukkan dua suku kata Han dan gul. Terima penjelasan lisan bila perangkat tidak menampilkan huruf Korea. Pengantar diringkas dengan kata sendiri."
-  ]
+    "Ketukkan dua suku kata Han dan gul. Terima penjelasan lisan bila perangkat tidak menampilkan huruf Korea. Pengantar diringkas dengan kata sendiri.",
+    "Terima perbandingan ketebalan garis, bentuk atau jarak. Ini cetakan ulang. Murid tidak perlu menerjemahkannya."
+  ],
+  "secondVisual": {
+    "alt": "Dua halaman berisi kolom sempit. Blok tebal dari lingkaran, garis dan sudut tampak di antara goresan tipis yang melengkung.",
+    "caption": "Di sini Hangul berdampingan dengan aksara Tionghoa. Halaman ini berasal dari cetakan ulang tahun 1946 dari buku Raja Sejong tahun 1446."
+  }
 }

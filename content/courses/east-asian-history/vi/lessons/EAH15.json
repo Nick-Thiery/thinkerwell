@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Thợ làm thế nào để họa tiết hiện trên nền xanh?",
+    "prompt": "Phần nào của hoa văn thể hiện rõ nhất tay nghề của thợ gốm? Vì sao phần đó thu hút bạn? Nhìn từ trên xuống có thể bỏ sót điều gì?",
     "sentenceStarters": [
-      "Một lý do là ...",
-      "Bằng chứng là ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Thợ rạch hình trên mặt bát mềm rồi lấp đất sét khác màu. Khi nung, hình khảm vẫn hiện qua men trong. Người mua thấy họa tiết sáng hoặc tối trên nền xanh."
+    "example": "Càng gần miệng bát, các nét ngắn càng cách xa nhau. Người thợ phải rất cẩn thận để xếp chúng quanh lòng bát. Mình muốn lật bát lên để xem mặt ngoài được hoàn thiện ra sao."
   },
   "speak": {
     "partnerTask": "Đặt Goryeo, Liêu và Tống trên bản đồ năm 1000. Tả đường đi của khách từ Tống. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -106,6 +106,11 @@
   ],
   "educatorNotes": [
     "So sánh Đường, Silla và Nara năm 750 với Tống, Goryeo và Heian năm 1000. Chấp nhận đường qua Hoàng Hải.",
-    "Ôn tập. Mô tả Đông Á vào khoảng năm 750. Nêu tên ba kinh đô hoặc quốc gia cùng tồn tại rồi giải thích một sự trao đổi giữa các nơi đó."
-  ]
+    "Ôn tập. Mô tả Đông Á vào khoảng năm 750. Nêu tên ba kinh đô hoặc quốc gia cùng tồn tại rồi giải thích một sự trao đổi giữa các nơi đó.",
+    "Chấp nhận câu trả lời về khoảng cách, độ tương phản hoặc hình chim. Bát được làm rất lâu sau chuyến đi của Từ Cạnh năm 1123."
+  ],
+  "secondVisual": {
+    "alt": "Trong chiếc bát xanh, nhiều hàng nét ngắn nhạt màu tỏa ra từ bông hoa ở giữa. Bốn con chim cách đều nhau xung quanh hoa.",
+    "caption": "Thợ gốm Goryeo dùng kỹ thuật khảm để thể hiện cảnh chim hạc bay trong mưa. Chiếc bát có từ đầu thế kỷ XIV."
+  }
 }

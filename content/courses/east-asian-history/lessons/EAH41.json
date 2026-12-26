@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "Why might a map of Manchukuo in 1932 give a false impression of who ruled there?",
+    "prompt": "What would a visitor notice about Mukden from this map? Use a route and a picture in the border. Whose experience might be missing?",
     "sentenceStarters": [
-      "The first clue is ...",
-      "This suggests that ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "A map could show a new state with a name of its own. The Japanese troops who took the land still held the real power in that state. To check who could make decisions, I would use the report backed by the League of Nations as well as the map."
+    "example": "I notice the tracks on the left and the crowd outside the station at the top. A visitor might expect a busy rail centre. I still wonder what the trip cost a local worker. The map was issued by a railway company. A list of fares and a record of wages might help me judge who could afford to use that route."
   },
   "speak": {
     "partnerTask": "Explain what the officers did near Mukden and who they blamed. Ask a partner which detail best supports your account.",
@@ -132,9 +132,28 @@
     "Separate the actions of officers and government leaders from the views of people in Japan."
   ],
   "educatorNotes": [
-    "Draw the railway as a line from Dalian through Mukden to Changchun. Have learners label the site of the blast, then outline a much larger area to show the scale of the invasion."
+    "Draw the railway as a line from Dalian through Mukden to Changchun. Have learners label the site of the blast, then outline a much larger area to show the scale of the invasion.",
+    "The station is at the top left. Accept other readings that link a route to a picture. The map predates the explosion and cannot identify who caused it."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Rail lines curve around a street map of Mukden. Photographs around the edges show a station, streets, factories and gates.",
+    "alt": "Rail lines curve around a street map of Mukden. Photographs around the edges show a station, streets, factories and gates.",
+    "caption": "The South Manchuria Railway made this map of Mukden in 1930, a year before the explosion near the city.",
+    "src": "visuals/EAH41-source.jpg",
+    "credit": {
+      "title": "Mukden (Fengtien)",
+      "creator": "South Manchuria Railway",
+      "created": "1930",
+      "institution": "Courtesy of Harvard Map Collection, Harvard Library, 26003954",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mukden_1930_26003954.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1850 × 1321 pixel JPEG for offline study."
+    }
+  }
 }

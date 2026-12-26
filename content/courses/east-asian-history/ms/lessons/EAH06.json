@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapakah laporan tentang kuda menarik bagi maharaja yang mencari sekutu?",
+    "prompt": "Yang manakah kelihatan lebih penting bagi pembuat patung, penunggang atau kudanya? Sokong pandangan kamu dengan satu butiran. Apakah yang mungkin berubah jika kaki kuda masih ada?",
     "sentenceStarters": [
-      "Petunjuk pertama ialah ...",
-      "Ini menunjukkan bahawa ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Penunggang Xiongnu bergerak pantas. Pasukan Han juga perlu kuda untuk mengimbangi mereka. Zhang Qian tidak membawa sekutu, tetapi ia tahu tempat mencari kuda yang bagus."
+    "example": "Kuda itu menarik perhatian saya kerana corak berlingkar berwarna-warni menjalar ke lehernya. Jika kakinya kelihatan, kedudukannya mungkin menunjukkan kuda itu sedang berlari atau berhenti."
   },
   "speak": {
     "partnerTask": "Jejaki perjalanan Zhang Qian ke barat dan terangkan mengapakah pedagang boleh mengikuti sebahagian jalannya. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -105,6 +105,11 @@
     }
   ],
   "educatorNotes": [
-    "Gambar anak panah ke utara dan ke barat dari Han. Laluan itu mendahului misi Zhang Qian. Bezakan awal Han pada 206 SM dari kemenangan Liu Bang pada 202 SM."
-  ]
+    "Gambar anak panah ke utara dan ke barat dari Han. Laluan itu mendahului misi Zhang Qian. Bezakan awal Han pada 206 SM dari kemenangan Liu Bang pada 202 SM.",
+    "Murid yang memilih penunggang boleh merujuk kepada pakaian merah atau cara duduk yang tegak. Patung ini tidak membuktikan asal usul kuda sebenar."
+  ],
+  "secondVisual": {
+    "alt": "Patung bercat ini menunjukkan penunggang yang duduk tegak di atas kuda. Corak berlingkar berwarna-warni menghiasi sisi kuda. Tonjolan pendek kelihatan di bawah badannya.",
+    "caption": "Seorang tukang pada zaman Han membuat patung kuda dan penunggang ini daripada tanah liat. Pihak muzium menemukan tanda bahawa kaki kuda itu dahulu diperbuat daripada kayu."
+  }
 }

@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "How could a Jōmon village last through different seasons without fields of grain?",
+    "prompt": "Would you take this pot to gather nuts or leave it at home? Use a feature of the pot and explain what you still need to know.",
     "sentenceStarters": [
-      "The first clue is ...",
-      "This suggests that ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "A bay and woods could both supply food. People could fish and gather nuts at different times. They could change what they ate while staying in one place. A field of millet was one way to get food, but people who lived near rich fishing grounds and woods had other choices."
+    "example": "I would leave it at home. The tall pot might hold a lot, but the raised rim looks easy to damage on a walk. I would like to know how heavy it was. A lighter basket might be easier to carry back full of nuts. I would also check for signs of wear on the base before deciding where the pot usually stood."
   },
   "speak": {
     "partnerTask": "Sketch the two rivers and two seas, then describe how to reach the Japanese islands from China. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Draw the Yellow River above the Yangtze with north at the top. Label the Yellow Sea west of Korea and the East China Sea to its south. Treat the food examples as regional patterns, not as fixed borders."
+    "Draw the Yellow River above the Yangtze with north at the top. Label the Yellow Sea west of Korea and the East China Sea to its south. Treat the food examples as regional patterns, not as fixed borders.",
+    "Accept either choice with evidence. A possible use tells us little about what this pot actually held."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "A tall brown pot narrows towards its base. Fine zigzags cover the sides. Thick ridges curl around the rim.",
+    "alt": "A tall brown pot narrows towards its base. Fine zigzags cover the sides. Thick ridges curl around the rim.",
+    "caption": "This Jōmon pot from Japan is nearly 70 cm tall. Its maker built it up with coils of clay.",
+    "src": "visuals/EAH01-source.jpg",
+    "credit": {
+      "title": "Deep Cylindrical Vessel (Fukabachi)",
+      "creator": "Jōmon potter, Japan",
+      "created": "ca. 3500–2500 BCE",
+      "institution": "The Metropolitan Museum of Art, 1975.268.182",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/39660",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Full frame, served as a 1050 × 1400 pixel JPEG for offline study."
+    }
+  }
 }

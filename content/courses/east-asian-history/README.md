@@ -4,6 +4,8 @@
 
 Open `/course/east-asian-history` or use **History** in the course chooser. The first reading is at `/lesson/eah-01/read`. For a paper class, print a single lesson or use `/course/east-asian-history/print`. The teacher guides, checks and keys use the same routes as World History.
 
+The course pairs 47 locator maps and seven diagrams with 18 historical images. See the [source guide and independent checks](../../../docs/content/east-asian-history/primary-evidence.md) for the 14 interpretation tasks and the 41 structured writing assignments.
+
 ## A 35-minute class
 
 1. **Recall · 3 minutes.** Find a place or date from the previous class on a shared timeline.

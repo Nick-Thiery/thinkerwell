@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Sejong muốn giải quyết khó khăn gì và chữ mới giúp ra sao?",
+    "prompt": "Cách trình bày có thể giúp người đọc nhận ra chữ Hangul ra sao? Dùng hai chi tiết và nêu một điều về người đọc mà hai trang này không cho biết.",
     "sentenceStarters": [
-      "Nguồn tư liệu cho biết ...",
-      "Điều chưa rõ là ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Người nói tiếng Hàn khó viết ý mình bằng chữ triều đình dùng. Sejong muốn người dân dễ viết hơn. Hangul cho phép ghép các chữ ghi âm vào khối như han."
+    "example": "Nét đậm nổi bật giữa các nét mảnh. Những vòng tròn và góc ghép thành khối chữ mà em có thể nhận ra ở cột khác. Em chưa biết người đọc mất bao lâu để học cách đọc chúng."
   },
   "speak": {
     "partnerTask": "Chỉ hoặc mô tả vị trí ba âm trong han. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Gõ hai nhịp han và gul. Nếu thiết bị thiếu phông chữ Hàn, cho phép tả bằng lời. Lời tựa được diễn ý."
-  ]
+    "Gõ hai nhịp han và gul. Nếu thiết bị thiếu phông chữ Hàn, cho phép tả bằng lời. Lời tựa được diễn ý.",
+    "Chấp nhận so sánh về độ đậm, hình dạng hoặc khoảng cách. Đây là bản in lại. Học sinh không cần dịch chữ."
+  ],
+  "secondVisual": {
+    "alt": "Hai trang sách chia thành các cột hẹp. Những khối chữ nét đậm gồm vòng tròn, đường thẳng và góc nằm xen giữa các nét cong mảnh.",
+    "caption": "Trên hai trang này, chữ Hangul nằm xen với chữ Hán. Đây là bản in lại năm 1946 của cuốn sách vua Sejong công bố năm 1446."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapa laporan tentang kuda menarik bagi kaisar yang mencari sekutu?",
+    "prompt": "Mana yang tampaknya lebih penting bagi perajin, penunggang atau kudanya? Dukung pendapatmu dengan satu rincian. Apa yang mungkin berubah jika kaki kuda masih ada?",
     "sentenceStarters": [
-      "Petunjuk pertama adalah ...",
-      "Ini menunjukkan bahwa ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Penunggang Xiongnu bergerak cepat. Pasukan Han juga perlu kuda untuk mengimbangi mereka. Zhang Qian tidak membawa sekutu, tetapi ia tahu tempat mencari kuda yang bagus."
+    "example": "Perhatianku tertuju pada kuda karena motif lengkung berwarna menjalar ke lehernya. Jika kakinya terlihat, posisinya mungkin menunjukkan kuda sedang berlari atau berhenti."
   },
   "speak": {
     "partnerTask": "Telusuri perjalanan Zhang Qian ke barat dan jelaskan mengapa pedagang bisa mengikuti sebagian jalannya. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -105,6 +105,11 @@
     }
   ],
   "educatorNotes": [
-    "Gambar panah ke utara dan ke barat dari Han. Rute itu mendahului misi Zhang Qian. Bedakan awal Han pada 206 SM dari kemenangan Liu Bang pada 202 SM."
-  ]
+    "Gambar panah ke utara dan ke barat dari Han. Rute itu mendahului misi Zhang Qian. Bedakan awal Han pada 206 SM dari kemenangan Liu Bang pada 202 SM.",
+    "Murid yang memilih penunggang dapat merujuk pada pakaian merah atau sikap tegak. Patung ini tidak membuktikan asal kuda yang sebenarnya."
+  ],
+  "secondVisual": {
+    "alt": "Patung berwarna menunjukkan penunggang duduk tegak di atas kuda. Motif lengkung berwarna menghiasi sisi kuda. Di bawah tubuhnya tersisa tonjolan pendek.",
+    "caption": "Perajin zaman Han membuat kuda dan penunggang ini dari tanah liat. Museum menemukan petunjuk bahwa kaki kuda itu dahulu terbuat dari kayu."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapakah tahun 1984 dan 1987 terlalu awal jika digunakan sebagai tarikh peralihan?",
+    "prompt": "Sejauh manakah foto ini menggambarkan hari biasa di pelabuhan? Gunakan dua petunjuk yang kelihatan dan cadangkan cara menguji pendapat kamu.",
     "sentenceStarters": [
-      "Pada mulanya ...",
-      "Perubahan seterusnya berlaku apabila ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Kedua-dua tahun itu merujuk kepada tarikh rancangan ditandatangani. China dan British bersetuju pada 1984 bahawa China akan memerintah Hong Kong pada Julai 1997. China dan Portugal menandatangani rancangan Macau pada 1987, tetapi perubahan berlaku pada Disember 1999. Tempoh itu memberi masa untuk membuat persediaan."
+    "example": "Saya nampak bendera antara tiang layar dan perahu kecil berbaris dekat kapal besar. Mungkin perahu tersusun rapi kerana lawatan itu. Saya akan bandingkan foto ini dengan foto pelabuhan yang sama pada hari tanpa lawatan diraja."
   },
   "speak": {
     "partnerTask": "Tempatkan pelabuhan di dua sisi muara dan sebutkan tahun peralihan masing-masing. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -108,6 +108,11 @@
     "Bezakan perubahan pemerintahan pada tarikh tertentu daripada identiti peribadi. Ikut tempoh masa dalam pelajaran ini."
   ],
   "educatorNotes": [
-    "Buat baris barat dan timur. Pasangkan Macau dengan Portugal, 1987 dan 1999. Pasangkan Hong Kong dengan British, 1984 dan 1997. Sewa 99 tahun merangkumi New Territories, hanya sebahagian Hong Kong."
-  ]
+    "Buat baris barat dan timur. Pasangkan Macau dengan Portugal, 1987 dan 1999. Pasangkan Hong Kong dengan British, 1984 dan 1997. Sewa 99 tahun merangkumi New Territories, hanya sebahagian Hong Kong.",
+    "Terima bukti kegiatan harian dan juga acara khas. Jurugambar memilih sudut pandangan. Biarkan terbuka persoalan tentang pendapat orang di dalam perahu mengenai lawatan itu."
+  ],
+  "secondVisual": {
+    "alt": "Perahu kecil berbaris di pelabuhan berhampiran kapal bertiang tinggi. Bendera tergantung antara tiang layar. Bukit kelihatan di seberang air.",
+    "caption": "John Thomson merakam foto pelabuhan Hong Kong semasa lawatan Duke Edinburgh, seorang putera British, pada tahun 1869."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimanakah murid dan pekerja sutera mengalami perubahan dari kerajaan Meiji?",
+    "prompt": "Apakah yang mungkin ingin ditonjolkan oleh pelukis tentang perjalanan? Bandingkan dua butiran dan jelaskan maklumat tambahan yang boleh diberikan oleh jadual kereta api.",
     "sentenceStarters": [
-      "Pada mulanya ...",
-      "Perubahan seterusnya berlaku apabila ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Murid mungkin bersekolah mengikuti rancangan negara. Pekerja wanita di Tomioka belajar menggulung sutera dengan mesin kemudian mengajarnya kepada orang lain. Kedua-duanya mempelajari kemahiran yang ingin disebarkan kerajaan."
+    "example": "Kereta api memenuhi bahagian hadapan gambar. Namun, saya masih nampak banyak perahu di belakangnya. Mungkin pelukis ingin menunjukkan cara perjalanan baharu dan lama bersama-sama. Jadual boleh menunjukkan kekerapan perjalanan kereta api yang dirancang."
   },
   "speak": {
     "partnerTask": "Terangkan perubahan 1868 dan satu contoh dari 1872 yang mungkin disedari murid. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Bandingkan rancangan negara dengan senarai hadir. Jangan menganggap semua anak bersekolah pada 1872."
-  ]
+    "Bandingkan rancangan negara dengan senarai hadir. Jangan menganggap semua anak bersekolah pada 1872.",
+    "Terima jawapan yang menekankan perubahan atau cara perjalanan lama. Cetakan tahun 1875 ini tidak merakamkan hari pembukaan laluan."
+  ],
+  "secondVisual": {
+    "alt": "Kereta api wap merentasi gambar. Wajah penumpang kelihatan di tingkap gerabak. Di belakangnya terdapat banyak perahu layar dan kapal bertiang tinggi.",
+    "caption": "Hiroshige III menggambarkan laluan kereta api Tokyo ke Yokohama pada tahun 1875, tiga tahun selepas laluan itu dibuka."
+  }
 }

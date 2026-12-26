@@ -21,6 +21,7 @@ import type { ActivityPlacement, CourseVisual, StageId } from '../content';
  */
 export type LessonSlotName =
   | `${StageId}:${ActivityPlacement}`
+  | 'write:review-evidence'
   | 'read:after-reading'
   | 'sheet:top'
   | 'print:after-evidence'

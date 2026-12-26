@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimana aturan tempat tinggal penguasa menguntungkan dua pekerja kota kecil?",
+    "prompt": "Pekerjaan apa yang mungkin muncul di tempat singgah seperti ini? Gunakan dua petunjuk dari gambar dan sebutkan satu hal yang ingin kamu periksa di buku keuangan penginapan.",
     "sentenceStarters": [
-      "Petunjuk pertama adalah ...",
-      "Ini menunjukkan bahwa ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Penguasa yang wajib tinggal di Edo secara bergilir bepergian bersama banyak orang. Pemilik penginapan menjual makanan ketika mereka berhenti. Pengangkut barang juga mendapat pekerjaan setiap rombongan melintas."
+    "example": "Beberapa pria menunggu di gerbang. Tumpukan topi memberi kesan ada rombongan yang siap berangkat. Mungkin ada yang menyajikan sarapan. Saya akan memeriksa apakah penginapan memungut biaya makan."
   },
   "speak": {
     "partnerTask": "Jelaskan perjalanan dari sekitar Kyoto ke Edo dengan perhentian untuk makan dan beristirahat. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Gambar Kyoto di barat dan Edo di timur. Buat panah kembali. Terima juru masak dan pemilik penginapan jika perannya dibedakan."
-  ]
+    "Gambar Kyoto di barat dan Edo di timur. Buat panah kembali. Terima juru masak dan pemilik penginapan jika perannya dibedakan.",
+    "Tanyakan pekerjaan mana yang terlihat dan mana yang disimpulkan. Rombongan di gerbang tidak menunjukkan penghasilan siapa pun."
+  ],
+  "secondVisual": {
+    "alt": "Sejumlah pria berkumpul di gerbang di bawah lentera. Ada tumpukan topi lebar di dekat pintu masuk. Motif biru besar berulang pada kain putih.",
+    "caption": "Dalam gambar cetak karya Hiroshige ini, rombongan seorang penguasa daerah bersiap meninggalkan penginapan di Seki, di jalan Tokaido."
+  }
 }

@@ -127,6 +127,7 @@ export function WriteStage() {
       {evidenceOpen ? (
         <div id={evidenceId} className="tw-write-evidence">
           <LessonEvidence evidence={lesson.evidence} visual={lesson.visual} />
+          <LessonSlot name="write:review-evidence" />
         </div>
       ) : null}
 

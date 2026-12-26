@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "What changed in Korea in 1905, and what further change came in 1910?",
+    "prompt": "What impression of the talks does the postcard give? Use a detail from the picture or caption. Whose view on Korea would you look for elsewhere?",
     "sentenceStarters": [
-      "The source tells us ...",
-      "It leaves open the question of ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "In the protectorate set up in 1905, Japan took control of Korea’s links with other countries. Korea still had an emperor, even though his government could no longer act freely abroad. With annexation in 1910 Japan made Korea a colony. This brought the rule of the Korean emperor to an end."
+    "example": "The equal rows of men suggest that both sides had a place at the table. The caption names Japanese and Russian envoys. I would look for a letter from a Korean official to learn how the agreement affected Korea. The neat arrangement tells me how the publisher presented the meeting. It gives me little evidence about which side could press its demands more firmly."
   },
   "speak": {
     "partnerTask": "Explain where Port Arthur lay and why its naval base mattered to the two sides. Ask a partner which detail best supports your account.",
@@ -128,9 +128,28 @@
     "Keep the discussion on the historical evidence. Learners can use dates and place names instead of describing violence. Do not ask for personal experiences."
   ],
   "educatorNotes": [
-    "Keep the Treaty of Portsmouth and the later protectorate agreement separate. Russia and Japan made peace at Portsmouth. Japanese pressure on Korea led to the protectorate. Sunjong succeeded Gojong in 1907. The Korean Empire lasted until 1910."
+    "Keep the Treaty of Portsmouth and the later protectorate agreement separate. Russia and Japan made peace at Portsmouth. Japanese pressure on Korea led to the protectorate. Sunjong succeeded Gojong in 1907. The Korean Empire lasted until 1910.",
+    "The seats can suggest balance or formality. They cannot prove equal bargaining power. Distinguish the peace talks from the later agreement Japan forced on Korea."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Five men sit on each side of a long table covered with papers. Names appear below the picture. A handwritten message runs down the right edge.",
+    "alt": "Five men sit on each side of a long table covered with papers. Names appear below the picture. A handwritten message runs down the right edge.",
+    "caption": "This 1905 postcard names the Japanese and Russian envoys at the Portsmouth peace talks. A reporter sent it to his daughter.",
+    "src": "visuals/EAH37-source.jpg",
+    "credit": {
+      "title": "Russia and Japanese peace envoys in session. Portsmouth Navy Yard, 1905",
+      "creator": "National Press Association (image), Edmund Noble (handwritten message)",
+      "created": "1905",
+      "institution": "Library of Congress, Prints and Photographs Division, ppmsca.08196, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russia_and_Japanese_peace_envoys_in_session._Portsmouth_Navy_Yard,_1905_LCCN2005680017.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1300 × 859 pixel JPEG for offline study."
+    }
+  }
 }

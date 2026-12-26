@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "What did the court want to know, and what is missing from the two claims?",
+    "prompt": "Which marks would you study first for signs of writing? Explain your choice. What would a translation add?",
     "sentenceStarters": [
-      "The source tells us ...",
-      "It leaves open the question of ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "The court asked if Di was harming the harvest. The two claims give opposite answers. We cannot tell how much grain the farmers gathered. To answer that question we would need a different kind of record, such as a list of grain collected after the harvest."
+    "example": "I would start with the short strokes near the middle. They form groups that seem to line up. A translation might tell me what the writer wanted to record. I would trace the groups on a copy and compare them with marks on a second bone. Repeated groups would give me a reason to look more closely at their order."
   },
   "speak": {
     "partnerTask": "Restate the two claims as a single question and describe who wanted an answer. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Use the paired statements numbered 22A and 22B in the Columbia reading. Let pupils describe how the court sought answers without asking them to judge a belief."
+    "Use the paired statements numbered 22A and 22B in the Columbia reading. Let pupils describe how the court sought answers without asking them to judge a belief.",
+    "Accept different groups of marks. Ask what makes a pattern look deliberate. The cause of each crack is uncertain."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Small groups of strokes run down a pale bone. A longer dark line crosses the surface on the right.",
+    "alt": "Small groups of strokes run down a pale bone. A longer dark line crosses the surface on the right.",
+    "caption": "This Shang oracle bone bears an inscription. The harvest statements in the reading come from a separate source.",
+    "src": "visuals/EAH02-source.jpg",
+    "credit": {
+      "title": "Oracle bone",
+      "creator": "Unknown maker, Shang China",
+      "created": "Shang dynasty (ca. 1600–1046 BCE)",
+      "institution": "The Metropolitan Museum of Art, 67.43.16",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/60696",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Full frame, served as a 933 × 1400 pixel JPEG for offline study."
+    }
+  }
 }

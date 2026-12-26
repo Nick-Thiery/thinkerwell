@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimana murid dan pekerja sutra mengalami perubahan dari pemerintah Meiji?",
+    "prompt": "Apa yang mungkin ingin ditonjolkan seniman tentang perjalanan? Bandingkan dua detail dan jelaskan apa yang bisa ditambahkan oleh jadwal kereta.",
     "sentenceStarters": [
-      "Pada awalnya ...",
-      "Perubahan berikutnya terjadi ketika ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Murid mungkin bersekolah mengikuti rencana nasional. Pekerja perempuan di Tomioka belajar menggulung sutra dengan mesin lalu mengajarkannya kepada orang lain. Keduanya mempelajari keterampilan yang ingin disebarkan pemerintah."
+    "example": "Kereta memenuhi bagian depan gambar, tetapi saya masih melihat banyak perahu di belakangnya. Mungkin seniman ingin menunjukkan cara bepergian baru dan lama berdampingan. Dari jadwal saya bisa mengetahui seberapa sering kereta direncanakan berangkat."
   },
   "speak": {
     "partnerTask": "Jelaskan perubahan 1868 dan satu contoh dari 1872 yang mungkin disadari murid. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Bandingkan rencana nasional dengan daftar hadir. Jangan berasumsi semua anak bersekolah pada 1872."
-  ]
+    "Bandingkan rencana nasional dengan daftar hadir. Jangan berasumsi semua anak bersekolah pada 1872.",
+    "Terima jawaban yang menyoroti perubahan atau cara bepergian yang lebih lama dikenal. Gambar dibuat pada 1875 dan tidak merekam hari pembukaan."
+  ],
+  "secondVisual": {
+    "alt": "Kereta api uap membentang dari satu sisi gambar ke sisi lain. Wajah tampak di jendela gerbong. Di belakangnya banyak perahu berlayar dan kapal bertiang tinggi.",
+    "caption": "Hiroshige III menggambarkan jalur kereta api Tokyo ke Yokohama pada 1875, tiga tahun setelah jalur itu dibuka."
+  }
 }

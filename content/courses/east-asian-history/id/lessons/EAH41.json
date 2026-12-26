@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapa peta Manchukuo tahun 1932 bisa memberi kesan keliru tentang penguasanya?",
+    "prompt": "Apa yang mungkin menarik perhatian pengunjung tentang Mukden dari peta ini? Gunakan satu jalur dan satu foto di tepi peta. Pengalaman siapa yang mungkin terlewat?",
     "sentenceStarters": [
-      "Petunjuk pertama adalah ...",
-      "Ini menunjukkan bahwa ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Peta bisa menunjukkan negara baru dengan nama sendiri. Tentara Jepang yang merebut wilayah itu masih memegang kekuasaan di sana. Untuk mengetahui siapa yang mengambil keputusan, saya akan membandingkan peta dengan laporan yang didukung Liga Bangsa-Bangsa."
+    "example": "Saya melihat rel di kiri dan kerumunan di depan stasiun pada foto di atas. Pengunjung mungkin membayangkan pusat kereta yang ramai. Saya masih ingin tahu berapa ongkos perjalanan bagi pekerja setempat."
   },
   "speak": {
     "partnerTask": "Jelaskan tindakan para perwira dekat Mukden dan siapa yang mereka salahkan. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -108,6 +108,11 @@
     "Bedakan tindakan perwira dan pemimpin pemerintahan dari pandangan masyarakat Jepang."
   ],
   "educatorNotes": [
-    "Gambar garis dari Dalian melalui Mukden ke Changchun. Minta murid menandai titik ledakan lalu menggambar batas daerah yang jauh lebih luas untuk menunjukkan skala serangan."
-  ]
+    "Gambar garis dari Dalian melalui Mukden ke Changchun. Minta murid menandai titik ledakan lalu menggambar batas daerah yang jauh lebih luas untuk menunjukkan skala serangan.",
+    "Foto stasiun ada di kiri atas. Terima tafsiran lain yang menghubungkan jalur dengan foto. Peta dibuat sebelum ledakan sehingga tidak bisa menunjukkan siapa pelakunya."
+  ],
+  "secondVisual": {
+    "alt": "Rel kereta melengkung di sekeliling peta jalan Mukden. Foto di tepinya memperlihatkan stasiun, jalan, pabrik, dan gerbang.",
+    "caption": "Perusahaan Kereta Api Manchuria Selatan membuat peta Mukden ini pada 1930, setahun sebelum ledakan di dekat kota itu."
+  }
 }

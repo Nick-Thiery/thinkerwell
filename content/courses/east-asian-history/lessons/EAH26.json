@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "How could a rule about where a lord lived help two workers in a small town?",
+    "prompt": "What work might a stop like this create? Use two clues from the print and name one fact you would check in the inn’s accounts.",
     "sentenceStarters": [
-      "The first clue is ...",
-      "This suggests that ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "A lord who had to spend time in Edo went back and forth with a large group of people. An innkeeper could earn money by serving them meals when they stopped in town. A person who carried bags could also find work each time the group came past."
+    "example": "Several men wait by the gate. The stack of hats suggests a group preparing to travel. Someone might have served them breakfast. I would check the accounts to see whether the inn charged for food. Even a bill for a meal would only give me part of the story. It might give a price while leaving out the name and pay of the cook."
   },
   "speak": {
     "partnerTask": "Describe a journey from the Kyoto area to Edo with one stop for food and one for rest. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Draw Kyoto to the west and Edo to the east. Trace a return arrow. Accept a cook and an innkeeper if the learner distinguishes their tasks."
+    "Draw Kyoto to the west and Edo to the east. Trace a return arrow. Accept a cook and an innkeeper if the learner distinguishes their tasks.",
+    "Ask which jobs are visible and which are inferred. A group at the gate cannot tell us what anyone earned."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Men gather at a gate under lanterns. A stack of wide hats lies by the entrance. Large blue signs repeat on white cloth.",
+    "alt": "Men gather at a gate under lanterns. A stack of wide hats lies by the entrance. Large blue signs repeat on white cloth.",
+    "caption": "In this print by Hiroshige, a lord’s party prepares to leave an inn at Seki on the Tokaido road.",
+    "src": "visuals/EAH26-source.jpg",
+    "credit": {
+      "title": "Station Forty-Eight: Seki, Early Departure from the Headquarters Inn, from the Fifty-Three Stations of the Tokaido",
+      "creator": "Utagawa Hiroshige",
+      "created": "ca. 1833–34",
+      "institution": "The Metropolitan Museum of Art, JP2487 (The Howard Mansfield Collection, Purchase, Rogers Fund, 1936)",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/56910",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Full frame, served as a 1300 × 881 pixel JPEG for offline study."
+    }
+  }
 }

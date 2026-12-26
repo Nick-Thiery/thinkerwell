@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "How did a wet field and a keyhole tomb each call for people to work together?",
+    "prompt": "What impression might this warrior have made on a visitor to a tomb? Use a visible detail. What could another visitor see differently?",
     "sentenceStarters": [
-      "At first ...",
-      "The next change came when ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "Farmers who shared water had to agree on when to let it flow into each field. A group of workers building a large tomb had to follow the same plan as they piled up the earth. A rice field helped feed people. The tomb shows how much work could go into the burial of one leader."
+    "example": "The helmet with rows of studs makes me think of strength. Someone else might see a calm face in the narrow eyes. We have no words from the visitors here. The two readings could fit together. A figure with armour could look ready to guard a place even if its face showed no anger. I would compare it with the other figures nearby."
   },
   "speak": {
     "partnerTask": "Describe your two sketches and name one task that needed a plan at each site. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Accept a village sketch with houses and a wet field and a mound drawn from above. Ask learners to explain why a larger mound usually implies more labour. Avoid assigning a named ruler to a specific tomb."
+    "Accept a village sketch with houses and a wet field and a mound drawn from above. Ask learners to explain why a larger mound usually implies more labour. Avoid assigning a named ruler to a specific tomb.",
+    "Invite two readings of the same feature. The warrior’s role in the display and the identity of the person buried are separate questions."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "A clay face has narrow openings for eyes and mouth. Raised dots line the helmet. A grid crosses the chest.",
+    "alt": "A clay face has narrow openings for eyes and mouth. Raised dots line the helmet. A grid crosses the chest.",
+    "caption": "In sixth-century Japan, people placed clay figures called haniwa on burial mounds. This one shows a warrior.",
+    "src": "visuals/EAH09-source.jpg",
+    "credit": {
+      "title": "Head of a Warrior Clay Tomb Sculpture (Haniwa)",
+      "creator": "Kofun potter, Japan",
+      "created": "6th century",
+      "institution": "The Metropolitan Museum of Art, 1975.268.414",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/44833",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Full frame, served as a 1050 × 1400 pixel JPEG for offline study."
+    }
+  }
 }

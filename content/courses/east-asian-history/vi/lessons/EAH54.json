@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Vì sao ghi năm 1984 và 1987 là ngày bàn giao sẽ khiến cả hai sự kiện quá sớm?",
+    "prompt": "Cảnh này phản ánh một ngày bình thường ở cảng đến mức nào? Hãy dùng hai chi tiết nhìn thấy và đề xuất cách kiểm tra nhận định của bạn.",
     "sentenceStarters": [
-      "Lúc đầu ...",
-      "Thay đổi tiếp theo diễn ra khi ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Đó là năm các chính phủ ký kế hoạch. Trung Quốc và Anh thỏa thuận năm 1984, bàn giao Hồng Kông tháng 7 năm 1997. Trung Quốc và Bồ Đào Nha ký năm 1987, bàn giao Ma Cao tháng 12 năm 1999."
+    "example": "Em thấy cờ giữa các cột buồm và thuyền nhỏ xếp hàng gần tàu lớn. Có thể thuyền xếp ngay ngắn vì chuyến thăm. Em sẽ so sánh với ảnh cùng cảng vào ngày không có thành viên hoàng gia đến thăm."
   },
   "speak": {
     "partnerTask": "Đặt hai cảng ở hai bên cửa sông và nêu năm bàn giao từng nơi. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -108,6 +108,11 @@
     "Phân biệt thay đổi hành chính theo ngày với bản sắc cá nhân. Giữ đúng khung thời gian khóa học."
   ],
   "educatorNotes": [
-    "Tạo hai hàng tây và đông. Ghép Ma Cao với Bồ Đào Nha, 1987 và 1999. Ghép Hồng Kông với Anh, 1984 và 1997. Việc thuê 99 năm chỉ áp dụng cho Tân Giới, một phần Hồng Kông."
-  ]
+    "Tạo hai hàng tây và đông. Ghép Ma Cao với Bồ Đào Nha, 1987 và 1999. Ghép Hồng Kông với Anh, 1984 và 1997. Việc thuê 99 năm chỉ áp dụng cho Tân Giới, một phần Hồng Kông.",
+    "Chấp nhận cả bằng chứng về hoạt động thường ngày và về dịp đặc biệt. Người chụp đã chọn góc nhìn. Chưa thể kết luận người trên thuyền nghĩ gì về chuyến thăm."
+  ],
+  "secondVisual": {
+    "alt": "Thuyền nhỏ xếp thành hàng trong cảng gần một con tàu có cột buồm cao. Cờ treo giữa các cột buồm. Phía xa bên kia mặt nước là đồi núi.",
+    "caption": "John Thomson chụp cảng Hồng Kông khi Công tước xứ Edinburgh, một hoàng tử Anh, đến thăm năm 1869."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Văn bản có chữ ký chứng minh gì về kết thúc chiến tranh? Nguồn nào khác giúp giải thích quyết định?",
+    "prompt": "Cách trình bày hai trang cho nhà sử học biết điều gì? Hãy chỉ ra hai chi tiết. Câu hỏi nào về quyết định đầu hàng vẫn còn bỏ ngỏ?",
     "sentenceStarters": [
-      "Một lý do là ...",
-      "Bằng chứng là ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Văn bản cho thấy Nhật ký đầu hàng trên tàu tại vịnh Tokyo tháng 9. Người nghe đài đã biết chiến tranh sắp kết thúc từ tháng 8. Em sẽ tìm biên bản họp tháng 8 để xem lãnh đạo nói gì về bom và cuộc tấn công của Liên Xô."
+    "example": "Trang trái có các đoạn văn. Trang phải có nhiều chữ ký, vậy có nhiều người tham gia thỏa thuận chính thức. Em cần biên bản họp để biết vì sao từng lãnh đạo đồng ý."
   },
   "speak": {
     "partnerTask": "Nêu một sự thật về trình tự và một câu hỏi về nguyên nhân. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -109,6 +109,11 @@
   ],
   "educatorNotes": [
     "Đọc ngày theo giờ địa phương. Phân biệt tuyên chiến tại Moskva ngày 8 tháng 8 và tiến quân ở Đông Á ngày 9. So sánh cách giải thích của Richard Frank và Tsuyoshi Hasegawa.",
-    "Ôn tập. Dựng lại quá trình chiến tranh lan rộng vào các năm 1931, 1937 và 1941. Xác định địa điểm của một sự kiện ở mỗi giai đoạn. Dựa vào tư liệu, nêu một ảnh hưởng đối với dân thường."
-  ]
+    "Ôn tập. Dựng lại quá trình chiến tranh lan rộng vào các năm 1931, 1937 và 1941. Xác định địa điểm của một sự kiện ở mỗi giai đoạn. Dựa vào tư liệu, nêu một ảnh hưởng đối với dân thường.",
+    "Học sinh có thể so sánh bố cục mà không cần đọc chữ nhỏ. Chấp nhận nhận xét về điều khoản thành văn hoặc nhiều người cùng ký. Hai trang này không thể cho biết sự kiện nào trong tháng 8 có sức nặng nhất."
+  ],
+  "secondVisual": {
+    "alt": "Hai trang đặt cạnh nhau. Trang trái có tiêu đề và nhiều đoạn văn. Trang phải có ngày tháng và các hàng chữ ký bằng nhiều hệ chữ viết.",
+    "caption": "Đại diện Nhật Bản và các nước Đồng minh ký văn kiện này tại vịnh Tokyo ngày 2 tháng 9 năm 1945."
+  }
 }

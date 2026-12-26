@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "How could a pupil and a silk worker both experience changes made by the Meiji government?",
+    "prompt": "What might the artist want viewers to notice about travel? Compare two details and say what a timetable could add.",
     "sentenceStarters": [
-      "At first ...",
-      "The next change came when ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "A pupil might attend a school that followed the new plan for the whole country. A woman at the Tomioka mill could learn to wind silk on a machine and then teach others. Each would be learning a skill that the government wanted people in many places to share."
+    "example": "The train fills the front of the picture, but I can still see many boats behind it. The artist may have wanted to show new and older ways of travelling together. A timetable could tell me how often trains were due to run. It could also help me check whether travellers had much choice about when to set out."
   },
   "speak": {
     "partnerTask": "Explain what changed in 1868 and give an example from 1872 that a student might notice. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "A national plan and attendance are different kinds of evidence. Compare a rule for schools with a register of names. Do not assume that all children attended in 1872."
+    "A national plan and attendance are different kinds of evidence. Compare a rule for schools with a register of names. Do not assume that all children attended in 1872.",
+    "Accept a focus on change or on older forms of travel. The print dates from 1875. It does not record the opening day."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "A steam train stretches across the print. Faces fill the carriage windows. Boats with sails and tall masts fill the water behind it.",
+    "alt": "A steam train stretches across the print. Faces fill the carriage windows. Boats with sails and tall masts fill the water behind it.",
+    "caption": "Hiroshige III pictured the Tokyo to Yokohama railway in 1875, three years after the line opened.",
+    "src": "visuals/EAH34-source.jpg",
+    "credit": {
+      "title": "Illustration of the Steam Train Railroad between Tokyo and Yokohama",
+      "creator": "Utagawa Hiroshige III",
+      "created": "1875",
+      "institution": "Museum of Fine Arts, Boston, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Illustration_of_the_Steam_Train_Railroad_between_Tokyo_and_Yokohama.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1300 × 673 pixel JPEG for offline study."
+    }
+  }
 }

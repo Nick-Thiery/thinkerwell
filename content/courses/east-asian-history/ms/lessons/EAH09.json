@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapakah sawah dan makam berbentuk lubang kunci sama-sama memerlukan kerjasama?",
+    "prompt": "Apakah tanggapan pengunjung makam apabila melihat pahlawan ini? Gunakan satu butiran yang kelihatan. Apakah yang mungkin ditafsirkan secara berbeza oleh pengunjung lain?",
     "sentenceStarters": [
-      "Pada mulanya ...",
-      "Perubahan seterusnya berlaku apabila ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Petani yang berkongsi air perlu bersetuju bilakah mengairi setiap sawah. Pembina makam mengikuti rancangan bersama ketika menimbun tanah. Sawah menyediakan makanan, manakala makam menunjukkan besarnya usaha untuk memakamkan satu pemimpin."
+    "example": "Deretan paku pada topi besi memberi gambaran kekuatan kepada saya. Orang lain mungkin melihat ketenangan pada bentuk mata yang memanjang. Kita tiada catatan kata-kata pengunjung di sini."
   },
   "speak": {
     "partnerTask": "Terangkan kedua-dua lakaran kamu dan sebutkan satu pekerjaan yang perlu dirancang di setiap tempat. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Terima gambar rumah dan sawah serta kelihatan atas makam. Tanya mengapakah timbunan tanah besar biasanya memerlukan lebih banyak pekerja. Elakkan mengaitkannya dengan raja tertentu."
-  ]
+    "Terima gambar rumah dan sawah serta kelihatan atas makam. Tanya mengapakah timbunan tanah besar biasanya memerlukan lebih banyak pekerja. Elakkan mengaitkannya dengan raja tertentu.",
+    "Minta dua tafsiran bagi ciri yang sama. Bezakan peranan patung pahlawan di makam dengan identiti orang yang dikebumikan."
+  ],
+  "secondVisual": {
+    "alt": "Wajah tanah liat ini mempunyai bukaan sempit untuk mata dan mulut. Bintik timbul berderet pada topi besi. Garisan berpetak melintasi dada.",
+    "caption": "Di Jepun pada abad keenam, orang meletakkan patung tanah liat yang dikenali sebagai haniwa di atas timbunan tanah makam. Patung ini menggambarkan seorang pahlawan."
+  }
 }

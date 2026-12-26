@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "Why would a report about horses interest a ruler who had asked for allies?",
+    "prompt": "What seems most important to the maker, the rider or the horse? Support your view with a detail. What might the missing legs change?",
     "sentenceStarters": [
-      "The first clue is ...",
-      "This suggests that ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "The Xiongnu could move their riders quickly across open land. Han soldiers also needed horses if they wanted to keep up over long distances. Zhang Qian came back without an ally, but he told the court where it might find good horses. That information could help the emperor plan another journey."
+    "example": "The horse draws my eye because painted curls run up its neck. If I could see the legs, their position might suggest a run or a halt. Another viewer might notice the rider first because the rider sits above the horse. Seeing both figures in full might change my sense of which one the maker meant to stand out."
   },
   "speak": {
     "partnerTask": "Trace Zhang Qian’s route west and explain why a trader might follow part of it. Ask a partner which detail best supports your account.",
@@ -130,9 +130,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Use two arrows from Han lands, one north towards the grasslands and one west towards Ferghana. The routes existed before the envoy’s mission. Distinguish the traditional start of Han in 206 BCE from Liu Bang’s imperial victory in 202 BCE."
+    "Use two arrows from Han lands, one north towards the grasslands and one west towards Ferghana. The routes existed before the envoy’s mission. Distinguish the traditional start of Han in 206 BCE from Liu Bang’s imperial victory in 202 BCE.",
+    "A case for the rider might use the red clothing or upright pose. The model gives no proof of where the real horses came from."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "A painted rider sits upright on a horse. Coloured curls cover the horse’s side. Short stubs remain under its body.",
+    "alt": "A painted rider sits upright on a horse. Coloured curls cover the horse’s side. Short stubs remain under its body.",
+    "caption": "A Han craftsperson made this horse and rider from clay. The museum found signs that the horse once had wooden legs.",
+    "src": "visuals/EAH06-source.jpg",
+    "credit": {
+      "title": "Horse and cavalry rider",
+      "creator": "Unknown maker, Han China",
+      "created": "Han dynasty (206 BCE–220 CE)",
+      "institution": "The Metropolitan Museum of Art, 1994.605.110a, b",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/44410",
+      "licence": "CC0 1.0 (The Met Open Access)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Full frame, served as a 1300 × 866 pixel JPEG for offline study."
+    }
+  }
 }

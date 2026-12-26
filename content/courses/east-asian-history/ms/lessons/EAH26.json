@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimanakah peraturan tempat tinggal pemerintah menguntungkan dua pekerja bandar kecil?",
+    "prompt": "Apakah pekerjaan yang mungkin wujud di tempat persinggahan ini? Gunakan dua petunjuk daripada gambar dan nyatakan satu perkara yang ingin kamu semak dalam buku akaun rumah penginapan.",
     "sentenceStarters": [
-      "Petunjuk pertama ialah ...",
-      "Ini menunjukkan bahawa ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Pemerintah yang wajib tinggal di Edo secara bergilir mengembara bersama ramai orang. Pemilik penginapan menjual makanan ketika mereka berhenti. Pengangkut barang juga mendapat pekerjaan setiap rombongan melintas."
+    "example": "Beberapa lelaki menunggu di pintu pagar. Topi yang bertindan memberi gambaran bahawa satu rombongan bersiap untuk bertolak. Mungkin ada orang yang menghidangkan sarapan. Saya akan menyemak sama ada rumah penginapan mengenakan bayaran untuk makanan."
   },
   "speak": {
     "partnerTask": "Terangkan perjalanan dari sekitar Kyoto ke Edo dengan perhentian untuk makan dan berehat. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Gambar Kyoto di barat dan Edo di timur. Buat anak panah kembali. Terima juru masak dan pemilik penginapan jika peranannya dibedakan."
-  ]
+    "Gambar Kyoto di barat dan Edo di timur. Buat anak panah kembali. Terima juru masak dan pemilik penginapan jika peranannya dibedakan.",
+    "Tanya murid pekerjaan mana yang kelihatan dan mana yang mereka andaikan. Rombongan di pintu pagar tidak menunjukkan jumlah pendapatan sesiapa."
+  ],
+  "secondVisual": {
+    "alt": "Beberapa orang lelaki berkumpul di pintu pagar di bawah tanglung. Topi lebar bertindan di pintu masuk. Corak biru besar berulang pada kain putih.",
+    "caption": "Dalam cetakan karya Hiroshige ini, rombongan seorang pembesar bersiap untuk meninggalkan rumah penginapan di Seki di jalan Tokaido."
+  }
 }

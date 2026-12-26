@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Apakah yang dibuktikan dokumen tentang akhir perang? Bukti lain apakah yang membantu menerangkan keputusan itu?",
+    "prompt": "Apakah yang boleh dipelajari oleh ahli sejarah daripada susun atur kedua-dua halaman? Tunjukkan dua butiran. Apakah persoalan tentang keputusan itu yang masih belum terjawab?",
     "sentenceStarters": [
-      "Salah satu sebabnya ialah ...",
-      "Buktinya ialah ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Dokumen menunjukkan Jepun menandatangani penyerahan di kapal di Teluk Tokyo pada September. Siaran radio sudah mengumumkan perang akan berakhir pada Ogos. Saya akan memeriksa catatan mesyuarat Ogos untuk melihat pandangan para pemimpin tentang bom atom dan serangan Soviet."
+    "example": "Di sebelah kiri ada beberapa perenggan. Di sebelah kanan ada banyak tandatangan, jadi beberapa orang terlibat dalam perjanjian rasmi itu. Saya memerlukan catatan mesyuarat untuk mengetahui sebab setiap pemimpin bersetuju."
   },
   "speak": {
     "partnerTask": "Sebutkan satu fakta tentang urutan peristiwa dan satu soalan tentang puncanya. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -109,6 +109,11 @@
   ],
   "educatorNotes": [
     "Gunakan masa setempat. Bezakan pengisytiharan perang Soviet di Moscow pada 8 Ogos daripada serangan di Asia Timur pada 9 Ogos. Bandingkan penafsiran Richard Frank dan Tsuyoshi Hasegawa.",
-    "Ulang kaji unit. Jejaki peluasan perang pada tahun 1931, 1937 dan 1941. Tunjukkan tempat berlakunya satu peristiwa pada setiap peringkat. Gunakan bukti untuk menerangkan satu kesan terhadap orang awam."
-  ]
+    "Ulang kaji unit. Jejaki peluasan perang pada tahun 1931, 1937 dan 1941. Tunjukkan tempat berlakunya satu peristiwa pada setiap peringkat. Gunakan bukti untuk menerangkan satu kesan terhadap orang awam.",
+    "Murid boleh membandingkan susun atur tanpa membaca tulisan kecil. Terima kesimpulan tentang syarat bertulis atau bilangan penandatangan. Halaman ini tidak menentukan peristiwa yang paling berpengaruh pada bulan Ogos."
+  ],
+  "secondVisual": {
+    "alt": "Dua halaman bersebelahan. Halaman kiri mengandungi tajuk dan beberapa perenggan. Di sebelah kanan ada tarikh dan deretan tandatangan dalam tulisan yang berbeza.",
+    "caption": "Wakil Jepun dan pihak Sekutu menandatangani dokumen ini di Teluk Tokyo pada 2 September 1945."
+  }
 }

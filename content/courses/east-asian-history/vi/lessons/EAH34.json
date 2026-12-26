@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Một học sinh và một thợ ươm tơ có thể cùng trải qua thay đổi thời Minh Trị như thế nào?",
+    "prompt": "Họa sĩ có thể muốn người xem chú ý điều gì về việc đi lại? So sánh hai chi tiết và cho biết lịch chạy tàu có thể bổ sung điều gì.",
     "sentenceStarters": [
-      "Lúc đầu ...",
-      "Thay đổi tiếp theo diễn ra khi ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Học sinh có thể đến trường theo kế hoạch toàn quốc. Nữ công nhân Tomioka học ươm tơ bằng máy rồi dạy lại người khác. Cả hai học kỹ năng chính quyền muốn phổ biến khắp nơi."
+    "example": "Tàu hỏa chiếm phần trước tranh, nhưng phía sau vẫn có nhiều thuyền. Có lẽ họa sĩ muốn vẽ cách đi lại mới và cũ bên nhau. Lịch chạy tàu có thể cho biết dự kiến bao lâu có một chuyến."
   },
   "speak": {
     "partnerTask": "Nêu thay đổi năm 1868 và một ví dụ năm 1872 mà học sinh có thể nhận thấy. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "So sánh quy định với sổ điểm danh. Có kế hoạch toàn quốc chưa đủ để kết luận mọi trẻ em đều đi học năm 1872."
-  ]
+    "So sánh quy định với sổ điểm danh. Có kế hoạch toàn quốc chưa đủ để kết luận mọi trẻ em đều đi học năm 1872.",
+    "Chấp nhận câu trả lời nhấn mạnh thay đổi hoặc cách đi lại cũ. Tranh in năm 1875 không ghi lại ngày khánh thành tuyến đường."
+  ],
+  "secondVisual": {
+    "alt": "Đoàn tàu hơi nước chạy ngang tranh. Nhiều khuôn mặt hiện qua cửa sổ toa tàu. Phía sau là thuyền buồm và những con tàu có cột buồm cao.",
+    "caption": "Hiroshige III vẽ đường sắt Tokyo đến Yokohama năm 1875, ba năm sau khi tuyến này mở cửa."
+  }
 }
