@@ -87,16 +87,16 @@
     "source": "Japan signed the surrender in Tokyo Bay."
   },
   "write.prompt": {
-    "source": "What can a signed document prove about the end of the war? What other evidence could help explain the decision?"
+    "source": "What might a historian learn from the way the two pages are laid out? Point to two details. What question about the decision remains open?"
   },
   "write.sentenceStarters.0": {
-    "source": "One reason was ..."
+    "source": "A detail I noticed is ..."
   },
   "write.sentenceStarters.1": {
-    "source": "The evidence for this is ..."
+    "source": "Another possible reading is ..."
   },
   "write.example": {
-    "source": "The page shows that Japan signed the surrender on a ship in Tokyo Bay in September. The radio address had already told listeners in August that the war would end. I would check the notes from meetings in August to see how the leaders spoke about the bombs and the Soviet attack."
+    "source": "The left page has blocks of text. The right has many signatures, so several people took part in the formal agreement. I would need meeting notes to find out why each leader agreed. The number of signatures alone cannot settle that question. A person signing for a government may have carried out a decision that other people made earlier."
   },
   "speak.partnerTask": {
     "source": "Give one fact about the order of events and one question about why they happened. Ask a partner which detail best supports your account."
@@ -117,15 +117,15 @@
     "source": "Locator map with modern shorelines. Numbers mark places, not borders or the order of events."
   },
   "sources.0.label": {
-    "source": "Hill Air Force Base · Fire bomb raids"
+    "source": "National WWII Museum · Iwo Jima timeline, Tokyo raid of 9–10 March 1945"
   },
   "sources.1.label": {
     "source": "National WWII Museum · Japan’s surrender, part I"
   },
   "sources.2.label": {
+    "source": "Asia-Pacific Journal · Conversation with historian Tsuyoshi Hasegawa",
     "flag": true,
-    "note": "Tsuyoshi Hasegawa and Richard Frank spelled by sound; check.",
-    "source": "Asia-Pacific Journal · Conversation with historian Tsuyoshi Hasegawa"
+    "note": "Tsuyoshi Hasegawa and Richard Frank spelled by sound; check."
   },
   "sources.3.label": {
     "source": "US National Archives · Japan’s signed surrender"
@@ -134,11 +134,20 @@
     "source": "Offer the radio and document comparison as a quieter alternative. Avoid graphic images and debates asking learners to justify harm to civilians."
   },
   "educatorNotes.0": {
+    "source": "Read the dates in local time. Distinguish the Soviet declaration in Moscow on 8 August from the offensive in East Asia on 9 August. Compare the interpretations by Richard Frank and Tsuyoshi Hasegawa.",
     "flag": true,
-    "note": "\"Richard Frank\" (រីឆាដ ហ្វ្រែង) is not in TERMS; spelled by sound.",
-    "source": "Read the dates in local time. Distinguish the Soviet declaration in Moscow on 8 August from the offensive in East Asia on 9 August. Compare the interpretations by Richard Frank and Tsuyoshi Hasegawa."
+    "note": "\"Richard Frank\" (រីឆាដ ហ្វ្រែង) is not in TERMS; spelled by sound."
   },
   "educatorNotes.1": {
     "source": "Unit review. Reconstruct how the war expanded in 1931, 1937 and 1941. Locate one event at each stage and describe a documented effect on civilians."
+  },
+  "educatorNotes.2": {
+    "source": "Learners can compare the layout without reading small print. Accept claims about written terms or several signers. The pages cannot settle which events mattered most in August."
+  },
+  "secondVisual.alt": {
+    "source": "Two pages side by side. A heading and paragraphs fill the left page. The right page has dates and rows of signatures in different scripts."
+  },
+  "secondVisual.caption": {
+    "source": "Representatives of Japan and the Allied powers signed these pages in Tokyo Bay on 2 September 1945."
   }
 }

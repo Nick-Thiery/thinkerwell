@@ -66,14 +66,14 @@
     "source": "One beat of sound in a word."
   },
   "read.glossary.1.example": {
+    "source": "The name Hangul has two syllables.",
     "flag": true,
-    "note": "\"Hangul\" and the sounds h, a, n, han stay in Latin letters because they explain the letters; check how they read aloud.",
-    "source": "The name Hangul has two syllables."
+    "note": "\"Hangul\" and the sounds h, a, n, han stay in Latin letters because they explain the letters; check how they read aloud."
   },
   "read.glossary.2.word": {
+    "source": "block",
     "flag": true,
-    "note": "\"block\" (of letters) is ដុំអក្សរ; check.",
-    "source": "block"
+    "note": "\"block\" (of letters) is ដុំអក្សរ; check."
   },
   "read.glossary.2.definition": {
     "source": "A group of letters that fit together in one space."
@@ -82,9 +82,9 @@
     "source": "One block spells han."
   },
   "read.glossary.3.word": {
+    "source": "script",
     "flag": true,
-    "note": "\"script\" is ប្រព័ន្ធអក្សរ, to keep it apart from a single letter (តួអក្សរ); check.",
-    "source": "script"
+    "note": "\"script\" is ប្រព័ន្ធអក្សរ, to keep it apart from a single letter (តួអក្សរ); check."
   },
   "read.glossary.3.definition": {
     "source": "A system of marks for writing."
@@ -93,16 +93,16 @@
     "source": "People used the new script to write Korean."
   },
   "write.prompt": {
-    "source": "What problem did Sejong want to solve, and how did his letters help?"
+    "source": "How might the layout help a reader spot examples of Hangul? Use two details and explain one thing the pages cannot tell us about readers."
   },
   "write.sentenceStarters.0": {
-    "source": "The source tells us ..."
+    "source": "A detail I noticed is ..."
   },
   "write.sentenceStarters.1": {
-    "source": "It leaves open the question of ..."
+    "source": "Another possible reading is ..."
   },
   "write.example": {
-    "source": "Many people could speak Korean but found it hard to write their words in the script used at court. Sejong wanted to make it easier for people to put their own thoughts on paper. In Hangul, a writer could take letters for sounds and join them into a block like han."
+    "source": "The thick lines stand out among finer strokes. Circles and corners form blocks that I can pick out again in other columns. I cannot tell how quickly anyone learnt to read them. I would compare the same block in two columns to see what changes around it. To find out how people used these pages, I would look for notes made by a reader."
   },
   "speak.partnerTask": {
     "source": "Show where the three sounds in han fit in one block, or describe their positions. Ask a partner which detail best supports your account."
@@ -133,5 +133,14 @@
   },
   "educatorNotes.0": {
     "source": "Tap out two beats for Han and gul. Accept a spoken account if the Korean letters are missing on a device. The preface is paraphrased here."
+  },
+  "educatorNotes.1": {
+    "source": "Accept comparisons of line weight, shape or spacing. The pages come from a later copy. No translation is needed."
+  },
+  "secondVisual.alt": {
+    "source": "Two pages have narrow columns. Bold blocks made of circles, lines and corners sit among thinner, curved strokes."
+  },
+  "secondVisual.caption": {
+    "source": "These pages from a 1946 copy of King Sejong’s 1446 book show Hangul alongside Chinese characters."
   }
 }

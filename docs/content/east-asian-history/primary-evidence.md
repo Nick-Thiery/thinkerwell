@@ -8,6 +8,10 @@ Lessons 1, 2, 6, 9, 15, 22, 26, 30, 34, 37, 41, 44, 45 and 54 ask for a defensib
 
 The other 41 prompts are unchanged. Lessons 12, 18 and 48 pair a caravan figure, an imperial pass and a wartime bridge photograph respectively with the original explanatory task. The photograph of a damaged bridge illustrates transport conditions. It cannot locate an armistice line.
 
+## Reading official records
+
+In lessons 27 and 29, read the 1635 edict in Columbia University’s edition and compare the map of Taiwan with the history published by University of Hawaiʻi Press. Lesson 45 uses the National WWII Museum timeline for the March raid on Tokyo. Lesson 52 sets official records beside Yen-Tien Chang’s account of land reform and M. Taylor Fravel’s study of political change. Ask who produced each record and what other evidence could help explain its effects.
+
 ## Independent checks
 
 Different reviewers examined each other's source selections, captions and teaching tasks. These are AI-assisted editorial checks. Language checks are samples and the two catalogue access limitations are recorded below.
