@@ -30,7 +30,7 @@ Drafted by AI (Claude, 24 December 2026) before the translation, so the whole pl
 | Southeast Asia Through Time | អាស៊ីអាគ្នេយ៍ឆ្លងកាលសម័យ |
 | Art, Architecture and Society | សិល្បៈ ស្ថាបត្យកម្ម និងសង្គម |
 | World Geography: People and Places | ភូមិសាស្ត្រពិភពលោក៖ មនុស្ស និងទីកន្លែង |
-| World History: People and Power | ប្រវត្តិសាស្ត្រពិភពលោក៖ មនុស្ស និងអំណាច |
+| World History | ប្រវត្តិសាស្ត្រពិភពលោក |
 | History & Human Stories | ប្រវត្តិសាស្ត្រ និងរឿងរ៉ាវមនុស្ស |
 | Geography & Our Environment | ភូមិសាស្ត្រ និងបរិស្ថានរបស់យើង |
 | Culture, Society & Identity | វប្បធម៌ សង្គម និងអត្តសញ្ញាណ |

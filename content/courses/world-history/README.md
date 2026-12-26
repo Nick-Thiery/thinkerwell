@@ -1,4 +1,4 @@
-# World History: People and Power
+# World History
 
 A secondary-school survey of 60 lessons in 12 units. Budget about 30 hours at half an hour per lesson. Each lesson has two reading levels, a writing assignment, an oral task, a reflection and teacher notes. Each five-lesson unit ends with ten questions.
 

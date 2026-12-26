@@ -77,7 +77,7 @@ test.describe('with the course open', () => {
     const choice = page.getByRole('navigation', { name: 'Courses' });
     await choice.getByRole('button', { name: 'Change course' }).click();
     await expect(choice.getByRole('link').first()).toHaveText('Exploring Our World');
-    await expect(choice.getByRole('list', { name: 'History' }).getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History: People and Power', 'East Asian History']);
+    await expect(choice.getByRole('list', { name: 'History' }).getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History', 'East Asian History']);
     await expect(choice.getByRole('list', { name: 'Technology and society' }).getByRole('link')).toHaveText('Digital World');
     await expect(choice.getByRole('link')).toHaveCount(7);
     await expect(choice.getByRole('link', { name: 'Exploring Our World' })).toHaveAttribute('aria-current', 'page');
