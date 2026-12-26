@@ -1,9 +1,8 @@
 /**
- * Southeast Asia Through Time's content
+ * Southeast Asian History's content
  * (content/courses/southeast-asia-through-time/), checked at build time like
  * Our World's (vite.config.ts, checkContent; zod never reaches the browser).
- * Only this course's chunk imports it, so its lessons and pictures load only
- * on a device that has turned the preview on.
+ * Course assets load when the course opens or a learner saves it offline.
  */
 import courseJson from '../../../content/courses/southeast-asia-through-time/course.json';
 import { COURSE_SECTION_LOOKS } from '../kit/courseLooks';
@@ -22,18 +21,13 @@ const lessonModules = import.meta.glob<SoutheastAsiaLesson>('../../../content/co
   import: 'default',
 });
 
-/** Its four section checks (content/courses/southeast-asia-through-time/quizzes/), from Justin's brief, section 4. */
+/** Section checks, one for each group of five lessons. */
 const quizModules = import.meta.glob<AnyQuizFile>('../../../content/courses/southeast-asia-through-time/quizzes/*.json', {
   eager: true,
   import: 'default',
 });
 
-/**
- * Each lesson's two pictures: an original diagram (SVG) and a real photo or
- * map from Wikimedia Commons (JPEG), both served from this site. A picture
- * whose file isn't there yet is simply not shown (its description is in the
- * teacher guide's notes for reviewers).
- */
+/** Local diagrams and credited photographs, including the original paired sources. */
 const pictureUrls = new Map(
   Object.entries(
     import.meta.glob<string>('../../../content/courses/southeast-asia-through-time/visuals/*.{svg,jpg}', {
@@ -44,11 +38,7 @@ const pictureUrls = new Map(
   ).map(([path, url]) => [path.replace(/^.*\/visuals\//, 'visuals/'), url]),
 );
 
-/**
- * Each section's tint and icon. The brand book has colours for Our World's
- * four sections only, so the preview's sections use the same four tints in
- * order, each beside its own icon and name, as the brand book asks.
- */
+/** Section colours and icons follow the shared course palette. */
 export const SECTION_LOOKS: Readonly<Record<SoutheastAsiaSectionId, SectionLook>> = COURSE_SECTION_LOOKS['southeast-asia-through-time'];
 
 const coursePath = (sectionId?: string) => (sectionId ? `${COURSE_PATH}#${sectionId}` : COURSE_PATH);
@@ -69,7 +59,7 @@ export const southeastAsia = createCourseContent(courseJson as unknown as Southe
 });
 
 /**
- * The course in Indonesian and Malay (content/courses/southeast-asia-through-time/<code>/:
+ * The course in five languages (content/courses/southeast-asia-through-time/<code>/:
  * every lesson, check and diagram, drafted by AI and flagged for native-speaker
  * review, as Our World's are).
  */

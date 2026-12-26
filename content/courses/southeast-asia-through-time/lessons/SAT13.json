@@ -1,0 +1,138 @@
+{
+  "id": "sat-13",
+  "oldId": null,
+  "number": 1,
+  "section": "evidence-and-connections",
+  "title": "Rivers, islands and the seasons",
+  "essentialQuestion": "How could a change of season alter the way people moved goods?",
+  "learningGoal": "Explain how a river and seasonal winds linked settlements to wider trade.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How could a change of season alter the way people moved goods?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Key developments",
+        "sources": [
+          {
+            "caption": "1 · Tonle Sap Lake",
+            "details": [
+              "The lake expands in the wet season."
+            ]
+          },
+          {
+            "caption": "2 · Phnom Penh",
+            "details": [
+              "The Tonle Sap River meets the Mekong."
+            ]
+          },
+          {
+            "caption": "3 · Mekong Delta",
+            "details": [
+              "Many channels lead towards the sea."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A river that changes direction",
+        "text": "On a map of mainland Southeast Asia, the Mekong looks like a line running south to the sea. In Cambodia, a short branch of the river tells a more complex story. Near Phnom Penh the Tonle Sap River links the Mekong to a large lake. In the dry season, water drains from the lake into the Mekong. When rains raise the level of the Mekong, water flows back up the smaller river. The lake spreads over the floodplain. As the water falls, it changes direction again. Farther south, the Mekong splits into many channels across a low plain called a delta. Boats on these channels could carry goods from farms to the coast, where crews could load them onto ships.",
+        "simpler": "A river called the Mekong flows to the sea. It passes through Cambodia. Near Phnom Penh a short river links it to a lake. In dry months the lake drains into the Mekong. Then the rains come. The Mekong rises. Water flows back towards the lake. It spreads across the floodplain. Farther south the Mekong splits. Its many branches form a delta. Boats could take farm goods to the coast. Ships could pick them up there."
+      },
+      {
+        "heading": "When to leave port",
+        "text": "Off the mainland lie groups of islands. Indonesia alone forms a vast archipelago. For people living on the shores of different islands, the sea could be a road between them. The best time for a long trip depended in part on the monsoon, a pattern of winds that shifts with the seasons. Winds that helped a ship reach a port could make it hard to sail back. In the early centuries CE, crews from many lands waited in the lower Mekong region for the winds to change. The rich farming lands there helped feed these visitors. Trade at sea depended in part on the work of people far from the shore.",
+        "simpler": "An archipelago is a group of islands. Indonesia is one example. Ships could sail from island to island. A monsoon is a wind pattern that shifts with the seasons. A wind might help a ship reach a port. The trip home could be hard. Some crews waited for months near the mouth of the Mekong. Farms in the region grew food that helped feed them."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "floodplain",
+        "definition": "Low land beside a river that water can cover.",
+        "example": "The lake grew across the floodplain."
+      },
+      {
+        "word": "delta",
+        "definition": "Low land near a river mouth where the river often splits into many channels.",
+        "example": "Boats crossed the Mekong delta."
+      },
+      {
+        "word": "archipelago",
+        "definition": "A group of islands.",
+        "example": "Indonesia is a large archipelago."
+      },
+      {
+        "word": "monsoon",
+        "definition": "A seasonal pattern of winds that can bring heavy rain.",
+        "example": "Crews watched for a shift in the monsoon."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why some crews stayed in the Mekong region for months and how local farms helped them.",
+    "sentenceStarters": [
+      "First, ...",
+      "This mattered because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A wind that brought a ship into port could make it hard to sail home. Some crews waited for the winds to change with the season. During the wait they needed food each day. Farms on the mainland grew crops that helped feed the people who sailed the trade routes. Their work linked fields inland with trade at sea."
+  },
+  "speak": {
+    "partnerTask": "Trace the path of water between the lake and the Mekong in each season. Compare explanations with a partner.",
+    "independentTask": "Trace the path of water between the lake and the Mekong in each season. Speak, sign or write your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might a map drawn in the dry months give a poor idea of the size of the lake?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 1."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Map · 1. Tonle Sap Lake · 2. Phnom Penh · 3. Mekong Delta",
+    "alt": "Map · 1. Tonle Sap Lake · 2. Phnom Penh · 3. Mekong Delta",
+    "caption": "Numbers locate places on modern coastlines. No borders are shown.",
+    "src": "visuals/SAT13.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "Columbia University · Central themes for a unit on Southeast Asia",
+      "url": "https://afe.easia.columbia.edu/main_pop/kpct/ct_seast.htm"
+    },
+    {
+      "label": "Mekong River Commission · Geographic regions",
+      "url": "https://www.mrcmekong.org/geographic-regions/"
+    },
+    {
+      "label": "The Met · Pre-Angkor traditions in the Mekong Delta and peninsular Thailand",
+      "url": "https://www.metmuseum.org/essays/pre-angkor-traditions-the-mekong-delta-and-peninsular-thailand"
+    },
+    {
+      "label": "The Met · Southeast Asia, 1–500 CE",
+      "url": "https://www.metmuseum.org/toah/ht/05/sse.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Separate the reversal of the Tonle Sap River from the main course of the Mekong. The whole Mekong does not flow backwards."
+  ],
+  "changes": [
+    "Original Thinkerwell history lesson. Evidence summaries and explanatory graphics are teaching aids."
+  ]
+}

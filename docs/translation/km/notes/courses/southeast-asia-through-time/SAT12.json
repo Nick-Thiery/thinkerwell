@@ -1,6 +1,7 @@
 {
   "title": {
-    "source": "How can we tell a shared history fairly?"
+    "source": "A history exhibition across borders",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "How can a small exhibition connect sources from different places without claiming more than the evidence shows?"
@@ -23,6 +24,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet"
   },
+  "evidence.context": {
+    "source": "A museum panel brings different periods together. The dates of the objects and the dates of their photographs can be centuries apart.",
+    "flag": true
+  },
   "evidence.question": {
     "source": "Pick two cards from different places. What can each one show, and what can it not show?"
   },
@@ -30,7 +35,7 @@
     "source": "Six sources from this course"
   },
   "evidence.cards.0.sources.0.caption": {
-    "source": "Card A: Butuan, the Philippines. Old boat planks, photographed in 2015 (Lesson 2)"
+    "source": "Card A: Butuan, the Philippines. Old boat planks, photographed in 2015 (Lesson 6)"
   },
   "evidence.cards.0.sources.0.details.0": {
     "source": "A photographer called Lee took this photo of planks from an old Butuan boat on display at the Balangay Shrine Museum in Butuan."
@@ -45,7 +50,7 @@
     "source": "Credit: Lee, 2015, Wikimedia Commons, CC BY 2.0."
   },
   "evidence.cards.0.sources.1.caption": {
-    "source": "Card B: Melaka, Malaysia. A map made in 1604 (Lesson 3)"
+    "source": "Card B: Melaka, Malaysia. A map made in 1604 (Lesson 16)"
   },
   "evidence.cards.0.sources.1.details.0": {
     "source": "Manuel Godinho de Erédia drew this map of the city of Melaka and the land around it in 1604, when Portugal ruled the port."
@@ -62,10 +67,11 @@
   "evidence.cards.0.sources.2.caption": {
     "flag": true,
     "note": "Banda rendered បង់ដា (Banda Neira and VOC names left in Latin); check.",
-    "source": "Card C: Banda, Indonesia. A Dutch painting made about 1662–1663 (Lesson 4)"
+    "source": "Card C: Banda, Indonesia. A Dutch painting made about 1662–1663 (Lesson 24)"
   },
   "evidence.cards.0.sources.2.details.0": {
-    "source": "A painting of the island of Banda Neira with the buildings of the Dutch East India Company, the VOC, and a Dutch ship. It is credited to Johannes Vingboons and kept by the Rijksmuseum in Amsterdam."
+    "source": "A painting of the island of Banda Neira with the buildings of the Dutch East India Company, the VOC, and a Dutch ship. It is credited to the workshop of Johannes Vingboons and kept by the Rijksmuseum in Amsterdam.",
+    "flag": true
   },
   "evidence.cards.0.sources.2.details.1": {
     "source": "It shows: ships and buildings, as a Dutch artist pictured them about 40 years after 1621."
@@ -76,10 +82,11 @@
     "source": "It cannot show: what the people of Banda went through in 1621, told in their own words."
   },
   "evidence.cards.0.sources.2.details.3": {
-    "source": "Credit: Johannes Vingboons, about 1662–1663, Rijksmuseum, public domain."
+    "source": "Credit: Workshop of Johannes Vingboons, about 1662–1663, Rijksmuseum, public domain.",
+    "flag": true
   },
   "evidence.cards.0.sources.3.caption": {
-    "source": "Card D: Timor-Leste. A school, photographed in 2024 (Lesson 9)"
+    "source": "Card D: Timor-Leste. A school, photographed in 2024 (Lesson 56)"
   },
   "evidence.cards.0.sources.3.details.0": {
     "source": "A photographer called Ponsyano took this photo of a school building in Timor-Leste on 21 November 2024."
@@ -94,7 +101,7 @@
     "source": "Credit: Ponsyano, 2024, Wikimedia Commons, CC0."
   },
   "evidence.cards.0.sources.4.caption": {
-    "source": "Card E: Hội An, Viet Nam. A covered bridge, photographed in 2018 (Lesson 10)"
+    "source": "Card E: Hội An, Viet Nam. A covered bridge, photographed in 2018 (Lesson 19)"
   },
   "evidence.cards.0.sources.4.details.0": {
     "source": "A photographer called Christophe95 took this photo of the covered bridge in Hội An on 27 July 2018."
@@ -109,7 +116,7 @@
     "source": "Credit: Christophe95, 2018, Wikimedia Commons, CC BY-SA 4.0."
   },
   "evidence.cards.0.sources.5.caption": {
-    "source": "Card F: Borobudur, Indonesia. Conservation work, photographed in 1976 (Lesson 11)"
+    "source": "Card F: Borobudur, Indonesia. Conservation work, photographed in 1976 (Lesson 59)"
   },
   "evidence.cards.0.sources.5.details.0": {
     "source": "Gerard Bolla took this black-and-white photo of the restoration of Borobudur for UNESCO in 1976."
@@ -155,6 +162,12 @@
     "note": "\"Curator\" uses the term list's អ្នកថែរក្សាសារមន្ទីរ; odd for a learner acting as curator.",
     "source": "curator"
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "curators"
+    ],
+    "flag": true
+  },
   "read.glossary.0.definition": {
     "source": "A person who chooses objects for a display and explains them."
   },
@@ -164,6 +177,12 @@
   "read.glossary.1.word": {
     "source": "source"
   },
+  "read.glossary.1.forms": {
+    "source": [
+      "sources"
+    ],
+    "flag": true
+  },
   "read.glossary.1.definition": {
     "source": "Something from the past or present that we can study as evidence."
   },
@@ -172,6 +191,12 @@
   },
   "read.glossary.2.word": {
     "source": "perspective"
+  },
+  "read.glossary.2.forms": {
+    "source": [
+      "perspectives"
+    ],
+    "flag": true
   },
   "read.glossary.2.definition": {
     "source": "How a person sees things, shaped by where they are and why."
@@ -183,6 +208,12 @@
     "flag": true,
     "note": "\"Credit\" (glossary) rendered ការបញ្ជាក់ប្រភព; no term listed.",
     "source": "credit"
+  },
+  "read.glossary.3.forms": {
+    "source": [
+      "credits"
+    ],
+    "flag": true
   },
   "read.glossary.3.definition": {
     "source": "A note that names who made a source and where it is kept."
@@ -293,7 +324,8 @@
     "source": "One more source I would add to my panel is ... because ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 12. You planned a fair exhibit panel with credited sources, a careful connection and an honest limit."
+    "source": "You finished Lesson 60.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A template for a three-panel exhibit. Panels 1 and 2 each have an empty picture box with lines for place, date, maker or collection, and source. Panel 3 asks what is uncertain and whose view is missing."
@@ -321,6 +353,10 @@
   },
   "sources.2.label": {
     "source": "Wikimedia Commons: National museum phnom penh cambodia (Dtfman, 2011)"
+  },
+  "sources.3.label": {
+    "source": "UNESCO · Teaching shared histories in Southeast Asia",
+    "flag": true
   },
   "sensitiveNotes.0": {
     "flag": true,

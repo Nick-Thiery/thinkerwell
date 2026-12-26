@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 import { horizontalOverflow, recordRequests, watchErrors } from './lessonHelpers';
 
-// Southeast Asia Through Time, the second preview course (src/content/courses.ts,
+// Southeast Asian History, the second preview course (src/content/courses.ts,
 // content/courses/southeast-asia-through-time/README.md): invisible until a device
 // visits /preview/southeast-asia-through-time, then its map, its lessons with their
 // two pictures (a diagram, and a credited real picture after the last reading part),
@@ -14,7 +14,7 @@ const LESSON = 'sat-01-ban-chiang-pot';
 /** The course needs no switching on: its map opens on any device. (Kept so each test reads as before.) */
 async function turnOn(page: Page) {
   await page.goto('/course/southeast-asia-through-time');
-  await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asian History' })).toBeVisible();
 }
 
 test('on a device that has never visited it, none of its files are downloaded until it is opened', async ({ page }) => {
@@ -24,7 +24,7 @@ test('on a device that has never visited it, none of its files are downloaded un
   const toggle = choice.getByRole('button', { name: 'Change course' });
   await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   await toggle.click();
-  await expect(choice.getByRole('link', { name: /Southeast Asia Through Time/ })).toBeVisible();
+  await expect(choice.getByRole('link', { name: /Southeast Asian History/ })).toBeVisible();
   expect(urls.filter((url) => FILES.test(url))).toEqual([]);
   await page.goto(`/lesson/${LESSON}/read`);
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
@@ -32,18 +32,18 @@ test('on a device that has never visited it, none of its files are downloaded un
 });
 
 test.describe('with the course open', () => {
-  test('the course choice lists it, and its map has four sections of three lessons, each with its check', async ({ page }) => {
+  test('the course choice lists it, and its map has twelve sections of five lessons, each with its check', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('/course');
     const choice = page.getByRole('navigation', { name: 'Courses' });
     await choice.getByRole('button', { name: 'Change course' }).click();
-    await choice.getByRole('link', { name: /Southeast Asia Through Time/ }).click();
+    await choice.getByRole('link', { name: /Southeast Asian History/ }).click();
     await expect(page).toHaveURL(/\/course\/southeast-asia-through-time$/);
-    await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asian History' })).toBeVisible();
     await expect(page.getByText('Draft course: not yet reviewed', { exact: true })).toHaveCount(0);
-    await expect(page.locator('.tw-course-section')).toHaveCount(4);
-    await expect(page.locator('.tw-course-section .tw-row:not(.tw-row-quiz)')).toHaveCount(12);
-    await expect(page.locator('.tw-course-section .tw-row-quiz')).toHaveCount(4);
+    await expect(page.locator('.tw-course-section')).toHaveCount(12);
+    await expect(page.locator('.tw-course-section .tw-row:not(.tw-row-quiz)')).toHaveCount(60);
+    await expect(page.locator('.tw-course-section .tw-row-quiz')).toHaveCount(12);
     expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
     const axe = await new AxeBuilder({ page }).include('main').analyze();
     expect(axe.violations.map((violation) => violation.id)).toEqual([]);
@@ -78,7 +78,7 @@ test.describe('with the course open', () => {
     await page.goto(`/lesson/${LESSON}/read`);
     await page.getByRole('button', { name: /Language|Bahasa/ }).first().click();
     await page.getByRole('menuitemradio', { name: /Bahasa Melayu/ }).or(page.getByRole('radio', { name: /Bahasa Melayu/ })).first().click();
-    await expect(page.getByRole('heading', { level: 1, name: 'Apakah yang boleh diberitahu oleh sebuah tembikar tentang komuniti awal?' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'Ban Chiang dan bukti daripada tembikar' })).toBeVisible();
     await expect(page.locator('html')).toHaveAttribute('lang', 'ms');
     // No approved Malay video: Watch's address goes on to Reflect.
     await page.goto(`/lesson/${LESSON}/watch`);
@@ -95,12 +95,12 @@ test.describe('with the course open', () => {
     await expect(page).toHaveURL(/\/section\/evidence-and-connections\/check$/);
     await expect(page.getByText('Draft course: not yet reviewed', { exact: true })).toHaveCount(0);
     await page.getByRole('button', { name: 'Start the check' }).click();
-    for (let n = 0; n < 6; n += 1) {
+    for (let n = 0; n < 10; n += 1) {
       await page.getByRole('radio').first().click();
       await expect(page.locator('.tw-feedback-title')).toBeVisible();
-      await page.getByRole('button', { name: n < 5 ? 'Next question' : 'See your results' }).click();
+      await page.getByRole('button', { name: n < 9 ? 'Next question' : 'See your results' }).click();
     }
-    await expect(page.getByRole('heading', { level: 1, name: /^\d out of 6$/ })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: /^\d+ out of 10$/ })).toBeVisible();
     expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
 
     await page.goto('/educators/section/trade-and-power/answers');

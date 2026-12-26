@@ -355,3 +355,7 @@ The new site videos (`docs/notes/site-videos.md`, "New set") brought it to 1,880
 ### World History survey
 
 World History now has 60 lessons in 12 sections. Twenty extra lessons, four extra review units and their titles, skills and source records need to be discoverable offline in all six languages. The pre-cache measurement for this revision was about 1,891 kB with the Brotli settings in the build-output check. With the East Asian History source additions present as well, the local build measured about 1,893 kB. The allowance rises from 1,884,000 to 1,896,000 bytes. The separate first-visit allowance is unchanged. The new SVGs, lesson files and readings are still downloaded on demand. The recorded voices remain outside the initial download.
+
+### Southeast Asian History survey
+
+The existing course now has 60 lessons in 12 sections. The shared offline index includes 48 additional lesson titles, eight additional section checks, skills and reference information for all six languages. The local production build measured about 1,909 kB compressed for the precache. The budget is 1,914 kB. The first-visit limits stay unchanged. The service worker still excludes course pictures, readings, and recorded audio from the initial download.

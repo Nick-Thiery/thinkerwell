@@ -1,7 +1,6 @@
 {
   "title": {
-    "source": "How do boat planks reveal connections across the sea?",
-    "back": "How do boat planks reveal connections by sea?",
+    "source": "Building boats at Butuan",
     "flag": true
   },
   "essentialQuestion": {
@@ -37,6 +36,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "River settlements could reach distant ports by sea. Surviving planks show how boatbuilders joined wood to make a hull.",
     "flag": true
   },
   "evidence.question": {
@@ -270,12 +273,6 @@
     "flag": true,
     "note": "\"Imported\" → \"diimpor\"; form \"impor\" added in case a reviewer rewrites a sentence with \"barang impor\"."
   },
-  "read.glossary.2.forms": {
-    "source": [],
-    "back": "",
-    "flag": true,
-    "note": "Forms marked in the Indonesian reading: impor"
-  },
   "read.glossary.2.definition": {
     "source": "Made in one place, then brought to another place.",
     "back": "Made in one place, then brought to another place.",
@@ -468,8 +465,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 2. You used two different clues to make a careful claim, and said what the evidence cannot show.",
-    "back": "You have finished Lesson 2. You used two different clues to make a careful claim, and said what that evidence cannot show.",
+    "source": "You finished Lesson 6.",
     "flag": true
   },
   "visual.alt": {

@@ -1,7 +1,6 @@
 {
   "title": {
-    "source": "How did war change daily life in Singapore?",
-    "back": "How did war change daily life in Singapore?",
+    "source": "Singapore under Japanese occupation",
     "flag": true
   },
   "essentialQuestion": {
@@ -37,6 +36,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "After the British surrender in 1942, the Japanese occupation changed school routines and access to food. Different records preserve different parts of that experience.",
     "flag": true
   },
   "evidence.question": {
@@ -430,8 +433,7 @@
     "flag": true
   },
   "write.prompt": {
-    "source": "Write two notes. Give one fact about school or food, and say where it comes from. Then say one thing the 2025 photo cannot show.",
-    "back": "Write two notes. Give one fact about school or food, and state where that fact comes from. Then state one thing the 2025 photo cannot show.",
+    "source": "Which change to daily life would you feature in an exhibition on occupied Singapore? Support your choice with a source and explain what the modern photo leaves out.",
     "flag": true
   },
   "write.sentenceStarters.0": {
@@ -485,8 +487,7 @@
     "flag": true
   },
   "write.example": {
-    "source": "One change in school was that Japanese lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate tapioca or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. It only shows the building today.",
-    "back": "One change at school was that Japanese lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate cassava or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. The photo only shows the building today.",
+    "source": "I would show how meals changed for families. In her 2019 article, Lee Geok Boi used oral histories to explain how rice rations shrank. Many people ate tapioca or sweet potatoes instead. These memories could help visitors picture a wartime meal. The 2025 photo shows the Former Ford Factory but cannot tell us what a family ate during the occupation.",
     "flag": true
   },
   "speak.partnerTask": {
@@ -552,8 +553,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 7. You used sources to describe changes in school and food, and you said what a modern photo cannot show.",
-    "back": "You finished Lesson 7. You used sources to describe changes at school and in food, and you stated what a modern photo cannot show.",
+    "source": "You finished Lesson 41.",
     "flag": true
   },
   "visual.alt": {
@@ -609,6 +609,10 @@
   "sources.4.label": {
     "source": "BiblioAsia (National Library Board): Tapioca Tales (the Watch video's page, 2022)",
     "back": "BiblioAsia (National Library Board): Tapioca Tales (the Watch video's page, 2022)",
+    "flag": true
+  },
+  "sources.5.label": {
+    "source": "National Library Singapore · Voices That Remain",
     "flag": true
   },
   "sensitiveNotes.0": {

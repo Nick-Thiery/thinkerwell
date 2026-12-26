@@ -523,7 +523,7 @@ def check(path):
     # satellite image or published map) or a Thinkerwell diagram, and its
     # Read asks nothing either (Justin's handoff of 5 December 2026).
     mixed = course == "world-geography"
-    caption_only = photo_first or mixed or course in ("world-history", "east-asian-history")
+    caption_only = photo_first or mixed or course in ("world-history", "east-asian-history", "southeast-asia-through-time")
     if vi is not None:
         if vi.get("type") not in VISUAL_TYPES | ({"photo"} if caption_only else set()):
             errs.append(f"visual.type must be one of {sorted(VISUAL_TYPES)}")
@@ -540,7 +540,7 @@ def check(path):
             for k in ("caption",) + (() if caption_only else ("lookClosely",)):
                 if not v.get(k):
                     errs.append(f"{key} needs {k}")
-    if mixed or course in ("world-history", "east-asian-history"):
+    if mixed or course in ("world-history", "east-asian-history", "southeast-asia-through-time"):
         pictures = (("visual", vi), ("secondVisual", sv)) if mixed or sv is not None else (("visual", vi),)
         for key, v in pictures:
             if not isinstance(v, dict):

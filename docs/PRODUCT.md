@@ -1,10 +1,10 @@
 # Thinkerwell: product notes
 
-Last updated 25 December 2026.
+Last updated 27 December 2026.
 
 ## What it is
 
-Thinkerwell offers 206 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
+Thinkerwell offers 254 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asian History (60), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.
@@ -185,6 +185,10 @@ Details and the reasons are in `docs/notes/local-language-videos.md`. A lesson's
 - **Checks:** when a session doesn't end with a section check, the session guide gives educators three questions to ask aloud (the big question, one piece of evidence, what you still want to find out), unrecorded. (The paper learning check for Exploring Our World was removed from the site on 11 November 2026.)
 - **Educator feedback:** "Session record and feedback" (`/educators/feedback-sheet`) is a paper sheet for each group: which courses and lessons were used and for how many sessions, which checks were done, and short questions on ease of use, switching courses, content, engagement, practical problems and navigation. It is posted back by the educator through the contact form or kept; the site collects nothing from it.
 - **Consent and information sheet:** removed from the site on 11 November 2026, with the study they described (below, "Pilot measurement").
+
+### Southeast Asian History (27 December 2026)
+
+The [60-lesson survey](../content/courses/southeast-asia-through-time/README.md) expands the existing course in place. The course URL, all twelve original lesson IDs and all four original section routes remain valid. Lesson numbers and section membership change. The course has twelve sections with ten review questions apiece. See the [review record](content/southeast-asia-through-time/survey-review.md) for checks and remaining human review.
 
 ### Southeast Asia Through Time (1 November 2026)
 

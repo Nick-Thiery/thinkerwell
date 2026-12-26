@@ -1,9 +1,9 @@
 {
   "id": "sat-04-banda-nutmeg",
   "oldId": null,
-  "number": 4,
+  "number": 24,
   "section": "trade-and-power",
-  "title": "How can trade turn into forced control?",
+  "title": "The Dutch monopoly in the Banda Islands",
   "essentialQuestion": "How did a company's wish to control the nutmeg trade change life on the Banda Islands, and whose voices are missing from its records?",
   "learningGoal": "Explain how the VOC's monopoly turned trade on the Banda Islands into forced control, and say what a company painting can and cannot show.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "In 1621 the Dutch East India Company used force to secure control of the nutmeg trade. Its own paintings offer one view of the islands.",
     "fictional": false,
     "label": null,
     "question": "Which source was made in 1621, and which was made more than 40 years later? Who made each one?",
@@ -181,7 +182,7 @@
     ]
   },
   "write": {
-    "prompt": "Explain how trade on Banda changed when the VOC wanted a monopoly. Then say what the painting shows and what it cannot tell us.",
+    "prompt": "Whose interests stand out in the painting of Banda? Explain how the monopoly changed trade and identify a voice you would add.",
     "sentenceStarters": [
       "Before the VOC, Banda's traders could ...",
       "The VOC wanted ...",
@@ -218,7 +219,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 4. You explained how a monopoly turned trade into forced control, and whose voices a company source leaves out."
+    "completionMessage": "You finished Lesson 24."
   },
   "visual": {
     "type": "diagram",
@@ -226,7 +227,8 @@
     "alt": "Two diagrams side by side. Before: the Banda Islands trade nutmeg and mace with several groups of traders, shown by two-way arrows. After: the VOC is the only buyer, the other traders are shut out, and a fort on the islands is labelled “taken by force, 1621”.",
     "src": "visuals/SAT04.svg",
     "caption": "A Thinkerwell diagram of what a monopoly changed. The arrows show who could trade. They are not real sea routes.",
-    "lookClosely": "How does an exclusive rule change who may choose a buyer?"
+    "lookClosely": "How does an exclusive rule change who may choose a buyer?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",

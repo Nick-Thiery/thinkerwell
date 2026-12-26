@@ -89,7 +89,7 @@ export const COURSES: readonly CourseDefinition[] = [
     icon: 'Map',
     lessonIdPrefix: 'sat-',
     messages: 'southeastAsia',
-    sectionIds: ['evidence-and-connections', 'trade-and-power', 'war-and-independence', 'memory-and-shared-histories'],
+    sectionIds: ['evidence-and-connections', 'sea-routes-and-states', 'mainland-and-island-kingdoms', 'ports-faiths-and-merchants', 'trade-and-power', 'conquest-and-reform', 'colonial-economies', 'national-movements', 'war-and-independence', 'regional-conflicts', 'politics-and-recovery', 'memory-and-shared-histories'],
   },
   {
     id: 'art-architecture-society',

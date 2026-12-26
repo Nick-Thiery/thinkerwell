@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "How can letters challenge limits on learning?",
-    "back": "How can letters challenge limits on learning?",
-    "flag": true,
-    "note": "Kartini is a national heroine in Indonesia, and Indonesian learners may already know her story and Hari Kartini (21 April). The lesson keeps to its sources; a reviewer may want to say so in the teachers' notes."
+    "source": "Kartini and girls’ education in Java",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can Kartini's letters tell us about hopes for girls' schooling in colonial Java, and what can an official record add?",
@@ -39,6 +37,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "At the turn of the twentieth century, Kartini used letters to argue for girls’ education. A decision in 1903 shows what she could put into practice.",
     "flag": true
   },
   "evidence.question": {
@@ -212,10 +214,8 @@
     "flag": true
   },
   "read.sections.0.text": {
-    "source": "Raden Ajeng Kartini was born in 1879 in Jepara, on the island of Java. At that time, the Netherlands ruled Java as a colony. Her father was a local leader, and she went to school until she was about 12. That was more schooling than most girls in Java had. Then, like other girls from noble families, she had to stay at home until she married. She kept reading, and she wrote many letters, mostly in Dutch, to friends. She wrote about why girls should be able to learn and choose their own path. A letter shows one person's hopes. It cannot speak for every girl in Java. Today her letters are kept in archives in the Netherlands and Indonesia.",
-    "back": "Raden Ajeng Kartini was born in 1879 in Jepara, on the island of Java. At that time, the Netherlands controlled Java as a colony. Her father was a local leader, and Kartini went to school until she was about 12. That was longer than most girls in Java. Then, like other girls from noble families, she had to stay at home until she married. She kept reading, and she wrote many letters, mostly in Dutch, to her friends. She wrote about why girls should be able to learn and choose their own path in life. A letter shows one person's hopes. The letter cannot speak on behalf of every girl in Java. Today her letters are kept in archives in the Netherlands and Indonesia.",
-    "flag": true,
-    "note": "\"The Netherlands ruled Java as a colony\" → \"Belanda menguasai Jawa sebagai koloni\". \"A local leader\" → \"pemimpin daerah\"; her father was the Bupati of Jepara, which the English does not say."
+    "source": "Raden Ajeng Kartini was born in 1879 in Jepara, on the island of Java. At that time, the Netherlands ruled Java as a colony. Her father was a local leader, and she went to school until she was about 12. That was more schooling than most girls in Java had. Girls from noble families were expected to stay at home until marriage. After four years Kartini was allowed out again. She kept reading, and she wrote many letters, mostly in Dutch, to friends. She wrote about why girls should be able to learn and choose their own path. A letter shows one person's hopes. It cannot speak for every girl in Java. Today her letters are kept in archives in the Netherlands and Indonesia.",
+    "flag": true
   },
   "read.sections.0.simpler": {
     "source": "Kartini was born in 1879 on the island of Java. The Netherlands ruled Java then. Her father was a local leader. She went to school until she was about 12. Then she had to stay at home. She wrote many letters to friends. She wrote that girls should be able to learn. A letter shows what one person hoped. It does not speak for every girl. Today her letters are kept in an archive.",
@@ -258,6 +258,14 @@
     "flag": true,
     "note": "\"Surat\" also matches \"surat-surat\" (hyphen is a word boundary), so no forms are needed."
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "letters"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
+  },
   "read.glossary.0.definition": {
     "source": "A written message from one person to another.",
     "back": "A written message from one person to another.",
@@ -273,6 +281,14 @@
     "back": "archive",
     "flag": true,
     "note": "\"Arsip\" also matches \"arsip-arsip\"."
+  },
+  "read.glossary.1.forms": {
+    "source": [
+      "archives"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   },
   "read.glossary.1.definition": {
     "source": "A place that keeps old records safe so people can study them.",
@@ -395,8 +411,7 @@
     "flag": true
   },
   "write.prompt": {
-    "source": "Make one claim about Kartini's hope for girls' schooling. Use her 1901 letter and the 1903 decision, and say one limit of these sources.",
-    "back": "Make one claim about Kartini's hope about school for girls. Use her 1901 letter and the 1903 decision, and say one limit of these sources.",
+    "source": "What mattered most to Kartini about schooling for girls? Give your interpretation of her 1901 letter, compare it with the 1903 decision and name one limit of the evidence.",
     "flag": true
   },
   "write.sentenceStarters.0": {
@@ -521,8 +536,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 6. You kept a hope, an official decision and an outcome apart, using Kartini's letters and records.",
-    "back": "You have finished Lesson 6. You kept a hope, an official decision and an outcome apart, using Kartini's letters and records about her.",
+    "source": "You finished Lesson 37.",
     "flag": true
   },
   "visual.alt": {
@@ -597,21 +611,5 @@
     "source": "Source caveats: the 1921 English edition is a selection of about two-thirds of the 1911 Dutch book, which J.H. Abendanon edited; it carries colonial-era framing from the translator and a foreword, and the Dutch editor notes that some letters from mid-1903 were “not suitable for publication”. Separate Kartini's words from the editors'. Joost Coté's Kartini: The Complete Writings 1898–1904 (2014) is a fuller modern translation. The decision's details (7 July 1903, 4,800 guilders, study in Batavia for Kartini and Roekmini, not used) come from that Dutch edition; the National Archives of Indonesia's catalogue record of it could not be opened from here.",
     "back": "Note about sources: the 1921 English edition is a selection of about two-thirds of the 1911 Dutch book, which J.H. Abendanon edited; that edition carries the colonial-era point of view of the translator and a foreword, and that Dutch editor notes that some letters from mid-1903 were “not suitable for publication”. Separate Kartini's words from the editors' words. Joost Coté's Kartini: The Complete Writings 1898–1904 (2014) is a fuller modern translation. The details of the decision (7 July 1903, 4,800 guilders, study in Batavia for Kartini and Roekmini, not used) come from that Dutch edition; the catalogue record of the decision at the National Archives of the Republic of Indonesia could not be opened from here.",
     "flag": true
-  },
-  "read.glossary.0.forms": {
-    "source": [
-      "letters"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
-  },
-  "read.glossary.1.forms": {
-    "source": [
-      "archives"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   }
 }

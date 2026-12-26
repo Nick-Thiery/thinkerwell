@@ -134,7 +134,9 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // six languages, which "Read instead" shows offline; the videos and their stills are never precached.
 // World History adds 20 more lessons and four review units. The offline catalog and source lists
 // include the new entries in six languages (about 1,891 kB total). The course media remain on demand.
-const PRECACHE_BUDGET = 1_896_000;
+// The expanded Southeast Asian survey adds 48 lessons and eight checks to the offline
+// outline and credit records. The initial visit still fetches no survey images or audio.
+const PRECACHE_BUDGET = 1_914_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
@@ -256,7 +258,7 @@ test('the production build has no source maps and no dev-only pages', { tag: '@o
   await expect(page.locator('h1')).toHaveText("This page isn't here");
 });
 
-// Digital World, Southeast Asia Through Time and Art, Architecture and Society are preview courses
+// Digital World, Southeast Asian History and Art, Architecture and Society are preview courses
 // (docs/notes/digital-world-preview.md): their lessons, activities, pictures,
 // words and styles, and the kit they share, are built into assets/preview/,
 // which the service worker never precaches, and load only on a device that
@@ -268,8 +270,8 @@ const DIGITAL_WORLD = [
   'tw-dw-',
   'tw-pc-',
 ];
-// Southeast Asia Through Time, the second preview course: the same rule.
-const SOUTHEAST_ASIA = ['Southeast Asia Through Time is new. A historian', 'SAT01-photo'];
+// Southeast Asian History, the second preview course: the same rule.
+const SOUTHEAST_ASIA = ['Start with the rivers and seas of Southeast Asia', 'SAT01-photo'];
 // Art, Architecture and Society, the third: the same rule.
 const ART_ARCHITECTURE = ['Art, Architecture and Society is new. An art historian', 'AAS-01-A'];
 // World Geography: People and Places, the fourth: the same rule.

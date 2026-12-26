@@ -1,6 +1,7 @@
 {
   "title": {
-    "source": "What can a pot tell us about an early community?"
+    "source": "Ban Chiang and the evidence of pottery",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can objects tell us about people who left no writing, and what can they not tell us?"
@@ -24,6 +25,10 @@
   },
   "warmUp.options.3": {
     "source": "What was found next to it"
+  },
+  "evidence.context": {
+    "source": "People lived on the same ground for many generations at Ban Chiang. The layers beneath the village help archaeologists put finds in order.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which details are about the pot itself, and which are about where things were found?"
@@ -146,6 +151,12 @@
   "read.glossary.0.word": {
     "source": "artefact"
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "artefacts"
+    ],
+    "flag": true
+  },
   "read.glossary.0.definition": {
     "source": "An object that people made or used, often long ago."
   },
@@ -154,6 +165,12 @@
   },
   "read.glossary.1.word": {
     "source": "excavation"
+  },
+  "read.glossary.1.forms": {
+    "source": [
+      "excavations"
+    ],
+    "flag": true
   },
   "read.glossary.1.definition": {
     "source": "Careful digging at a site, while writing down everything that is found."
@@ -172,6 +189,12 @@
   },
   "read.glossary.3.word": {
     "source": "inference"
+  },
+  "read.glossary.3.forms": {
+    "source": [
+      "inferences"
+    ],
+    "flag": true
   },
   "read.glossary.3.definition": {
     "source": "An idea that explains what you see, which more evidence can test."
@@ -228,7 +251,8 @@
     "source": "I would want to know if ... because ..."
   },
   "write.prompt": {
-    "source": "Look at the pot in the photo. Write one thing you see, one inference with the word \"might\", and one question that needs another source."
+    "source": "What do you think this pot might have been used for? Point to a feature in the photo, explain your idea with “might” and ask a question that needs another source.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "I can see that the pot ..."
@@ -303,7 +327,8 @@
     "source": "One thing a museum label should tell me about a pot is ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 1. You told an observation from an inference, and explained why a find's context matters."
+    "source": "You finished Lesson 2.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A simple drawing of layers of earth with a pot in the middle layer. Labels show what was found (the pot), what was measured (its depth and position) and what is only inferred (an idea about its use, with a question mark)."
@@ -330,7 +355,8 @@
     "source": "Penn Museum, Expedition magazine (1995): Illuminating the Past: Art and Artists of the Ban Chiang Project"
   },
   "sources.2.label": {
-    "source": "Penn Museum: Ban Chiang Project"
+    "source": "Institute for Southeast Asian Archaeology · Ban Chiang Project background",
+    "flag": true
   },
   "sources.3.label": {
     "source": "UNESCO World Heritage Centre: Ban Chiang Archaeological Site (UNESCO/NHK) video record"

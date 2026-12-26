@@ -161,7 +161,7 @@ describe('earnedCertificates', () => {
 });
 
 describe('lessons finished in the other courses', () => {
-  const totals = { 'digital-world': 17, 'southeast-asia-through-time': 12, 'art-architecture-society': 20 };
+  const totals = { 'digital-world': 17, 'southeast-asia-through-time': 60, 'art-architecture-society': 20 };
   const finishedIn = (learnerId: string, lessonId: string, at: string): LessonProgress => ({
     ...emptyProgress(learnerId, lessonId),
     stagesDone: ['read', 'write', 'speak', 'reflect'],

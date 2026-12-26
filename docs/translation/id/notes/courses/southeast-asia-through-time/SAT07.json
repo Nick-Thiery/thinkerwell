@@ -1,8 +1,7 @@
 {
   "title": {
-    "flag": true,
-    "back": "How did war change daily life in Singapore?",
-    "source": "How did war change daily life in Singapore?"
+    "source": "Singapore under Japanese occupation",
+    "flag": true
   },
   "essentialQuestion": {
     "flag": true,
@@ -38,6 +37,10 @@
     "flag": true,
     "back": "Not sure yet",
     "source": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "After the British surrender in 1942, the Japanese occupation changed school routines and access to food. Different records preserve different parts of that experience.",
+    "flag": true
   },
   "evidence.question": {
     "flag": true,
@@ -434,9 +437,8 @@
     "source": "For example: I would need ... because ..."
   },
   "write.prompt": {
-    "flag": true,
-    "back": "Write two notes. Give one fact about school or food, and say where that fact comes from. Then name one thing the 2025 photo cannot show.",
-    "source": "Write two notes. Give one fact about school or food, and say where it comes from. Then say one thing the 2025 photo cannot show."
+    "source": "Which change to daily life would you feature in an exhibition on occupied Singapore? Support your choice with a source and explain what the modern photo leaves out.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "flag": true,
@@ -489,9 +491,8 @@
     "source": "I said one thing the photo cannot show."
   },
   "write.example": {
-    "flag": true,
-    "back": "One change at school was that Japanese-language lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate cassava or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. The photo only shows the building now.",
-    "source": "One change in school was that Japanese lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate tapioca or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. It only shows the building today."
+    "source": "I would show how meals changed for families. In her 2019 article, Lee Geok Boi used oral histories to explain how rice rations shrank. Many people ate tapioca or sweet potatoes instead. These memories could help visitors picture a wartime meal. The 2025 photo shows the Former Ford Factory but cannot tell us what a family ate during the occupation.",
+    "flag": true
   },
   "speak.partnerTask": {
     "flag": true,
@@ -555,9 +556,8 @@
     "source": "One question I would still like answered about school in 1942 is ..."
   },
   "reflect.completionMessage": {
-    "flag": true,
-    "back": "You finished Lesson 7. You used sources to explain changes at school and in food, and you named what a modern photo cannot show.",
-    "source": "You finished Lesson 7. You used sources to describe changes in school and food, and you said what a modern photo cannot show."
+    "source": "You finished Lesson 41.",
+    "flag": true
   },
   "visual.alt": {
     "flag": true,
@@ -615,6 +615,10 @@
     "back": "BiblioAsia (National Library Board, Singapore): Tapioca Tales (the video page for the Watch step, 2022)",
     "source": "BiblioAsia (National Library Board): Tapioca Tales (the Watch video's page, 2022)"
   },
+  "sources.5.label": {
+    "source": "National Library Singapore · Voices That Remain",
+    "flag": true
+  },
   "sensitiveNotes.0": {
     "flag": true,
     "note": "Teachers' notes are written without a pronoun (imperatives, and \"pendidik\" once), as Our World's Indonesian notes are. \"Displacement\" became \"harus meninggalkan rumah\" (had to leave home), plain and non-technical. \"Many people were harmed\" became \"banyak orang menjadi korban\" (many people became victims).",
@@ -631,11 +635,5 @@
     "flag": true,
     "back": "Notes on the sources: the MOE page records rules and examples, not the situation of every school. The NLB article uses oral history interviews from the National Archives (its first Japanese Occupation project, 1981–1985, recorded 179 people); memories are valuable, but each memory is one person's story, told decades later. This lesson on purpose does not include the ration amounts and prices from that article. The photo shows the restored building in 2025 with modern flats behind it. If a licensed photo of a wartime ration card with a clear origin can be found, that photo would make a stronger second picture.",
     "source": "Source caveats: the MOE page records rules and examples, not every school. The NLB article draws on the National Archives' oral history interviews (its first Japanese Occupation project, 1981–1985, recorded 179 people); memories are valuable but are one person's account, told decades later. The lesson leaves out the article's ration amounts and prices on purpose. The photo shows the restored building in 2025 with modern flats behind it. If you can get a licensed photo of a wartime ration card with clear provenance, it would make a stronger second picture."
-  },
-  "read.glossary.2.forms": {
-    "flag": true,
-    "note": "The standard reading says \"mewajibkan\" (made compulsory), so it is listed as a form.",
-    "back": "make compulsory, made compulsory",
-    "source": []
   }
 }

@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "Why did Melaka become a crossroads?",
-    "back": "Why did Melaka become a crossroads?",
-    "flag": true,
-    "note": "\"Crossroads\" → \"persimpangan\", used here for a meeting point of sea routes. \"Titik temu\" (meeting point) is an alternative if \"persimpangan\" reads too literally as a road junction."
+    "source": "Melaka and the spice routes",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "How can a place on a sea passage bring people together, and what can a later map show or hide?",
@@ -39,6 +37,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "In the fifteenth century Melaka grew into a trading centre between the Indian Ocean and the South China Sea. A later map records how one mapmaker saw the strait.",
     "flag": true
   },
   "evidence.question": {
@@ -282,12 +284,6 @@
     "flag": true,
     "note": "\"Perspective\" → \"sudut pandang\" (point of view), everyday and clear; \"perspektif\" is the formal alternative. Form \"sudut pandangnya\" added because the standard text says \"dari sudut pandangnya\"."
   },
-  "read.glossary.3.forms": {
-    "source": [],
-    "back": "",
-    "flag": true,
-    "note": "Forms marked in the Indonesian reading: sudut pandangnya"
-  },
   "read.glossary.3.definition": {
     "source": "The point of view of the person who made a source.",
     "back": "The way of seeing of the person who made a source.",
@@ -379,8 +375,7 @@
     "flag": true
   },
   "write.prompt": {
-    "source": "In two or three sentences, explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
-    "back": "In two or three sentences, explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
+    "source": "Explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
     "flag": true
   },
   "write.sentenceStarters.0": {
@@ -504,8 +499,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 3. You explained how a sea passage helped Melaka's trade, and why a map from 1604 is later evidence.",
-    "back": "You have finished Lesson 3. You explained how a sea route helped Melaka's trade, and why a map from 1604 is evidence from a later time.",
+    "source": "You finished Lesson 16.",
     "flag": true
   },
   "visual.alt": {

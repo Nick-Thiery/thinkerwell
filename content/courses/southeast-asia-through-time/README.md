@@ -1,67 +1,172 @@
-# Southeast Asia Through Time: draft lessons
+# Southeast Asian History
 
-The third course, from Justin's brief of 28 October 2026 ("Thinkerwell — Course 2: Southeast Asia Through Time"). It has twelve real-source case studies in four sections of three, for learners of about 12–15. Learners tell an observation from an inference, place a source in its time, place and maker's view, and see that exchange across the region was not always equal or peaceful. They compare different paths through war and independence, and make a short, credited account that names a source's limits and a missing view. Justin wants it in the pilot alongside Our World and Digital World (`docs/PRODUCT.md`, 1 November 2026).
+A chronological survey for grades 8–9. Students first learn what happened, then use evidence to explain causes, sequence, change and continuity. The final task is a small exhibition comparing two sources. The standard and simpler readings cover the same main events.
 
-**Open on every device since 9 November 2026.** The lessons are at `/course/southeast-asia-through-time` (`/preview/southeast-asia-through-time` goes to the map). Nothing from this folder is in a first visit's download; it is kept for offline use as the other courses are (`docs/notes/offline-courses.md`). How the courses were built: `docs/notes/digital-world-preview.md`.
+## Course map
 
-## The lessons
+The existing route is `/course/southeast-asia-through-time`. Use the lesson ID for links and saved work, and the number for reading order. The original twelve IDs are retained. Their paired pictures, read checks, individual activities and existing video decisions travel with them. The other 48 lessons use one main visual. The four original section routes remain valid, with revised membership and questions. A score on an earlier six-question check is not comparable to the new ten-question version.
 
-`course.json` is the course; `lessons/SAT01.json`…`SAT12.json` are the lessons (file name = number); `visuals/` holds each lesson's two pictures.
+There are 45 structured tasks and 15 open evidence tasks. The latter allow competing explanations or curatorial choices, with a requirement to cite evidence. Each of the twelve checks has two items per lesson with feedback. The original video screening notes appear below.
 
-| # | Lesson (id) | Section | Video (English, **not yet watched**) | Real picture |
+### 1. Evidence and early connections
+
+Rivers, early farming, migration and the first trading centres.
+
+| Lesson | Reading | ID | Visual | Writing |
 |---|---|---|---|---|
-| 1 | What can a pot tell us about an early community? (`sat-01-ban-chiang-pot`) | Evidence and early connections | UNESCO/NHK, Ban Chiang (`o-GHiGlZfvY`) | Ban Chiang pot, Kiwiodysee 2013, CC BY-SA 3.0 |
-| 2 | How do boat planks reveal connections across the sea? (`sat-02-butuan-boats`) | Evidence and early connections | none found | Butuan boat planks, Lee 2015, CC BY 2.0 |
-| 3 | Why did Melaka become a crossroads? (`sat-03-melaka-crossroads`) | Evidence and early connections | UNESCO/NHK, Melaka and George Town (`Wr9zTtISJhw`) | Erédia's map of Melaka, 1604, CC0 |
-| 4 | How can trade turn into forced control? (`sat-04-banda-nutmeg`) | Trade, power and everyday lives | left out (below) | View of Banda Neira, Vingboons workshop, 1662–63, public domain |
-| 5 | Who made the rubber boom possible? (`sat-05-rubber-and-work`) | Trade, power and everyday lives | none found | Rubber tapping, *Souvenir of Singapore*, 1914, public domain |
-| 6 | How can letters challenge limits on learning? (`sat-06-kartini-letters`) | Trade, power and everyday lives | Leiden University Libraries, Kartini letters (`CJAk6vrXXlE`) | Kartini's portrait from a 1922 book, public domain |
-| 7 | How did war change daily life in Singapore? (`sat-07-singapore-occupation`) | War, independence and rebuilding | NLB Singapore, wartime food (`R8XTJi9NK4E`, 18 min) | Former Ford Factory, Actuall7 2025, CC BY 4.0 |
-| 8 | Why did independence follow different paths? (`sat-08-independence-paths`) | War, independence and rebuilding | British Pathé, Kuala Lumpur 1957 (`9rVfUxVCveo`) | Stadium Merdeka, Renek78 2025, CC0 |
-| 9 | What happens after independence? (`sat-09-timor-leste-schools`) | War, independence and rebuilding | UNICEF, Timor-Leste schools (`1uJGATqswUg`) | A school in Timor-Leste, Ponsyano 2024, CC0 |
-| 10 | How did a trading port bring people together? (`sat-10-hoi-an-trading-port`) | People, memory and shared histories | UNESCO/NHK, Hội An (`N0BIcOTSD9k`) | The Japanese bridge, Hội An, Christophe95 2018, CC BY-SA 4.0 |
-| 11 | Who preserves a place's story? (`sat-11-borobudur-conservation`) | People, memory and shared histories | UNESCO/NHK, Borobudur (`txujqGtB_6g`) | Borobudur's restoration, UNESCO/Gerard Bolla 1976, CC BY-SA 3.0 IGO |
-| 12 | How can we tell a shared history fairly? (`sat-12-shared-history-exhibit`) | People, memory and shared histories | none (a capstone) | National Museum of Cambodia, Dtfman 2011, CC0 |
+| 1 | [Rivers, islands and the seasons](lessons/SAT13.json) | `sat-13` | map | Structured |
+| 2 | [Ban Chiang and the evidence of pottery](lessons/SAT01.json) | `sat-01-ban-chiang-pot` | diagram + source | Open |
+| 3 | [Austronesian voyages and the spread of farming](lessons/SAT14.json) | `sat-14` | map | Structured |
+| 4 | [A trading port in the Mekong Delta](lessons/SAT15.json) | `sat-15` | photo | Structured |
+| 5 | [Trade, faith and royal rule](lessons/SAT16.json) | `sat-16` | photo | Structured |
 
-Written on 1 November 2026 by AI writers working from the brief's sections 3 and 3A, each fact checked against a source they opened (each lesson's `sources`; its `changes` says what differs from the brief and why). Every lesson passes `scripts/check_lesson.py` and the build's schema check with no errors.
+### 2. Sea routes and early states
 
-## Pictures
+Boats, ports and religious centres from Butuan to Angkor.
 
-Each lesson has two, as the brief asks:
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 6 | [Building boats at Butuan](lessons/SAT02.json) | `sat-02-butuan-boats` | map + source | Structured |
+| 7 | [Srivijaya and the Strait of Melaka](lessons/SAT17.json) | `sat-17` | timeline | Open |
+| 8 | [Borobudur and Buddhist rule in Java](lessons/SAT18.json) | `sat-18` | photo | Structured |
+| 9 | [From Han rule to an independent kingdom](lessons/SAT19.json) | `sat-19` | timeline | Structured |
+| 10 | [Water and royal power at Angkor](lessons/SAT20.json) | `sat-20` | photo | Structured |
 
-- **`visual`**, an original Thinkerwell diagram (`SAT01.svg`…), drawn to `docs/content/VISUALS_SPEC.md` from the brief's Visual A, with every word a `<text>` element so the labels can be translated. Maps use Natural Earth coastlines (public domain) and say "modern map" and "not to scale"; speculative routes are dashed.
-- **`secondVisual`**, the real item the brief names, from Wikimedia Commons (`SAT01-photo.jpg`…), shown after the last reading part. Each was checked against its file page (creator, date, licence) through the Commons API, resized to at most 1100px and saved as JPEG; each lesson's `credit` says so. Two differ from the brief: Lesson 11 uses file `…3469_0001.tiff`, the photo itself (the brief's `…_0000` is the typed back of the print), and Kartini's portrait is 330px wide (Commons' rate limit refused the full file).
+### 3. Mainland and island kingdoms
 
-Every caption is honest about dates: a 2025 photo of the Former Ford Factory is not a picture of 1942. Under each real picture the lesson asks "What can this source show? What can it not show?" and gives its credit with the licence linked, as CC BY and CC BY-SA ask.
+Temples, armies and royal courts from Bagan to Majapahit.
 
-## Section checks
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 11 | [Bagan and the building of Buddhist temples](lessons/SAT21.json) | `sat-21` | photo | Structured |
+| 12 | [Angkor Wat and the Bayon](lessons/SAT22.json) | `sat-22` | photo | Structured |
+| 13 | [Champa and Đại Việt on the coast of Vietnam](lessons/SAT23.json) | `sat-23` | photo | Open |
+| 14 | [Sukhothai and the rise of Ayutthaya](lessons/SAT24.json) | `sat-24` | map | Structured |
+| 15 | [Majapahit and the reach of a Javanese king](lessons/SAT25.json) | `sat-25` | photo | Structured |
 
-`quizzes/<section>.json`, one per section, written to `docs/content/QUIZ_SPEC.md` from the brief's section 4: six questions each, two per lesson, one or two of each skill, every one answerable from the reading, the evidence or a caption. Where the brief's question repeated a lesson's own quick check, it is reworded or turned into a made-up example (labelled). On the course map after each section, with an answer key for teachers (`/educators/section/<id>/answers`). `python3 scripts/check_quiz.py content/courses/southeast-asia-through-time/quizzes/*.json` checks them (two questions per lesson for another course). For a reviewer: Section III tests the 1945-before-1949 order only in a feedback line (a direct ordering question could replace the "proclamation" vocabulary one); Lesson 8's questions say "became free" to keep the reading level, as the simpler text does.
+### 4. Ports, merchants and religion
 
-## Videos
+Melaka, the spread of Islam, Brunei, Hội An and the arrival of Portuguese fleets.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 16 | [Melaka and the spice routes](lessons/SAT03.json) | `sat-03-melaka-crossroads` | map + source | Structured |
+| 17 | [How Islam spread between ports](lessons/SAT26.json) | `sat-26` | diagram | Structured |
+| 18 | [Brunei, a river port on Borneo](lessons/SAT27.json) | `sat-27` | timeline | Open |
+| 19 | [Hội An and its trading communities](lessons/SAT10.json) | `sat-10-hoi-an-trading-port` | diagram + source | Structured |
+| 20 | [The Portuguese conquest of Melaka](lessons/SAT28.json) | `sat-28` | timeline | Structured |
+
+### 5. Trade and power
+
+Manila’s silver trade, rival courts, the Dutch East India Company and the division of Lan Xang.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 21 | [Spanish Manila and the galleon trade](lessons/SAT29.json) | `sat-29` | photo | Open |
+| 22 | [Rival courts in Burma and Siam](lessons/SAT30.json) | `sat-30` | timeline | Structured |
+| 23 | [The Dutch East India Company and Batavia](lessons/SAT31.json) | `sat-31` | photo | Structured |
+| 24 | [The Dutch monopoly in the Banda Islands](lessons/SAT04.json) | `sat-04-banda-nutmeg` | diagram + source | Open |
+| 25 | [Lan Xang and the kingdoms of the Mekong](lessons/SAT32.json) | `sat-32` | map | Structured |
+
+### 6. Conquest and reform
+
+New dynasties in Siam and Vietnam, British expansion and Dutch rule in Java.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 26 | [From Ayutthaya to Bangkok](lessons/SAT33.json) | `sat-33` | diagram | Structured |
+| 27 | [The Tây Sơn uprising and the rise of the Nguyễn dynasty](lessons/SAT34.json) | `sat-34` | timeline | Structured |
+| 28 | [Penang, Singapore and the Straits Settlements](lessons/SAT35.json) | `sat-35` | photo | Structured |
+| 29 | [The British conquest of Burma](lessons/SAT36.json) | `sat-36` | timeline | Structured |
+| 30 | [Sugar and the Dutch Cultivation System in Java](lessons/SAT37.json) | `sat-37` | diagram | Open |
+
+### 7. Colonial rule and local responses
+
+French Indochina, reforms in Siam, revolution in the Philippines and the growth of mining and rubber production in Malaya.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 31 | [How France built an empire in Indochina](lessons/SAT38.json) | `sat-38` | timeline | Structured |
+| 32 | [Reform and independence in Siam](lessons/SAT39.json) | `sat-39` | photo | Structured |
+| 33 | [The Philippine Revolution and US colonial rule](lessons/SAT40.json) | `sat-40` | photo | Structured |
+| 34 | [Tin, migration and the ports of Malaya](lessons/SAT41.json) | `sat-41` | photo | Structured |
+| 35 | [Rubber estates and labour in Malaya](lessons/SAT05.json) | `sat-05-rubber-and-work` | diagram + source | Structured |
+
+### 8. Education, nationalism and invasion
+
+Schools, letters, youth groups, rural protest and the Japanese advance.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 36 | [A free school and the printed word in Hanoi](lessons/SAT42.json) | `sat-42` | timeline | Open |
+| 37 | [Kartini and girls’ education in Java](lessons/SAT06.json) | `sat-06-kartini-letters` | timeline + source | Open |
+| 38 | [Indonesian nationalism and the Youth Pledge](lessons/SAT43.json) | `sat-43` | timeline | Structured |
+| 39 | [Rice prices and village protest in Vietnam](lessons/SAT44.json) | `sat-44` | timeline | Structured |
+| 40 | [Japan’s advance into Southeast Asia, 1940–1942](lessons/SAT45.json) | `sat-45` | photo | Structured |
+
+### 9. War and independence
+
+Occupation, resistance, the Indonesian Revolution, Malayan independence and the First Indochina War.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 41 | [Singapore under Japanese occupation](lessons/SAT07.json) | `sat-07-singapore-occupation` | timeline + source | Open |
+| 42 | [Resistance in the Philippines and Burma](lessons/SAT46.json) | `sat-46` | photo | Structured |
+| 43 | [Indonesia’s revolution and the transfer of power](lessons/SAT47.json) | `sat-47` | photo | Structured |
+| 44 | [Independence in Indonesia and Malaya](lessons/SAT08.json) | `sat-08-independence-paths` | timeline + source | Structured |
+| 45 | [The First Indochina War and the Geneva talks](lessons/SAT48.json) | `sat-48` | timeline | Structured |
+
+### 10. New states and regional conflicts
+
+Malaysia and Singapore, the creation of ASEAN and war in Vietnam, Laos and Cambodia.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 46 | [The formation of Malaysia and Singapore’s separation](lessons/SAT49.json) | `sat-49` | photo | Structured |
+| 47 | [The founding and growth of ASEAN](lessons/SAT50.json) | `sat-50` | photo | Open |
+| 48 | [The Vietnam War and reunification](lessons/SAT51.json) | `sat-51` | photo | Structured |
+| 49 | [The Secret War in Laos and its aftermath](lessons/SAT52.json) | `sat-52` | timeline | Structured |
+| 50 | [The Khmer Rouge and genocide in Cambodia](lessons/SAT53.json) | `sat-53` | timeline | Structured |
+
+### 11. Government and economic change
+
+Military rule, elections, peace agreements, manufacturing and the financial crisis of 1997.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 51 | [Myanmar after independence](lessons/SAT54.json) | `sat-54` | photo | Structured |
+| 52 | [Martial law and People Power in the Philippines](lessons/SAT55.json) | `sat-55` | photo | Open |
+| 53 | [Cambodia’s peace process and the 1993 elections](lessons/SAT56.json) | `sat-56` | timeline | Structured |
+| 54 | [Vietnam’s Đổi Mới reforms and regional manufacturing](lessons/SAT57.json) | `sat-57` | photo | Structured |
+| 55 | [The Asian financial crisis of 1997](lessons/SAT58.json) | `sat-58` | timeline | Structured |
+
+### 12. Rebuilding and remembering
+
+Schools in Timor-Leste, elections in Indonesia, the 2004 tsunami, conservation and a final exhibition.
+
+| Lesson | Reading | ID | Visual | Writing |
+|---|---|---|---|---|
+| 56 | [Rebuilding schools in Timor-Leste](lessons/SAT09.json) | `sat-09-timor-leste-schools` | timeline + source | Open |
+| 57 | [Reformasi and the vote in Indonesia](lessons/SAT59.json) | `sat-59` | timeline | Structured |
+| 58 | [The Indian Ocean tsunami of 2004](lessons/SAT60.json) | `sat-60` | photo | Open |
+| 59 | [Conserving Borobudur](lessons/SAT11.json) | `sat-11-borobudur-conservation` | diagram + source | Structured |
+| 60 | [A history exhibition across borders](lessons/SAT12.json) | `sat-12-shared-history-exhibit` | diagram + source | Open |
+
+## Teaching materials and review
+
+The 36 explanatory visuals include localised timelines, diagrams and maps. New maps use Natural Earth 1:50m land outlines, show modern coasts without borders and use numbered sites or representative points. The 36 documentary visuals include objects, paintings, documents and photographs. Read each caption for the date and context. The pictures and captions are served locally. Open the linked credits to consult the original records.
+
+The course uses the existing Indonesian, Malay, Vietnamese, Thai and Khmer translation workflow. The standard and simpler Listen tracks use the site's established voices. Khmer follows the existing device-based playback path. Translation review flags are kept in the language notes. The [review record](../../../docs/content/southeast-asia-through-time/survey-review.md) covers factual checks and limits. Independent AI review cannot replace a historian, native speakers or classroom partners.
+
+## Previous video decisions by original file
 
 **English videos are in, against the brief's "no Watch without approval"** (Nick, 1 November 2026); Indonesian and Malay get none unless a video in that language is approved. None has been watched by a person, and YouTube blocked the writers from reading captions, so every summary is written from the publisher's description or a published transcript, and each `contentNote` says which. **Someone must watch every one before learners see it.** Watch out for:
 
-- **Lesson 4 (Banda):** left out. TED-Ed's video by the historian Adam Clulow (`OxeTFB84e2k`, 4:47) fits, but by its transcript the narration describes torture, people jumping from cliffs and an official calling for the Bandanese to be "entirely exterminated". Watch it and decide; the lesson has four steps until then.
-- **Lesson 6 (Kartini):** the summary comes from Leiden's news page about the letters, not the film. Rewrite it after watching, or take the video out.
-- **Lesson 7:** 18 minutes; the history is about 1:48–5:48. A chapter at 5:04 on prisoners of war may show photos of starving people.
-- **Lesson 8:** covers only Malaya's 1957 ceremony, not Indonesia's path.
-- **Lesson 9:** UNICEF's companion story describes the burning and killing of 1999; the video may show damage.
-- **Lessons 1, 3, 10, 11 (UNESCO/NHK):** © NHK; embedding UNESCO's YouTube player is fine, anything else needs NHK's permission. Lesson 1's film makes a sweeping "earliest" claim (the summary calls it a claim); Lesson 11's mentions Mount Merapi, says the British "rediscovered" Borobudur in 1814 and describes a carving of the Buddha being tempted.
+- **SAT04 (Banda):** left out. TED-Ed's video by the historian Adam Clulow (`OxeTFB84e2k`, 4:47) fits, but by its transcript the narration describes torture, people jumping from cliffs and an official calling for the Bandanese to be "entirely exterminated". Watch it and decide; the lesson has four steps until then.
+- **SAT06 (Kartini):** the summary comes from Leiden's news page about the letters, not the film. Rewrite it after watching, or take the video out.
+- **SAT07:** 18 minutes; the history is about 1:48–5:48. A chapter at 5:04 on prisoners of war may show photos of starving people.
+- **SAT08:** covers only Malaya's 1957 ceremony, not Indonesia's path.
+- **SAT09:** UNICEF's companion story describes the burning and killing of 1999; the video may show damage.
+- **SAT01, SAT03, SAT10, SAT11 (UNESCO/NHK):** © NHK; embedding UNESCO's YouTube player is fine, anything else needs NHK's permission. SAT01's film makes a sweeping "earliest" claim (the summary calls it a claim); SAT11's mentions Mount Merapi, says the British "rediscovered" Borobudur in 1814 and describes a carving of the Buddha being tempted.
 
-Lessons 2, 4, 5 and 12 have no video (`watch: null`), so four steps: Read, Write, Speak, Reflect.
-
-## For reviewers
-
-- **Sensitive topics for refugee learners.** Lessons 4 (the VOC's conquest of Banda, 1621: stated once, plainly), 5 (indentured labour), 7 (the Japanese occupation of Singapore: daily life only), 8 ("armed struggle" only) and 9 (one sentence on 1999) each have sensitive notes; learners are never asked about their own or their family's experiences of war or displacement, their country, religion or ethnicity.
-- **Facts to check** (a historian): the Melaka map's date (the file page credits Erédia's *Declaraçam*, usually dated about 1613; the lesson's point, a map made long after 1511, holds either way); the Butuan boats' dates (the National Museum's 2022 late 700s–early 900s against UNESCO's 2006 10th–13th centuries; the lesson follows 2022); Kartini's 1903 scholarship (confirmed from the 1911 Dutch edition, not from Indonesia's National Archives, which a reviewer should open); "Tetum" or "Tétum" (Lesson 9); whether the Balangay Shrine Museum and the Butuan Boat Site Museum are one place (Lesson 2).
-- **Sources the writers couldn't open** (bot checks): Indonesia's and Malaysia's National Archives (Lesson 8 used the Indonesian State Secretariat, the Dutch National Archives, Malaysia's government history page and the Australian War Memorial instead), UNESCO's Memory of the World page for the Borobudur archive (Lesson 11 used The Jakarta Post and Antara).
-- **Spelling:** "artefact" (British, as in Our World), not the brief's "artifact".
-
-## What still needs doing
-
-- **Review by Justin and a historian**, and a partner's review of the sensitive notes (Lessons 4, 5, 7, 8, 9).
-- **Watch all eight videos** (and Lesson 4's) and keep, replace or remove each.
-- **Certificates:** none yet (Our World's only).
-- **Indonesian and Malay: native-speaker review.** Lessons, section checks, course text and diagrams were drafted by AI in November 2026 (`id/`, `ms/`; notes, diagram notes and `TERMS.md` in `docs/translation/<code>/notes/courses/southeast-asia-through-time/`), every string flagged. Look first at: Lesson 4 (Banda, 1621: "diperbudak"/"diperhambakan", "pemukim"/"peneroka"), Lesson 5's indenture words ("kontrak terikat", "sistem kontrak"), Lesson 9 (Timor-Leste, for Jakarta), Lesson 11's "pemuliharaan"/"pemulihan" (Malay), and the diagrams' tight labels on a phone.
-- **Credits:** each real picture's credit is under it, in the print view and in the teacher guide; `/credits` doesn't list the preview courses yet, and its line that every lesson picture was made for Thinkerwell is true only of Our World.
+SAT02, SAT04, SAT05 and SAT12 have no video (`watch: null`), so four steps: Read, Write, Speak, Reflect.

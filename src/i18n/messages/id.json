@@ -332,7 +332,7 @@
         "courseDescriptions": {
           "ourWorld": "Jelajahi dasar-dasar sejarah, geografi, budaya, dan kehidupan bermasyarakat lewat pelajaran yang mudah diikuti.",
           "digitalWorld": "Jelajahi asal-usul AI, siapa yang membuatnya, bagaimana AI mengubah kehidupan sehari-hari, dan siapa yang memutuskan cara AI dipakai.",
-          "southeastAsia": "Selidiki masa lalu Asia Tenggara lewat benda, peta, foto, dan surat yang nyata.",
+          "southeastAsia": "Telusuri sejarah Asia Tenggara dari permukiman awal hingga abad ke-21.",
           "artArchitecture": "Temukan bagaimana masyarakat mengungkapkan kepercayaan, identitas, dan kekuasaan lewat seni dan bangunan.",
           "worldGeography": "Pahami lebih dalam cara kerja tempat-tempat lewat sungai, iklim, kota, sumber daya, dan hubungan global. Jelajahi studi kasus Asia Tenggara bersama perbandingan dari seluruh dunia.",
           "worldHistory": "Telusuri perkembangan kota, penyebaran gagasan, dan perjuangan kemerdekaan melalui bukti sejarah dari berbagai belahan dunia.",
@@ -1900,7 +1900,7 @@
     "intro": "Thinkerwell menyediakan kursus IPS gratis dan bahan untuk pendidik, bagi remaja di seluruh Asia Tenggara. Pakai bersama kelompok di perangkat yang dipakai bergantian, atau dalam bentuk cetak. Lihat kursus dan bahan mengajarnya, atau hubungi kami tentang memakai Thinkerwell di tempat belajar Anda.",
     "honesty": "Thinkerwell adalah platform yang dipimpin oleh pelajar. Thinkerwell bukan lembaga amal atau organisasi nirlaba yang terdaftar.",
     "whatTitle": "Yang ditawarkan Thinkerwell",
-    "whatBody": "Tujuh kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara dari Masa ke Masa: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, dan ភាសាខ្មែរ). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, atau ភាសាខ្មែរ. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global. Sejarah Asia Timur berisi {eastAsianHistory} pelajaran dari permukiman awal hingga tahun 2000.",
+    "whatBody": "Tujuh kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Sejarah Asia Tenggara: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, dan ភាសាខ្មែរ). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, atau ភាសាខ្មែរ. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global. Sejarah Asia Timur berisi {eastAsianHistory} pelajaran dari permukiman awal hingga tahun 2000.",
     "getTitle": "Yang Anda dapatkan",
     "get1": "Semua kursus gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
     "get2": "Panduan guru untuk setiap pelajaran, kunci jawaban untuk cek bagian, dan setiap pelajaran siap dicetak.",
@@ -1926,9 +1926,10 @@
   },
   "southeastAsia": {
     "switch": {
-      "onBody": "Perangkat ini sekarang menampilkan Asia Tenggara dari Masa ke Masa, kursus draf tentang sejarah Asia Tenggara melalui benda, peta, foto, dan surat yang nyata. Tidak ada orang lain yang melihatnya, dan tidak ada apa pun tentangnya yang dikirim ke mana pun. Pratinjau tetap menyala sampai Anda mematikannya.",
-      "reviewNote": "Kursus ini belum ditinjau. Seorang sejarawan masih perlu memeriksa faktanya, dan sebuah organisasi mitra memeriksa topik-topik sensitifnya. Jangan dipakai dengan pelajar dulu."
-    }
+      "onBody": "Telusuri sejarah Asia Tenggara dari permukiman awal hingga abad ke-21.",
+      "reviewNote": "Setiap pelajaran menyertakan sumber yang dapat kamu telusuri."
+    },
+    "pathNote": "Mulailah dengan sungai dan laut Asia Tenggara atau pilih satu masa. Setiap bagian berakhir dengan sepuluh pertanyaan tentang lima pelajaran yang kamu pelajari."
   },
   "artArchitecture": {
     "switch": {

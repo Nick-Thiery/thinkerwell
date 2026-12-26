@@ -344,11 +344,7 @@ export const visualSchema = z.strictObject({
   src: z.string().regex(/^visuals\/[A-Za-z0-9_-]+\.svg$/, 'must be a path like "visuals/L10.svg" (an SVG in content/visuals/)'),
 });
 export type Visual = z.infer<typeof visualSchema>;
-/**
- * A picture of any course: Southeast Asia Through Time's carry a caption and
- * a "Look closely" question (captionedVisualSchema), and its second picture
- * can be a photo.
- */
+/** Course pictures may include captions and questions for close observation. */
 export type CourseVisual = Omit<Visual, 'type'> & { type: Visual['type'] | 'photo'; caption?: string; lookClosely?: string };
 
 export const sourceLinkSchema = z.strictObject({
@@ -426,7 +422,7 @@ export type CourseLesson = Omit<Lesson, 'oldId' | 'section' | 'watch' | 'visual'
   secondVisual?: CourseSecondVisual;
   activity?: Activity;
 };
-/** A course's second picture: Southeast Asia Through Time's (with a "Look closely" question) or Art, Architecture and Society's (without). */
+/** A comparison picture may include a question for close observation. */
 export type CourseSecondVisual = Omit<SecondVisual, 'lookClosely'> & { lookClosely?: string };
 /** Any course's course.json. */
 export type AnyCourseFile = Omit<CourseFile, 'sections'> & { sections: CourseSection[] };
@@ -715,24 +711,18 @@ export const digitalWorldLessonSchema = lessonSchema.extend({
 });
 export type DigitalWorldLesson = z.infer<typeof digitalWorldLessonSchema>;
 
-// ------------------------------------------------ Southeast Asia Through Time
+// ------------------------------------------------ Southeast Asian History
 //
-// content/courses/southeast-asia-through-time/: a preview course
-// (src/content/courses.ts), Justin's brief of 28 October 2026. Twelve
-// case studies in four sections of three. Each lesson has two pictures in
-// Read: an original diagram (`visual`) and, after the second reading part,
-// a real, credited photo or map from Wikimedia Commons (`secondVisual`; a
-// second original diagram if the real one fails review), each with a
-// caption and a "Look closely" question. A lesson has no Watch step
-// (`watch: null`) until a person has watched and approved a video for it.
-
-export const SOUTHEAST_ASIA_SECTION_IDS = ['evidence-and-connections', 'trade-and-power', 'war-and-independence', 'memory-and-shared-histories'] as const;
+// Keep the original course slug, twelve lesson IDs and four section URLs.
+// The survey places the original pairs of pictures alongside single maps,
+// diagrams and historical sources. Its lesson schema uses geographyPictureSchema.
+export const SOUTHEAST_ASIA_SECTION_IDS = ['evidence-and-connections', 'sea-routes-and-states', 'mainland-and-island-kingdoms', 'ports-faiths-and-merchants', 'trade-and-power', 'conquest-and-reform', 'colonial-economies', 'national-movements', 'war-and-independence', 'regional-conflicts', 'politics-and-recovery', 'memory-and-shared-histories'] as const;
 export type SoutheastAsiaSectionId = (typeof SOUTHEAST_ASIA_SECTION_IDS)[number];
 
 export const southeastAsiaSectionSchema = sectionSchema.extend({ id: z.enum(SOUTHEAST_ASIA_SECTION_IDS) });
 
 export const southeastAsiaCourseFileSchema = courseFileSchema.extend({
-  sections: z.array(southeastAsiaSectionSchema).length(4),
+  sections: z.array(southeastAsiaSectionSchema).length(12),
 });
 export type SoutheastAsiaCourseFile = z.infer<typeof southeastAsiaCourseFileSchema>;
 
@@ -775,23 +765,6 @@ export const secondVisualSchema = captionedVisualSchema.extend({
   credit: pictureCreditSchema.nullable(),
 });
 export type SecondVisual = z.infer<typeof secondVisualSchema>;
-
-export const southeastAsiaLessonSchema = lessonSchema.extend({
-  /** No Base44 original. */
-  oldId: z.null(),
-  section: z.enum(SOUTHEAST_ASIA_SECTION_IDS),
-  /** May begin straight with the reading. */
-  warmUp: warmUpSchema.optional(),
-  /** The quick check may be left out. */
-  read: previewReadSchema,
-  /** The planning boxes and self-check may be left out. */
-  write: previewWriteSchema,
-  /** No Watch step until a person has watched and approved a video. */
-  watch: watchSchema.nullable(),
-  visual: captionedVisualSchema,
-  secondVisual: secondVisualSchema,
-});
-export type SoutheastAsiaLesson = z.infer<typeof southeastAsiaLessonSchema>;
 
 // ------------------------------------------- Art, Architecture and Society
 //
@@ -887,6 +860,23 @@ const geographyDiagramSchema = visualSchema.extend({
 /** Either picture of a lesson: a real, credited image or an original diagram. */
 export const geographyPictureSchema = z.union([geographyPhotoSchema, geographyDiagramSchema]);
 export type GeographyPicture = z.infer<typeof geographyPictureSchema>;
+
+export const southeastAsiaLessonSchema = lessonSchema.extend({
+  /** No Base44 original. */
+  oldId: z.null(),
+  section: z.enum(SOUTHEAST_ASIA_SECTION_IDS),
+  /** May begin straight with the reading. */
+  warmUp: warmUpSchema.optional(),
+  /** The quick check may be left out. */
+  read: previewReadSchema,
+  /** The planning boxes and self-check may be left out. */
+  write: previewWriteSchema,
+  /** No Watch step until a person has watched and approved a video. */
+  watch: watchSchema.nullable(),
+  visual: geographyPictureSchema,
+  secondVisual: geographyPictureSchema.optional(),
+});
+export type SoutheastAsiaLesson = z.infer<typeof southeastAsiaLessonSchema>;
 
 export const worldGeographyLessonSchema = lessonSchema.extend({
   /** No Base44 original. */
