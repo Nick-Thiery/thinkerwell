@@ -45,6 +45,13 @@ Keep the admin link private (a password manager, never chat). A leaked organisat
 
 `api/_lib/classes.integration.test.ts` runs the whole flow through the real driver (`postgres.js`) when `TEST_DATABASE_URL` points at a scratch Postgres (PGlite's socket server, `@electric-sql/pglite-socket`, is enough); it found that a jsonb parameter must be passed as an array, not a JSON string.
 
+## Which link to send
+
+- **One class: only the teacher's link and the class code.** The teacher's page has everything for that class, with its switches for scores, answers and writing. Thinkerwell opens the organisation's link, adds the class, and keeps that link.
+- **Two or more classes: also the organisation's link**, to its lead only. It adds classes, replaces a lost teacher's link, and shows every class together.
+
+Each page says which it is under its title ("This page is for one class", "This page is for all your classes"; 26 December 2026, after the two links were mixed up).
+
 ## Making HELP's organisation link (how-to)
 
 For Nick or Justin, once HELP for Refugees has agreed in writing to use online classes, and what its teachers will see (below). The same steps work for the partner in Malaysia. Nothing is sent from any learner's device until a learner joins a class, so making the link changes nothing on HELP's devices by itself.
@@ -136,11 +143,11 @@ What is new on the server, for the Privacy page (section 3, `privacy.services.cl
 
 ### Setting up a pilot (Friends of Thai Daughters, once they agree)
 
-Only after FTD has agreed in writing to use online classes and to what its teachers will see (the list in "Making HELP's organisation link", above). Make sure anything sent to them about the dashboard matches that list: it never shows answers, writing, scores or recordings.
+Only after FTD has agreed in writing to use online classes and to what its teachers will see (the list in "Making HELP's organisation link", above). Make sure anything sent to them about the dashboard matches that list: scores, answers and writing only where the class switches them on and the learner agrees, and never recordings.
 
-1. Open the admin link (password manager). Under **Organisations**, type `Friends of Thai Daughters`, tap **Add organisation**, and copy the link shown once. Send it to FTD's lead the way you agreed.
+1. Open the admin link (password manager). Under **Organisations**, type `Friends of Thai Daughters`, tap **Add organisation**, and copy the link shown once. FTD has one class, so keep this link ("Which link to send", above).
 2. On FTD's row, tap **Pilot**. Under **Edit the plan**: status **Planned**, first day (about Monday 4 January 2027), last day (4 to 6 weeks later), goals in one or two sentences (for example "Four learners use Exploring Our World three times a week, mainly in English, in Thai where it helps"), and targets (about 12 to 18 sessions, 4 learners, the lessons you agreed). Tap **Save plan**. FTD sees it on its page.
-3. FTD's lead adds one class (for example "Chiang Rai group") and sends its teacher link to the volunteers who teach. The learners join on their own Home with the class code, after seeing what their teacher will see.
+3. Open FTD's link, add its one class, and send the teacher's link and the class code to the staff who teach. The learners join on their own Home with the class code, after seeing what their teacher will see.
 4. On the first day, set the status to **Running**. After each session the teacher logs it on their page (Sessions). Each time we change something for FTD (a translation fixed, a lesson made shorter), add it under **What we changed for them**.
 5. At the end, set **Finished**, open **Pilot report**, print it to PDF and send it to FTD with the monthly snapshot if wanted.
 

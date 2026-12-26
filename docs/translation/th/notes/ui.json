@@ -6982,8 +6982,8 @@
     "back": "Make a new link"
   },
   "classViews.program.intro": {
-    "source": "Add a class for each group. Each class gets a code for its learners and a link for its teacher.",
-    "back": "Add a class for each group. Each class gets a code for its learners and a link for its teacher."
+    "source": "This page is for all your classes. Add a class for each group. Each class gets a code for its learners and a link for its teacher.",
+    "flag": "New on 26 December 2026: says which page is for one class and which for all of them. Drafted by AI with no back-translation: check."
   },
   "classViews.program.newLinkQuestion": {
     "source": "Make a new teacher link? The link you sent before stops working.",
@@ -7391,5 +7391,9 @@
   "siteVideo.rowBody": {
     "source": "About a minute each. Every one can be read instead.",
     "flag": true
+  },
+  "classViews.teacher.intro": {
+    "source": "This page is for one class. See how your learners are doing and choose what the class shares.",
+    "flag": "New on 26 December 2026: says which page is for one class and which for all of them. Drafted by AI with no back-translation: check."
   }
 }

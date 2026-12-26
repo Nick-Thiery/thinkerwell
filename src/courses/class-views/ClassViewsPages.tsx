@@ -70,7 +70,17 @@ export function TeacherPage() {
   }
   const detail = state.data;
   return (
-    <Frame eyebrow={<Typed>{detail.orgName}</Typed>} title={<Typed>{detail.name}</Typed>} intro={<ClassCodeNote code={detail.code} archived={detail.archived} i18n={i18n} />}>
+    <Frame
+      eyebrow={<Typed>{detail.orgName}</Typed>}
+      title={<Typed>{detail.name}</Typed>}
+      // Says it is one class's page: the organisation's page (all its classes) was easily mixed up with it (26 December 2026).
+      intro={
+        <>
+          <p className="body-lg">{t('classViews.teacher.intro')}</p>
+          <ClassCodeNote code={detail.code} archived={detail.archived} i18n={i18n} />
+        </>
+      }
+    >
       <RefreshRow onRefresh={reload} i18n={i18n} />
       <ClassView
         detail={detail}
