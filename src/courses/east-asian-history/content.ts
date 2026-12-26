@@ -22,10 +22,10 @@ const quizModules = import.meta.glob<AnyQuizFile>('../../../content/courses/east
   import: 'default',
 });
 
-/** Original maps and evidence diagrams. */
+/** Original maps and diagrams, museum objects and archival images. */
 const pictureUrls = new Map(
   Object.entries(
-    import.meta.glob<string>('../../../content/courses/east-asian-history/visuals/*.svg', {
+    import.meta.glob<string>('../../../content/courses/east-asian-history/visuals/*.{svg,jpg}', {
       eager: true,
       query: '?url',
       import: 'default',

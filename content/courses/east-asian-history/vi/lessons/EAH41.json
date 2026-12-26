@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Vì sao bản đồ Mãn Châu Quốc năm 1932 có thể gây hiểu lầm về người cai trị?",
+    "prompt": "Qua bản đồ này, khách đến Phụng Thiên có thể chú ý điều gì? Hãy dùng một tuyến đường và một ảnh ở mép bản đồ. Trải nghiệm của ai có thể bị bỏ sót?",
     "sentenceStarters": [
-      "Manh mối đầu tiên là ...",
-      "Điều này cho thấy ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Bản đồ có thể ghi tên một nhà nước mới. Quân Nhật chiếm vùng đất này vẫn nắm thực quyền. Để xem ai quyết định, em sẽ đối chiếu bản đồ với báo cáo được Hội Quốc Liên ủng hộ."
+    "example": "Em thấy đường ray bên trái và đám đông trước nhà ga trong ảnh phía trên. Khách có thể hình dung một đầu mối đường sắt nhộn nhịp. Em vẫn muốn biết một công nhân địa phương phải trả bao nhiêu tiền vé."
   },
   "speak": {
     "partnerTask": "Giải thích sĩ quan Nhật làm gì gần Phụng Thiên và đổ lỗi cho ai. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -108,6 +108,11 @@
     "Phân biệt hành động của sĩ quan và lãnh đạo chính phủ với quan điểm của người dân Nhật."
   ],
   "educatorNotes": [
-    "Vẽ tuyến Đại Liên, Phụng Thiên, Trường Xuân. Cho học sinh đánh dấu vụ nổ rồi khoanh vùng bị chiếm lớn hơn nhiều."
-  ]
+    "Vẽ tuyến Đại Liên, Phụng Thiên, Trường Xuân. Cho học sinh đánh dấu vụ nổ rồi khoanh vùng bị chiếm lớn hơn nhiều.",
+    "Ảnh nhà ga ở góc trên bên trái. Chấp nhận cách hiểu khác nếu học sinh liên hệ một tuyến đường với một bức ảnh. Bản đồ có trước vụ nổ nên không cho biết ai gây ra vụ đó."
+  ],
+  "secondVisual": {
+    "alt": "Đường sắt uốn quanh bản đồ đường phố Phụng Thiên. Ảnh dọc mép bản đồ cho thấy nhà ga, đường phố, nhà máy và cổng thành.",
+    "caption": "Công ty Đường sắt Nam Mãn Châu lập bản đồ Phụng Thiên này năm 1930, một năm trước vụ nổ gần thành phố."
+  }
 }

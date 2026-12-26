@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "What problem did Sejong want to solve, and how did his letters help?",
+    "prompt": "How might the layout help a reader spot examples of Hangul? Use two details and explain one thing the pages cannot tell us about readers.",
     "sentenceStarters": [
-      "The source tells us ...",
-      "It leaves open the question of ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "Many people could speak Korean but found it hard to write their words in the script used at court. Sejong wanted to make it easier for people to put their own thoughts on paper. In Hangul, a writer could take letters for sounds and join them into a block like han."
+    "example": "The thick lines stand out among finer strokes. Circles and corners form blocks that I can pick out again in other columns. I cannot tell how quickly anyone learnt to read them. I would compare the same block in two columns to see what changes around it. To find out how people used these pages, I would look for notes made by a reader."
   },
   "speak": {
     "partnerTask": "Show where the three sounds in han fit in one block, or describe their positions. Ask a partner which detail best supports your account.",
@@ -126,9 +126,28 @@
   ],
   "sensitiveNotes": [],
   "educatorNotes": [
-    "Tap out two beats for Han and gul. Accept a spoken account if the Korean letters are missing on a device. The preface is paraphrased here."
+    "Tap out two beats for Han and gul. Accept a spoken account if the Korean letters are missing on a device. The preface is paraphrased here.",
+    "Accept comparisons of line weight, shape or spacing. The pages come from a later copy. No translation is needed."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Two pages have narrow columns. Bold blocks made of circles, lines and corners sit among thinner, curved strokes.",
+    "alt": "Two pages have narrow columns. Bold blocks made of circles, lines and corners sit among thinner, curved strokes.",
+    "caption": "These pages from a 1946 copy of King Sejong’s 1446 book show Hangul alongside Chinese characters.",
+    "src": "visuals/EAH22-source.jpg",
+    "credit": {
+      "title": "Hunminjeongeum Haerye, two pages from a facsimile",
+      "creator": "Joseon royal court, commissioned by King Sejong",
+      "created": "1446, reproduced in 1946",
+      "institution": "Kyujanggak Institute for Korean Studies, Seoul National University, GG43224_00, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_31.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://commons.wikimedia.org/wiki/File:Hunminjeongeum_Haerye_31.jpg#Licensing",
+      "changes": "Full frame, served as a 1300 × 867 pixel JPEG for offline study."
+    }
+  }
 }

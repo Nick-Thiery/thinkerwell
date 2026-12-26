@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "Why would using 1984 and 1987 as transfer dates put both changes too early?",
+    "prompt": "How well might this scene represent an ordinary day in the port? Use two visible clues and suggest a way to test your idea.",
     "sentenceStarters": [
-      "At first ...",
-      "The next change came when ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "Those are the years when governments signed plans for the two ports. China and Britain agreed in 1984 that Hong Kong would come under Chinese rule in July 1997. China and Portugal signed their plan for Macao in 1987, but the change took place in December 1999. The gap between the two dates gave both sides time to prepare for the transfer."
+    "example": "I see flags between the masts and small boats lined up near a large ship. The visit may explain the neat rows. I would compare a photograph of the same harbour on a day without a royal visit. If the small boats still formed rows but the flags had gone, I would have to change part of my explanation."
   },
   "speak": {
     "partnerTask": "Place the ports on opposite sides of a river mouth and give the year of each transfer. Ask a partner which detail best supports your account.",
@@ -132,9 +132,28 @@
     "Separate dated administrative changes from personal identity. Keep the time frame within the course."
   ],
   "educatorNotes": [
-    "Make two rows labelled west and east. Pair Macao with Portugal, 1987 and 1999. Pair Hong Kong with Britain, 1984 and 1997. The 99-year lease covered the New Territories, only part of Hong Kong."
+    "Make two rows labelled west and east. Pair Macao with Portugal, 1987 and 1999. Pair Hong Kong with Britain, 1984 and 1997. The 99-year lease covered the New Territories, only part of Hong Kong.",
+    "Accept evidence for everyday traffic as well as a special occasion. The photographer chose the view. Leave open what the people in the boats thought of the visit."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Small boats form lines across the harbour near a tall ship. Flags hang between masts. Hills rise beyond the water.",
+    "alt": "Small boats form lines across the harbour near a tall ship. Flags hang between masts. Hills rise beyond the water.",
+    "caption": "John Thomson photographed Hong Kong harbour during a visit by the Duke of Edinburgh, a British prince, in 1869.",
+    "src": "visuals/EAH54-source.jpg",
+    "credit": {
+      "title": "Hong-Kong Harbour",
+      "creator": "John Thomson",
+      "created": "1869",
+      "institution": "Beinecke Rare Book and Manuscript Library, Yale University, Illustrations of China and Its People, volume 1, plate 3",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HONG-KONG_HARBOUR.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1300 × 924 pixel JPEG for offline study."
+    }
+  }
 }

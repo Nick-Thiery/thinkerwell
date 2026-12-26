@@ -123,7 +123,18 @@ describe('East Asian History', () => {
         expect(picture).toBeTruthy();
         if (code === 'en') continue;
         const english = eastAsianHistory.getLesson(id)!;
-        expect(picture).not.toBe(eastAsianHistory.getVisualUrl(english.visual.src));
+        if (english.visual.type === 'photo') {
+          expect(picture).toBe(eastAsianHistory.getVisualUrl(english.visual.src));
+          expect(lesson.visual!.alt).not.toBe(english.visual.alt);
+        } else {
+          expect(picture).not.toBe(eastAsianHistory.getVisualUrl(english.visual.src));
+        }
+        if (english.secondVisual) {
+          expect(lesson.secondVisual?.credit).toEqual(english.secondVisual.credit);
+          expect(lesson.secondVisual?.caption).not.toBe(english.secondVisual.caption);
+          expect(lesson.secondVisual?.alt).not.toBe(english.secondVisual.alt);
+          expect(content!.getVisualUrl(english.secondVisual.src)).toBeTruthy();
+        }
         lesson.read.sections.forEach((part, i) => {
           expect(part.text).not.toBe(english.read.sections[i]?.text);
           expect(part.simpler).not.toBe(english.read.sections[i]?.simpler);
@@ -131,4 +142,19 @@ describe('East Asian History', () => {
       }
     }
   });
+});
+
+it('pairs the Joseon paintings, keeps all 47 locator maps and serves 18 historical images offline', () => {
+  const lessons = eastAsianHistory.getLessons();
+  const pictures = lessons.flatMap((l) => [l.visual, l.secondVisual]);
+  expect(pictures.filter((v) => v?.type === 'map')).toHaveLength(47);
+  const photos = pictures.filter((v) => v?.type === 'photo');
+  expect(photos).toHaveLength(18);
+  for (const photo of photos) {
+    expect(photo?.credit?.sourceUrl).toMatch(/^https:/);
+    expect(eastAsianHistory.getVisualUrl(photo!.src)).toBeTruthy();
+  }
+  const school = eastAsianHistory.getLesson('eah-30');
+  expect(school?.visual.src).toMatch(/-school\.jpg$/);
+  expect(school?.secondVisual?.src).toMatch(/-mat\.jpg$/);
 });

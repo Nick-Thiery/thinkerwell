@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Apa yang ingin diketahui istana? Apa yang tidak disebut kedua tulisan?",
+    "prompt": "Tanda mana yang akan kamu periksa lebih dulu untuk mencari jejak tulisan? Jelaskan pilihanmu. Apa yang bisa ditambahkan oleh terjemahan?",
     "sentenceStarters": [
-      "Sumber ini memberi tahu kita ...",
-      "Kita masih belum tahu ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Istana ingin tahu apakah Di merusak panen. Dua pernyataan memberi jawaban berlawanan. Untuk mengetahui jumlah hasil panen, kita perlu bukti lain seperti daftar biji-bijian yang masuk gudang."
+    "example": "Aku akan mulai dengan goresan pendek di dekat tengah. Goresan itu membentuk kelompok yang tampak berderet. Terjemahan mungkin menjelaskan apa yang ingin dicatat penulis."
   },
   "speak": {
     "partnerTask": "Ubah dua pernyataan itu menjadi satu pertanyaan. Siapa yang ingin tahu jawabannya? Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Gunakan pasangan pernyataan 22A dan 22B dalam bacaan Columbia. Bahas cara istana mencari jawaban tanpa meminta murid menilai kepercayaan."
-  ]
+    "Gunakan pasangan pernyataan 22A dan 22B dalam bacaan Columbia. Bahas cara istana mencari jawaban tanpa meminta murid menilai kepercayaan.",
+    "Terima pilihan kelompok tanda yang berbeda. Tanyakan apa yang membuat suatu pola tampak disengaja. Penyebab tiap retakan belum pasti."
+  ],
+  "secondVisual": {
+    "alt": "Kelompok goresan kecil berderet ke bawah pada tulang pucat. Garis gelap yang lebih panjang melintasi permukaan sebelah kanan.",
+    "caption": "Tulang ramalan Shang ini berukir tulisan. Pernyataan tentang panen dalam bacaan berasal dari sumber lain."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapakah peta Manchukuo tahun 1932 boleh memberikan gambaran yang mengelirukan tentang penguasanya?",
+    "prompt": "Apakah yang mungkin menarik perhatian pelawat tentang Mukden melalui peta ini? Gunakan satu laluan dan satu foto di tepi peta. Pengalaman siapakah yang mungkin tertinggal?",
     "sentenceStarters": [
-      "Petunjuk pertama ialah ...",
-      "Ini menunjukkan bahawa ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Peta boleh menunjukkan negara baharu dengan nama sendiri. Tentera Jepun yang merebut wilayah itu masih memegang kuasa di sana. Untuk mengetahui siapakah yang membuat keputusan, saya akan membandingkan peta dengan laporan yang disokong Liga Bangsa-Bangsa."
+    "example": "Saya nampak landasan di sebelah kiri dan orang ramai di luar stesen dalam foto di atas. Pelawat mungkin membayangkan pusat kereta api yang sibuk. Saya masih ingin tahu tambang yang dibayar oleh pekerja tempatan."
   },
   "speak": {
     "partnerTask": "Terangkan tindakan para pegawai tentera dekat Mukden dan siapakah yang mereka salahkan. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -108,6 +108,11 @@
     "Bezakan tindakan pegawai tentera dan pemimpin kerajaan daripada pandangan masyarakat Jepun."
   ],
   "educatorNotes": [
-    "Lukis garis dari Dalian melalui Mukden ke Changchun. Minta murid menandakan titik letupan kemudian melukis sempadan daerah yang jauh lebih luas untuk menunjukkan skala serangan."
-  ]
+    "Lukis garis dari Dalian melalui Mukden ke Changchun. Minta murid menandakan titik letupan kemudian melukis sempadan daerah yang jauh lebih luas untuk menunjukkan skala serangan.",
+    "Foto stesen ada di kiri atas. Terima tafsiran lain yang mengaitkan laluan dengan foto. Peta dibuat sebelum letupan dan tidak dapat mengenal pasti dalangnya."
+  ],
+  "secondVisual": {
+    "alt": "Landasan kereta api melengkung di sekeliling peta jalan Mukden. Foto di tepi peta menunjukkan stesen, jalan raya, kilang dan pintu gerbang.",
+    "caption": "Syarikat Kereta Api Manchuria Selatan menghasilkan peta Mukden ini pada tahun 1930, setahun sebelum letupan berhampiran bandar itu."
+  }
 }

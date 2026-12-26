@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Apa yang dibuktikan dokumen tentang akhir perang? Bukti lain apa yang membantu menjelaskan keputusan itu?",
+    "prompt": "Apa yang bisa dipelajari sejarawan dari tata letak kedua halaman? Tunjukkan dua rincian. Pertanyaan apa tentang keputusan itu yang masih terbuka?",
     "sentenceStarters": [
-      "Salah satu alasannya adalah ...",
-      "Buktinya adalah ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Dokumen menunjukkan Jepang menandatangani penyerahan di kapal di Teluk Tokyo pada September. Siaran radio sudah mengumumkan perang akan berakhir pada Agustus. Saya akan memeriksa catatan rapat Agustus untuk melihat pandangan para pemimpin tentang bom atom dan serangan Soviet."
+    "example": "Di kiri ada beberapa paragraf. Di kanan ada banyak tanda tangan, jadi beberapa orang ikut dalam kesepakatan resmi. Saya perlu catatan rapat untuk mengetahui alasan tiap pemimpin menyetujuinya."
   },
   "speak": {
     "partnerTask": "Sebutkan satu fakta tentang urutan peristiwa dan satu pertanyaan tentang penyebabnya. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -92,7 +92,7 @@
   },
   "sources": [
     {
-      "label": "Sumber 1 · Hill Air Force Base · Fire bomb raids"
+      "label": "National WWII Museum · Kronologi Iwo Jima, serangan di Tokyo pada 9–10 Maret 1945"
     },
     {
       "label": "Sumber 2 · National WWII Museum · Japan’s surrender, part I"
@@ -109,6 +109,11 @@
   ],
   "educatorNotes": [
     "Gunakan waktu setempat. Bedakan pernyataan perang Soviet di Moskwa pada 8 Agustus dari serangan di Asia Timur pada 9 Agustus. Bandingkan penafsiran Richard Frank dan Tsuyoshi Hasegawa.",
-    "Tinjauan unit. Telusuri perluasan perang pada 1931, 1937 dan 1941. Tunjukkan lokasi satu peristiwa di setiap tahap dan gunakan sumber untuk menjelaskan satu dampak pada warga sipil."
-  ]
+    "Tinjauan unit. Telusuri perluasan perang pada 1931, 1937 dan 1941. Tunjukkan lokasi satu peristiwa di setiap tahap dan gunakan sumber untuk menjelaskan satu dampak pada warga sipil.",
+    "Murid bisa membandingkan tata letak tanpa membaca tulisan kecil. Terima simpulan tentang syarat tertulis atau banyaknya penanda tangan. Halaman ini tidak menentukan peristiwa mana yang paling berpengaruh pada Agustus."
+  ],
+  "secondVisual": {
+    "alt": "Dua halaman berdampingan. Judul dan paragraf mengisi halaman kiri. Di kanan ada tanggal dan deretan tanda tangan dalam beberapa aksara.",
+    "caption": "Wakil Jepang dan pihak Sekutu menandatangani dokumen ini di Teluk Tokyo pada 2 September 1945."
+  }
 }

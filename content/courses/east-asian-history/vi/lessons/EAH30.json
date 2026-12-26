@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Hai bức tranh gợi ý trẻ học ở đâu?",
+    "prompt": "Hai bức tranh gợi ý gì về nơi trẻ em học tập? Dùng một chi tiết từ mỗi bức và giải thích một giới hạn trong câu trả lời của em.",
     "sentenceStarters": [
-      "Một lý do là ...",
-      "Bằng chứng là ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Trong Trường làng, cậu bé ở cạnh thầy và bạn. Trong Dệt chiếu, trẻ cầm sách bên hai người lớn làm việc. Có thể trẻ học ở nhà lẫn trong lớp."
+    "example": "Ở trường, mấy học trò ngồi gần thầy, trước mặt là sách mở. Trong tranh kia, một em có sách bên hai người lớn đang làm việc. Trẻ có thể học ở trường lẫn ở nhà. Hai tranh chưa cho biết các em học thường xuyên đến đâu."
   },
   "speak": {
     "partnerTask": "Tả một chi tiết nhìn thấy và nêu hai cách giải thích. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -87,8 +87,8 @@
     "completionMessage": "Bạn đã hoàn thành Bài 30."
   },
   "visual": {
-    "alt": "Cuối thế kỷ XVIII. Kim Hong-do vẽ đời sống Joseon. Trường làng. Học trò quay lưng về thầy. Dệt chiếu. Trẻ cầm sách gần người làm việc.",
-    "caption": "Hai bức tranh cho biết gì về học tập và lao động?"
+    "alt": "Học trò có sách ngồi quanh một khoảng trống. Một em quay lưng về phía người đội mũ vuông và đưa tay lên mặt.",
+    "caption": "Trong tranh Trường làng, Kim Hong-do không vẽ tường. Hãy nhìn theo ánh mắt của những học trò."
   },
   "sources": [
     {
@@ -103,6 +103,11 @@
   ],
   "educatorNotes": [
     "Tách điều thấy khỏi suy luận. Cuốn sách gợi ý học ở nhà nhưng không chứng minh mọi trẻ em đều đến trường.",
-    "Ôn tập. Dựa vào chuyến đi của một thương nhân, học trò hoặc viên quan để mô tả một cộng đồng Đông Á vào thế kỷ XVIII. Nêu một địa điểm và hai chi tiết."
-  ]
+    "Ôn tập. Dựa vào chuyến đi của một thương nhân, học trò hoặc viên quan để mô tả một cộng đồng Đông Á vào thế kỷ XVIII. Nêu một địa điểm và hai chi tiết.",
+    "Chấp nhận nhiều cách hiểu về vai trò của đứa trẻ. Hỏi cuốn sách mở cho biết gì và điều gì vẫn chưa rõ. Tránh đoán trình độ của em."
+  ],
+  "secondVisual": {
+    "alt": "Một người lớn quay guồng, người kia cúi xuống tấm chiếu cuộn dở. Bên cạnh là một em nhỏ với cuốn sách mở.",
+    "caption": "Trong bức Dệt chiếu thuộc cùng tập tranh, Kim Hong-do đặt em nhỏ ở phía sau hai người lớn."
+  }
 }

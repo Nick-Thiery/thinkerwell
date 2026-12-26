@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Triều đình muốn biết điều gì? Hai lời khắc còn thiếu thông tin gì?",
+    "prompt": "Để tìm dấu vết chữ viết, bạn sẽ xem những nét nào trước? Giải thích lựa chọn của bạn. Bản dịch có thể cho biết thêm điều gì?",
     "sentenceStarters": [
-      "Nguồn tư liệu cho biết ...",
-      "Điều chưa rõ là ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Triều đình muốn biết Đế có làm hại mùa màng không. Hai lời khắc đưa ra hai khả năng trái ngược. Muốn biết sản lượng phải tìm thêm sổ ghi lượng hạt thu được."
+    "example": "Mình sẽ xem các nét ngắn gần giữa mảnh xương trước. Chúng tụ thành từng nhóm có vẻ thẳng hàng. Bản dịch có thể cho mình biết người viết muốn ghi lại điều gì."
   },
   "speak": {
     "partnerTask": "Gộp hai lời khắc thành một câu hỏi và nêu người muốn biết câu trả lời. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Dùng cặp lời khắc 22A và 22B trong tài liệu của Đại học Columbia. Chỉ mô tả cách tìm lời giải, tránh yêu cầu đánh giá tín ngưỡng."
-  ]
+    "Dùng cặp lời khắc 22A và 22B trong tài liệu của Đại học Columbia. Chỉ mô tả cách tìm lời giải, tránh yêu cầu đánh giá tín ngưỡng.",
+    "Chấp nhận các nhóm nét khác nhau. Hỏi vì sao một hình có vẻ được tạo ra có chủ ý. Chưa rõ nguyên nhân của từng vết nứt."
+  ],
+  "secondVisual": {
+    "alt": "Trên mảnh xương nhạt màu có những nhóm nét nhỏ xếp dọc. Một đường sẫm màu dài hơn chạy ngang phần bên phải.",
+    "caption": "Trên mảnh xương bói thời Thương này có khắc chữ. Những lời về mùa màng trong bài đọc lấy từ một nguồn khác."
+  }
 }

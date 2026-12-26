@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapa tahun 1984 dan 1987 terlalu awal jika digunakan sebagai tanggal peralihan?",
+    "prompt": "Seberapa baik foto ini menggambarkan hari biasa di pelabuhan? Gunakan dua petunjuk yang terlihat dan usulkan cara menguji pendapatmu.",
     "sentenceStarters": [
-      "Pada awalnya ...",
-      "Perubahan berikutnya terjadi ketika ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Kedua tahun itu menandai penandatanganan rencana. Tiongkok dan Inggris sepakat pada 1984 bahwa Tiongkok akan memerintah Hong Kong pada Juli 1997. Tiongkok dan Portugal menandatangani rencana Makau pada 1987, tetapi perubahan terjadi pada Desember 1999. Jeda itu memberi waktu untuk bersiap."
+    "example": "Saya melihat bendera di antara tiang layar dan perahu kecil berbaris dekat kapal besar. Mungkin barisan itu rapi karena kunjungan tersebut. Saya akan membandingkannya dengan foto pelabuhan yang sama saat tidak ada kunjungan keluarga kerajaan."
   },
   "speak": {
     "partnerTask": "Tempatkan pelabuhan di dua sisi muara dan sebutkan tahun peralihan masing-masing. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -108,6 +108,11 @@
     "Bedakan perubahan pemerintahan pada tanggal tertentu dari identitas pribadi. Batasi waktu sesuai cakupan pelajaran."
   ],
   "educatorNotes": [
-    "Buat baris barat dan timur. Pasangkan Makau dengan Portugal, 1987 dan 1999. Pasangkan Hong Kong dengan Inggris, 1984 dan 1997. Sewa 99 tahun mencakup New Territories, hanya sebagian Hong Kong."
-  ]
+    "Buat baris barat dan timur. Pasangkan Makau dengan Portugal, 1987 dan 1999. Pasangkan Hong Kong dengan Inggris, 1984 dan 1997. Sewa 99 tahun mencakup New Territories, hanya sebagian Hong Kong.",
+    "Terima bukti kegiatan sehari-hari maupun acara khusus. Fotografer memilih sudut pandang. Biarkan terbuka apa pendapat orang di perahu tentang kunjungan itu."
+  ],
+  "secondVisual": {
+    "alt": "Perahu kecil berbaris di pelabuhan dekat kapal bertiang tinggi. Bendera tergantung di antara tiang layar. Di seberang air tampak perbukitan.",
+    "caption": "John Thomson memotret pelabuhan Hong Kong saat kunjungan Adipati Edinburgh, seorang pangeran Inggris, pada 1869."
+  }
 }

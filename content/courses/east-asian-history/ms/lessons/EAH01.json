@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimanakah kampung Jōmon boleh bertahan sepanjang tahun tanpa ladang?",
+    "prompt": "Semasa mengutip kacang, adakah kamu akan membawa bekas ini atau meninggalkannya di rumah? Gunakan satu ciri bekas dan terangkan perkara yang masih perlu kamu ketahui.",
     "sentenceStarters": [
-      "Petunjuk pertama ialah ...",
-      "Ini menunjukkan bahawa ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Teluk dan hutan menyediakan makanan. Orang boleh menangkap ikan dan mengumpulkan kacang pada musim berbeza. Mereka boleh menukar makanan sambil terus tinggal di kampung yang sama."
+    "example": "Saya akan meninggalkannya di rumah. Bekas tinggi ini mungkin boleh memuatkan banyak kacang, tetapi bibirnya yang timbul kelihatan mudah rosak dalam perjalanan. Saya ingin tahu beratnya."
   },
   "speak": {
     "partnerTask": "Lukiskan dua sungai dan dua laut. Terangkan arah dari China ke kepulauan Jepun. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Letakkan utara di atas dan Sungai Kuning di atas Yangtze. Tandakan Laut Kuning di barat Korea dan Laut China Timur di selatannya. Contoh makanan menggambarkan corak umum."
-  ]
+    "Letakkan utara di atas dan Sungai Kuning di atas Yangtze. Tandakan Laut Kuning di barat Korea dan Laut China Timur di selatannya. Contoh makanan menggambarkan corak umum.",
+    "Terima kedua-dua pilihan yang disokong bukti. Andaian tentang kegunaan bekas hanya memberi sedikit petunjuk tentang isinya dahulu."
+  ],
+  "secondVisual": {
+    "alt": "Bekas tanah liat berwarna perang ini tinggi dan menirus ke bawah. Corak zigzag halus memenuhi sisinya. Jalur timbul yang tebal melengkung di sekeliling bibir bekas.",
+    "caption": "Bekas Jōmon dari Jepun ini hampir 70 cm tinggi. Tukang tembikar membentuknya dengan menyusun gulungan tanah liat."
+  }
 }

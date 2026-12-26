@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Apakah yang ingin diketahui istana? Apakah yang tidak disebut kedua-dua tulisan?",
+    "prompt": "Tanda manakah yang akan kamu teliti dahulu untuk mencari kesan tulisan? Terangkan pilihan kamu. Apakah maklumat tambahan yang mungkin diberikan oleh terjemahan?",
     "sentenceStarters": [
-      "Sumber ini memberitahu kita ...",
-      "Kita masih belum tahu ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Istana ingin tahu adakah Di merosakkan tuaian. Dua kenyataan memberi jawapan berlawanan. Untuk mengetahui jumlah hasil tuaian, kita perlu bukti lain seperti senarai bijirin yang masuk gudang."
+    "example": "Saya akan bermula dengan goresan pendek berhampiran bahagian tengah. Goresan itu membentuk kumpulan yang kelihatan sebaris. Terjemahan mungkin menunjukkan perkara yang ingin dicatat oleh penulis."
   },
   "speak": {
     "partnerTask": "Ubah dua kenyataan itu menjadi satu soalan. Siapakah yang ingin tahu jawapannya? Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Gunakan pasangan kenyataan 22A dan 22B dalam bacaan Columbia. Bincangkan cara istana mencari jawapan tanpa meminta murid menilai kepercayaan."
-  ]
+    "Gunakan pasangan kenyataan 22A dan 22B dalam bacaan Columbia. Bincangkan cara istana mencari jawapan tanpa meminta murid menilai kepercayaan.",
+    "Terima pilihan kumpulan tanda yang berbeza. Tanya mengapa sesuatu corak kelihatan sengaja dibuat. Punca setiap rekahan belum pasti."
+  ],
+  "secondVisual": {
+    "alt": "Beberapa kumpulan goresan kecil tersusun menegak pada tulang pucat. Garisan gelap yang lebih panjang merentasi permukaan di sebelah kanan.",
+    "caption": "Tulang ramalan Shang ini mempunyai tulisan yang diukir. Kenyataan tentang tuaian dalam bacaan berasal daripada sumber lain."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Bagaimana desa Jōmon bisa bertahan sepanjang tahun tanpa ladang?",
+    "prompt": "Saat mengumpulkan kacang, apakah kamu akan membawa wadah ini atau meninggalkannya di rumah? Gunakan satu cirinya dan jelaskan apa yang masih perlu kamu ketahui.",
     "sentenceStarters": [
-      "Petunjuk pertama adalah ...",
-      "Ini menunjukkan bahwa ..."
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
     ],
-    "example": "Teluk dan hutan menyediakan makanan. Orang bisa menangkap ikan dan mengumpulkan kacang pada musim berbeda. Mereka bisa berganti makanan sambil tetap tinggal di desa yang sama."
+    "example": "Aku akan meninggalkannya di rumah. Wadah tinggi ini mungkin muat banyak, tetapi bibirnya yang menonjol tampak mudah rusak di perjalanan. Aku ingin tahu beratnya."
   },
   "speak": {
     "partnerTask": "Gambarlah dua sungai dan dua laut. Jelaskan arah dari Tiongkok ke kepulauan Jepang. Tanyakan kepada temanmu bukti mana yang paling mendukung penjelasanmu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Letakkan utara di atas dan Sungai Kuning di atas Yangtze. Tandai Laut Kuning di barat Korea dan Laut Tiongkok Timur di selatannya. Contoh makanan menggambarkan pola umum."
-  ]
+    "Letakkan utara di atas dan Sungai Kuning di atas Yangtze. Tandai Laut Kuning di barat Korea dan Laut Tiongkok Timur di selatannya. Contoh makanan menggambarkan pola umum.",
+    "Terima kedua pilihan jika didukung bukti. Dugaan tentang kegunaan wadah hanya memberi sedikit petunjuk tentang isinya dahulu."
+  ],
+  "secondVisual": {
+    "alt": "Wadah tanah liat cokelat ini tinggi dan menyempit ke bawah. Sisinya berpola zig-zag halus. Tonjolan tebal melengkung di sekeliling bibirnya.",
+    "caption": "Wadah Jōmon dari Jepang ini tingginya hampir 70 cm. Perajin menyusun gulungan tanah liat untuk membentuknya."
+  }
 }

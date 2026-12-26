@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "What can a signed document prove about the end of the war? What other evidence could help explain the decision?",
+    "prompt": "What might a historian learn from the way the two pages are laid out? Point to two details. What question about the decision remains open?",
     "sentenceStarters": [
-      "One reason was ...",
-      "The evidence for this is ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "The page shows that Japan signed the surrender on a ship in Tokyo Bay in September. The radio address had already told listeners in August that the war would end. I would check the notes from meetings in August to see how the leaders spoke about the bombs and the Soviet attack."
+    "example": "The left page has blocks of text. The right has many signatures, so several people took part in the formal agreement. I would need meeting notes to find out why each leader agreed. The number of signatures alone cannot settle that question. A person signing for a government may have carried out a decision that other people made earlier."
   },
   "speak": {
     "partnerTask": "Give one fact about the order of events and one question about why they happened. Ask a partner which detail best supports your account.",
@@ -112,8 +112,8 @@
   },
   "sources": [
     {
-      "label": "Hill Air Force Base · Fire bomb raids",
-      "url": "https://www.hill.af.mil/About-Us/Fact-Sheets/Display/Article/196201/fire-bomb-raids/"
+      "label": "National WWII Museum · Iwo Jima timeline, Tokyo raid of 9–10 March 1945",
+      "url": "https://www.nationalww2museum.org/war/topics/battle-iwo-jima"
     },
     {
       "label": "National WWII Museum · Japan’s surrender, part I",
@@ -133,9 +133,28 @@
   ],
   "educatorNotes": [
     "Read the dates in local time. Distinguish the Soviet declaration in Moscow on 8 August from the offensive in East Asia on 9 August. Compare the interpretations by Richard Frank and Tsuyoshi Hasegawa.",
-    "Unit review. Reconstruct how the war expanded in 1931, 1937 and 1941. Locate one event at each stage and describe a documented effect on civilians."
+    "Unit review. Reconstruct how the war expanded in 1931, 1937 and 1941. Locate one event at each stage and describe a documented effect on civilians.",
+    "Learners can compare the layout without reading small print. Accept claims about written terms or several signers. The pages cannot settle which events mattered most in August."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Two pages side by side. A heading and paragraphs fill the left page. The right page has dates and rows of signatures in different scripts.",
+    "alt": "Two pages side by side. A heading and paragraphs fill the left page. The right page has dates and rows of signatures in different scripts.",
+    "caption": "Representatives of Japan and the Allied powers signed these pages in Tokyo Bay on 2 September 1945.",
+    "src": "visuals/EAH45-source.jpg",
+    "credit": {
+      "title": "Instrument of Surrender",
+      "creator": "United States War Department",
+      "created": "2 September 1945",
+      "institution": "US National Archives, Records of the US Joint Chiefs of Staff, Record Group 218, 1752336",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Instrument_of_surrender_Japan.jpg",
+      "licence": "Public domain (US government work)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1850 × 1330 pixel JPEG for offline study."
+    }
+  }
 }

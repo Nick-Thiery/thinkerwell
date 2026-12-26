@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Quy định về nơi ở của lãnh chúa giúp hai người làm việc trong thị trấn nhỏ ra sao?",
+    "prompt": "Điểm dừng như thế này có thể tạo ra công việc gì? Dùng hai chi tiết trong tranh và nêu một thông tin em muốn kiểm tra trong sổ thu chi của quán trọ.",
     "sentenceStarters": [
-      "Manh mối đầu tiên là ...",
-      "Điều này cho thấy ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Lãnh chúa đi lại cùng nhiều người. Mỗi lần họ dừng chân, chủ quán trọ có thể bán cơm và người khuân hành lý có thể nhận việc."
+    "example": "Mấy người đàn ông chờ bên cổng. Chồng nón gợi ý một đoàn người sắp lên đường. Có thể ai đó đã dọn bữa sáng cho họ. Em sẽ xem sổ để biết quán có thu tiền ăn không."
   },
   "speak": {
     "partnerTask": "Tả chuyến đi từ Kyoto tới Edo, có chỗ ăn và chỗ nghỉ. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Vẽ Kyoto ở tây, Edo ở đông và thêm mũi tên đường về. Chấp nhận đầu bếp và chủ quán nếu phân biệt được nhiệm vụ."
-  ]
+    "Vẽ Kyoto ở tây, Edo ở đông và thêm mũi tên đường về. Chấp nhận đầu bếp và chủ quán nếu phân biệt được nhiệm vụ.",
+    "Hỏi việc nào nhìn thấy, việc nào do suy đoán. Nhóm người ở cổng chưa cho biết ai kiếm được bao nhiêu tiền."
+  ],
+  "secondVisual": {
+    "alt": "Nhiều người đàn ông tụ họp dưới đèn lồng ở cổng. Gần lối vào có một chồng nón rộng vành. Họa tiết xanh lớn lặp lại trên vải trắng.",
+    "caption": "Trong tranh in của Hiroshige, đoàn tùy tùng của một lãnh chúa chuẩn bị rời quán trọ ở Seki trên đường Tokaido."
+  }
 }

@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Vì sao tuyến biển xa hơn có thể làm căn cứ thiếu nhiên liệu dù mỗi tàu chở bằng nhau?",
+    "prompt": "Thủy thủ có thể dùng khoảng trống trên boong để làm gì? Hãy so sánh hai đầu tàu. Bạn cần nhìn từ góc khác để kiểm tra điều gì?",
     "sentenceStarters": [
-      "Lúc đầu ...",
-      "Thay đổi tiếp theo diễn ra khi ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Tàu đi tuyến xa mất nhiều ngày đến căn cứ rồi quay về. Mỗi tháng tàu đi được ít chuyến hơn. Nếu căn cứ dùng nhiên liệu hằng ngày, chuyến trước có thể hết hàng trước khi chuyến sau tới."
+    "example": "Máy bay đỗ sát nhau ở một đầu. Khoảng trống ở đầu kia có thể giúp thủy thủ di chuyển máy bay. Ảnh chụp từ trên cao sẽ giúp em ước lượng khoảng trống ấy rộng bao nhiêu."
   },
   "speak": {
     "partnerTask": "Sắp xếp việc Singapore thất thủ, trận Midway và giao tranh ở Okinawa theo thời gian. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -108,6 +108,11 @@
     "Tập trung vào địa lý và vận tải. Không yêu cầu học sinh lập kế hoạch tấn công hay diễn lại trận đánh."
   ],
   "educatorNotes": [
-    "Đánh dấu Hawaii, Malaya, Singapore, Midway và Okinawa trên bản đồ. So sánh hai ngày địa phương trong tháng 12. Hai ngày khác nhau không có nghĩa hai cuộc tấn công cách nhau tròn một ngày."
-  ]
+    "Đánh dấu Hawaii, Malaya, Singapore, Midway và Okinawa trên bản đồ. So sánh hai ngày địa phương trong tháng 12. Hai ngày khác nhau không có nghĩa hai cuộc tấn công cách nhau tròn một ngày.",
+    "Chấp nhận các cách dùng khác nếu học sinh chỉ ra chi tiết nhìn thấy. Góc nhìn bên cạnh che khuất một phần boong. Đây là tàu Mỹ. Bốn tàu sân bay bị đánh chìm trong bài đọc là của Nhật."
+  ],
+  "secondVisual": {
+    "alt": "Nhìn từ bên cạnh, con tàu dài có boong phẳng. Máy bay đỗ sát nhau ở bên phải. Bên trái có nhiều khoảng trống hơn.",
+    "caption": "Hải quân Mỹ chụp tàu sân bay Yorktown trên biển trong trận Midway ngày 4 tháng 6 năm 1942."
+  }
 }

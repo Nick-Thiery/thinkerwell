@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Masalah apakah yang ingin diatasi Sejong? Bagaimanakah hurufnya membantu?",
+    "prompt": "Bagaimanakah susun atur halaman membantu pembaca mencari contoh Hangul? Gunakan dua butiran dan nyatakan satu perkara tentang pembaca yang tidak dapat kita ketahui daripada halaman ini.",
     "sentenceStarters": [
-      "Sumber ini memberitahu kita ...",
-      "Kita masih belum tahu ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Ramai orang boleh berbahasa Korea tetapi sukar menulis dengan aksara istana. Sejong ingin mereka mudah menuliskan idea sendiri. Huruf Hangul mewakili bunyi dan boleh disusun menjadi blok seperti han."
+    "example": "Garisan tebal jelas kelihatan antara goresan halus. Bulatan dan sudut membentuk blok yang dapat saya kenal pasti dalam lajur lain. Saya tidak tahu berapa lama seseorang mengambil masa untuk belajar membacanya."
   },
   "speak": {
     "partnerTask": "Tunjukkan atau terangkan kedudukan tiga bunyi dalam han. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Ketukkan dua suku kata Han dan gul. Terima penjelasan lisan bila peranti tidak memaparkan huruf Korea. Pendahuluan diringkas dengan kata sendiri."
-  ]
+    "Ketukkan dua suku kata Han dan gul. Terima penjelasan lisan bila peranti tidak memaparkan huruf Korea. Pendahuluan diringkas dengan kata sendiri.",
+    "Terima perbandingan ketebalan garisan, bentuk atau jarak. Ini ialah salinan cetakan semula. Murid tidak perlu menterjemahkannya."
+  ],
+  "secondVisual": {
+    "alt": "Dua halaman mempunyai lajur sempit. Blok tebal berbentuk bulatan, garisan dan sudut terselit antara goresan halus yang melengkung.",
+    "caption": "Halaman ini memaparkan Hangul bersama aksara Cina. Buku Raja Sejong terbit pada tahun 1446. Salinan ini dicetak pada tahun 1946."
+  }
 }

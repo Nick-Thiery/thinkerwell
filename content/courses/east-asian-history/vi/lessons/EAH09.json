@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Làm ruộng và đắp mộ cần hợp tác ra sao?",
+    "prompt": "Chiến binh này có thể để lại ấn tượng gì cho người đến thăm mộ? Hãy dựa vào một chi tiết nhìn thấy được. Người khác có thể hiểu khác ra sao?",
     "sentenceStarters": [
-      "Lúc đầu ...",
-      "Thay đổi tiếp theo diễn ra khi ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Nông dân cùng bàn cách chia nước cho từng thửa. Thợ đắp mộ theo một kế hoạch để giữ đúng hình. Một công việc tạo thức ăn, công việc kia phục vụ việc chôn cất thủ lĩnh."
+    "example": "Những hàng đinh trên mũ giáp khiến mình nghĩ đến sức mạnh. Người khác có thể thấy vẻ bình thản qua đôi mắt hẹp. Ở đây ta không có lời kể của người đến thăm."
   },
   "speak": {
     "partnerTask": "Tả hai hình vẽ và nêu một việc cần lên kế hoạch ở mỗi nơi. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Chấp nhận hình nhà và ruộng cùng hình nhìn xuống gò mộ. Hỏi vì sao gò lớn cần nhiều công. Không gán tên một vị vua cho mộ cụ thể."
-  ]
+    "Chấp nhận hình nhà và ruộng cùng hình nhìn xuống gò mộ. Hỏi vì sao gò lớn cần nhiều công. Không gán tên một vị vua cho mộ cụ thể.",
+    "Mời học sinh nêu hai cách hiểu về cùng một chi tiết. Vai trò của tượng chiến binh tại mộ và danh tính người được chôn là hai vấn đề riêng."
+  ],
+  "secondVisual": {
+    "alt": "Trên khuôn mặt bằng đất nung, mắt và miệng là những khe hẹp. Các chấm nổi xếp thành hàng trên mũ giáp. Những đường kẻ ô chạy ngang ngực.",
+    "caption": "Ở Nhật Bản thế kỷ VI, người ta đặt những tượng đất nung gọi là haniwa trên gò mộ. Tượng này thể hiện một chiến binh."
+  }
 }

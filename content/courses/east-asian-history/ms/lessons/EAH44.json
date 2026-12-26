@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Mengapakah laluan laut lebih panjang boleh membuat pangkalan kekurangan bahan api walaupun muatan setiap kapal sama?",
+    "prompt": "Bagaimanakah anak kapal mungkin menggunakan ruang di atas dek? Bandingkan kedua-dua hujung kapal. Apakah yang perlu dilihat dari sudut lain untuk memastikannya?",
     "sentenceStarters": [
-      "Pada mulanya ...",
-      "Perubahan seterusnya berlaku apabila ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Kapal dengan laluan lebih panjang perlu lebih banyak hari untuk pergi ke pangkalan dan kembali. Dalam sebulan jumlah perjalanannya lebih sedikit berbanding kapal dengan laluan pendek. Jika pangkalan menggunakan bahan api setiap hari, bekalan pertama mungkin habis sebelum penghantaran baharu tiba."
+    "example": "Pesawat tersusun rapat di satu hujung. Ruang kosong di hujung yang satu lagi mungkin memudahkan anak kapal mengalihkan pesawat. Foto dari atas akan membantu saya menilai luas ruang itu."
   },
   "speak": {
     "partnerTask": "Susun mengikut urutan masa kejatuhan Singapura, Pertempuran Midway dan pertempuran di Okinawa. Tanya rakan kamu butiran mana yang paling menyokong penjelasan kamu.",
@@ -108,6 +108,11 @@
     "Tumpukan perbincangan pada geografi dan pengangkutan. Jangan meminta murid merancang serangan atau melakonkan pertempuran."
   ],
   "educatorNotes": [
-    "Tandakan Hawaii, Tanah Melayu, Singapura, Midway dan Okinawa pada peta Pasifik. Bandingkan tarikh setempat pada Disember. Perbezaan tarikh tidak bermaksud pendaratan berlaku sehari penuh selepas serangan udara."
-  ]
+    "Tandakan Hawaii, Tanah Melayu, Singapura, Midway dan Okinawa pada peta Pasifik. Bandingkan tarikh setempat pada Disember. Perbezaan tarikh tidak bermaksud pendaratan berlaku sehari penuh selepas serangan udara.",
+    "Terima pelbagai cadangan kegunaan ruang kosong jika murid merujuk butiran yang kelihatan. Sebahagian dek terlindung dari sisi. Kapal ini milik AS. Empat kapal pengangkut pesawat yang tenggelam dalam bacaan itu milik Jepun."
+  ],
+  "secondVisual": {
+    "alt": "Sebuah kapal panjang dengan dek rata dilihat dari sisi. Pesawat tersusun rapat di sebelah kanan. Ruang kosong lebih luas di sebelah kiri.",
+    "caption": "Tentera Laut AS merakam foto kapal pengangkut pesawat Yorktown di laut semasa Pertempuran Midway pada 4 Jun 1942."
+  }
 }

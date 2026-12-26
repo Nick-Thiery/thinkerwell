@@ -67,12 +67,12 @@
     ]
   },
   "write": {
-    "prompt": "Vì sao làng Jōmon có thể sống qua nhiều mùa mà không cần ruộng?",
+    "prompt": "Khi đi nhặt hạt, bạn sẽ mang bình theo hay để ở nhà? Dựa vào một đặc điểm của bình để giải thích. Bạn cần biết thêm điều gì?",
     "sentenceStarters": [
-      "Manh mối đầu tiên là ...",
-      "Điều này cho thấy ..."
+      "Một chi tiết mình nhận thấy là ...",
+      "Một cách hiểu khác là ..."
     ],
-    "example": "Vịnh có cá, rừng có hạt. Khi một loại thức ăn ít đi, người dân tìm loại khác. Họ có thể sống quanh năm ở cùng một nơi."
+    "example": "Mình sẽ để bình ở nhà. Bình cao có lẽ đựng được nhiều hạt, nhưng phần miệng nhô lên trông dễ bị hỏng khi đi đường. Mình muốn biết bình nặng bao nhiêu."
   },
   "speak": {
     "partnerTask": "Vẽ hai sông và hai biển rồi tả đường từ Trung Quốc đến Nhật Bản. Hỏi một bạn xem chi tiết nào củng cố lời giải thích của bạn nhất.",
@@ -102,6 +102,11 @@
     }
   ],
   "educatorNotes": [
-    "Đặt hướng bắc ở trên, Hoàng Hà trên Trường Giang. Ghi Hoàng Hải ở phía tây bán đảo, biển Hoa Đông ở phía nam. Vùng trồng trọt không có ranh giới cố định."
-  ]
+    "Đặt hướng bắc ở trên, Hoàng Hà trên Trường Giang. Ghi Hoàng Hải ở phía tây bán đảo, biển Hoa Đông ở phía nam. Vùng trồng trọt không có ranh giới cố định.",
+    "Chấp nhận cả hai lựa chọn nếu có bằng chứng. Việc đoán công dụng của bình cho biết rất ít về thứ người xưa thực sự đựng trong đó."
+  ],
+  "secondVisual": {
+    "alt": "Chiếc bình nâu cao, thuôn dần về đáy. Những đường gấp khúc nhỏ phủ khắp thân. Các gờ dày uốn quanh miệng bình.",
+    "caption": "Chiếc bình thời Jōmon ở Nhật Bản cao gần 70 cm. Thợ gốm xếp từng vòng đất sét để tạo dáng bình."
+  }
 }

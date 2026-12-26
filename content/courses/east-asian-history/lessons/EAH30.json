@@ -79,14 +79,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "What do the two paintings together suggest about places for study in Joseon?",
+    "prompt": "What might the two pictures suggest about where children learnt? Use a detail from each and explain one limit of your answer.",
     "sentenceStarters": [
-      "One reason was ...",
-      "The evidence for this is ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "In A Village School a boy sits near a teacher and a group of pupils. In Weaving a Mat a child has a book while two adults work beside him. The two scenes suggest that children could study at home as well as in a room with a teacher."
+    "example": "In the school, several pupils sit with open books near a teacher. In the other scene, a child has a book beside two adults at work. Children might study at school and at home. Two paintings cannot tell us how often they did so. A household record of money spent on books or a pupil’s diary might help me test that idea."
   },
   "speak": {
     "partnerTask": "Describe one visible detail and offer two possible reasons for it. Ask a partner which detail best supports your account.",
@@ -103,12 +103,21 @@
     "completionMessage": "You finished Lesson 30."
   },
   "visual": {
-    "type": "diagram",
-    "description": "Late 1700s. Kim Hong-do drew scenes of Joseon life. A Village School. A pupil turns away from the teacher. Weaving a Mat. A child holds a book near adults at work.",
-    "alt": "Late 1700s. Kim Hong-do drew scenes of Joseon life. A Village School. A pupil turns away from the teacher. Weaving a Mat. A child holds a book near adults at work.",
-    "caption": "What can we learn about study and work by looking at two paintings together?",
-    "src": "visuals/EAH30.svg",
-    "credit": null
+    "type": "photo",
+    "description": "Pupils sit around an open space with books. One turns away from a man in a square cap and lifts a hand to his face.",
+    "alt": "Pupils sit around an open space with books. One turns away from a man in a square cap and lifts a hand to his face.",
+    "caption": "In A Village School, Kim Hong-do leaves the walls out of the picture. Follow the pupils’ eyes.",
+    "src": "visuals/EAH30-school.jpg",
+    "credit": {
+      "title": "A Village School, from the Album of Genre Paintings",
+      "creator": "Kim Hong-do",
+      "created": "Joseon dynasty, late 1700s",
+      "institution": "National Museum of Korea, Bongwan 6504-23, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danwon_Seodang.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1193 × 1400 pixel JPEG for offline study."
+    }
   },
   "sources": [
     {
@@ -127,9 +136,28 @@
   "sensitiveNotes": [],
   "educatorNotes": [
     "Ask learners to separate what they see from what they infer. Accept reading at home as a likely interpretation of the book. Avoid assuming every child attended school.",
-    "Unit review. Use the journeys of a merchant, a student or an official to describe one East Asian community in the 1700s. Include a place and two details."
+    "Unit review. Use the journeys of a merchant, a student or an official to describe one East Asian community in the 1700s. Include a place and two details.",
+    "Accept different readings of the child’s role. Ask what the open book shows and what it leaves uncertain. Avoid guessing the child’s skill."
   ],
   "changes": [
-    "Original Thinkerwell East Asian History lesson."
-  ]
+    "Original Thinkerwell East Asian History lesson.",
+    "Added credited primary evidence and an interpretation task with an example and teaching notes."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "One adult works at a wheel and another leans over a partly rolled mat. A child sits beside them with an open book.",
+    "alt": "One adult works at a wheel and another leans over a partly rolled mat. A child sits beside them with an open book.",
+    "caption": "In Weaving a Mat, from the same album, Kim Hong-do puts the child behind the two adults.",
+    "src": "visuals/EAH30-mat.jpg",
+    "credit": {
+      "title": "Weaving a Mat, from the Album of Genre Paintings",
+      "creator": "Kim Hong-do",
+      "created": "Joseon dynasty, late 1700s",
+      "institution": "National Museum of Korea, Bongwan 6504-13, via Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danwon_Jarijjagi.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Full frame, served as a 1184 × 1400 pixel JPEG for offline study."
+    }
+  }
 }
