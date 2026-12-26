@@ -1,6 +1,6 @@
 {
   "title": {
-    "source": "A vote scratched into pottery"
+    "source": "Citizenship and democracy in Athens"
   },
   "essentialQuestion": {
     "source": "Whose voices counted in the democracy of ancient Athens?"
@@ -9,7 +9,7 @@
     "source": "Use an inscribed potsherd to explain a democratic decision and identify people excluded from it."
   },
   "evidence.question": {
-    "source": "Does the name tell us who cast the vote or who the vote concerned?"
+    "source": "Whose name is on the shard, and what can we tell about the person who wrote it?"
   },
   "evidence.cards.0.title": {
     "source": "Ostrakon bearing the name of Themistocles"
@@ -21,16 +21,19 @@
     "source": "A name was scratched into a piece of used pottery."
   },
   "evidence.cards.0.sources.0.details.1": {
-    "source": "The shard does not give a written argument for the vote."
+    "source": "The shard gives no reason for the choice of name."
+  },
+  "evidence.context": {
+    "source": "In fifth-century BCE Athens, adult male citizens voted directly on public decisions. They could also vote to send a prominent citizen away for ten years. Women, enslaved people and resident foreigners had no vote in the assembly."
   },
   "read.sections.0.heading": {
     "source": "Who could cast this piece of pottery?"
   },
   "read.sections.0.text": {
-    "source": "Someone scratched a man's name into a broken piece of pottery in Athens. The shard bears the name of Themistocles, a prominent Athenian. Cheap pieces of broken pots were easy to find, and a name could turn one into a ballot. This kind of shard is called an ostrakon. In the fifth century BCE, Athenian citizens sometimes used these pieces in a special vote called ostracism. When an ostracism took place, a citizen could name a man he wanted to send away from Athens for ten years. Counting the names helped decide who would leave. The name on this shard belongs to the person the vote concerned. It gives us no certain name for the voter, and it does not contain a reason for his choice."
+    "source": "Someone scratched a man's name into a broken piece of pottery in Athens. The shard bears the name of Themistocles, a prominent Athenian. Cheap pieces of broken pots were easy to find, and a name could turn one into a ballot. This kind of shard is called an ostrakon. In the fifth century BCE, Athenian citizens sometimes used these pieces in a special vote called ostracism. When an ostracism took place, a citizen could name a man he wanted to send away from Athens for ten years. Counting the names helped decide who would leave. This shard names a man who could have faced exile. It leaves open who wrote his name, why they chose him and whether anyone cast the ballot."
   },
   "read.sections.0.simpler": {
-    "source": "Someone scratched the name Themistocles into a piece of pottery. It came from Athens. This ballot is called an ostrakon. A citizen used it in a vote called ostracism. Such a vote could send a man away for ten years. People counted the names on the pieces. We know whose name appears here. We do not know who wrote it. Why did that person choose him? The ballot cannot say."
+    "source": "Someone scratched the name Themistocles into a piece of pottery. It came from Athens. This ballot is called an ostrakon. A citizen could use it in a vote called ostracism. Such a vote could send a man away for ten years. People counted the names on the pieces. We know whose name appears here. We do not know who wrote it. Was this piece ever used to vote? We cannot tell."
   },
   "read.sections.1.heading": {
     "source": "A meeting with people missing"
@@ -42,9 +45,9 @@
     "source": "In Athens, male citizens met to debate and vote. Their meeting was called an assembly. Many people worked in the city but could not vote. Women could not vote. Neither could enslaved people or residents from other cities. Their work still mattered to Athens. One ballot shows us how a vote worked. What did people outside the assembly think? We need other clues to find out."
   },
   "read.glossary.0.word": {
+    "source": "ostrakon",
     "flag": true,
-    "note": "\"ostrakon\" is written by sound as អូស្ត្រាកុន; check the spelling.",
-    "source": "ostrakon"
+    "note": "\"ostrakon\" is written by sound as អូស្ត្រាកុន; check the spelling."
   },
   "read.glossary.0.definition": {
     "source": "A broken piece of pottery used as a ballot in an Athenian ostracism vote."
@@ -71,9 +74,9 @@
     "source": "Voting rights in Athens depended on citizenship and gender."
   },
   "read.glossary.3.word": {
+    "source": "ostracism",
     "flag": true,
-    "note": "\"ostracism\" is ការបោះឆ្នោតនិរទេស (exile vote); check it reads naturally.",
-    "source": "ostracism"
+    "note": "\"ostracism\" is ការបោះឆ្នោតនិរទេស (exile vote); check it reads naturally."
   },
   "read.glossary.3.definition": {
     "source": "An Athenian vote that could send someone away for ten years."
@@ -85,13 +88,13 @@
     "source": "Write a label explaining what this object tells us about participation in Athens. Identify one group the ballot cannot represent."
   },
   "write.sentenceStarters.0": {
-    "source": "One detail that supports my answer is ..."
+    "source": "A detail I noticed is ..."
   },
   "write.sentenceStarters.1": {
-    "source": "That matters because ..."
+    "source": "Another possible reading is ..."
   },
   "write.example": {
-    "source": "This broken piece of pottery could serve as a vote to send Themistocles away. It shows that some citizens could act directly on a public matter. It cannot represent all residents. Women in Athens, for example, did not vote in the assembly. I know the name on the shard. I do not know the name of the person who used it, or why he chose that name."
+    "source": "This broken piece of pottery could serve as a vote to send Themistocles away. It shows that some citizens could act directly on a public matter. It cannot represent all residents. Women in Athens, for example, did not vote in the assembly. I know the name on the shard. I cannot tell who wrote the name or whether anyone cast this ballot."
   },
   "speak.partnerTask": {
     "source": "Explain why counting many ostraka and studying one ostrakon answer different questions. Ask your partner which detail they would use."
@@ -119,6 +122,9 @@
   },
   "sources.2.label": {
     "source": "University of California, Berkeley: how ostracism worked"
+  },
+  "sources.3.label": {
+    "source": "American School of Classical Studies at Athens · The north slope of the Acropolis, Hesperia, p. 243"
   },
   "educatorNotes.0": {
     "source": "Use a fictional proposal about a communal garden to explain participation. Keep names of classmates off all ballots. Make clear that ostraka were used for a particular vote, not for all decisions."

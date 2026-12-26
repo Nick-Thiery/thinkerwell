@@ -1,6 +1,6 @@
 # World history in ภาษาไทย
 
-The 40 lessons and eight section checks are AI-authored localisations. Native-speaker classroom review is pending. The standard and simpler readings use the same historical example and offer different reading lengths. Retain qualifications about the limits of a historical source when editing either version.
+The 60 lessons and twelve section checks are AI-authored localisations. Native-speaker classroom review is pending. The standard and simpler readings use the same historical example and offer different reading lengths. Retain qualifications about the limits of a historical source when editing either version.
 
 Use **คุณ** to address the learner and **ฉัน** in first-person learning prompts. Reuse the course labels and accepted forms in the glossary when revising an activity. The source image itself, accession identifiers, photographer credits and licences stay with the original source. Image descriptions for screen readers, captions and diagram labels are localised.
 

@@ -1,9 +1,9 @@
 {
-  "title": "Sebuah pesan Romawi pada keping perak",
+  "title": "Roma dari republik menjadi kekaisaran",
   "essentialQuestion": "Bagaimana sebuah koin membantu seorang pemimpin menyebarkan citranya?",
   "learningGoal": "Baca sebuah koin sebagai pesan tentang kekuasaan dan bedakan pesan penguasa dari pendapat masyarakat.",
   "evidence": {
-    "question": "Bagaimana gambar pada kedua sisi koin menyampaikan satu pesan?",
+    "question": "Bagaimana sebuah koin membantu seorang pemimpin menyebarkan citranya?",
     "cards": [
       {
         "title": "Denarius perak bergambar Oktavianus",
@@ -17,7 +17,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Perang saudara memberi panglima Romawi pengaruh politik yang besar. Octavianus mengalahkan para pesaingnya dan mendapat gelar Augustus pada 27 SM. Senat dan jabatan lama bertahan, tetapi kendali atas tentara memberi satu penguasa kekuasaan jangka panjang."
   },
   "read": {
     "sections": [
@@ -64,7 +65,7 @@
     ]
   },
   "write": {
-    "prompt": "Jelaskan bagaimana koin membantu Oktavianus. Mengapa koin hanya memberi sedikit bukti tentang pendapat orang lain?",
+    "prompt": "Jelaskan bagaimana Octavianus memakai kemenangan militer untuk memperkuat kekuasaan. Sebutkan satu batas koin sebagai bukti dukungan rakyat.",
     "sentenceStarters": [
       "Satu rincian yang mendukung jawabanku adalah ...",
       "Hal itu penting karena ..."
@@ -84,8 +85,8 @@
     "completionMessage": "Kamu sudah menyelesaikan Pelajaran 12."
   },
   "visual": {
-    "alt": "Sekeping uang perak kecil bergambar wajah seorang laki-laki dari samping, menghadap ke kanan.",
-    "caption": "Uang perak yang diterbitkan untuk Oktavianus menyebarkan potretnya dari tangan ke tangan. Orang menjumpai lambang kekuasaan politik saat bertransaksi sehari-hari."
+    "alt": "Garis waktu · 44 SM — Caesar terbunuh. · 31 SM — Octavianus menang di Actium. · 27 SM — Octavianus mendapat gelar Augustus.",
+    "caption": "Tanggal disusun berurutan. Jarak tidak menunjukkan lamanya waktu."
   },
   "sources": [
     {
@@ -93,9 +94,16 @@
     },
     {
       "label": "OpenStax — Republik Romawi"
+    },
+    {
+      "label": "The Met · Roma dan Mesir setelah Pertempuran Actium"
     }
   ],
   "educatorNotes": [
     "Orang dapat menggunakan mata uang apa pun pandangan politiknya. Bedakan kemenangan Oktavianus dari pemberian gelar Augustus yang terjadi kemudian."
-  ]
+  ],
+  "secondVisual": {
+    "alt": "Sekeping uang perak kecil bergambar wajah seorang laki-laki dari samping, menghadap ke kanan.",
+    "caption": "Uang perak yang diterbitkan untuk Oktavianus menyebarkan potretnya dari tangan ke tangan. Orang menjumpai lambang kekuasaan politik saat bertransaksi sehari-hari."
+  }
 }

@@ -1,9 +1,9 @@
 {
-  "title": "Haiti menyatakan kemerdekaan",
+  "title": "Revolusi Haiti dan kemerdekaan",
   "essentialQuestion": "Mengapa kemerdekaan penting bagi orang yang pernah diperbudak di Saint-Domingue?",
   "learningGoal": "Gunakan deklarasi dan urutan waktu untuk menjelaskan cara penduduk Saint-Domingue memperjuangkan kemerdekaan.",
   "evidence": {
-    "question": "Keputusan siapa yang dicatat dalam pernyataan tercetak ini?",
+    "question": "Mengapa kemerdekaan penting bagi orang yang pernah diperbudak di Saint-Domingue?",
     "cards": [
       {
         "title": "Deklarasi kemerdekaan Haiti, 1 Januari 1804",
@@ -18,7 +18,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Koloni Prancis Saint-Domingue menghasilkan gula dan kopi dengan tenaga orang yang diperbudak. Pemberontakan tahun 1791 memulai perjuangan yang berlanjut setelah Prancis menghapus perbudakan pada 1794. Pada 1804, para pemimpin menyatakan kemerdekaan Haiti."
   },
   "read": {
     "sections": [
@@ -80,18 +81,18 @@
         "text": "Kesaksian siapa yang akan membantumu memahami tahun-tahun sebelum deklarasi?"
       }
     ],
-    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 32."
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 39."
   },
   "visual": {
-    "alt": "Lembar bertajuk “Armée indigène” menyajikan tulisan bahasa Prancis dalam tiga kolom.",
-    "caption": "Cetakan tahun 1804 ini memuat pernyataan kemerdekaan Haiti. Judulnya ditujukan kepada tentara. Susunannya memperlihatkan salah satu cara menyebarkan kabar kemerdekaan."
+    "alt": "Garis waktu · 1791 — Pemberontakan dimulai. · 1794 — Prancis menghapus perbudakan di koloninya. · 1804 — Haiti menyatakan kemerdekaan.",
+    "caption": "Tanggal disusun berurutan. Jarak tidak menunjukkan lamanya waktu."
   },
   "sources": [
     {
       "label": "Deklarasi Kemerdekaan Haiti, teks terjemahan"
     },
     {
-      "label": "Office of the Historian — Revolusi Haiti"
+      "label": "OpenStax · Revolusi di Amerika, Prancis, dan Haiti"
     }
   ],
   "sensitiveNotes": [
@@ -99,5 +100,9 @@
   ],
   "educatorNotes": [
     "Tawarkan kesempatan membaca dengan tenang. Bedakan tindakan orang-orang yang diperbudak dari perlakuan yang dijatuhkan kepada mereka oleh pelaku perbudakan. Hindari peragaan perbudakan."
-  ]
+  ],
+  "secondVisual": {
+    "alt": "Lembar bertajuk “Armée indigène” menyajikan tulisan bahasa Prancis dalam tiga kolom.",
+    "caption": "Cetakan tahun 1804 ini memuat pernyataan kemerdekaan Haiti. Judulnya menyebut nama pasukan. Susunannya memperlihatkan salah satu cara menyebarkan kabar kemerdekaan."
+  }
 }

@@ -1,0 +1,132 @@
+{
+  "id": "wh-41",
+  "oldId": null,
+  "number": 16,
+  "section": "knowledge-and-cities",
+  "title": "Roman rule in the east and west",
+  "essentialQuestion": "Why did Roman rule continue after a western emperor lost his throne in 476?",
+  "learningGoal": "Explain how a new capital and the spread of Christianity shaped eastern Roman rule.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Why did Roman rule continue after a western emperor lost his throne in 476?",
+    "cards": [
+      {
+        "type": "timeline",
+        "title": "Key developments",
+        "events": [
+          {
+            "year": "330 CE",
+            "text": "Constantinople became a Roman capital."
+          },
+          {
+            "year": "476 CE",
+            "text": "Odoacer removed the western emperor in Italy."
+          },
+          {
+            "year": "527 CE",
+            "text": "Justinian began his reign in the east."
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "An emperor builds a new capital",
+        "text": "In 313 CE Constantine and Licinius extended legal protection for Christians and allowed people to follow their chosen faith. A faith that had once put its followers at risk now had the support of Emperor Constantine. In 330 he dedicated a new capital on the site of a Greek city called Byzantion. He named it Constantinople. This city, now called Istanbul, stood where trade routes from east and west met. From here an emperor could govern the rich lands around the eastern Mediterranean. In 380 Christianity became the official faith of the empire. A change in the law had given Christians the freedom to worship. Now their faith had a special place in government too.",
+        "simpler": "A faith is a set of beliefs. In 313 CE Rome let people follow the Christian faith by law. Emperor Constantine backed it. In 330 he opened a new capital. He called it Constantinople. Trade routes met there. From this city he could rule lands in the east. In 380 the empire made Christianity its official faith."
+      },
+      {
+        "heading": "Two paths after 476",
+        "text": "In the west, new kingdoms took over lands that Roman emperors had ruled. By 470 the Vandals held parts of North Africa and the Visigoths held much of southern Gaul. Italy was one of the few lands left under western imperial rule. In 476 a general named Odoacer removed the young emperor Romulus Augustulus in Italy. He chose no new western emperor. Yet the eastern court still ruled from Constantinople. Its people called themselves Romans. Historians often call their state the Byzantine Empire. Under Justinian, who ruled from 527 to 565, its armies won back land in Italy. In the capital, builders raised the great domed church of Hagia Sophia. The building joined Roman claims to power with public support for Christianity.",
+        "simpler": "In the west new kingdoms took land from Rome. In 476 a general in Italy forced the young emperor from his throne. He chose no new emperor for the west. In the east the court still ruled. Its people called themselves Romans. We often call their state the Byzantine Empire. Justinian ruled from 527 to 565. His troops won back land in Italy. Builders put a huge dome on a church in his capital."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "faith",
+        "definition": "A set of religious beliefs.",
+        "example": "Constantine supported the Christian faith."
+      },
+      {
+        "word": "capital",
+        "definition": "The main city from which a government rules.",
+        "example": "Constantinople became a new capital."
+      },
+      {
+        "word": "general",
+        "definition": "An officer who commands an army.",
+        "example": "A general took power in Italy."
+      },
+      {
+        "word": "court",
+        "definition": "The ruler and the people who serve and advise the ruler.",
+        "example": "The eastern court continued to govern."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain one change in the west in 476 and one sign that Roman rule continued in the east.",
+    "sentenceStarters": [
+      "First, ...",
+      "This mattered because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Odoacer removed the emperor in Italy and chose no one to replace him. The court in Constantinople kept ruling. Decades later Justinian sent troops from the eastern empire to win back land in Italy. In 330, the emperor had already established a capital in the east. The loss of one throne therefore left another centre of Roman power in place."
+  },
+  "speak": {
+    "partnerTask": "Describe how the status of Christianity changed between 313 and 380. Compare explanations with a partner.",
+    "independentTask": "Describe how the status of Christianity changed between 313 and 380. Speak, sign or write your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might a person living in Constantinople after 476 still call themselves Roman?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 16."
+  },
+  "visual": {
+    "type": "timeline",
+    "description": "Timeline · 330 CE — Constantinople became a Roman capital. · 476 CE — Odoacer removed the western emperor in Italy. · 527 CE — Justinian began his reign in the east.",
+    "alt": "Timeline · 330 CE — Constantinople became a Roman capital. · 476 CE — Odoacer removed the western emperor in Italy. · 527 CE — Justinian began his reign in the east.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH41.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "The Met · Byzantium (ca. 330–1453)",
+      "url": "https://www.metmuseum.org/essays/byzantium-ca-330-1453"
+    },
+    {
+      "label": "Fordham University · Edicts of Toleration, 311 and 313",
+      "url": "https://sourcebooks.web.fordham.edu/source/edict-milan.asp"
+    },
+    {
+      "label": "Yale University · The Transformation of the Roman Empire",
+      "url": "https://openmedia.yale.edu/projects/iphone/departments/hist/hist210/transcript06.html"
+    },
+    {
+      "label": "OpenStax · The Byzantine Empire and Persia",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/10-2-the-byzantine-empire-and-persia"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use 476 as a turning point for the western imperial office. Distinguish permission to worship in 313 from official status in 380."
+  ],
+  "changes": [
+    "Original Thinkerwell survey lesson. The visual and evidence text are editorial teaching aids."
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "id": "wh-31",
   "oldId": null,
-  "number": 26,
-  "section": "atlantic-and-asian-worlds",
-  "title": "A painted record of Mexica tribute",
+  "number": 28,
+  "section": "oceans-and-empires",
+  "title": "The Mexica Empire and tribute",
   "essentialQuestion": "Whose point of view survives in a list of things owed?",
   "learningGoal": "Use a painted manuscript to distinguish a demand for goods from evidence of delivery.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "In the fifteenth century, the Mexica and their allies extended their power from the Valley of Mexico. Subject communities delivered goods as tribute. Records made after the Spanish conquest preserve parts of that earlier system through the eyes of later officials."
   },
   "read": {
     "sections": [
@@ -70,8 +71,8 @@
   "write": {
     "prompt": "Choose one question the page helps answer and one it leaves open. Explain how its purpose shapes your choices.",
     "sentenceStarters": [
-      "One detail that supports my answer is ...",
-      "That matters because ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 26."
+    "completionMessage": "You finished Lesson 28."
   },
   "visual": {
     "type": "photo",
@@ -110,8 +111,8 @@
   },
   "sources": [
     {
-      "label": "Bodleian Libraries manuscript record, via Biblissima",
-      "url": "https://iiif.biblissima.fr/collections/manifest/7ad3ca222ef311585fd3d0755ac8b26d352704e1"
+      "label": "Digital Bodleian · Codex Mendoza, MS. Arch. Selden. A. 1",
+      "url": "https://digital.bodleian.ox.ac.uk/objects/2fea788e-2aa2-4f08-b6d9-648c00486220/"
     },
     {
       "label": "Smarthistory, the Codex Mendoza",
@@ -127,6 +128,7 @@
     "Distinguish an entry for goods owed from a receipt for a shipment. Read the manuscript as evidence of Indigenous record making under Spanish colonial rule."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

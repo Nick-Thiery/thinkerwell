@@ -1,9 +1,9 @@
 {
   "id": "wh-11",
   "oldId": null,
-  "number": 21,
+  "number": 22,
   "section": "land-and-sea",
-  "title": "A river, a desert and a rider",
+  "title": "West African states and trans-Saharan trade",
   "essentialQuestion": "How did river and desert markets connect West African communities?",
   "learningGoal": "Explain a trade route in stages and tell what a small sculpture can show about the region.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Market towns near the Niger connected river transport with desert caravans. Salt travelled south and gold moved north. Rulers of medieval West African states could draw revenue from goods that passed through their territory."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     "checks": []
   },
   "write": {
-    "prompt": "Trace a possible journey for salt from a desert mine to a riverside town. Where would the evidence come from?",
+    "prompt": "Trace the stages of the salt trade from a desert mine to a town on the Niger. Explain how the means of transport changed.",
     "sentenceStarters": [
       "One detail that supports my answer is ...",
       "That matters because ..."
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 21."
+    "completionMessage": "You finished Lesson 22."
   },
   "visual": {
     "type": "photo",
@@ -114,8 +115,8 @@
       "url": "https://www.metmuseum.org/art/collection/search/318011"
     },
     {
-      "label": "OpenStax: States and Societies in Sub-Saharan Africa",
-      "url": "https://openstax.org/books/world-history-volume-1/pages/15-introduction"
+      "label": "OpenStax · Culture and society in medieval Africa",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/15-1-culture-and-society-in-medieval-africa"
     }
   ],
   "sensitiveNotes": [],
@@ -123,6 +124,7 @@
     "Ask learners to draw a route through a mine, a well and a river market. Treat this as a possible route and invite them to name evidence that could test it."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

@@ -39,9 +39,13 @@ export const COURSE_SECTION_LOOKS = {
     'empires-and-frontiers': { tone: 'culture', icon: 'Map' },
     'knowledge-and-cities': { tone: 'civics', icon: 'BookOpen' },
     'land-and-sea': { tone: 'history', icon: 'Globe' },
+    'oceans-and-empires': { tone: 'geography', icon: 'Map' },
     'atlantic-and-asian-worlds': { tone: 'geography', icon: 'Package' },
     'revolutions-and-industry': { tone: 'culture', icon: 'Users' },
+    'nations-and-empires': { tone: 'history', icon: 'Landmark' },
+    'first-world-war': { tone: 'culture', icon: 'BookOpen' },
     'war-and-independence-world': { tone: 'civics', icon: 'Scale' },
+    'cold-war-and-globalisation': { tone: 'geography', icon: 'Globe' },
   },
   'east-asian-history': {
     'early-east-asia': { tone: 'history', icon: 'Sprout' },

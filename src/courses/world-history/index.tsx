@@ -5,6 +5,7 @@ import '../../app/lazy/lessonPages';
 import '../../app/lazy/teacherPages';
 import words from 'virtual:thinkerwell/course-messages/world-history';
 import { createPreviewCourse } from '../kit';
+import { SecondPicture } from '../kit/Pictures';
 import { courseStylesheetsReady } from '../kit/stylesheet';
 import { COURSE_ID, COURSE_PATH, COURSE_PRINT_PATH, worldHistory, worldHistoryIn } from './content';
 
@@ -14,6 +15,9 @@ export const course = createPreviewCourse(
     content: worldHistory,
     contentFor: worldHistoryIn,
     words,
+    // Keep the primary source in view when the main visual is a timeline or route diagram.
+    lessonSlot: (lesson, name) =>
+      name === 'write:before-prompt' && lesson.secondVisual ? <SecondPicture visual={lesson.secondVisual} /> : null,
     wordKeys: {
       switchOnBody: 'worldHistory.switch.onBody',
       switchReviewNote: 'worldHistory.switch.reviewNote',

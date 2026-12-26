@@ -1,0 +1,136 @@
+{
+  "id": "wh-44",
+  "oldId": null,
+  "number": 30,
+  "section": "oceans-and-empires",
+  "title": "Two ocean routes and the fall of Tenochtitlan",
+  "essentialQuestion": "Why did a voyage across the Atlantic lead to Spanish rule in a great inland city?",
+  "learningGoal": "Compare two voyages in search of a sea route to Asia and explain how local alliances affected the conquest of the Mexica.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Why did a voyage across the Atlantic lead to Spanish rule in a great inland city?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Key developments",
+        "sources": [
+          {
+            "caption": "1 · Calicut",
+            "details": [
+              "Da Gama reached this Indian port in 1498."
+            ]
+          },
+          {
+            "caption": "2 · Tlaxcala",
+            "details": [
+              "Rivals of the Mexica joined Cortés."
+            ]
+          },
+          {
+            "caption": "3 · Tenochtitlan",
+            "details": [
+              "The Mexica capital fell in 1521."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Sailing west and sailing south",
+        "text": "Spices from Asia reached Europe through a long chain of traders. European rulers hoped that ships could bring the same goods to their ports at lower cost. Portuguese sailors travelled south along the coast of Africa. Vasco da Gama rounded the Cape of Good Hope and sailed up the east coast of Africa. He then crossed the Indian Ocean to Calicut in India, where he arrived in 1498. His ships entered a busy market where local and foreign merchants already traded. Six years earlier, Spain had backed a voyage in the other direction. Christopher Columbus sailed west across the Atlantic in 1492. He reached islands in the Caribbean, home to Indigenous peoples, while still believing he had reached Asia.",
+        "simpler": "Spices from Asia cost a lot in Europe. Portugal sought a sea route round Africa. In 1498 Vasco da Gama reached the port of Calicut in India. Merchants already traded there. Other ships from Portugal came to buy pepper. Spain backed a voyage west. In 1492 Columbus crossed the Atlantic. He reached islands in the Caribbean, far from India. People already lived there. He thought he had reached Asia."
+      },
+      {
+        "heading": "The struggle for the Mexica capital",
+        "text": "In 1519 a Spanish force led by Hernán Cortés entered Tenochtitlan, the Mexica capital. The Spanish took the ruler Moctezuma prisoner. After Spanish troops killed people at a religious festival in 1520, residents fought back and drove the invaders out. Cortés returned to his allies in Tlaxcala, a rival of the Mexica capital. In 1521 the allies returned together. Disease had already weakened the defenders. A siege lasting about three months made it hard to get supplies into the city. Indigenous fighters made up a large part of the force that captured the city in August. The Spanish built their colonial capital, Mexico City, on the site of Tenochtitlan.",
+        "simpler": "In 1519 Cortés led Spanish troops into Tenochtitlan, the Mexica capital. They took the ruler prisoner. In 1520 the people drove them out. Cortés went back to his allies in Tlaxcala. They fought the Mexica together. Many people in the city were ill. A siege cut off supplies. The city fell in 1521. Spain made it the capital of a colony. It became Mexico City."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "merchants",
+        "definition": "People who buy and sell goods.",
+        "example": "Merchants sold spices in India."
+      },
+      {
+        "word": "voyage",
+        "definition": "A long journey by sea.",
+        "example": "Spain backed a voyage west."
+      },
+      {
+        "word": "allies",
+        "definition": "People or groups who join forces for a shared aim.",
+        "example": "The Spanish gained allies in Tlaxcala."
+      },
+      {
+        "word": "siege",
+        "definition": "An attempt to force a place to give in by surrounding it.",
+        "example": "The siege made food hard to obtain."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how an alliance and a siege helped Cortés take Tenochtitlan.",
+    "sentenceStarters": [
+      "First, ...",
+      "This mattered because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Tlaxcala opposed the Mexica and joined Cortés, adding many fighters to his force. Together the allies cut off supplies to a city already weakened by disease. Other communities had their own reasons for fighting Mexica rule. Their support gave the attackers the numbers to surround the capital. As food ran short, it became harder for people inside to resist."
+  },
+  "speak": {
+    "partnerTask": "Compare the direction and destination of the voyages in 1492 and 1498. Compare explanations with a partner.",
+    "independentTask": "Compare the direction and destination of the voyages in 1492 and 1498. Speak, sign or write your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why would a record of Spanish soldiers alone give an incomplete account of the siege?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 30."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Map · 1. Calicut · 2. Tlaxcala · 3. Tenochtitlan",
+    "alt": "Map · 1. Calicut · 2. Tlaxcala · 3. Tenochtitlan",
+    "caption": "Numbers locate places on modern coastlines. No borders are shown.",
+    "src": "visuals/WH44.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "OpenStax · India and International Connections",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/2-1-india-and-international-connections"
+    },
+    {
+      "label": "OpenStax · Crossing the Atlantic",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic"
+    },
+    {
+      "label": "OpenStax · Portuguese Exploration and Spanish Conquest",
+      "url": "https://openstax.org/books/us-history/pages/2-1-portuguese-exploration-and-spanish-conquest"
+    }
+  ],
+  "sensitiveNotes": [
+    "This lesson includes conquest and deaths. Discuss the decisions of different groups without staging the fighting."
+  ],
+  "educatorNotes": [
+    "Trace both routes before focusing on Mexico. Tlaxcalan leaders had goals of their own. Their decision to fight the Mexica does not imply support for future colonial rule."
+  ],
+  "changes": [
+    "Original Thinkerwell survey lesson. The visual and evidence text are editorial teaching aids."
+  ]
+}

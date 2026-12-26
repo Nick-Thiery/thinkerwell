@@ -1,9 +1,9 @@
 {
   "id": "wh-39",
   "oldId": null,
-  "number": 38,
+  "number": 55,
   "section": "war-and-independence-world",
-  "title": "Keeping Berlin supplied by air",
+  "title": "The Cold War and the Berlin blockade",
   "essentialQuestion": "How could control of a route change daily life in a divided city?",
   "learningGoal": "Trace the Berlin blockade and use evidence to explain the purpose of the airlift.",
   "estimatedMinutes": [
@@ -13,7 +13,7 @@
   "evidence": {
     "fictional": false,
     "label": null,
-    "question": "Which part of a supply journey does a picture of a plane show?",
+    "question": "How could control of a route change daily life in a divided city?",
     "cards": [
       {
         "type": "sources",
@@ -29,7 +29,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "After 1945, Germany and Berlin were divided into occupation zones and sectors. A dispute among the former allies led to a Soviet blockade of western Berlin in 1948. An airlift kept the western sectors supplied until the blockade ended in 1949."
   },
   "read": {
     "sections": [
@@ -90,24 +91,15 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 38."
+    "completionMessage": "You finished Lesson 55."
   },
   "visual": {
-    "type": "photo",
-    "description": "C-54 landing at Tempelhof (1948). People standing on a mound look up as a four-engine plane approaches a Berlin airfield.",
-    "alt": "People standing on a mound look up as a four-engine plane approaches a Berlin airfield.",
-    "caption": "A US aircraft approaches Tempelhof during the Berlin Airlift in 1948. The aircraft and the people watching appear in one frame, but the cargo itself is out of view.",
-    "src": "visuals/WH39.jpg",
-    "credit": {
-      "title": "C-54 landing at Tempelhof",
-      "creator": "Henry Ries / United States Air Force",
-      "created": "1948",
-      "institution": "United States Air Force; Library of Congress, CPH 3c36389",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg",
-      "licence": "Public domain (US government work)",
-      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
-    }
+    "type": "timeline",
+    "description": "Timeline · 1945 — The allies divided Berlin into sectors. · 1948 — The blockade and airlift began. · 1949 — The blockade ended.",
+    "alt": "Timeline · 1945 — The allies divided Berlin into sectors. · 1948 — The blockade and airlift began. · 1949 — The blockade ended.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH39.svg",
+    "credit": null
   },
   "sources": [
     {
@@ -124,6 +116,24 @@
     "Sketch Germany’s zones and the separate sectors within Berlin. Check that students distinguish the city from the country."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
-  ]
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "C-54 landing at Tempelhof (1948). People standing on a mound look up as a four-engine plane approaches a Berlin airfield.",
+    "alt": "People standing on a mound look up as a four-engine plane approaches a Berlin airfield.",
+    "caption": "A US aircraft approaches Tempelhof during the Berlin Airlift in 1948. The aircraft and the people watching appear in one frame, but the cargo itself is out of view.",
+    "src": "visuals/WH39.jpg",
+    "credit": {
+      "title": "C-54 landing at Tempelhof",
+      "creator": "Henry Ries / United States Air Force",
+      "created": "1948",
+      "institution": "United States Air Force; Library of Congress, CPH 3c36389",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-54_landing_at_Tempelhof.jpg",
+      "licence": "Public domain (US government work)",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  }
 }

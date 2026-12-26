@@ -1,9 +1,9 @@
 {
   "id": "wh-10",
   "oldId": null,
-  "number": 19,
-  "section": "knowledge-and-cities",
-  "title": "A sky you can hold",
+  "number": 24,
+  "section": "land-and-sea",
+  "title": "Astronomy and scholarship in medieval Yemen",
   "essentialQuestion": "What can a brass instrument tell us about how scholars learned together?",
   "learningGoal": "Explain how an astrolabe connects observation, calculation and the exchange of knowledge.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "In the late thirteenth century, scholars working in Yemen combined mathematical knowledge with skilled metalwork. An astrolabe could help its user estimate the time from a star’s position. Written instructions helped others learn how to use such instruments."
   },
   "read": {
     "sections": [
@@ -68,10 +69,10 @@
     "checks": []
   },
   "write": {
-    "prompt": "Choose two clues that help identify this instrument’s maker. Why is the match valuable?",
+    "prompt": "Would you credit the prince as the maker in a museum label? Weigh the inscription against the book and justify your wording.",
     "sentenceStarters": [
-      "One detail that supports my answer is ...",
-      "That matters because ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 19."
+    "completionMessage": "You finished Lesson 24."
   },
   "visual": {
     "type": "photo",
@@ -123,6 +124,7 @@
     "Ask learners to distinguish using the instrument from making it. A visible name and a matching description provide different grounds for identification."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

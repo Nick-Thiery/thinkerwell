@@ -15,7 +15,8 @@ def record_quarter(lang: str, quarter: int) -> None:
         raise ValueError('Expected a supported language and a quarter from 0 to 3.')
     root = generate.ROOT / 'content/courses/world-history'
     lessons = root / 'lessons' if lang == 'en' else root / lang / 'lessons'
-    for number in range(1, 41):
+    total = json.loads((root / 'course.json').read_text('utf-8'))['course']['totalLessons']
+    for number in range(1, total + 1):
         # The UI can fall back to English. A translated voice must only receive the actual translation.
         lesson = json.loads((lessons / f'WH{number:02}.json').read_text('utf-8'))
         source = json.loads((root / 'lessons' / f'WH{number:02}.json').read_text('utf-8'))
@@ -28,8 +29,8 @@ def record_quarter(lang: str, quarter: int) -> None:
     export = json.loads((generate.CACHE / 'export.json').read_text('utf-8'))
     track = next(t for t in export['courses'] if t['course'] == 'world-history' and t['lang'] == lang)
     ids = sorted({s['key'].split('/')[0] for s in track['sections']})
-    if len(ids) != 40:
-        raise ValueError(f'Expected 40 lessons in the {lang} narration export, found {len(ids)}.')
+    if len(ids) != total:
+        raise ValueError(f'Expected {total} lessons in the {lang} narration export, found {len(ids)}.')
     selected = set(ids[quarter::4])
     sections = [s for s in track['sections'] if s['key'].split('/')[0] in selected]
     generate.THREADS = int(os.environ.get('AUDIO_THREADS', '2'))
@@ -46,8 +47,12 @@ def record_quarter(lang: str, quarter: int) -> None:
 
 def verify_recordings() -> None:
     manifest = json.loads(generate.MANIFEST.read_text('utf-8'))['courses']['world-history']
-    if set(manifest) != set(generate.VOICES):
-        raise ValueError('World History is missing one or more course languages.')
+    # A voice can be configured before recordings are enabled for that language.
+    # Match the app's actual Listen export, including previously recorded languages.
+    export = json.loads((generate.CACHE / 'export.json').read_text('utf-8'))
+    ready = {t['lang'] for t in export['courses'] if t['course'] == 'world-history' and t.get('ready', True)}
+    if not ready or not ready.issubset(manifest) or not set(manifest).issubset(generate.VOICES):
+        raise ValueError('World History is missing a ready recording language or has an unknown voice.')
     lessons = generate.ROOT / 'content/courses/world-history/lessons'
     expected = set()
     for lesson_file in lessons.glob('WH*.json'):

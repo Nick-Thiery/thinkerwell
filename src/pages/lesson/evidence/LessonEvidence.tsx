@@ -44,6 +44,7 @@ export function LessonEvidence({ evidence, visual = null, enlargeablePicture = t
 
   return (
     <section className="tw-lx" aria-label={t('lessonPlayer.evidence.sectionLabel')}>
+      {evidence.context ? <p className="tw-lx-context" {...contentLang}>{evidence.context}</p> : null}
       <LessonVisual visual={visual} enlargeable={enlargeablePicture} />
       <div className="tw-lx-prompt">
         <span className="tw-lx-eyebrow">

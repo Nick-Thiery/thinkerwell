@@ -1,6 +1,6 @@
 {
   "title": {
-    "source": "A Roman message in silver"
+    "source": "Rome from republic to empire"
   },
   "essentialQuestion": {
     "source": "What can a coin tell us about the end of the Roman Republic?"
@@ -9,7 +9,7 @@
     "source": "Read a coin as a message about power and distinguish its maker’s claim from public opinion."
   },
   "evidence.question": {
-    "source": "How do the two sides work together as a message?"
+    "source": "What can a coin tell us about the end of the Roman Republic?"
   },
   "evidence.cards.0.title": {
     "source": "Silver denarius of Octavian"
@@ -22,6 +22,9 @@
   },
   "evidence.cards.0.sources.0.details.1": {
     "source": "The other side links him with a ship and a victory trophy."
+  },
+  "evidence.context": {
+    "source": "Civil wars gave Roman commanders great political influence. Octavian defeated his rivals and received the title Augustus in 27 BCE. The senate and old offices survived, while control of the army gave one ruler lasting power."
   },
   "read.sections.0.heading": {
     "source": "Two faces of a coin"
@@ -51,9 +54,9 @@
     "source": "A mint struck the design into the silver."
   },
   "read.glossary.1.word": {
+    "source": "trophy",
     "flag": true,
-    "note": "\"trophy\" (Roman display of captured arms) is គ្រឿងសញ្ញាជ័យជម្នះ, not a sports cup; check the term.",
-    "source": "trophy"
+    "note": "\"trophy\" (Roman display of captured arms) is គ្រឿងសញ្ញាជ័យជម្នះ, not a sports cup; check the term."
   },
   "read.glossary.1.definition": {
     "source": "An object displayed as a sign of victory."
@@ -80,7 +83,7 @@
     "source": "The senate gave Octavian the title Augustus."
   },
   "write.prompt": {
-    "source": "Explain how the coin could help Octavian, and why it gives limited evidence of people’s views."
+    "source": "Explain how Octavian used a military victory to support his authority. Give one limit of the coin as evidence of public support."
   },
   "write.sentenceStarters.0": {
     "source": "One detail that supports my answer is ..."
@@ -104,10 +107,10 @@
     "source": "You finished Lesson 12."
   },
   "visual.alt": {
-    "source": "A small silver coin carries the profile of a man facing right."
+    "source": "Timeline · 44 BCE — Caesar was killed. · 31 BCE — Octavian won at Actium. · 27 BCE — Octavian became Augustus."
   },
   "visual.caption": {
-    "source": "A silver coin issued for Octavian carried his portrait from hand to hand. His image on money made political authority visible in everyday exchanges."
+    "source": "Dates are in order. Gaps do not measure time."
   },
   "sources.0.label": {
     "source": "The Metropolitan Museum of Art: Silver denarius of Octavian"
@@ -115,7 +118,16 @@
   "sources.1.label": {
     "source": "OpenStax: The Roman Republic"
   },
+  "sources.2.label": {
+    "source": "The Met · Rome and Egypt after the Battle of Actium"
+  },
   "educatorNotes.0": {
     "source": "Show that people can use money regardless of their political views. Distinguish Octavian’s victory from the later award of the title Augustus."
+  },
+  "secondVisual.alt": {
+    "source": "A small silver coin carries the profile of a man facing right."
+  },
+  "secondVisual.caption": {
+    "source": "A silver coin issued for Octavian carried his portrait from hand to hand. His image on money made political authority visible in everyday exchanges."
   }
 }

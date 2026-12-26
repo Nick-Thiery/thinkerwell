@@ -1,6 +1,6 @@
 {
   "section": "empires-and-frontiers",
-  "title": "Empires and their neighbours — section check",
+  "title": "Ancient empires and regional exchange — section check",
   "intro": "Explore ten questions about Lessons 11–15. You can return to the sources and try again.",
   "questions": [
     {
@@ -35,14 +35,14 @@
       "question": "Two grain accounts disagree about the size of a shipment. What is the best next step?",
       "options": [
         {
-          "text": "Compare dates and units, then look for other records of the delivery.",
-          "correct": true,
-          "feedback": "Yes. Checking dates and units helps establish whether the accounts refer to the same quantity and event."
-        },
-        {
           "text": "Assume the smaller total gives the correct amount.",
           "correct": false,
           "feedback": "Not quite. Checking dates and units helps establish whether the accounts refer to the same quantity and event. Look back at Lesson 11."
+        },
+        {
+          "text": "Compare dates and units, then look for other records of the delivery.",
+          "correct": true,
+          "feedback": "Yes. Checking dates and units helps establish whether the accounts refer to the same quantity and event."
         },
         {
           "text": "Treat the pottery model as a record of the shipment.",
@@ -59,6 +59,11 @@
       "question": "Why was a coin useful for spreading a ruler’s image?",
       "options": [
         {
+          "text": "It travelled from hand to hand.",
+          "correct": true,
+          "feedback": "Yes. People could see the design wherever the coin circulated."
+        },
+        {
           "text": "A person could see it only in a temple.",
           "correct": false,
           "feedback": "Not quite. People could see the design wherever the coin circulated. Look back at Lesson 12."
@@ -67,11 +72,6 @@
           "text": "People had to agree with it before using it.",
           "correct": false,
           "feedback": "Not quite. People could see the design wherever the coin circulated. Look back at Lesson 12."
-        },
-        {
-          "text": "It travelled from hand to hand.",
-          "correct": true,
-          "feedback": "Yes. People could see the design wherever the coin circulated."
         }
       ]
     },
@@ -112,14 +112,14 @@
           "feedback": "Not quite. A port allowed goods to pass between long-distance shipping and overland routes. Look back at Lesson 13."
         },
         {
-          "text": "It connected inland trade routes to shipping on the Red Sea.",
-          "correct": true,
-          "feedback": "Yes. A port allowed goods to pass between long-distance shipping and overland routes."
-        },
-        {
           "text": "It supplied the homes of everyone who used Greek inscriptions.",
           "correct": false,
           "feedback": "Not quite. A port allowed goods to pass between long-distance shipping and overland routes. Look back at Lesson 13."
+        },
+        {
+          "text": "It connected inland trade routes to shipping on the Red Sea.",
+          "correct": true,
+          "feedback": "Yes. A port allowed goods to pass between long-distance shipping and overland routes."
         }
       ]
     },
@@ -136,14 +136,14 @@
           "feedback": "Not quite. The design is evidence of a message. The route and history of a particular coin require other evidence. Look back at Lesson 13."
         },
         {
-          "text": "The person who found it was its very first owner.",
-          "correct": false,
-          "feedback": "Not quite. The design is evidence of a message. The route and history of a particular coin require other evidence. Look back at Lesson 13."
-        },
-        {
           "text": "The ruler chose a public image that could travel with the money.",
           "correct": true,
           "feedback": "Yes. The design is evidence of a message. The route and history of a particular coin require other evidence."
+        },
+        {
+          "text": "The person who found it was its very first owner.",
+          "correct": false,
+          "feedback": "Not quite. The design is evidence of a message. The route and history of a particular coin require other evidence. Look back at Lesson 13."
         }
       ]
     },
@@ -155,11 +155,6 @@
       "question": "Which pair of features shows that the portrait also worked as a container?",
       "options": [
         {
-          "text": "A hollow body and a spout",
-          "correct": true,
-          "feedback": "Yes. A hollow body holds liquid and a spout allows it to pass in or out."
-        },
-        {
           "text": "Painted eyes and modelled ears",
           "correct": false,
           "feedback": "Not quite. A hollow body holds liquid and a spout allows it to pass in or out. Look back at Lesson 14."
@@ -168,6 +163,11 @@
           "text": "A carefully shaped nose and mouth",
           "correct": false,
           "feedback": "Not quite. A hollow body holds liquid and a spout allows it to pass in or out. Look back at Lesson 14."
+        },
+        {
+          "text": "A hollow body and a spout",
+          "correct": true,
+          "feedback": "Yes. A hollow body holds liquid and a spout allows it to pass in or out."
         }
       ]
     },
@@ -179,14 +179,14 @@
       "question": "A researcher wants to understand how food reached Moche craft workers. Which find would help most?",
       "options": [
         {
-          "text": "Two bottles with matching facial features",
-          "correct": false,
-          "feedback": "Not quite. Canals and fields preserve evidence about how communities produced food. Look back at Lesson 14."
-        },
-        {
           "text": "Remains of canals linking a river to old fields",
           "correct": true,
           "feedback": "Yes. Canals and fields preserve evidence about how communities produced food."
+        },
+        {
+          "text": "Two bottles with matching facial features",
+          "correct": false,
+          "feedback": "Not quite. Canals and fields preserve evidence about how communities produced food. Look back at Lesson 14."
         },
         {
           "text": "A modern museum label giving the height of one bottle",
@@ -198,24 +198,24 @@
     {
       "id": "empires-and-frontiers-09",
       "lesson": 15,
-      "skill": "understand",
+      "skill": "vocabulary",
       "stimulus": null,
-      "question": "How could cloth cross many regions?",
+      "question": "What is a glyph?",
       "options": [
         {
-          "text": "Different owners carried it in stages.",
+          "text": "An agreement between cities",
+          "correct": false,
+          "feedback": "Not quite. A glyph can represent a word or a sound. Look back at Lesson 15."
+        },
+        {
+          "text": "A written sign",
           "correct": true,
-          "feedback": "Yes. Goods could pass between owners at several markets."
+          "feedback": "Yes. A glyph can represent a word or a sound."
         },
         {
-          "text": "A single owner had to travel every mile.",
+          "text": "A container used to hold a drink",
           "correct": false,
-          "feedback": "Not quite. Goods could pass between owners at several markets. Look back at Lesson 15."
-        },
-        {
-          "text": "Silk could be traded only at the ends of a route.",
-          "correct": false,
-          "feedback": "Not quite. Goods could pass between owners at several markets. Look back at Lesson 15."
+          "feedback": "Not quite. A glyph can represent a word or a sound. Look back at Lesson 15."
         }
       ]
     },
@@ -224,22 +224,22 @@
       "lesson": 15,
       "skill": "evidence",
       "stimulus": null,
-      "question": "Which find best helps trace a particular trader’s route?",
+      "question": "Two cities used a similar painted design. Which conclusion is most careful?",
       "options": [
         {
-          "text": "A clay camel with no route markings",
-          "correct": false,
-          "feedback": "Not quite. Places in a dated letter can connect a trader with a route. Look back at Lesson 15."
-        },
-        {
-          "text": "A letter naming towns visited",
+          "text": "People in the two places may have shared styles.",
           "correct": true,
-          "feedback": "Yes. Places in a dated letter can connect a trader with a route."
+          "feedback": "Yes. Styles can travel with people or gifts across political boundaries."
         },
         {
-          "text": "A modern poster showing all deserts",
+          "text": "One ruler must have controlled both cities.",
           "correct": false,
-          "feedback": "Not quite. Places in a dated letter can connect a trader with a route. Look back at Lesson 15."
+          "feedback": "Not quite. Styles can travel with people or gifts across political boundaries. Look back at Lesson 15."
+        },
+        {
+          "text": "The vessels must have been made on the same day.",
+          "correct": false,
+          "feedback": "Not quite. Styles can travel with people or gifts across political boundaries. Look back at Lesson 15."
         }
       ]
     }

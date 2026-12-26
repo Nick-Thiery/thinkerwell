@@ -1,5 +1,5 @@
 {
-  "title": "Uji pemahaman — Siapa yang berhak memerintah?",
+  "title": "Uji pemahaman — Pemerintahan dan kepercayaan di negara awal",
   "intro": "Jawab sepuluh pertanyaan tentang Pelajaran 6 hingga 10. Kamu bisa memeriksa sumbernya dan mencoba lagi.",
   "questions": [
     {
@@ -23,16 +23,16 @@
       "question": "Sebuah tulang memuat pertanyaan tentang hujan yang diajukan di istana. Kekhawatiran siapa yang paling langsung tercatat?",
       "options": [
         {
+          "text": "Orang yang mengajukan pertanyaan di istana",
+          "feedback": "Benar. Tulisan tersebut mencatat pertanyaan dari lingkungan istana."
+        },
+        {
           "text": "Semua orang yang tinggal dekat ladang",
           "feedback": "Belum tepat. Tulisan tersebut mencatat pertanyaan dari lingkungan istana. Baca kembali Pelajaran 6."
         },
         {
           "text": "Orang yang pertama kali menambang tembaga",
           "feedback": "Belum tepat. Tulisan tersebut mencatat pertanyaan dari lingkungan istana. Baca kembali Pelajaran 6."
-        },
-        {
-          "text": "Orang yang mengajukan pertanyaan di istana",
-          "feedback": "Benar. Tulisan tersebut mencatat pertanyaan dari lingkungan istana."
         }
       ]
     },
@@ -57,16 +57,16 @@
       "question": "Apa petunjuk dari batu yang didatangkan dari luar daerah dan benda Olmek yang dibentuk teliti?",
       "options": [
         {
-          "text": "Masyarakat memperoleh bahan melalui hubungan antardaerah dan mengembangkan keterampilan khusus.",
-          "feedback": "Benar. Asal batu memberi petunjuk tentang hubungan antardaerah, sedangkan bentuknya menunjukkan keterampilan pengrajin."
-        },
-        {
           "text": "Pengrajin hanya memakai batu yang ditemukan tepat di bawah rumah mereka.",
           "feedback": "Belum tepat. Asal batu memberi petunjuk tentang hubungan antardaerah, sedangkan bentuknya menunjukkan keterampilan pengrajin. Baca kembali Pelajaran 7."
         },
         {
           "text": "Benda batu kecil selalu memerlukan keterampilan lebih sedikit daripada benda besar.",
           "feedback": "Belum tepat. Asal batu memberi petunjuk tentang hubungan antardaerah, sedangkan bentuknya menunjukkan keterampilan pengrajin. Baca kembali Pelajaran 7."
+        },
+        {
+          "text": "Masyarakat memperoleh bahan melalui hubungan antardaerah dan mengembangkan keterampilan khusus.",
+          "feedback": "Benar. Asal batu memberi petunjuk tentang hubungan antardaerah, sedangkan bentuknya menunjukkan keterampilan pengrajin."
         }
       ]
     },
@@ -74,12 +74,12 @@
       "question": "Mengapa sistem pos pergantian memungkinkan pesan terus bergerak?",
       "options": [
         {
-          "text": "Penunggang atau kuda yang masih segar dapat menempuh tahap berikutnya.",
-          "feedback": "Benar. Tugas perjalanan dapat dibagi ke beberapa penunggang atau kuda."
-        },
-        {
           "text": "Setiap kuda sanggup melintasi seluruh kekaisaran tanpa istirahat.",
           "feedback": "Belum tepat. Tugas perjalanan dapat dibagi ke beberapa penunggang atau kuda. Baca kembali Pelajaran 8."
+        },
+        {
+          "text": "Penunggang atau kuda yang masih segar dapat menempuh tahap berikutnya.",
+          "feedback": "Benar. Tugas perjalanan dapat dibagi ke beberapa penunggang atau kuda."
         },
         {
           "text": "Pesan hanya bisa dibawa jika raja ikut bepergian.",
@@ -91,12 +91,12 @@
       "question": "Satu pos kehabisan pakan kuda. Apa akibat yang mungkin terjadi?",
       "options": [
         {
-          "text": "Jalannya langsung menjadi lebih pendek.",
-          "feedback": "Belum tepat. Kecepatan pengiriman bergantung pada kuda dan persediaan di setiap pos. Baca kembali Pelajaran 8."
-        },
-        {
           "text": "Pengiriman pesan bisa melambat pada tahap itu.",
           "feedback": "Benar. Kecepatan pengiriman bergantung pada kuda dan persediaan di setiap pos."
+        },
+        {
+          "text": "Jalannya langsung menjadi lebih pendek.",
+          "feedback": "Belum tepat. Kecepatan pengiriman bergantung pada kuda dan persediaan di setiap pos. Baca kembali Pelajaran 8."
         },
         {
           "text": "Semua provinsi berhenti menyerahkan upeti.",
@@ -109,15 +109,15 @@
       "options": [
         {
           "text": "Ia sendiri yang menulis surat suara itu.",
-          "feedback": "Belum tepat. Nama pada pecahan menunjukkan orang yang diusulkan, bukan identitas pemilih. Baca kembali Pelajaran 9."
+          "feedback": "Belum tepat. Nama itu menunjukkan siapa yang mungkin diasingkan. Kita tidak tahu apakah pecahan ini dipakai untuk memilih. Baca kembali Pelajaran 9."
         },
         {
-          "text": "Namanya diusulkan untuk dipertimbangkan dalam pengasingan.",
-          "feedback": "Benar. Nama pada pecahan menunjukkan orang yang diusulkan, bukan identitas pemilih."
+          "text": "Ia orang yang mungkin diusulkan untuk diasingkan.",
+          "feedback": "Benar. Nama itu menunjukkan siapa yang mungkin diasingkan. Kita tidak tahu apakah pecahan ini dipakai untuk memilih."
         },
         {
           "text": "Semua warga ingin ia meninggalkan Athena.",
-          "feedback": "Belum tepat. Nama pada pecahan menunjukkan orang yang diusulkan, bukan identitas pemilih. Baca kembali Pelajaran 9."
+          "feedback": "Belum tepat. Nama itu menunjukkan siapa yang mungkin diasingkan. Kita tidak tahu apakah pecahan ini dipakai untuk memilih. Baca kembali Pelajaran 9."
         }
       ]
     },
@@ -142,12 +142,12 @@
       "question": "Apa yang dimaksud dengan titah?",
       "options": [
         {
-          "text": "Sketsa jubah yang dibuat seniman",
-          "feedback": "Belum tepat. Titah mengungkapkan pesan resmi yang ingin disampaikan penguasa. Baca kembali Pelajaran 10."
-        },
-        {
           "text": "Pesan atau perintah resmi penguasa",
           "feedback": "Benar. Titah mengungkapkan pesan resmi yang ingin disampaikan penguasa."
+        },
+        {
+          "text": "Sketsa jubah yang dibuat seniman",
+          "feedback": "Belum tepat. Titah mengungkapkan pesan resmi yang ingin disampaikan penguasa. Baca kembali Pelajaran 10."
         },
         {
           "text": "Logam untuk membuat patung",
