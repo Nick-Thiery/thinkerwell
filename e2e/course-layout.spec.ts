@@ -16,7 +16,7 @@ const COURSES = [
   { id: 'southeast-asia-through-time', path: '/course/southeast-asia-through-time', title: 'Southeast Asia Through Time', section: 'trade-and-power', lessons: 12 },
   { id: 'art-architecture-society', path: '/course/art-architecture-society', title: 'Art, Architecture and Society', section: 'buildings-belief-places', lessons: 20 },
   { id: 'world-geography', path: '/course/world-geography', title: 'World Geography: People and Places', section: 'land-water-climate', lessons: 18 },
-  { id: 'world-history', path: '/course/world-history', title: 'World History: People and Power', section: 'empires-and-frontiers', lessons: 60 },
+  { id: 'world-history', path: '/course/world-history', title: 'World History', section: 'empires-and-frontiers', lessons: 60 },
   { id: 'east-asian-history', path: '/course/east-asian-history', title: 'East Asian History', section: 'tang-silla-heian', lessons: 55 },
 ];
 
@@ -69,8 +69,8 @@ test.describe('course switcher at 320px', { tag: '@own-size' }, () => {
     await expect(links.first()).toBeFocused();
 
     const history = nav.getByRole('list', { name: 'History' });
-    await expect(history.getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History: People and Power', 'East Asian History']);
-    await expect(history.getByRole('link', { name: 'World History: People and Power' })).toHaveAttribute('aria-current', 'page');
+    await expect(history.getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History', 'East Asian History']);
+    await expect(history.getByRole('link', { name: 'World History' })).toHaveAttribute('aria-current', 'page');
     expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
     const axe = await new AxeBuilder({ page }).include('main').analyze();
     expect(axe.violations.map((violation) => violation.id)).toEqual([]);
