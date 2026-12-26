@@ -39,6 +39,13 @@ describe('LessonEvidence', () => {
   let errorSpy: MockInstance;
   let warnSpy: MockInstance;
 
+  it('places historical context before the question about the evidence', () => {
+    const evidence = { ...getLessons()[0]!.evidence, context: 'Some of the earliest cities grew beside rivers.' };
+    renderEvidence(evidence);
+    const lead = screen.getByText(evidence.context);
+    expect(lead.compareDocumentPosition(screen.getByText(evidence.question)) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+  });
+
   beforeEach(() => {
     errorSpy = vi.spyOn(console, 'error');
     warnSpy = vi.spyOn(console, 'warn');

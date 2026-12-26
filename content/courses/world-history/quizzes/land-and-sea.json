@@ -1,11 +1,59 @@
 {
   "section": "land-and-sea",
-  "title": "Networks across land and sea — section check",
+  "title": "Medieval states and trade networks — section check",
   "intro": "Explore ten questions about Lessons 21–25. You can return to the sources and try again.",
   "questions": [
     {
       "id": "land-and-sea-01",
       "lesson": 21,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Why are so many of Angkor’s surviving buildings temples?",
+      "options": [
+        {
+          "text": "Only people who served at temples lived there.",
+          "correct": false,
+          "feedback": "Not quite. Different materials leave different traces. Look back at Lesson 21."
+        },
+        {
+          "text": "Stone lasts longer than many materials used for homes.",
+          "correct": true,
+          "feedback": "Yes. Different materials leave different traces."
+        },
+        {
+          "text": "Rain protected all the wooden houses.",
+          "correct": false,
+          "feedback": "Not quite. Different materials leave different traces. Look back at Lesson 21."
+        }
+      ]
+    },
+    {
+      "id": "land-and-sea-02",
+      "lesson": 21,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Which find best adds to a study of how Angkor handled water?",
+      "options": [
+        {
+          "text": "A map of old channels and reservoirs",
+          "correct": true,
+          "feedback": "Yes. Channels and storage places show how water could move and be kept."
+        },
+        {
+          "text": "A list of colours in one painted room",
+          "correct": false,
+          "feedback": "Not quite. Channels and storage places show how water could move and be kept. Look back at Lesson 21."
+        },
+        {
+          "text": "A drawing of one figure on a lintel",
+          "correct": false,
+          "feedback": "Not quite. Channels and storage places show how water could move and be kept. Look back at Lesson 21."
+        }
+      ]
+    },
+    {
+      "id": "land-and-sea-03",
+      "lesson": 22,
       "skill": "vocabulary",
       "stimulus": null,
       "question": "What might a trader pay at a controlled river crossing?",
@@ -13,23 +61,23 @@
         {
           "text": "A royal portrait",
           "correct": false,
-          "feedback": "Not quite. A toll is a fee charged to use a route. Look back at Lesson 21."
+          "feedback": "Not quite. A toll is a fee charged to use a route. Look back at Lesson 22."
+        },
+        {
+          "text": "A bronze mould",
+          "correct": false,
+          "feedback": "Not quite. A toll is a fee charged to use a route. Look back at Lesson 22."
         },
         {
           "text": "A toll",
           "correct": true,
           "feedback": "Yes. A toll is a fee charged to use a route."
-        },
-        {
-          "text": "A bronze mould",
-          "correct": false,
-          "feedback": "Not quite. A toll is a fee charged to use a route. Look back at Lesson 21."
         }
       ]
     },
     {
-      "id": "land-and-sea-02",
-      "lesson": 21,
+      "id": "land-and-sea-04",
+      "lesson": 22,
       "skill": "evidence",
       "stimulus": null,
       "question": "Which evidence could help trace the salt trade?",
@@ -37,65 +85,17 @@
         {
           "text": "The size of a rider sculpture alone",
           "correct": false,
-          "feedback": "Not quite. Finds from several linked places can show where goods travelled. Look back at Lesson 21."
+          "feedback": "Not quite. Finds from several linked places can show where goods travelled. Look back at Lesson 22."
         },
         {
           "text": "The colour of soil in a modern garden",
           "correct": false,
-          "feedback": "Not quite. Finds from several linked places can show where goods travelled. Look back at Lesson 21."
+          "feedback": "Not quite. Finds from several linked places can show where goods travelled. Look back at Lesson 22."
         },
         {
           "text": "Goods found at old markets along a route",
           "correct": true,
           "feedback": "Yes. Finds from several linked places can show where goods travelled."
-        }
-      ]
-    },
-    {
-      "id": "land-and-sea-03",
-      "lesson": 22,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "Why are so many of Angkor’s surviving buildings temples?",
-      "options": [
-        {
-          "text": "Stone lasts longer than many materials used for homes.",
-          "correct": true,
-          "feedback": "Yes. Different materials leave different traces."
-        },
-        {
-          "text": "Only people who served at temples lived there.",
-          "correct": false,
-          "feedback": "Not quite. Different materials leave different traces. Look back at Lesson 22."
-        },
-        {
-          "text": "Rain protected all the wooden houses.",
-          "correct": false,
-          "feedback": "Not quite. Different materials leave different traces. Look back at Lesson 22."
-        }
-      ]
-    },
-    {
-      "id": "land-and-sea-04",
-      "lesson": 22,
-      "skill": "apply",
-      "stimulus": null,
-      "question": "Which find best adds to a study of how Angkor handled water?",
-      "options": [
-        {
-          "text": "A list of colours in one painted room",
-          "correct": false,
-          "feedback": "Not quite. Channels and storage places show how water could move and be kept. Look back at Lesson 22."
-        },
-        {
-          "text": "A map of old channels and reservoirs",
-          "correct": true,
-          "feedback": "Yes. Channels and storage places show how water could move and be kept."
-        },
-        {
-          "text": "A drawing of one figure on a lintel",
-          "correct": false,
-          "feedback": "Not quite. Channels and storage places show how water could move and be kept. Look back at Lesson 22."
         }
       ]
     },
@@ -107,14 +107,14 @@
       "question": "Why would an official carry a paiza?",
       "options": [
         {
-          "text": "To show authority to people along a journey.",
-          "correct": true,
-          "feedback": "Yes. The pass identified a journey backed by authority."
-        },
-        {
           "text": "To record the weather at every stop.",
           "correct": false,
           "feedback": "Not quite. The pass identified a journey backed by authority. Look back at Lesson 23."
+        },
+        {
+          "text": "To show authority to people along a journey.",
+          "correct": true,
+          "feedback": "Yes. The pass identified a journey backed by authority."
         },
         {
           "text": "To buy goods by melting its silver letters.",
@@ -131,14 +131,14 @@
       "question": "Which evidence would best show whether a station had horses one day?",
       "options": [
         {
-          "text": "The command inscribed on a travel pass.",
-          "correct": false,
-          "feedback": "Not quite. A dated local record can describe the supplies on hand. Look back at Lesson 23."
-        },
-        {
           "text": "A dated record of horses kept at that station.",
           "correct": true,
           "feedback": "Yes. A dated local record can describe the supplies on hand."
+        },
+        {
+          "text": "The command inscribed on a travel pass.",
+          "correct": false,
+          "feedback": "Not quite. A dated local record can describe the supplies on hand. Look back at Lesson 23."
         },
         {
           "text": "A list of names used by the ruling dynasty.",
@@ -150,24 +150,24 @@
     {
       "id": "land-and-sea-07",
       "lesson": 24,
-      "skill": "understand",
+      "skill": "vocabulary",
       "stimulus": null,
-      "question": "Why did return dates matter during an outward voyage?",
+      "question": "What does latitude measure?",
       "options": [
         {
-          "text": "All ports closed as soon as one ship left.",
+          "text": "How bright a star looks in the night sky",
           "correct": false,
-          "feedback": "Not quite. Seasonal wind patterns influenced both legs of the journey. Look back at Lesson 24."
+          "feedback": "Not quite. Latitude changes the part of the sky visible from a place. Look back at Lesson 24."
         },
         {
-          "text": "Useful winds could reverse in another season.",
+          "text": "How far north or south a place is in degrees",
           "correct": true,
-          "feedback": "Yes. Seasonal wind patterns influenced both legs of the journey."
+          "feedback": "Yes. Latitude changes the part of the sky visible from a place."
         },
         {
-          "text": "Ships could carry only one kind of cargo.",
+          "text": "How long a metal plate took to make",
           "correct": false,
-          "feedback": "Not quite. Seasonal wind patterns influenced both legs of the journey. Look back at Lesson 24."
+          "feedback": "Not quite. Latitude changes the part of the sky visible from a place. Look back at Lesson 24."
         }
       ]
     },
@@ -176,22 +176,22 @@
       "lesson": 24,
       "skill": "evidence",
       "stimulus": null,
-      "question": "Which question needs more than the wind diagram?",
+      "question": "What makes the link to the maker particularly strong?",
       "options": [
         {
-          "text": "In what direction does the summer arrow point?",
+          "text": "The brass looks brighter than that of other instruments.",
           "correct": false,
-          "feedback": "Not quite. Sale records give evidence about a payment. Look back at Lesson 24."
+          "feedback": "Not quite. A named object and a separate description support the same identification. Look back at Lesson 24."
         },
         {
-          "text": "How do the two wind arrows differ?",
+          "text": "Every astrolabe was made by a prince.",
           "correct": false,
-          "feedback": "Not quite. Sale records give evidence about a payment. Look back at Lesson 24."
+          "feedback": "Not quite. A named object and a separate description support the same identification. Look back at Lesson 24."
         },
         {
-          "text": "What payment did a merchant receive for cloth?",
+          "text": "An inscription and a matching written description",
           "correct": true,
-          "feedback": "Yes. Sale records give evidence about a payment."
+          "feedback": "Yes. A named object and a separate description support the same identification."
         }
       ]
     },
@@ -200,22 +200,22 @@
       "lesson": 25,
       "skill": "understand",
       "stimulus": null,
-      "question": "What can the position of a knot indicate on a numerical khipu?",
+      "question": "Why might a navigator learn to recognise an ocean swell?",
       "options": [
         {
-          "text": "The exact name of the person who tied it",
-          "correct": false,
-          "feedback": "Not quite. On many numerical khipus, the place of a knot contributes to its value. Look back at Lesson 25."
-        },
-        {
-          "text": "Its place among ones, tens or hundreds",
+          "text": "It may still be felt when clouds hide the stars.",
           "correct": true,
-          "feedback": "Yes. On many numerical khipus, the place of a knot contributes to its value."
+          "feedback": "Yes. Swells add a cue that can be used when the sky is hidden."
         },
         {
-          "text": "The price of every good in a storehouse",
+          "text": "Each swell gives the exact distance to an island.",
           "correct": false,
-          "feedback": "Not quite. On many numerical khipus, the place of a knot contributes to its value. Look back at Lesson 25."
+          "feedback": "Not quite. Swells add a cue that can be used when the sky is hidden. Look back at Lesson 25."
+        },
+        {
+          "text": "All waves point straight towards the nearest shore.",
+          "correct": false,
+          "feedback": "Not quite. Swells add a cue that can be used when the sky is hidden. Look back at Lesson 25."
         }
       ]
     },
@@ -224,22 +224,22 @@
       "lesson": 25,
       "skill": "apply",
       "stimulus": null,
-      "question": "A reader finds a number but cannot tell which goods it counted. Which clue would help most?",
+      "question": "A crew sees one bird far out at sea. What else matters?",
       "options": [
         {
-          "text": "A list of modern names for colours",
+          "text": "Whether the canoe has a painted sail",
           "correct": false,
-          "feedback": "Not quite. An independent record from that setting could link quantities to specific goods. Look back at Lesson 25."
+          "feedback": "Not quite. Some species return to land daily and others range far from it. Look back at Lesson 25."
         },
         {
-          "text": "A drawing of a storehouse in another empire",
+          "text": "Only the colour of the sky behind it",
           "correct": false,
-          "feedback": "Not quite. An independent record from that setting could link quantities to specific goods. Look back at Lesson 25."
+          "feedback": "Not quite. Some species return to land daily and others range far from it. Look back at Lesson 25."
         },
         {
-          "text": "An account linked to the same storehouse",
+          "text": "The kind of bird and its usual travel habits",
           "correct": true,
-          "feedback": "Yes. An independent record from that setting could link quantities to specific goods."
+          "feedback": "Yes. Some species return to land daily and others range far from it."
         }
       ]
     }

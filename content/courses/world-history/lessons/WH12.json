@@ -1,9 +1,9 @@
 {
   "id": "wh-12",
   "oldId": null,
-  "number": 22,
+  "number": 21,
   "section": "land-and-sea",
-  "title": "How Angkor worked",
+  "title": "Water and state power at Angkor",
   "essentialQuestion": "How do doorways and channels tell different parts of a city’s story?",
   "learningGoal": "Use stonework and waterways to explain two kinds of work at Angkor.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "From the ninth century, Khmer rulers made Angkor a major centre of power in mainland Southeast Asia. Seasonal rains supplied water unevenly. Building and maintaining reservoirs and channels required cooperation across many settlements."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     "checks": []
   },
   "write": {
-    "prompt": "How would you use two different sources to explain the work that kept Angkor going?",
+    "prompt": "Compare the labour needed to build a temple with the work required to maintain Angkor’s water supply. Use one example of each.",
     "sentenceStarters": [
       "One detail that supports my answer is ...",
       "That matters because ..."
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 22."
+    "completionMessage": "You finished Lesson 21."
   },
   "visual": {
     "type": "photo",
@@ -123,6 +124,7 @@
     "Have a learner connect one material to its chances of survival. Separate estimates of city life from what a single stone object actually records."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

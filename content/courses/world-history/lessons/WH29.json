@@ -1,9 +1,9 @@
 {
   "id": "wh-29",
   "oldId": null,
-  "number": 24,
-  "section": "land-and-sea",
-  "title": "Sailing with the seasons",
+  "number": 26,
+  "section": "oceans-and-empires",
+  "title": "Monsoon trade in the Indian Ocean",
   "essentialQuestion": "Why might the best journey include months spent waiting?",
   "learningGoal": "Explain how seasonal winds affected trade and life in Indian Ocean ports.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Seasonal winds linked East Africa, Arabia, India and Southeast Asia. A ship could use the wind to reach a port and then wait months for the return voyage. Merchants needed storage, credit and local trading partners during these stays."
   },
   "read": {
     "sections": [
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 24."
+    "completionMessage": "You finished Lesson 26."
   },
   "visual": {
     "type": "diagram",
@@ -105,8 +106,8 @@
       "url": "https://whc.unesco.org/en/list/144/"
     },
     {
-      "label": "UNESCO, the Silk Roads",
-      "url": "https://en.unesco.org/silkroad"
+      "label": "OpenStax · The Swahili Coast and Indian Ocean trade",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/3-3-the-swahili-coast"
     }
   ],
   "sensitiveNotes": [],
@@ -114,6 +115,7 @@
     "Trace the direction of both arrows and connect each to the northern season. Keep the Arabian Sea example local rather than assuming identical winds everywhere in the Indian Ocean."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

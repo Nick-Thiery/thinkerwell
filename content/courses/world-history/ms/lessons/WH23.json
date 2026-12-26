@@ -1,9 +1,9 @@
 {
-  "title": "Undi pada serpihan tembikar",
+  "title": "Kewarganegaraan dan demokrasi di Athens",
   "essentialQuestion": "Suara siapakah yang diambil kira dalam demokrasi Athens purba?",
   "learningGoal": "Gunakan serpihan tembikar bertulis untuk menerangkan satu keputusan demokratik dan mengenal pasti mereka yang dikecualikan.",
   "evidence": {
-    "question": "Adakah nama itu menunjukkan pengundi atau orang yang menjadi sasaran undi?",
+    "question": "Nama siapakah yang tertera pada serpihan itu? Apakah yang kita ketahui tentang orang yang menggoresnya?",
     "cards": [
       {
         "title": "Ostrakon yang tertera nama Themistocles",
@@ -12,19 +12,20 @@
             "caption": "Ostrakon yang tertera nama Themistocles",
             "details": [
               "Nama digores pada serpihan tembikar terpakai.",
-              "Serpihan itu tidak menyatakan alasan pengundi."
+              "Serpihan itu tidak menyatakan sebab nama itu dipilih."
             ]
           }
         ]
       }
-    ]
+    ],
+    "context": "Pada abad kelima SM, warganegara lelaki dewasa di Athens mengundi secara langsung dalam hal awam. Mereka juga boleh mengundi untuk membuang negeri seorang tokoh selama sepuluh tahun. Wanita, orang yang diperhambakan dan penduduk asing tidak boleh mengundi dalam perhimpunan."
   },
   "read": {
     "sections": [
       {
         "heading": "Siapakah yang boleh menggunakan serpihan ini?",
-        "text": "Di Athens, seseorang menggores nama Themistocles, seorang tokoh terkenal, pada serpihan tembikar. Serpihan pasu yang murah dan mudah diperoleh boleh digunakan sebagai kertas undi. Serpihan seperti ini dikenali sebagai ostrakon. Pada abad ke-5 sebelum Masihi, warga Athens kadangkala menggunakannya dalam pengundian khas untuk membuang seseorang dari kota selama sepuluh tahun. Seorang warga lelaki boleh menulis nama orang yang mahu disingkirkannya. Pengiraan nama membantu menentukan siapa yang perlu beredar. Nama pada serpihan ini merujuk kepada orang yang menjadi sasaran undian. Kita tidak dapat memastikan siapa pengundinya atau mengapa dia membuat pilihan itu.",
-        "simpler": "Warga lelaki Athens menggores nama orang pada serpihan tembikar untuk suatu pengundian khas. Seseorang boleh diarahkan meninggalkan kota selama sepuluh tahun. Pada serpihan ini tertera nama Themistocles. Dia orang yang menjadi sasaran undian. Serpihan itu tidak memberi nama pengundi atau alasannya."
+        "text": "Di Athens, seseorang menggores nama Themistocles, seorang tokoh terkenal, pada serpihan tembikar. Serpihan pasu yang murah dan mudah diperoleh boleh digunakan sebagai kertas undi. Serpihan seperti ini dikenali sebagai ostrakon. Pada abad ke-5 sebelum Masihi, warga Athens kadangkala menggunakannya dalam pengundian khas untuk membuang seseorang dari kota selama sepuluh tahun. Seorang warga lelaki boleh menulis nama orang yang mahu disingkirkannya. Pengiraan nama membantu menentukan siapa yang perlu beredar. Nama pada serpihan ini merujuk kepada orang yang mungkin dibuang negeri. Kita tidak tahu siapa yang menggores nama itu, sebabnya atau sama ada serpihan ini digunakan untuk mengundi.",
+        "simpler": "Warga lelaki Athens menggores nama orang pada serpihan tembikar untuk suatu pengundian khas. Seseorang boleh diarahkan meninggalkan kota selama sepuluh tahun. Pada serpihan ini tertera nama Themistocles. Namanya tertera sebagai orang yang mungkin dibuang negeri. Kita tidak tahu sama ada serpihan ini digunakan untuk mengundi."
       },
       {
         "heading": "Siapa yang tiada dalam perhimpunan?",
@@ -70,12 +71,12 @@
     ]
   },
   "write": {
-    "prompt": "Ulis label yang menerangkan perkara yang ditunjukkan oleh objek ini tentang penyertaan di Athens. Nyatakan satu kumpulan yang suaranya tidak diwakili oleh undian itu.",
+    "prompt": "Tulis label yang menerangkan perkara yang ditunjukkan oleh objek ini tentang penyertaan di Athens. Nyatakan satu kumpulan yang tidak diwakili oleh serpihan itu.",
     "sentenceStarters": [
-      "Satu butiran yang menyokong jawapan saya ialah ...",
-      "Hal itu penting kerana ..."
+      "Satu butiran yang saya perhatikan ialah ...",
+      "Tafsiran lain yang mungkin ialah ..."
     ],
-    "example": "Serpihan ini boleh digunakan untuk mengundi supaya Themistocles dibuang dari kota. Sesetengah warga dapat membuat keputusan awam secara langsung. Namun undi itu tidak mewakili semua penduduk. Wanita Athens, misalnya, tidak mengundi dalam perhimpunan. Nama sasaran undi diketahui, tetapi nama dan alasan pengundinya tidak diketahui."
+    "example": "Serpihan ini boleh digunakan untuk mengundi supaya Themistocles dibuang dari kota. Sesetengah warga dapat membuat keputusan awam secara langsung. Namun serpihan itu tidak mewakili semua penduduk. Wanita Athens, misalnya, tidak mengundi dalam perhimpunan. Kita tahu nama yang tertera, tetapi tidak tahu siapa yang menulisnya atau sama ada serpihan ini digunakan untuk mengundi."
   },
   "speak": {
     "partnerTask": "Mengapakah mengira banyak serpihan undi dan mengkaji sebiji serpihan menjawab soalan yang berlainan? Tanya rakan tentang butiran yang digunakannya.",
@@ -102,6 +103,9 @@
     },
     {
       "label": "University of California — Cara pengasingan melalui pengundian"
+    },
+    {
+      "label": "American School of Classical Studies at Athens · Cerun utara Acropolis, Hesperia, hlm. 243"
     }
   ],
   "educatorNotes": [

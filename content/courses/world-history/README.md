@@ -1,91 +1,193 @@
 # World History: People and Power
 
-An original survey for Thinkerwell, with 40 lessons in eight units. Each unit has a ten-question check. Learners compare physical and written evidence, explain an interpretation and consider what another source might add. The survey draws on the broad chronology of [Khan Academy’s World History course](https://www.khanacademy.org/humanities/world-history). Individual lessons identify the museum, archive or historical source used.
+A secondary-school survey of 60 lessons in 12 units. Budget about 30 hours at half an hour per lesson. Each lesson has two reading levels, a writing assignment, an oral task, a reflection and teacher notes. Each five-lesson unit ends with ten questions.
 
-## Course map
+## Teaching the survey
 
-### From camps to cities
+Begin with the place and period. Use the introduction above the evidence to establish context, then read the two sections. In an explanation, ask for a sequence of events, a cause connected to its consequence, or something that changed alongside something that persisted. In an interpretation, ask students to identify a detail, explain their inference and consider another reading. Models illustrate one possible response. For war, genocide, enslavement and forced migration, use the historical record without requiring personal disclosure or reenactment.
 
-What traces do people leave when they move, farm or build cities?
+The survey follows a broad chronology across regions. Overlapping dates are deliberate. For instance, the global war unit revisits the home fronts of both wars, and the final unit follows decolonisation and the Cold War over some of the same decades. These are teaching units, with no claim of exam-board endorsement or complete alignment to any one syllabus.
 
-1. [Following the traces of early humans](lessons/WH21.json)
-2. [From wild plants to farm fields](lessons/WH01.json)
-3. [When grain became a written record](lessons/WH02.json)
-4. [Who kept the grain along the Nile?](lessons/WH03.json)
-5. [What an Indus seal can tell us](lessons/WH04.json)
+The links below are in teaching order. The filenames are permanent lesson identifiers, so an earlier bookmark still opens the same topic. The 45 structured writing prompts and 15 interpretation prompts are marked below. The 20 new lessons each include a structured historical explanation or comparison.
 
-### Who gets to rule?
+## 1. Early communities and river civilisations
 
-How did rulers and citizens make their authority visible?
+How did farming change the way communities organised work? Migration, farming and river valleys in Asia and Africa.
 
-6. [A bronze vessel at the Shang court](lessons/WH05.json)
-7. [An Olmec artist turns jade into an offering](lessons/WH22.json)
-8. [A message across the Persian Empire](lessons/WH06.json)
-9. [A vote scratched into pottery](lessons/WH23.json)
-10. [A teaching carved and cast](lessons/WH08.json)
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 1 | [Early humans and migration from Africa](lessons/WH21.json) | Interpretation |
+| 2 | [The origins and spread of farming](lessons/WH01.json) | Structured |
+| 3 | [Mesopotamian cities and the origins of writing](lessons/WH02.json) | Structured |
+| 4 | [Ancient Egypt and the Nile economy](lessons/WH03.json) | Structured |
+| 5 | [Urban planning in the Indus Valley](lessons/WH04.json) | Structured |
 
-### Empires and their neighbours
+[Review and answer key](quizzes/first-communities.json)
 
-What moved across borders, and who kept it moving?
+## 2. Government and belief in early states
 
-11. [How Han officials kept track of grain](lessons/WH25.json)
-12. [A Roman message in silver](lessons/WH07.json)
-13. [Aksum and the coins of the Red Sea](lessons/WH26.json)
-14. [The people behind a Moche portrait](lessons/WH24.json)
-15. [Many roads for silk](lessons/WH09.json)
+How did rulers and citizens exercise power? From Shang and Olmec rituals to Persian administration, Athenian citizenship and Mauryan edicts.
 
-### Ways of knowing
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 6 | [Shang kingship and bronze production](lessons/WH05.json) | Structured |
+| 7 | [Olmec agriculture and ritual](lessons/WH22.json) | Interpretation |
+| 8 | [Administration of the Persian Empire](lessons/WH06.json) | Structured |
+| 9 | [Citizenship and democracy in Athens](lessons/WH23.json) | Interpretation |
+| 10 | [Mauryan government and the spread of Buddhism](lessons/WH08.json) | Structured |
 
-How did people preserve and pass on knowledge?
+[Review and answer key](quizzes/early-states.json)
 
-16. [Many Maya cities](lessons/WH13.json)
-17. [A message in gold](lessons/WH27.json)
-18. [Making a page that can travel](lessons/WH28.json)
-19. [A sky you can hold](lessons/WH10.json)
-20. [Finding islands across the Pacific](lessons/WH36.json)
+## 3. Ancient empires and regional exchange
 
-### Networks across land and sea
+How did states mobilise labour and move goods? Han China, Rome and Aksum alongside the Moche and Classic Maya.
 
-Who made long-distance connections possible?
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 11 | [The Han Empire and its frontiers](lessons/WH25.json) | Interpretation |
+| 12 | [Rome from republic to empire](lessons/WH07.json) | Structured |
+| 13 | [Aksum and trade across the Red Sea](lessons/WH26.json) | Interpretation |
+| 14 | [Irrigation and craft production in Moche society](lessons/WH24.json) | Structured |
+| 15 | [The city-states of the Classic Maya](lessons/WH13.json) | Interpretation |
 
-21. [A river, a desert and a rider](lessons/WH11.json)
-22. [How Angkor worked](lessons/WH12.json)
-23. [A pass from the Mongol ruler](lessons/WH30.json)
-24. [Sailing with the seasons](lessons/WH29.json)
-25. [Counting with cords in the Andes](lessons/WH32.json)
+[Review and answer key](quizzes/empires-and-frontiers.json)
 
-### Connected worlds after 1400
+## 4. Religion and government across Eurasia
 
-What changed when objects, ideas and living things travelled?
+How did political changes affect the movement of ideas? Eastern Rome, the caliphates, the Silk Roads and Song printing.
 
-26. [A painted record of Mexica tribute](lessons/WH31.json)
-27. [Living things cross the Atlantic](lessons/WH14.json)
-28. [Printing a face, spreading a debate](lessons/WH33.json)
-29. [A garden on an Ottoman dish](lessons/WH34.json)
-30. [Who made the emperor’s book?](lessons/WH35.json)
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 16 | [Roman rule in the east and west](lessons/WH41.json) | Structured |
+| 17 | [The Umayyad Caliphate and monetary reform](lessons/WH27.json) | Interpretation |
+| 18 | [Baghdad and the Abbasid caliphs](lessons/WH42.json) | Structured |
+| 19 | [Tang China and the Silk Roads](lessons/WH09.json) | Structured |
+| 20 | [Printing and education in Song China](lessons/WH28.json) | Structured |
 
-### Revolutions, industry and empire
+[Review and answer key](quizzes/knowledge-and-cities.json)
 
-Whose labour sustained empires, and how did people challenge them?
+## 5. Medieval states and trade networks
 
-31. [Reading the plan of the Brookes](lessons/WH15.json)
-32. [Haiti declares independence](lessons/WH16.json)
-33. [A child at the spinning mill](lessons/WH17.json)
-34. [Who ruled the land? India and Ethiopia](lessons/WH18.json)
-35. [The people behind the front lines](lessons/WH37.json)
+Which conditions made long-distance exchange possible? Angkor, West African markets, Mongol routes, Yemeni astronomy and Polynesian navigation.
 
-### War, independence and global trade
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 21 | [Water and state power at Angkor](lessons/WH12.json) | Structured |
+| 22 | [West African states and trans-Saharan trade](lessons/WH11.json) | Structured |
+| 23 | [Mongol rule and communications across Eurasia](lessons/WH30.json) | Interpretation |
+| 24 | [Astronomy and scholarship in medieval Yemen](lessons/WH10.json) | Interpretation |
+| 25 | [Polynesian settlement across the Pacific](lessons/WH36.json) | Structured |
 
-Who could shape the rules of a more connected world?
+[Review and answer key](quizzes/land-and-sea.json)
 
-36. [A march to the sea](lessons/WH38.json)
-37. [Two world wars reach everyday life](lessons/WH19.json)
-38. [Keeping Berlin supplied by air](lessons/WH39.json)
-39. [A meeting in Bandung](lessons/WH20.json)
-40. [How a steel box changed world trade](lessons/WH40.json)
+## 6. Ocean routes and American empires
 
-## Using the visuals
+How did expanding trade and conquest transform societies? The monsoon routes, plague, Mexica and Inca rule and voyages across oceans.
 
-Thirty-four lessons open with a photograph or scan of a period object, document, artwork or scene. Six open with an original diagram, with labels in the selected language. The Persian relay lesson also includes a photograph of a chariot relief at Persepolis. Each photograph has a source record, licence and accessible description.
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 26 | [Monsoon trade in the Indian Ocean](lessons/WH29.json) | Structured |
+| 27 | [The Black Death and the price of work](lessons/WH43.json) | Structured |
+| 28 | [The Mexica Empire and tribute](lessons/WH31.json) | Interpretation |
+| 29 | [Inca administration in the Andes](lessons/WH32.json) | Structured |
+| 30 | [Two ocean routes and the fall of Tenochtitlan](lessons/WH44.json) | Structured |
 
-Read offers a standard and a simpler reading for each of two subsections. Discussion, writing, reflection and an educator note accompany the evidence. Lessons and section checks are available through the course map and the lessons can be printed.
+[Review and answer key](quizzes/oceans-and-empires.json)
+
+## 7. The early modern world
+
+How did rulers and religious groups spread ideas across borders? Atlantic exchange, the Reformation and states from the Ottoman Empire to Japan.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 31 | [The Columbian Exchange after 1492](lessons/WH14.json) | Structured |
+| 32 | [The Reformation and European printing](lessons/WH33.json) | Interpretation |
+| 33 | [Ottoman workshops and international trade](lessons/WH34.json) | Structured |
+| 34 | [Mughal government under Akbar](lessons/WH35.json) | Interpretation |
+| 35 | [Tokugawa Japan and Qing China](lessons/WH45.json) | Structured |
+
+[Review and answer key](quizzes/atlantic-and-asian-worlds.json)
+
+## 8. Atlantic revolutions and industrialisation
+
+Why did revolutions change rights and production unequally? Slavery, revolutions in America, France and Haiti, and the rise of factories.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 36 | [The Atlantic slave trade and abolition](lessons/WH15.json) | Interpretation |
+| 37 | [Rights and the American Revolution](lessons/WH46.json) | Structured |
+| 38 | [The French Revolution and the settlement at Vienna](lessons/WH47.json) | Structured |
+| 39 | [The Haitian Revolution and independence](lessons/WH16.json) | Structured |
+| 40 | [Britain’s mills and the spread of industry](lessons/WH48.json) | Structured |
+
+[Review and answer key](quizzes/revolutions-and-industry.json)
+
+## 9. Nationalism, industry and empire
+
+How did states gain territory or resist foreign rule? Colonial rule, European unification, East Asian reform and resistance in Africa.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 41 | [Imperial rule in India and resistance in Ethiopia](lessons/WH18.json) | Structured |
+| 42 | [The unification of Italy and Germany](lessons/WH49.json) | Structured |
+| 43 | [Treaty ports and reform in China and Japan](lessons/WH50.json) | Structured |
+| 44 | [The partition of Africa and resistance to empire](lessons/WH51.json) | Structured |
+| 45 | [Industrial growth and child labour](lessons/WH17.json) | Structured |
+
+[Review and answer key](quizzes/nations-and-empires.json)
+
+## 10. The First World War and the interwar crisis
+
+Why did the settlement after 1918 fail to secure lasting peace? War from 1914, revolution in Russia, Versailles, depression and dictatorship.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 46 | [The First World War, 1914–1918](lessons/WH52.json) | Structured |
+| 47 | [Global labour in the First World War](lessons/WH37.json) | Interpretation |
+| 48 | [Revolution in Russia and the Soviet Union](lessons/WH53.json) | Structured |
+| 49 | [Versailles and the League of Nations](lessons/WH54.json) | Structured |
+| 50 | [The Great Depression and Nazi rule](lessons/WH55.json) | Structured |
+
+[Review and answer key](quizzes/first-world-war.json)
+
+## 11. Global conflict and the postwar settlement
+
+How did war reshape political authority and everyday life? Indian independence, the Second World War, the Holocaust, partition and Berlin.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 51 | [Indian nationalism and the Salt March](lessons/WH38.json) | Structured |
+| 52 | [The Second World War and the Holocaust](lessons/WH56.json) | Structured |
+| 53 | [Civilian life during the world wars](lessons/WH19.json) | Structured |
+| 54 | [Independence and partition in South Asia](lessons/WH57.json) | Structured |
+| 55 | [The Cold War and the Berlin blockade](lessons/WH39.json) | Structured |
+
+[Review and answer key](quizzes/war-and-independence-world.json)
+
+## 12. Decolonisation, the Cold War and globalisation
+
+How did new states and rival powers shape a more connected world? Bandung, Korea and Vietnam, shipping, the Soviet collapse and the global economy.
+
+| Lesson | Reading | Writing |
+|---:|---|---|
+| 56 | [Decolonisation and the Bandung Conference](lessons/WH20.json) | Interpretation |
+| 57 | [The wars in Korea and Vietnam](lessons/WH58.json) | Structured |
+| 58 | [Container shipping and global trade](lessons/WH40.json) | Structured |
+| 59 | [The Berlin Wall and the end of the Soviet Union](lessons/WH59.json) | Structured |
+| 60 | [Trade and shared risks after 1991](lessons/WH60.json) | Structured |
+
+[Review and answer key](quizzes/cold-war-and-globalisation.json)
+
+## Reading the images
+
+Thirty lessons open with an object, artwork, document or photograph. The other thirty open with a map, timeline or diagram. Five lessons also include comparison images. The pictures and all explanations are local, including labels for the five translated editions.
+
+The ten new locator maps use simplified [Natural Earth physical vectors at 1:50 million](https://www.naturalearthdata.com/downloads/50m-physical-vectors/50m-land/) under the [public-domain terms](https://www.naturalearthdata.com/about/terms-of-use/). Numbers locate approximate city centres on modern coastlines. They do not show territorial claims, precise archaeological sites, military positions or a suggested route. WH44 and WH56 show separate regional views at different scales. The new timelines space events for readability. The intervals between them vary.
+
+## Checks and teaching sources
+
+Each lesson includes its own source links, and a historical photograph or scan carries a separate image credit. Treat an official declaration, coin, poster or commemorative account as a source from its issuer. Read it alongside the teaching sources. [Review notes and limitations](../../../docs/content/world-history/survey-review.md) record the independent cross-checks and relevant corrections.
+
+## Narration
+
+The two Read sections at both levels use Thinkerwell’s existing Listen export. Run `npm run audio:export -- .audio-cache/export.json` before the batch tools, then `npm run check:audio` for the manifest and `sh scripts/audio/python.sh scripts/audio/world_history_batch.py --verify` to decode the files. The export distinguishes a configured voice from a language enabled for recordings. This course does not change that setting.

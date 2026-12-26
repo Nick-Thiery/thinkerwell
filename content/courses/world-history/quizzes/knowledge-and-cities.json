@@ -1,29 +1,29 @@
 {
   "section": "knowledge-and-cities",
-  "title": "Ways of knowing — section check",
+  "title": "Religion and government across Eurasia — section check",
   "intro": "Explore ten questions about Lessons 16–20. You can return to the sources and try again.",
   "questions": [
     {
       "id": "knowledge-and-cities-01",
       "lesson": 16,
-      "skill": "vocabulary",
+      "skill": "understand",
       "stimulus": null,
-      "question": "What is a glyph?",
+      "question": "Which city remained the seat of the eastern court after 476?",
       "options": [
         {
-          "text": "An agreement between cities",
-          "correct": false,
-          "feedback": "Not quite. A glyph can represent a word or a sound. Look back at Lesson 16."
-        },
-        {
-          "text": "A container used to hold a drink",
-          "correct": false,
-          "feedback": "Not quite. A glyph can represent a word or a sound. Look back at Lesson 16."
-        },
-        {
-          "text": "A written sign",
+          "text": "Constantinople",
           "correct": true,
-          "feedback": "Yes. A glyph can represent a word or a sound."
+          "feedback": "Yes. Constantine had established a capital in the east in 330."
+        },
+        {
+          "text": "Rome",
+          "correct": false,
+          "feedback": "Not quite. Constantine had established a capital in the east in 330. Look back at Lesson 16."
+        },
+        {
+          "text": "Carthage",
+          "correct": false,
+          "feedback": "Not quite. Constantine had established a capital in the east in 330. Look back at Lesson 16."
         }
       ]
     },
@@ -31,23 +31,31 @@
       "id": "knowledge-and-cities-02",
       "lesson": 16,
       "skill": "evidence",
-      "stimulus": null,
-      "question": "Two cities used a similar painted design. Which conclusion is most careful?",
+      "stimulus": {
+        "type": "items",
+        "title": "Key developments",
+        "items": [
+          "330 CE · Constantinople became a Roman capital.",
+          "476 CE · Odoacer removed the western emperor in Italy.",
+          "527 CE · Justinian began his reign in the east."
+        ]
+      },
+      "question": "How did Justinian’s actions show continuity with earlier Roman rule?",
       "options": [
         {
-          "text": "People in the two places may have shared styles.",
+          "text": "He chose a new western emperor.",
+          "correct": false,
+          "feedback": "Not quite. The eastern emperor still claimed land that earlier Roman emperors had ruled. Look back at Lesson 16."
+        },
+        {
+          "text": "He first made Christianity legal.",
+          "correct": false,
+          "feedback": "Not quite. The eastern emperor still claimed land that earlier Roman emperors had ruled. Look back at Lesson 16."
+        },
+        {
+          "text": "His armies recovered territory in Italy.",
           "correct": true,
-          "feedback": "Yes. Styles can travel with people or gifts across political boundaries."
-        },
-        {
-          "text": "One ruler must have controlled both cities.",
-          "correct": false,
-          "feedback": "Not quite. Styles can travel with people or gifts across political boundaries. Look back at Lesson 16."
-        },
-        {
-          "text": "The vessels must have been made on the same day.",
-          "correct": false,
-          "feedback": "Not quite. Styles can travel with people or gifts across political boundaries. Look back at Lesson 16."
+          "feedback": "Yes. The eastern emperor still claimed land that earlier Roman emperors had ruled."
         }
       ]
     },
@@ -59,14 +67,14 @@
       "question": "Why could a merchant use this coin without reading its words?",
       "options": [
         {
-          "text": "People could recognise and value its gold.",
-          "correct": true,
-          "feedback": "Yes. The gold and the design helped people recognise the coin."
-        },
-        {
           "text": "All merchants worked at the same mint.",
           "correct": false,
           "feedback": "Not quite. The gold and the design helped people recognise the coin. Look back at Lesson 17."
+        },
+        {
+          "text": "People could recognise and value its gold.",
+          "correct": true,
+          "feedback": "Yes. The gold and the design helped people recognise the coin."
         },
         {
           "text": "Writing set the price of every purchase.",
@@ -104,17 +112,113 @@
       "lesson": 18,
       "skill": "understand",
       "stimulus": null,
+      "question": "Which city did the Abbasids found as a capital in 762?",
+      "options": [
+        {
+          "text": "Baghdad",
+          "correct": true,
+          "feedback": "Yes. The Abbasids built their new capital in Iraq after taking power in 750."
+        },
+        {
+          "text": "Damascus",
+          "correct": false,
+          "feedback": "Not quite. The Abbasids built their new capital in Iraq after taking power in 750. Look back at Lesson 18."
+        },
+        {
+          "text": "Medina",
+          "correct": false,
+          "feedback": "Not quite. The Abbasids built their new capital in Iraq after taking power in 750. Look back at Lesson 18."
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-cities-06",
+      "lesson": 18,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "How could a patron help an Arabic reader study a Greek book?",
+      "options": [
+        {
+          "text": "Move the court back to Damascus",
+          "correct": false,
+          "feedback": "Not quite. A translation gave readers access to a work in a language they knew. Look back at Lesson 18."
+        },
+        {
+          "text": "Put a royal message on a coin",
+          "correct": false,
+          "feedback": "Not quite. A translation gave readers access to a work in a language they knew. Look back at Lesson 18."
+        },
+        {
+          "text": "Pay a scholar to translate the book",
+          "correct": true,
+          "feedback": "Yes. A translation gave readers access to a work in a language they knew."
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-cities-07",
+      "lesson": 19,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "How could cloth cross many regions?",
+      "options": [
+        {
+          "text": "Different owners carried it in stages.",
+          "correct": true,
+          "feedback": "Yes. Goods could pass between owners at several markets."
+        },
+        {
+          "text": "A single owner had to travel every mile.",
+          "correct": false,
+          "feedback": "Not quite. Goods could pass between owners at several markets. Look back at Lesson 19."
+        },
+        {
+          "text": "Silk could be traded only at the ends of a route.",
+          "correct": false,
+          "feedback": "Not quite. Goods could pass between owners at several markets. Look back at Lesson 19."
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-cities-08",
+      "lesson": 19,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "Which find best helps trace a particular trader’s route?",
+      "options": [
+        {
+          "text": "A clay camel with no route markings",
+          "correct": false,
+          "feedback": "Not quite. Places in a dated letter can connect a trader with a route. Look back at Lesson 19."
+        },
+        {
+          "text": "A letter naming towns visited",
+          "correct": true,
+          "feedback": "Yes. Places in a dated letter can connect a trader with a route."
+        },
+        {
+          "text": "A modern poster showing all deserts",
+          "correct": false,
+          "feedback": "Not quite. Places in a dated letter can connect a trader with a route. Look back at Lesson 19."
+        }
+      ]
+    },
+    {
+      "id": "knowledge-and-cities-09",
+      "lesson": 20,
+      "skill": "understand",
+      "stimulus": null,
       "question": "How could a worker make several copies after carving a block?",
       "options": [
         {
           "text": "Carve the whole book on each new sheet.",
           "correct": false,
-          "feedback": "Not quite. A carved block can be inked and used again. Look back at Lesson 18."
+          "feedback": "Not quite. A carved block can be inked and used again. Look back at Lesson 20."
         },
         {
           "text": "Stamp each sheet with the name of its owner.",
           "correct": false,
-          "feedback": "Not quite. A carved block can be inked and used again. Look back at Lesson 18."
+          "feedback": "Not quite. A carved block can be inked and used again. Look back at Lesson 20."
         },
         {
           "text": "Ink the block and press new sheets against it.",
@@ -124,122 +228,26 @@
       ]
     },
     {
-      "id": "knowledge-and-cities-06",
-      "lesson": 18,
+      "id": "knowledge-and-cities-10",
+      "lesson": 20,
       "skill": "evidence",
       "stimulus": null,
       "question": "Two printed pages have identical text but different red seals. What might account for the seals?",
       "options": [
+        {
+          "text": "The two copies must use different languages.",
+          "correct": false,
+          "feedback": "Not quite. Collection marks may be added after printing. Look back at Lesson 20."
+        },
         {
           "text": "Different people later collected the copies.",
           "correct": true,
           "feedback": "Yes. Collection marks may be added after printing."
         },
         {
-          "text": "The two copies must use different languages.",
-          "correct": false,
-          "feedback": "Not quite. Collection marks may be added after printing. Look back at Lesson 18."
-        },
-        {
           "text": "Only the first copy can be printed on paper.",
           "correct": false,
-          "feedback": "Not quite. Collection marks may be added after printing. Look back at Lesson 18."
-        }
-      ]
-    },
-    {
-      "id": "knowledge-and-cities-07",
-      "lesson": 19,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What does latitude measure?",
-      "options": [
-        {
-          "text": "How bright a star looks in the night sky",
-          "correct": false,
-          "feedback": "Not quite. Latitude changes the part of the sky visible from a place. Look back at Lesson 19."
-        },
-        {
-          "text": "How long a metal plate took to make",
-          "correct": false,
-          "feedback": "Not quite. Latitude changes the part of the sky visible from a place. Look back at Lesson 19."
-        },
-        {
-          "text": "How far north or south a place is in degrees",
-          "correct": true,
-          "feedback": "Yes. Latitude changes the part of the sky visible from a place."
-        }
-      ]
-    },
-    {
-      "id": "knowledge-and-cities-08",
-      "lesson": 19,
-      "skill": "evidence",
-      "stimulus": null,
-      "question": "What makes the link to the maker particularly strong?",
-      "options": [
-        {
-          "text": "An inscription and a matching written description",
-          "correct": true,
-          "feedback": "Yes. A named object and a separate description support the same identification."
-        },
-        {
-          "text": "The brass looks brighter than that of other instruments.",
-          "correct": false,
-          "feedback": "Not quite. A named object and a separate description support the same identification. Look back at Lesson 19."
-        },
-        {
-          "text": "Every astrolabe was made by a prince.",
-          "correct": false,
-          "feedback": "Not quite. A named object and a separate description support the same identification. Look back at Lesson 19."
-        }
-      ]
-    },
-    {
-      "id": "knowledge-and-cities-09",
-      "lesson": 20,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "Why might a navigator learn to recognise an ocean swell?",
-      "options": [
-        {
-          "text": "It may still be felt when clouds hide the stars.",
-          "correct": true,
-          "feedback": "Yes. Swells add a cue that can be used when the sky is hidden."
-        },
-        {
-          "text": "Each swell gives the exact distance to an island.",
-          "correct": false,
-          "feedback": "Not quite. Swells add a cue that can be used when the sky is hidden. Look back at Lesson 20."
-        },
-        {
-          "text": "All waves point straight towards the nearest shore.",
-          "correct": false,
-          "feedback": "Not quite. Swells add a cue that can be used when the sky is hidden. Look back at Lesson 20."
-        }
-      ]
-    },
-    {
-      "id": "knowledge-and-cities-10",
-      "lesson": 20,
-      "skill": "apply",
-      "stimulus": null,
-      "question": "A crew sees one bird far out at sea. What else matters?",
-      "options": [
-        {
-          "text": "Whether the canoe has a painted sail",
-          "correct": false,
-          "feedback": "Not quite. Some species return to land daily and others range far from it. Look back at Lesson 20."
-        },
-        {
-          "text": "The kind of bird and its usual travel habits",
-          "correct": true,
-          "feedback": "Yes. Some species return to land daily and others range far from it."
-        },
-        {
-          "text": "Only the colour of the sky behind it",
-          "correct": false,
-          "feedback": "Not quite. Some species return to land daily and others range far from it. Look back at Lesson 20."
+          "feedback": "Not quite. Collection marks may be added after printing. Look back at Lesson 20."
         }
       ]
     }

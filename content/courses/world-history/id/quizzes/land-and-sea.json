@@ -1,21 +1,55 @@
 {
-  "title": "Uji pemahaman — Jaringan darat dan laut",
+  "title": "Uji pemahaman — Negara dan jaringan dagang abad pertengahan",
   "intro": "Jawab sepuluh pertanyaan tentang Pelajaran 21 hingga 25. Kamu bisa memeriksa sumbernya dan mencoba lagi.",
   "questions": [
+    {
+      "question": "Mengapa banyak bangunan Angkor yang bertahan merupakan kuil?",
+      "options": [
+        {
+          "text": "Hanya petugas kuil yang tinggal di Angkor.",
+          "feedback": "Belum tepat. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk. Baca kembali Pelajaran 21."
+        },
+        {
+          "text": "Batu lebih awet daripada banyak bahan rumah penduduk.",
+          "feedback": "Benar. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk."
+        },
+        {
+          "text": "Hujan melindungi semua rumah kayu.",
+          "feedback": "Belum tepat. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk. Baca kembali Pelajaran 21."
+        }
+      ]
+    },
+    {
+      "question": "Temuan apa yang paling membantu mempelajari pengelolaan air di Angkor?",
+      "options": [
+        {
+          "text": "Peta bekas saluran dan waduk",
+          "feedback": "Benar. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan."
+        },
+        {
+          "text": "Daftar warna cat dalam satu ruangan",
+          "feedback": "Belum tepat. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan. Baca kembali Pelajaran 21."
+        },
+        {
+          "text": "Gambar sosok pada balok batu di atas pintu",
+          "feedback": "Belum tepat. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan. Baca kembali Pelajaran 21."
+        }
+      ]
+    },
     {
       "question": "Apa yang mungkin dibayar pedagang di tempat penyeberangan dalam kekuasaan seorang penguasa?",
       "options": [
         {
           "text": "Sebuah potret raja",
-          "feedback": "Belum tepat. Penguasa dapat menarik bea dari orang yang melewati tempat penyeberangan. Baca kembali Pelajaran 21."
+          "feedback": "Belum tepat. Penguasa dapat menarik bea dari orang yang melewati tempat penyeberangan. Baca kembali Pelajaran 22."
+        },
+        {
+          "text": "Cetakan perunggu",
+          "feedback": "Belum tepat. Penguasa dapat menarik bea dari orang yang melewati tempat penyeberangan. Baca kembali Pelajaran 22."
         },
         {
           "text": "Bea untuk lewat",
           "feedback": "Benar. Penguasa dapat menarik bea dari orang yang melewati tempat penyeberangan."
-        },
-        {
-          "text": "Cetakan perunggu",
-          "feedback": "Belum tepat. Penguasa dapat menarik bea dari orang yang melewati tempat penyeberangan. Baca kembali Pelajaran 21."
         }
       ]
     },
@@ -24,11 +58,11 @@
       "options": [
         {
           "text": "Hanya ukuran patung penunggang kuda",
-          "feedback": "Belum tepat. Temuan dari pasar yang saling terhubung membantu menelusuri perpindahan barang. Baca kembali Pelajaran 21."
+          "feedback": "Belum tepat. Temuan dari pasar yang saling terhubung membantu menelusuri perpindahan barang. Baca kembali Pelajaran 22."
         },
         {
           "text": "Warna tanah di sebuah taman modern",
-          "feedback": "Belum tepat. Temuan dari pasar yang saling terhubung membantu menelusuri perpindahan barang. Baca kembali Pelajaran 21."
+          "feedback": "Belum tepat. Temuan dari pasar yang saling terhubung membantu menelusuri perpindahan barang. Baca kembali Pelajaran 22."
         },
         {
           "text": "Barang yang ditemukan pada bekas pasar di sepanjang rute",
@@ -37,49 +71,15 @@
       ]
     },
     {
-      "question": "Mengapa banyak bangunan Angkor yang bertahan merupakan kuil?",
-      "options": [
-        {
-          "text": "Batu lebih awet daripada banyak bahan rumah penduduk.",
-          "feedback": "Benar. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk."
-        },
-        {
-          "text": "Hanya petugas kuil yang tinggal di Angkor.",
-          "feedback": "Belum tepat. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk. Baca kembali Pelajaran 22."
-        },
-        {
-          "text": "Hujan melindungi semua rumah kayu.",
-          "feedback": "Belum tepat. Bangunan berbahan batu lebih mungkin bertahan ketika bahan rumah melapuk. Baca kembali Pelajaran 22."
-        }
-      ]
-    },
-    {
-      "question": "Temuan apa yang paling membantu mempelajari pengelolaan air di Angkor?",
-      "options": [
-        {
-          "text": "Daftar warna cat dalam satu ruangan",
-          "feedback": "Belum tepat. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan. Baca kembali Pelajaran 22."
-        },
-        {
-          "text": "Peta bekas saluran dan waduk",
-          "feedback": "Benar. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan."
-        },
-        {
-          "text": "Gambar sosok pada balok batu di atas pintu",
-          "feedback": "Belum tepat. Letak saluran dan waduk menunjukkan cara air diarahkan dan disimpan. Baca kembali Pelajaran 22."
-        }
-      ]
-    },
-    {
       "question": "Mengapa seorang utusan resmi membawa paiza?",
       "options": [
         {
-          "text": "Untuk menunjukkan kewenangannya sepanjang perjalanan.",
-          "feedback": "Benar. Paiza menjadi tanda bahwa penguasa memberikan kewenangan kepada pembawanya."
-        },
-        {
           "text": "Untuk mencatat cuaca di setiap persinggahan.",
           "feedback": "Belum tepat. Paiza menjadi tanda bahwa penguasa memberikan kewenangan kepada pembawanya. Baca kembali Pelajaran 23."
+        },
+        {
+          "text": "Untuk menunjukkan kewenangannya sepanjang perjalanan.",
+          "feedback": "Benar. Paiza menjadi tanda bahwa penguasa memberikan kewenangan kepada pembawanya."
         },
         {
           "text": "Untuk membeli barang dengan melelehkan huruf peraknya.",
@@ -91,12 +91,12 @@
       "question": "Bukti mana yang paling membantu memeriksa ketersediaan kuda di sebuah pos pada hari tertentu?",
       "options": [
         {
-          "text": "Perintah yang terukir pada paiza",
-          "feedback": "Belum tepat. Catatan setempat dan bertanggal menjelaskan keadaan pada waktu yang dimaksud. Baca kembali Pelajaran 23."
-        },
-        {
           "text": "Catatan bertanggal tentang kuda di pos itu",
           "feedback": "Benar. Catatan setempat dan bertanggal menjelaskan keadaan pada waktu yang dimaksud."
+        },
+        {
+          "text": "Perintah yang terukir pada paiza",
+          "feedback": "Belum tepat. Catatan setempat dan bertanggal menjelaskan keadaan pada waktu yang dimaksud. Baca kembali Pelajaran 23."
         },
         {
           "text": "Daftar nama dari dinasti penguasa",
@@ -105,70 +105,70 @@
       ]
     },
     {
-      "question": "Mengapa nakhoda memikirkan waktu pulang saat berangkat?",
+      "question": "Apa yang diukur oleh garis lintang?",
       "options": [
         {
-          "text": "Semua pelabuhan langsung tutup setelah satu kapal pergi.",
-          "feedback": "Belum tepat. Angin muson berganti arah sehingga waktu keberangkatan dan kepulangan perlu direncanakan. Baca kembali Pelajaran 24."
+          "text": "Kecerahan bintang di langit malam",
+          "feedback": "Belum tepat. Lintang menyatakan posisi utara atau selatan terhadap khatulistiwa. Baca kembali Pelajaran 24."
         },
         {
-          "text": "Arah angin yang menguntungkan dapat berbalik pada musim berikutnya.",
-          "feedback": "Benar. Angin muson berganti arah sehingga waktu keberangkatan dan kepulangan perlu direncanakan."
+          "text": "Jarak sudut ke utara atau ke selatan dari khatulistiwa, dalam derajat",
+          "feedback": "Benar. Lintang menyatakan posisi utara atau selatan terhadap khatulistiwa."
         },
         {
-          "text": "Kapal hanya bisa membawa satu jenis muatan.",
-          "feedback": "Belum tepat. Angin muson berganti arah sehingga waktu keberangkatan dan kepulangan perlu direncanakan. Baca kembali Pelajaran 24."
+          "text": "Waktu yang dibutuhkan untuk membuat pelat logam",
+          "feedback": "Belum tepat. Lintang menyatakan posisi utara atau selatan terhadap khatulistiwa. Baca kembali Pelajaran 24."
         }
       ]
     },
     {
-      "question": "Pertanyaan mana yang membutuhkan bukti selain diagram angin?",
+      "question": "Mengapa hubungan astrolab ini dengan pembuatnya cukup kuat?",
       "options": [
         {
-          "text": "Ke arah mana anak panah musim panas menunjuk?",
-          "feedback": "Belum tepat. Diagram angin tidak memuat rincian transaksi di pasar. Baca kembali Pelajaran 24."
+          "text": "Kuningannya lebih berkilau daripada bahan alat lain.",
+          "feedback": "Belum tepat. Dua sumber yang saling cocok mendukung pengenalan pembuatnya. Baca kembali Pelajaran 24."
         },
         {
-          "text": "Apa perbedaan arah kedua anak panah?",
-          "feedback": "Belum tepat. Diagram angin tidak memuat rincian transaksi di pasar. Baca kembali Pelajaran 24."
+          "text": "Semua astrolab dibuat oleh pangeran.",
+          "feedback": "Belum tepat. Dua sumber yang saling cocok mendukung pengenalan pembuatnya. Baca kembali Pelajaran 24."
         },
         {
-          "text": "Berapa bayaran yang diterima pedagang untuk kainnya?",
-          "feedback": "Benar. Diagram angin tidak memuat rincian transaksi di pasar."
+          "text": "Ada tulisan pada alat dan uraian tertulis yang cocok.",
+          "feedback": "Benar. Dua sumber yang saling cocok mendukung pengenalan pembuatnya."
         }
       ]
     },
     {
-      "question": "Apa yang dapat ditunjukkan posisi simpul dalam khipu numerik?",
+      "question": "Mengapa navigator mempelajari pola alun di laut?",
       "options": [
         {
-          "text": "Nama pasti orang yang membuat simpul",
-          "feedback": "Belum tepat. Posisi simpul membantu membedakan nilai tempat suatu angka. Baca kembali Pelajaran 25."
+          "text": "Alun masih dapat dirasakan ketika awan menutupi bintang.",
+          "feedback": "Benar. Gerakan laut memberi petunjuk tambahan saat langit tidak terlihat."
         },
         {
-          "text": "Nilai tempat, misalnya satuan, puluhan, atau ratusan",
-          "feedback": "Benar. Posisi simpul membantu membedakan nilai tempat suatu angka."
+          "text": "Setiap alun menunjukkan jarak persis ke satu pulau.",
+          "feedback": "Belum tepat. Gerakan laut memberi petunjuk tambahan saat langit tidak terlihat. Baca kembali Pelajaran 25."
         },
         {
-          "text": "Harga semua barang di sebuah gudang",
-          "feedback": "Belum tepat. Posisi simpul membantu membedakan nilai tempat suatu angka. Baca kembali Pelajaran 25."
+          "text": "Semua ombak bergerak lurus menuju pantai terdekat.",
+          "feedback": "Belum tepat. Gerakan laut memberi petunjuk tambahan saat langit tidak terlihat. Baca kembali Pelajaran 25."
         }
       ]
     },
     {
-      "question": "Seorang peneliti mengenali angka tetapi belum tahu barang apa yang dihitung. Bukti mana yang paling berguna?",
+      "question": "Awak perahu melihat seekor burung jauh di laut. Apa lagi yang perlu diperhatikan?",
       "options": [
         {
-          "text": "Daftar nama warna modern",
-          "feedback": "Belum tepat. Catatan yang dapat dicocokkan dengan khipu dapat menghubungkan angka dengan barang tertentu. Baca kembali Pelajaran 25."
+          "text": "Apakah layar perahu dilukis",
+          "feedback": "Belum tepat. Tidak setiap jenis burung kembali ke daratan pada waktu yang sama. Baca kembali Pelajaran 25."
         },
         {
-          "text": "Gambar gudang dari kerajaan lain",
-          "feedback": "Belum tepat. Catatan yang dapat dicocokkan dengan khipu dapat menghubungkan angka dengan barang tertentu. Baca kembali Pelajaran 25."
+          "text": "Hanya warna langit di belakang burung",
+          "feedback": "Belum tepat. Tidak setiap jenis burung kembali ke daratan pada waktu yang sama. Baca kembali Pelajaran 25."
         },
         {
-          "text": "Catatan yang berkaitan dengan gudang yang sama",
-          "feedback": "Benar. Catatan yang dapat dicocokkan dengan khipu dapat menghubungkan angka dengan barang tertentu."
+          "text": "Jenis burung dan kebiasaan perjalanannya",
+          "feedback": "Benar. Tidak setiap jenis burung kembali ke daratan pada waktu yang sama."
         }
       ]
     }

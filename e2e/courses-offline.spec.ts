@@ -12,7 +12,7 @@ const LESSONS = {
   'southeast-asia-through-time': { id: 'sat-01-ban-chiang-pot', last: 'sat-12-shared-history-exhibit' },
   'art-architecture-society': { id: 'aas-01-art-and-context', last: 'aas-16-evidence-and-interpretation' },
   'world-geography': { id: 'wg-02-maps-scale-and-purpose', last: 'wg-20-explaining-connected-places' },
-  'world-history': { id: 'wh-21', last: 'wh-40' },
+  'world-history': { id: 'wh-21', last: 'wh-60' },
   'east-asian-history': { id: 'eah-01', last: 'eah-55' },
 } as const;
 

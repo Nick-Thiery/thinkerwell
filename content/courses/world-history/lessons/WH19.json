@@ -1,9 +1,9 @@
 {
   "id": "wh-19",
   "oldId": null,
-  "number": 37,
+  "number": 53,
   "section": "war-and-independence-world",
-  "title": "Two world wars reach everyday life",
+  "title": "Civilian life during the world wars",
   "essentialQuestion": "How did the world wars reach people far from a battlefield?",
   "learningGoal": "Use a food poster and a second case to explain how war changed civilian life.",
   "estimatedMinutes": [
@@ -13,7 +13,7 @@
   "evidence": {
     "fictional": false,
     "label": null,
-    "question": "Who was asked to act and what were they asked to do?",
+    "question": "How did the world wars reach people far from a battlefield?",
     "cards": [
       {
         "type": "sources",
@@ -29,7 +29,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Both world wars placed enormous demands on shipping and food supplies. Governments tried to direct what people bought and ate. Military occupation could also cut civilians off from established trading partners and force households to seek other sources of food."
   },
   "read": {
     "sections": [
@@ -90,24 +91,15 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 37."
+    "completionMessage": "You finished Lesson 53."
   },
   "visual": {
-    "type": "photo",
-    "description": "Food will win the war (1917). A colour poster shows people arriving in New York above a message urging them to save wheat.",
-    "alt": "A colour poster shows people arriving in New York above a message urging them to save wheat.",
-    "caption": "The US Food Administration asked people to save wheat for the Allies in 1917. The artist paired that request with a scene of immigrants arriving in New York.",
-    "src": "visuals/WH19.jpg",
-    "credit": {
-      "title": "Food will win the war",
-      "creator": "Charles Edward Chambers for the United States Food Administration",
-      "created": "1917",
-      "institution": "Library of Congress, Prints and Photographs Division, LCCN 2002720171",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_will_win_the_war_-_You_came_here_seeking_freedom,_now_you_must_help_to_preserve_it_-_Wheat_is_needed_for_the_allies_-_waste_nothing_LCCN2002720171.jpg",
-      "licence": "Public domain in the United States",
-      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
-    }
+    "type": "timeline",
+    "description": "Timeline · 1917 — A US poster urged food savings. · 1937 — War spread in China. · 1942 — Singapore fell to Japan.",
+    "alt": "Timeline · 1917 — A US poster urged food savings. · 1937 — War spread in China. · 1942 — Singapore fell to Japan.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH19.svg",
+    "credit": null
   },
   "sources": [
     {
@@ -130,6 +122,24 @@
     "Give advance notice of the Holocaust reference. Do not ask for personal memories or assign roles of victims or perpetrators. Students may answer in writing."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
-  ]
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Food will win the war (1917). A colour poster shows people arriving in New York above a message urging them to save wheat.",
+    "alt": "A colour poster shows people arriving in New York above a message urging them to save wheat.",
+    "caption": "The US Food Administration asked people to save wheat for the Allies in 1917. The artist paired that request with a scene of immigrants arriving in New York.",
+    "src": "visuals/WH19.jpg",
+    "credit": {
+      "title": "Food will win the war",
+      "creator": "Charles Edward Chambers for the United States Food Administration",
+      "created": "1917",
+      "institution": "Library of Congress, Prints and Photographs Division, LCCN 2002720171",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_will_win_the_war_-_You_came_here_seeking_freedom,_now_you_must_help_to_preserve_it_-_Wheat_is_needed_for_the_allies_-_waste_nothing_LCCN2002720171.jpg",
+      "licence": "Public domain in the United States",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  }
 }

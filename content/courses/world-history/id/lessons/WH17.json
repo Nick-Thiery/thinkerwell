@@ -1,5 +1,5 @@
 {
-  "title": "Seorang anak di pabrik pemintalan",
+  "title": "Pertumbuhan industri dan pekerja anak",
   "essentialQuestion": "Apa yang diungkapkan sebuah foto tentang tenaga kerja anak, dan apa yang perlu diperiksa dari sumber lain?",
   "learningGoal": "Baca sebuah foto pabrik beserta keterangannya untuk menjelaskan perubahan dalam kehidupan pekerja.",
   "evidence": {
@@ -18,7 +18,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Pada awal abad ke-20, pabrik bermesin mempekerjakan anak-anak dan orang dewasa. Di Amerika Serikat, pendukung perubahan mendokumentasikan kondisi kerja melalui foto dan catatan. Kampanye itu memengaruhi pandangan masyarakat tentang dampak industri."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     ]
   },
   "write": {
-    "prompt": "Pilih satu rincian dari foto dan satu dari keterangannya. Apa yang diungkapkan masing-masing tentang pekerjaan di pabrik?",
+    "prompt": "Uraikan dua ciri pekerjaan anak di pabrik pada 1910. Gunakan satu detail foto dan satu dari keterangannya.",
     "sentenceStarters": [
       "Satu rincian yang mendukung jawabanku adalah ...",
       "Hal itu penting karena ..."
@@ -77,7 +78,7 @@
   },
   "speak": {
     "partnerTask": "Jelaskan kepada temanmu bagaimana foto dan keterangannya membantu menjawab pertanyaan yang berbeda. Tanyakan kepada temanmu rincian mana yang akan ia gunakan.",
-    "independentTask": "Jelaskan kepada temanmu bagaimana foto dan keterangannya membantu menjawab pertanyaan yang berbeda. Kamu boleh menjawab dengan berbicara, bahasa isyarat, atau tulisan."
+    "independentTask": "Jelaskan bagaimana foto dan keterangannya membantu menjawab pertanyaan yang berbeda. Kamu boleh menjawab dengan berbicara, bahasa isyarat, atau tulisan."
   },
   "reflect": {
     "prompts": [
@@ -85,7 +86,7 @@
         "text": "Setelah melihat satu foto tempat kerja, bukti lain apa yang ingin kamu minta dari seorang sejarawan?"
       }
     ],
-    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 33."
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 45."
   },
   "visual": {
     "alt": "Seorang pemintal kapas muda berdiri di samping deretan gelendong dan kumparan di pabrik.",

@@ -1,9 +1,9 @@
 {
-  "title": "Thông điệp trên đồng bạc La Mã",
+  "title": "La Mã từ nền cộng hòa đến đế quốc",
   "essentialQuestion": "Đồng tiền hé lộ điều gì về thời kỳ cuối của Cộng hòa La Mã?",
   "learningGoal": "Phân biệt thông điệp của người cho đúc đồng tiền với quan điểm của người dân.",
   "evidence": {
-    "question": "Hai mặt của đồng bạc cùng truyền tải thông điệp gì?",
+    "question": "Đồng tiền hé lộ điều gì về thời kỳ cuối của Cộng hòa La Mã?",
     "cards": [
       {
         "title": "Đồng denarius bạc của Octavianus",
@@ -17,7 +17,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Nội chiến khiến các tướng La Mã có ảnh hưởng chính trị lớn. Octavian đánh bại các đối thủ và nhận tước hiệu Augustus năm 27 trước Công nguyên. Viện nguyên lão và các chức vụ cũ vẫn tồn tại, còn quyền chỉ huy quân đội giúp một người nắm quyền lâu dài."
   },
   "read": {
     "sections": [
@@ -64,7 +65,7 @@
     ]
   },
   "write": {
-    "prompt": "Đồng tiền có thể giúp Octavian như thế nào? Vì sao nó chỉ cung cấp bằng chứng hạn chế về quan điểm của người dân?",
+    "prompt": "Giải thích cách Octavian dùng chiến thắng quân sự để củng cố quyền lực. Nêu một hạn chế của đồng tiền khi đánh giá sự ủng hộ của dân chúng.",
     "sentenceStarters": [
       "Một chi tiết giúp mình giải thích câu trả lời là ...",
       "Chi tiết ấy có ý nghĩa vì ..."
@@ -84,8 +85,8 @@
     "completionMessage": "Bạn đã hoàn thành Bài 12."
   },
   "visual": {
-    "alt": "Đồng bạc nhỏ mang chân dung nghiêng của một người đàn ông quay sang phải.",
-    "caption": "Đồng bạc phát hành cho Octavian đưa chân dung ông từ tay người này sang tay người khác. Người dân gặp biểu tượng quyền lực ngay trong trao đổi hằng ngày."
+    "alt": "Trục thời gian · 44 TCN — Caesar bị sát hại. · 31 TCN — Octavian thắng trận Actium. · 27 TCN — Octavian nhận danh hiệu Augustus.",
+    "caption": "Các mốc theo thứ tự. Khoảng cách không biểu thị thời lượng."
   },
   "sources": [
     {
@@ -93,9 +94,16 @@
     },
     {
       "label": "OpenStax — Cộng hòa La Mã"
+    },
+    {
+      "label": "The Met · La Mã và Ai Cập sau trận Actium"
     }
   ],
   "educatorNotes": [
     "Giải thích rằng người ta vẫn dùng đồng tiền dù có quan điểm chính trị khác nhau. Phân biệt chiến thắng của Octavian với việc ông được trao tước hiệu Augustus sau đó."
-  ]
+  ],
+  "secondVisual": {
+    "alt": "Đồng bạc nhỏ mang chân dung nghiêng của một người đàn ông quay sang phải.",
+    "caption": "Đồng bạc phát hành cho Octavian đưa chân dung ông từ tay người này sang tay người khác. Người dân gặp biểu tượng quyền lực ngay trong trao đổi hằng ngày."
+  }
 }

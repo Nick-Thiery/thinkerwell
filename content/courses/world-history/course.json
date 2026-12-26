@@ -2,17 +2,17 @@
   "schemaVersion": 2,
   "course": {
     "title": "World History: People and Power",
-    "description": "Trace world history from the first human migrations to global trade. Examine tools, objects, documents and photographs to explain how people built communities, shared knowledge and challenged power.",
-    "totalLessons": 40,
-    "estimatedHours": 20
+    "description": "World history from early migration to the global economy. Follow the rise of states, the movement of goods and ideas, revolutions, world wars and independence. Use dates and evidence to explain causes, change and continuity.",
+    "totalLessons": 60,
+    "estimatedHours": 30
   },
   "sections": [
     {
       "id": "first-communities",
       "number": 1,
-      "title": "From camps to cities",
-      "question": "What traces do people leave when they move, farm or build cities?",
-      "description": "Examine a handaxe, a sickle, grain records and seals to reconstruct early communities.",
+      "title": "Early communities and river civilisations",
+      "question": "How did farming change the way communities organised work?",
+      "description": "Migration, farming and river valleys in Asia and Africa.",
       "lessons": [
         1,
         2,
@@ -24,9 +24,9 @@
     {
       "id": "early-states",
       "number": 2,
-      "title": "Who gets to rule?",
-      "question": "How did rulers and citizens make their authority visible?",
-      "description": "Compare offerings, messages, votes and religious art across ancient societies.",
+      "title": "Government and belief in early states",
+      "question": "How did rulers and citizens exercise power?",
+      "description": "From Shang and Olmec rituals to Persian administration, Athenian citizenship and Mauryan edicts.",
       "lessons": [
         6,
         7,
@@ -38,9 +38,9 @@
     {
       "id": "empires-and-frontiers",
       "number": 3,
-      "title": "Empires and their neighbours",
-      "question": "What moved across borders, and who kept it moving?",
-      "description": "Follow grain records, coins, a portrait vessel and travelling merchants from East Asia to the Andes.",
+      "title": "Ancient empires and regional exchange",
+      "question": "How did states mobilise labour and move goods?",
+      "description": "Han China, Rome and Aksum alongside the Moche and Classic Maya.",
       "lessons": [
         11,
         12,
@@ -52,9 +52,9 @@
     {
       "id": "knowledge-and-cities",
       "number": 4,
-      "title": "Ways of knowing",
-      "question": "How did people preserve and pass on knowledge?",
-      "description": "Study a painted Maya vessel, a coin and a printed page. Compare instruments for studying the sky with navigation across the Pacific.",
+      "title": "Religion and government across Eurasia",
+      "question": "How did political changes affect the movement of ideas?",
+      "description": "Eastern Rome, the caliphates, the Silk Roads and Song printing.",
       "lessons": [
         16,
         17,
@@ -66,9 +66,9 @@
     {
       "id": "land-and-sea",
       "number": 5,
-      "title": "Networks across land and sea",
-      "question": "Who made long-distance connections possible?",
-      "description": "Explore Sahel trading towns, Angkor’s waterways, Mongol messengers, Indian Ocean sailors and Andean record keepers.",
+      "title": "Medieval states and trade networks",
+      "question": "Which conditions made long-distance exchange possible?",
+      "description": "Angkor, West African markets, Mongol routes, Yemeni astronomy and Polynesian navigation.",
       "lessons": [
         21,
         22,
@@ -78,11 +78,11 @@
       ]
     },
     {
-      "id": "atlantic-and-asian-worlds",
+      "id": "oceans-and-empires",
       "number": 6,
-      "title": "Connected worlds after 1400",
-      "question": "What changed when objects, ideas and living things travelled?",
-      "description": "Trace tribute, plants, prints and court art through the Americas, Europe and Asia.",
+      "title": "Ocean routes and American empires",
+      "question": "How did expanding trade and conquest transform societies?",
+      "description": "The monsoon routes, plague, Mexica and Inca rule and voyages across oceans.",
       "lessons": [
         26,
         27,
@@ -92,11 +92,11 @@
       ]
     },
     {
-      "id": "revolutions-and-industry",
+      "id": "atlantic-and-asian-worlds",
       "number": 7,
-      "title": "Revolutions, industry and empire",
-      "question": "Whose labour sustained empires, and how did people challenge them?",
-      "description": "Read evidence about Atlantic slavery, Haitian independence, factory work, resistance to conquest and wartime labour.",
+      "title": "The early modern world",
+      "question": "How did rulers and religious groups spread ideas across borders?",
+      "description": "Atlantic exchange, the Reformation and states from the Ottoman Empire to Japan.",
       "lessons": [
         31,
         32,
@@ -106,17 +106,73 @@
       ]
     },
     {
-      "id": "war-and-independence-world",
+      "id": "revolutions-and-industry",
       "number": 8,
-      "title": "War, independence and global trade",
-      "question": "Who could shape the rules of a more connected world?",
-      "description": "Follow a protest march, wartime documents, the Berlin airlift, a conference in Indonesia and the spread of container shipping.",
+      "title": "Atlantic revolutions and industrialisation",
+      "question": "Why did revolutions change rights and production unequally?",
+      "description": "Slavery, revolutions in America, France and Haiti, and the rise of factories.",
       "lessons": [
         36,
         37,
         38,
         39,
         40
+      ]
+    },
+    {
+      "id": "nations-and-empires",
+      "number": 9,
+      "title": "Nationalism, industry and empire",
+      "question": "How did states gain territory or resist foreign rule?",
+      "description": "Colonial rule, European unification, East Asian reform and resistance in Africa.",
+      "lessons": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "first-world-war",
+      "number": 10,
+      "title": "The First World War and the interwar crisis",
+      "question": "Why did the settlement after 1918 fail to secure lasting peace?",
+      "description": "War from 1914, revolution in Russia, Versailles, depression and dictatorship.",
+      "lessons": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "war-and-independence-world",
+      "number": 11,
+      "title": "Global conflict and the postwar settlement",
+      "question": "How did war reshape political authority and everyday life?",
+      "description": "Indian independence, the Second World War, the Holocaust, partition and Berlin.",
+      "lessons": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "cold-war-and-globalisation",
+      "number": 12,
+      "title": "Decolonisation, the Cold War and globalisation",
+      "question": "How did new states and rival powers shape a more connected world?",
+      "description": "Bandung, Korea and Vietnam, shipping, the Soviet collapse and the global economy.",
+      "lessons": [
+        56,
+        57,
+        58,
+        59,
+        60
       ]
     }
   ],

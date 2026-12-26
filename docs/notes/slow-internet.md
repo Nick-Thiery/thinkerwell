@@ -351,3 +351,7 @@ The precache first came to 1,894.8 kB. The cause was the credits records (`tools
 With the class switches (`docs/notes/online-classes.md`, "What each class shares") merged the same day, the precache came to 1,880.6 kB. The cause that could go was the pilot measurement's collector (4 kB), kept offline on every device though collection is paused for everyone and it never runs: it is left out now (`globIgnores` in `vite.config.ts`). It has to come back in if collection is ever switched on.
 
 The new site videos (`docs/notes/site-videos.md`, "New set") brought it to 1,880.0 kB: three more videos' written versions in six languages, shown offline by "Read instead". That is text the pages promise, so the limit goes from 1,880 to 1,884 kB. The videos, subtitles and stills are never precached.
+
+### World History survey
+
+World History now has 60 lessons in 12 sections. Twenty extra lessons, four extra review units and their titles, skills and source records need to be discoverable offline in all six languages. The pre-cache measurement for this revision was about 1,891 kB with the Brotli settings in the build-output check. With the East Asian History source additions present as well, the local build measured about 1,893 kB. The allowance rises from 1,884,000 to 1,896,000 bytes. The separate first-visit allowance is unchanged. The new SVGs, lesson files and readings are still downloaded on demand. The recorded voices remain outside the initial download.

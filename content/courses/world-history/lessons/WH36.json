@@ -1,9 +1,9 @@
 {
   "id": "wh-36",
   "oldId": null,
-  "number": 20,
-  "section": "knowledge-and-cities",
-  "title": "Finding islands across the Pacific",
+  "number": 25,
+  "section": "land-and-sea",
+  "title": "Polynesian settlement across the Pacific",
   "essentialQuestion": "How did navigators combine signs from the sky and sea when land was out of sight?",
   "learningGoal": "Explain how several clues could guide a voyage and connect voyaging knowledge to settlement.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "By the late thirteenth century, Polynesian voyagers had reached Aotearoa New Zealand. They combined knowledge of stars, ocean swells and birds to navigate long distances. Repeated voyages depended on people passing this knowledge to another generation."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     "checks": []
   },
   "write": {
-    "prompt": "Explain how two clues could work together, and why a bird by itself would leave a question open.",
+    "prompt": "Explain how stars and ocean swells guided a voyage. Give one reason why a bird alone was an uncertain guide.",
     "sentenceStarters": [
       "One detail that supports my answer is ...",
       "That matters because ..."
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 20."
+    "completionMessage": "You finished Lesson 25."
   },
   "visual": {
     "type": "diagram",
@@ -114,6 +115,7 @@
     "Distinguish evidence from living navigators, a modern explanatory graphic and archaeological dating. A classroom diagram cannot teach safe navigation at sea."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

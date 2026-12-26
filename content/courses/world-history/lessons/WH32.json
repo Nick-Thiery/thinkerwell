@@ -1,9 +1,9 @@
 {
   "id": "wh-32",
   "oldId": null,
-  "number": 25,
-  "section": "land-and-sea",
-  "title": "Counting with cords in the Andes",
+  "number": 29,
+  "section": "oceans-and-empires",
+  "title": "Inca administration in the Andes",
   "essentialQuestion": "How could a bundle of cords hold information for an empire?",
   "learningGoal": "Explain how the pattern of knots stored numbers and why context matters when reading them.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "In the fifteenth century, Inca rulers expanded their authority along the Andes. Roads connected communities and storehouses across steep terrain. Officials used knotted cords to keep counts that helped organise supplies and labour over long distances."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     "checks": []
   },
   "write": {
-    "prompt": "What can the place of a knot tell us? Why would we want a list from the same storehouse?",
+    "prompt": "Explain how the position of a knot recorded quantity and why a second storehouse record helps identify the goods counted.",
     "sentenceStarters": [
       "One detail that supports my answer is ...",
       "That matters because ..."
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 25."
+    "completionMessage": "You finished Lesson 29."
   },
   "visual": {
     "type": "photo",
@@ -123,6 +124,7 @@
     "Draw two simple groups to model place value. Identify your classroom model as invented. Some khipus may record other kinds of information, and the meanings of many surviving examples remain uncertain."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

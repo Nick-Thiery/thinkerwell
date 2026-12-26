@@ -122,7 +122,7 @@ export const COURSES: readonly CourseDefinition[] = [
     icon: 'Landmark',
     lessonIdPrefix: 'wh-',
     messages: 'worldHistory',
-    sectionIds: ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'war-and-independence-world'],
+    sectionIds: ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'oceans-and-empires', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'nations-and-empires', 'first-world-war', 'war-and-independence-world', 'cold-war-and-globalisation'],
   },
   {
     id: 'east-asian-history',

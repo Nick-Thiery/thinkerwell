@@ -1,9 +1,9 @@
 {
   "id": "wh-16",
   "oldId": null,
-  "number": 32,
+  "number": 39,
   "section": "revolutions-and-industry",
-  "title": "Haiti declares independence",
+  "title": "The Haitian Revolution and independence",
   "essentialQuestion": "How did people held in slavery help create an independent country?",
   "learningGoal": "Use a declaration and a timeline to explain how people in Saint-Domingue won independence.",
   "estimatedMinutes": [
@@ -13,7 +13,7 @@
   "evidence": {
     "fictional": false,
     "label": null,
-    "question": "Whose decision does the printed statement record?",
+    "question": "How did people held in slavery help create an independent country?",
     "cards": [
       {
         "type": "sources",
@@ -29,7 +29,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "The French colony of Saint-Domingue produced sugar and coffee through enslaved labour. An uprising in 1791 began a struggle that outlasted the French decision to abolish slavery in 1794. In 1804, leaders declared Haiti independent."
   },
   "read": {
     "sections": [
@@ -90,24 +91,15 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 32."
+    "completionMessage": "You finished Lesson 39."
   },
   "visual": {
-    "type": "photo",
-    "description": "Haitian Declaration of Independence, printed broadside (1804). A printed sheet headed “Armée indigène” arranges French text in three columns.",
-    "alt": "A printed sheet headed “Armée indigène” arranges French text in three columns.",
-    "caption": "This 1804 print records Haiti’s declaration of independence. Its heading addresses the army, and its layout shows one way news of independence could circulate.",
-    "src": "visuals/WH16.jpg",
-    "credit": {
-      "title": "Haitian Declaration of Independence, printed broadside",
-      "creator": "Printer unidentified",
-      "created": "1804",
-      "institution": "The National Archives, UK, MFQ 1/184",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti.jpg",
-      "licence": "Public domain",
-      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
-    }
+    "type": "timeline",
+    "description": "Timeline · 1791 — The uprising began. · 1794 — France abolished slavery in its colonies. · 1804 — Haiti declared independence.",
+    "alt": "Timeline · 1791 — The uprising began. · 1794 — France abolished slavery in its colonies. · 1804 — Haiti declared independence.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH16.svg",
+    "credit": null
   },
   "sources": [
     {
@@ -115,8 +107,8 @@
       "url": "https://encyclopediavirginia.org/primary-documents/the-haitian-declaration-of-independence-january-1-1804/"
     },
     {
-      "label": "Office of the Historian, Haitian Revolution",
-      "url": "https://history.state.gov/milestones/1784-1800/haitian-rev"
+      "label": "OpenStax · Revolutions in America, France and Haiti",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti"
     }
   ],
   "sensitiveNotes": [
@@ -126,6 +118,24 @@
     "Offer a quiet reading option. Ask students to distinguish people’s actions from the way enslavers treated them. Avoid reenacting slavery."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
-  ]
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
+  ],
+  "secondVisual": {
+    "type": "photo",
+    "description": "Haitian Declaration of Independence, printed broadside (1804). A printed sheet headed “Armée indigène” arranges French text in three columns.",
+    "alt": "A printed sheet headed “Armée indigène” arranges French text in three columns.",
+    "caption": "This 1804 print records Haiti’s declaration of independence. Its heading names the army, and its layout shows one way news of independence could circulate.",
+    "src": "visuals/WH16.jpg",
+    "credit": {
+      "title": "Haitian Declaration of Independence, printed broadside",
+      "creator": "Government Printing Office, Port-au-Prince",
+      "created": "1804",
+      "institution": "The National Archives, UK, MFQ 1/184",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deklarasyon_Endepandans_Ayiti.jpg",
+      "licence": "Public domain",
+      "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
+    }
+  }
 }

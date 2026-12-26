@@ -1,9 +1,9 @@
 {
   "id": "wh-35",
   "oldId": null,
-  "number": 30,
+  "number": 34,
   "section": "atlantic-and-asian-worlds",
-  "title": "Who made the emperor’s book?",
+  "title": "Mughal government under Akbar",
   "essentialQuestion": "How much can a court painting tell us about an earlier event?",
   "learningGoal": "Separate the date of a pictured event from the dates when its account and image were made.",
   "estimatedMinutes": [
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Akbar expanded Mughal rule in South Asia during the second half of the sixteenth century. Writers and painters at court later recorded his reign. Their accounts reflect both the events they describe and the interests of the ruler who commissioned them."
   },
   "read": {
     "sections": [
@@ -68,10 +69,10 @@
     "checks": []
   },
   "write": {
-    "prompt": "Explain why the date and the source of the image matter before using it to describe 1565.",
+    "prompt": "How would you describe Akbar’s role if this were the only image you had? Explain how its date and the court’s purpose affect your confidence.",
     "sentenceStarters": [
-      "One detail that supports my answer is ...",
-      "That matters because ..."
+      "A detail I noticed is ...",
+      "Another possible reading is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
@@ -89,7 +90,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 30."
+    "completionMessage": "You finished Lesson 34."
   },
   "visual": {
     "type": "photo",
@@ -123,6 +124,7 @@
     "Give learners separate dates for the event, text and surviving page. The author listed by the museum is the author of the history; do not attribute the painting to him."
   ],
   "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
   ]
 }

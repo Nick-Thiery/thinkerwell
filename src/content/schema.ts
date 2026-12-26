@@ -110,6 +110,8 @@ export const evidenceSchema = z
     fictional: z.boolean(),
     /** "Fictional example created for this lesson." when fictional, otherwise null. */
     label: text.nullable(),
+    /** Optional short historical introduction, shown above the evidence. */
+    context: text.optional(),
     question: text,
     cards: z.array(evidenceCardSchema).min(1),
   })
@@ -901,7 +903,7 @@ export const worldGeographyLessonSchema = lessonSchema.extend({
 });
 export type WorldGeographyLesson = z.infer<typeof worldGeographyLessonSchema>;
 
-export const WORLD_HISTORY_SECTION_IDS = ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'war-and-independence-world'] as const;
+export const WORLD_HISTORY_SECTION_IDS = ['first-communities', 'early-states', 'empires-and-frontiers', 'knowledge-and-cities', 'land-and-sea', 'oceans-and-empires', 'atlantic-and-asian-worlds', 'revolutions-and-industry', 'nations-and-empires', 'first-world-war', 'war-and-independence-world', 'cold-war-and-globalisation'] as const;
 export type WorldHistorySectionId = (typeof WORLD_HISTORY_SECTION_IDS)[number];
 const worldHistorySection = z.enum(WORLD_HISTORY_SECTION_IDS);
 

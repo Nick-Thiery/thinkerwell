@@ -338,3 +338,10 @@
     padding-inline: 10px;
   }
 }
+
+.tw-lx-context {
+  max-width: 68ch;
+  margin: 0 auto 1em;
+  font-size: 1.0625em;
+  line-height: 1.65;
+}

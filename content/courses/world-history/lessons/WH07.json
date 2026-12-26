@@ -3,7 +3,7 @@
   "oldId": null,
   "number": 12,
   "section": "empires-and-frontiers",
-  "title": "A Roman message in silver",
+  "title": "Rome from republic to empire",
   "essentialQuestion": "What can a coin tell us about the end of the Roman Republic?",
   "learningGoal": "Read a coin as a message about power and distinguish its maker’s claim from public opinion.",
   "estimatedMinutes": [
@@ -13,7 +13,7 @@
   "evidence": {
     "fictional": false,
     "label": null,
-    "question": "How do the two sides work together as a message?",
+    "question": "What can a coin tell us about the end of the Roman Republic?",
     "cards": [
       {
         "type": "sources",
@@ -28,7 +28,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "Civil wars gave Roman commanders great political influence. Octavian defeated his rivals and received the title Augustus in 27 BCE. The senate and old offices survived, while control of the army gave one ruler lasting power."
   },
   "read": {
     "sections": [
@@ -68,7 +69,7 @@
     "checks": []
   },
   "write": {
-    "prompt": "Explain how the coin could help Octavian, and why it gives limited evidence of people’s views.",
+    "prompt": "Explain how Octavian used a military victory to support his authority. Give one limit of the coin as evidence of public support.",
     "sentenceStarters": [
       "One detail that supports my answer is ...",
       "That matters because ..."
@@ -92,6 +93,36 @@
     "completionMessage": "You finished Lesson 12."
   },
   "visual": {
+    "type": "timeline",
+    "description": "Timeline · 44 BCE — Caesar was killed. · 31 BCE — Octavian won at Actium. · 27 BCE — Octavian became Augustus.",
+    "alt": "Timeline · 44 BCE — Caesar was killed. · 31 BCE — Octavian won at Actium. · 27 BCE — Octavian became Augustus.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH07.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "The Metropolitan Museum of Art: Silver denarius of Octavian",
+      "url": "https://www.metmuseum.org/art/collection/search/248037"
+    },
+    {
+      "label": "OpenStax: The Roman Republic",
+      "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic"
+    },
+    {
+      "label": "The Met · Rome and Egypt after the Battle of Actium",
+      "url": "https://www.metmuseum.org/essays/roman-egypt"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Show that people can use money regardless of their political views. Distinguish Octavian’s victory from the later award of the title Augustus."
+  ],
+  "changes": [
+    "Original Thinkerwell world history lesson, December 2026.",
+    "Revised for the chronological survey. The original lesson identifier and recorded sections are preserved."
+  ],
+  "secondVisual": {
     "type": "photo",
     "description": "Silver denarius of Octavian (Augustus) (ca. 29–27 BCE). A small silver coin carries the profile of a man facing right.",
     "alt": "A small silver coin carries the profile of a man facing right.",
@@ -107,22 +138,5 @@
       "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "changes": "Scaled to fit the lesson and converted to JPEG. The full image is shown."
     }
-  },
-  "sources": [
-    {
-      "label": "The Metropolitan Museum of Art: Silver denarius of Octavian",
-      "url": "https://www.metmuseum.org/art/collection/search/248037"
-    },
-    {
-      "label": "OpenStax: The Roman Republic",
-      "url": "https://openstax.org/books/world-history-volume-1/pages/6-4-the-roman-republic"
-    }
-  ],
-  "sensitiveNotes": [],
-  "educatorNotes": [
-    "Show that people can use money regardless of their political views. Distinguish Octavian’s victory from the later award of the title Augustus."
-  ],
-  "changes": [
-    "Original Thinkerwell world history lesson, December 2026."
-  ]
+  }
 }

@@ -1,0 +1,130 @@
+{
+  "id": "wh-48",
+  "oldId": null,
+  "number": 40,
+  "section": "revolutions-and-industry",
+  "title": "Britain’s mills and the spread of industry",
+  "essentialQuestion": "Why did Britain begin to make goods by machine on a large scale before many other countries?",
+  "learningGoal": "Link the cost of fuel and the demand for cloth to the growth of mills and railways.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Why did Britain begin to make goods by machine on a large scale before many other countries?",
+    "cards": [
+      {
+        "type": "timeline",
+        "title": "Key developments",
+        "events": [
+          {
+            "year": "Around 1775",
+            "text": "Water powered a cotton spinning machine."
+          },
+          {
+            "year": "1830",
+            "text": "The Liverpool to Manchester railway opened."
+          },
+          {
+            "year": "By 1850",
+            "text": "Factories also made goods in Belgium."
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Power for the spinning mill",
+        "text": "In the late 1700s, a family in Britain might earn money by spinning cotton into thread at home. Weavers used thread to make cloth. Merchants then sold the finished cloth at home and abroad. A growing market gave the merchants a reason to seek faster ways to make thread. Machines could save money on labour if the power to run them was cheap. Around 1775, a spinning machine in one of Richard Arkwright’s mills ran on water power. Britain also had large stores of coal near routes where boats could carry it. Burning this fuel heated water to make steam. An engine could use the steam to drive a whole set of machines.",
+        "simpler": "People in Britain spun cotton into thread at home. Weavers used it to make cloth. Traders sold the cloth both in Britain and abroad. More people wanted to buy it. New machines could spin fast. Around 1775 a mill used water to run a machine. Britain had cheap coal too. Boats could move it. A fire turned water into steam. An engine used the steam to drive machines."
+      },
+      {
+        "heading": "From the port to the mill",
+        "text": "Steam engines also pulled trains. In 1830 a railway opened between the port of Liverpool and the mills of Manchester. That December a wagon arrived with a load of cotton. The new line cut the time and cost of moving raw cotton in and finished cloth out. Much of the cotton came from farms in the southern United States, where enslaved people had to plant and pick it. In Manchester, mill workers spent long days tending rows of fast spinning machines. By the middle of the 1800s, towns in Belgium and the United States also made goods in factories powered by water or steam.",
+        "simpler": "Steam engines pulled trains too. In 1830 a railway linked Liverpool and Manchester. A wagon brought cotton from the port that December. It cost less to move cotton and cloth by train. Much of the cotton came from the south of the United States. Enslaved people had to grow it. Mill workers worked long days. By 1850 mills in Belgium and the United States used machines too."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "coal",
+        "definition": "A dark rock burned as fuel.",
+        "example": "Britain had large stores of coal."
+      },
+      {
+        "word": "steam",
+        "definition": "Water in the form of a gas.",
+        "example": "An engine used steam to turn wheels."
+      },
+      {
+        "word": "railway",
+        "definition": "A route with tracks for trains.",
+        "example": "The railway linked two cities."
+      },
+      {
+        "word": "wagon",
+        "definition": "A vehicle for carrying goods, here on rails.",
+        "example": "A wagon brought cotton to Manchester."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why a mill owner might pay for machines. How did the railway help the mill?",
+    "sentenceStarters": [
+      "First, ...",
+      "This mattered because ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Customers wanted more cloth and cheap power made it worth buying machines to spin more thread. A railway could bring in cotton and send out cloth at a lower cost. A machine could produce little profit if the factory ran out of raw cotton or had no buyers nearby. Cheaper transport helped the owner sell to customers farther away."
+  },
+  "speak": {
+    "partnerTask": "Trace the journey of cotton from a farm to a mill. Name one group of workers at each end. Compare explanations with a partner.",
+    "independentTask": "Trace the journey of cotton from a farm to a mill. Name one group of workers at each end. Speak, sign or write your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "How could a change in a British mill affect workers far away?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 40."
+  },
+  "visual": {
+    "type": "timeline",
+    "description": "Timeline · Around 1775 — Water powered a cotton spinning machine. · 1830 — The Liverpool to Manchester railway opened. · By 1850 — Factories also made goods in Belgium.",
+    "alt": "Timeline · Around 1775 — Water powered a cotton spinning machine. · 1830 — The Liverpool to Manchester railway opened. · By 1850 — Factories also made goods in Belgium.",
+    "caption": "Dates are in order. Gaps do not measure time.",
+    "src": "visuals/WH48.svg",
+    "credit": null
+  },
+  "sources": [
+    {
+      "label": "World History Encyclopedia · Why the Industrial Revolution Started in Britain",
+      "url": "https://www.worldhistory.org/article/2221/why-the-industrial-revolution-started-in-britain/"
+    },
+    {
+      "label": "Science and Industry Museum · Textiles Gallery, upper level",
+      "url": "https://www.scienceandindustrymuseum.org.uk/sites/default/files/2021-12/SIM_LargePrintBook_TextilesGallery_UpperLevel_Book1-compressed.pdf"
+    },
+    {
+      "label": "OpenStax · The Second Industrial Revolution",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution"
+    }
+  ],
+  "sensitiveNotes": [
+    "Enslaved people grew much of the cotton. Use the transport route without asking learners to act out forced labour."
+  ],
+  "educatorNotes": [
+    "Keep water power and steam power distinct. A waterwheel can turn without anyone burning coal."
+  ],
+  "changes": [
+    "Original Thinkerwell survey lesson. The visual and evidence text are editorial teaching aids."
+  ]
+}

@@ -132,7 +132,9 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // each language, which took off 18 kB (docs/notes/slow-internet.md, "East Asian History").
 // Raised to 1,884 kB on 25 December 2026 (measured 1,880.0 kB) for the written versions of three more site videos in
 // six languages, which "Read instead" shows offline; the videos and their stills are never precached.
-const PRECACHE_BUDGET = 1_884_000;
+// World History adds 20 more lessons and four review units. The offline catalog and source lists
+// include the new entries in six languages (about 1,891 kB total). The course media remain on demand.
+const PRECACHE_BUDGET = 1_896_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language
