@@ -410,7 +410,6 @@
   list-style: none;
 }
 
-/* Where the settings an educator sets up once begin. */
 /* What an educator sets up once, folded away: its title is a card like the others, and its parts are cards under it, not cards in a card. */
 .tw-settings-more.tw-fold {
   border: 0;
@@ -441,6 +440,9 @@
   /* What educators set up: across the page, with its own two columns. */
   .tw-settings > .tw-settings-more {
     column-span: all;
+
+    /* The last margin of the columns above is cut off where they end. */
+    margin-block-start: var(--space-6);
   }
 
   .tw-settings-more > .tw-fold-body {
