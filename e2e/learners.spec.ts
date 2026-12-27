@@ -203,7 +203,7 @@ test.describe('new learner flow', () => {
     // "Create profile" opens her own Home, not a lesson: nothing started, "Start here".
     await expect(page).toHaveURL(/\/$/);
     await expect(page.getByRole('heading', { level: 1, name: 'Hi Amina' })).toBeVisible();
-    await expect(page.getByRole('progressbar', { name: 'Your progress' })).toBeVisible();
+    await expect(page.getByRole('link', { name: /Start lesson/ })).toBeVisible();
     // The "where to go next" card's eyebrow (Exploring Our World's badge says it too).
     await expect(page.getByText('Start here').first()).toBeVisible();
     expect((await dumpDb(page)).progress).toHaveLength(0);
@@ -408,17 +408,18 @@ test.describe('look-around mode saves nothing', () => {
     await expect(page.getByRole('heading', { level: 1, name: 'Explore the course' })).toBeVisible();
     await expect(page.getByText('Open any lesson to see how it works.')).toBeVisible();
 
-    // A real client-side navigation (not page.goto): the header's own "Course"
+    // A real client-side navigation (not page.goto): the header's own "Courses"
     // link, opening the phone menu sheet first where the nav is hidden behind
     // it. Look-around lives only in memory, so this is the only way to prove
     // it survives moving around the app, not just a single page.
     const menuButton = page.getByRole('button', { name: 'Open navigation menu' });
     if (await menuButton.isVisible()) {
       await menuButton.click();
-      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Course' }).click();
+      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Courses' }).click();
     } else {
-      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Course' }).click();
+      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Courses' }).click();
     }
+    await page.locator('main a.tw-course-row[href="/course"]').click();
     await expect(page.getByRole('heading', { level: 1, name: 'Exploring Our World' })).toBeVisible();
     // Look-around is still on: the header banner is still there, and progress
     // (the 0/9 rings and dots a chosen learner would see) is left off entirely.
@@ -534,8 +535,11 @@ test.describe('keyboard only', () => {
       await tabUntilFocused(page, menuButton);
       await page.keyboard.press('Enter');
     }
-    const courseLink = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Course' });
+    const courseLink = page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Courses' });
     await tabUntilFocused(page, courseLink);
+    await page.keyboard.press('Enter');
+    await expect(page.getByRole('heading', { level: 1, name: 'Courses' })).toBeFocused();
+    await tabUntilFocused(page, page.locator('main a.tw-course-row[href="/course"]'));
     await page.keyboard.press('Enter');
     await expect(page.getByRole('heading', { level: 1, name: 'Exploring Our World' })).toBeVisible();
   });

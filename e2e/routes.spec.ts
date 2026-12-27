@@ -11,6 +11,7 @@ import { expect, test, type Page } from '@playwright/test';
 // (phase 4).
 const pages: Array<[path: string, heading: string, title?: string]> = [
   ['/', "Who's learning today?", 'Thinkerwell | Free Social Studies Learning for Youth'],
+  ['/courses', 'Courses', 'Courses | Free Social Studies Lessons | Thinkerwell'],
   ['/course', 'Exploring Our World', 'Exploring Our World | Free Social Studies Course'],
   ['/journal', 'My journal'],
   ['/educators', 'For educators', 'For Educators | Thinkerwell'],
@@ -84,10 +85,11 @@ test.describe('old Base44 URLs', () => {
     await expect(page).toHaveURL(/\/lesson\/young-people-contribute\/read$/);
   });
 
-  test('/courses and /onboarding redirect', async ({ page }) => {
+  test('/courses lists every course, and /onboarding redirects', async ({ page }) => {
     await page.goto('/courses');
-    await expect(page).toHaveURL(/\/course$/);
-    await expect(page.locator('h1')).toHaveText('Exploring Our World');
+    await expect(page).toHaveURL(/\/courses$/);
+    await expect(page.locator('h1')).toHaveText('Courses');
+    await expect(page.locator('main a.tw-course-row')).toHaveCount(7);
     await page.goto('/onboarding');
     await expect(page).toHaveURL(/\/$/);
     await expect(page.locator('h1')).toHaveText("Who's learning today?");

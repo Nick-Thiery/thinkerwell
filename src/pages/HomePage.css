@@ -317,7 +317,7 @@
   overflow-wrap: anywhere;
 }
 
-/* "Your progress": a slim bar across every course. The mascot is decoration
+/* "Your progress": a slim bar for the course the learner is in. The mascot is decoration
    riding the end of the filled part; it stays inside the bar at none and at all. */
 .tw-progress-card {
   display: flex;
@@ -330,8 +330,12 @@
 }
 
 .tw-progress-card h2,
-.tw-progress-text {
+.tw-progress-card p {
   margin: 0;
+}
+
+.tw-progress-course {
+  font-weight: 700;
 }
 
 .tw-progress-track {
@@ -378,6 +382,12 @@
   }
 }
 
+.tw-continue-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
 .tw-continue-sentence {
   margin: 0 0 var(--space-3);
 }
@@ -405,73 +415,11 @@
   margin: 0;
 }
 
-.tw-dash-courses {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-/* A compact row: icon, name and how many lessons are done, and the way in. Plain line colour, no shadow. */
-.tw-dash-course {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3) var(--space-4);
-  padding: var(--space-4) var(--space-5);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-xl);
-  background: var(--paper);
-}
-
-.tw-dash-course-icon {
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-  inline-size: 44px;
-  block-size: 44px;
-  border-radius: var(--radius-pill);
-  background: var(--lemon-soft);
-}
-
-.tw-dash-course-text {
-  display: flex;
-  flex: 1 1 180px;
-  flex-direction: column;
-  min-inline-size: 0;
-}
-
-.tw-dash-course-name {
-  font-weight: 700;
-  overflow-wrap: anywhere;
-}
-
-.tw-dash-course-count {
-  color: var(--ink-muted);
-}
-
-.tw-dash-course-badge {
-  margin-block-end: var(--space-1);
-}
-
-.tw-dash-course-description {
-  margin-block: var(--space-1);
-  max-inline-size: 68ch;
-}
-
 .tw-dash-courses-lead {
   margin: 0;
   font-size: 18px;
   font-weight: 700;
   line-height: 28px;
-}
-
-.tw-dash-courses-intro {
-  max-inline-size: 68ch;
-  margin: 0;
 }
 
 .tw-dash-offline {

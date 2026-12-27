@@ -340,8 +340,6 @@
         "courseCount": {
           "other": "{completed} daripada {total} pelajaran"
         },
-        "openCourse": "Buka kursus",
-        "openCourseLabel": "Buka {course}",
         "journalTitle": "Jurnal saya",
         "offlinePartBadge": {
           "other": "{ready} daripada {total} pelajaran sedia digunakan di luar talian"
@@ -783,7 +781,7 @@
       "title": "Tetapan untuk peranti ini",
       "intro": "Tetapan ini untuk guru dan sukarelawan. Ia terpakai kepada semua orang yang menggunakan peranti ini, dan kekal pada peranti ini.",
       "moreTitle": "Untuk pendidik yang menyediakan peranti ini",
-      "moreIntro": "Memindahkan kerja ke peranti lain, suara Dengar, audio pelajaran untuk digunakan tanpa internet dan pertuturan ke teks.",
+      "moreIntro": "Cadangan untuk pelajar, memindahkan kerja ke peranti lain, suara Dengar, kursus dan audio pelajaran untuk digunakan tanpa internet dan pertuturan ke teks.",
       "noStorage": "Tetingkap pelayar ini tidak dapat menyimpan tetapan.",
       "saveFailed": "Perubahan itu tidak dapat disimpan. Cuba lagi.",
       "language": {
@@ -1043,7 +1041,7 @@
     "placeholder": "Halaman ini akan tersedia tidak lama lagi.",
     "guides": {
       "title": "Panduan guru dan skema jawapan",
-      "intro": "Panduan guru setiap pelajaran mengandungi rancangan sesi, jawapan dan nota pengajaran, dan setiap pelajaran boleh dicetak. Pilih satu kursus, kemudian buka satu bahagian untuk melihat pelajarannya.",
+      "intro": "Panduan guru setiap pelajaran mengandungi rancangan sesi, jawapan dan nota pengajaran, dan setiap pelajaran boleh dicetak. Buka satu kursus, kemudian satu bahagian, untuk melihat pelajarannya.",
       "lessons": "Pelajaran {range}",
       "lesson": "Pelajaran {number}: {title}",
       "print": "Cetak",
@@ -1318,6 +1316,10 @@
     "privacy": {
       "title": "Privasi & Perlindungan Kanak-kanak | Thinkerwell",
       "description": "Cara Thinkerwell melindungi privasi pelajar dan memastikan kanak-kanak selamat: apa yang disimpan pada peranti, perkhidmatan yang terlibat dan siapa yang boleh dihubungi."
+    },
+    "courses": {
+      "title": "Kursus | Pelajaran Kajian Sosial Percuma | Thinkerwell",
+      "description": "Lihat semua kursus percuma Thinkerwell: asas kajian sosial, sejarah, geografi, seni dan seni bina, serta AI dan dunia digital."
     }
   },
   "dev": {
@@ -1377,7 +1379,6 @@
         "ariaLabelLessonQuestion": "Pelajaran {number}: {title}. {status} {cta} {question}",
         "ariaLabelQuiz": "{title}. {status} {cta}",
         "badge": {
-          "notStarted": "Belum dimulakan",
           "inProgress": "Sedang berjalan · {count} daripada {total} langkah",
           "completed": "Selesai"
         }
@@ -1899,7 +1900,6 @@
     "intro": "Thinkerwell menawarkan kursus kajian sosial percuma dan sumber untuk pendidik, bagi belia di seluruh Asia Tenggara. Gunakannya bersama kumpulan pada peranti yang dikongsi atau dalam bentuk cetakan. Terokai kursus dan bahan pengajaran, atau hubungi kami tentang penggunaan Thinkerwell di tempat pembelajaran anda.",
     "honesty": "Thinkerwell ialah platform yang diterajui pelajar. Ia bukan badan amal atau pertubuhan bukan berasaskan keuntungan yang berdaftar.",
     "whatTitle": "Apa yang ditawarkan Thinkerwell",
-    "whatBody": "Tujuh kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun. Meneroka Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya dan kehidupan sivik. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Asia Tenggara Merentasi Zaman: {southeastAsia} pelajaran tentang masa lalu rantau ini, daripada benda, peta dan surat yang sebenar. Seni, Seni Bina dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari seluruh dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang cara tempat, manusia dan alam sekitar saling berkait. Sejarah Dunia mengandungi {worldHistory} pelajaran daripada penghijrahan manusia awal hingga perdagangan global. Kebanyakan pelajaran mempunyai lima langkah: baca, tulis, cakap, tonton dan refleksi (empat jika pelajaran tiada video, seperti semua pelajaran dalam bahasa Indonesia, bahasa Melayu, Tiếng Việt, ภาษาไทย dan ភាសាខ្មែរ). Semuanya berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu, Tiếng Việt, ภาษาไทย atau ភាសាខ្មែរ. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet. Sejarah Asia Timur merangkumi {eastAsianHistory} pelajaran dari petempatan awal hingga tahun 2000.",
     "getTitle": "Apa yang anda dapat",
     "get1": "Semua kursus percuma. Tiada akaun, tiada iklan dan tiada apa-apa yang dikunci.",
     "get2": "Panduan guru untuk setiap pelajaran, skema jawapan untuk semakan bahagian, dan setiap pelajaran sedia untuk dicetak.",
@@ -1921,7 +1921,11 @@
     "contactBody": "Tanya soalan, atau beritahu kami tentang organisasi anda: lokasi anda, dan kira-kira berapa ramai pelajar yang akan menggunakan Thinkerwell.",
     "getInTouch": "Hubungi kami",
     "whoTitle": "Siapakah yang menjalankan Thinkerwell?",
-    "pilotNote": "Perintis awal Thinkerwell adalah untuk organisasi rakan kongsi terpilih. Pelajaran, masa, maklum balas, sebarang pengumpulan data dan kebenaran yang diperlukan dipersetujui secara langsung dengan setiap organisasi sebelum perintisnya bermula."
+    "pilotNote": "Perintis awal Thinkerwell adalah untuk organisasi rakan kongsi terpilih. Pelajaran, masa, maklum balas, sebarang pengumpulan data dan kebenaran yang diperlukan dipersetujui secara langsung dengan setiap organisasi sebelum perintisnya bermula.",
+    "whatLead": {
+      "other": "{count} kursus untuk pelajar berumur kira-kira 10 hingga 17 tahun."
+    },
+    "whatRuns": "Thinkerwell berfungsi dalam pelayar web pada laptop dan tablet yang dikongsi, dalam bahasa Inggeris, bahasa Indonesia, bahasa Melayu, Tiếng Việt, ภาษาไทย atau ភាសាខ្មែរ. Pelajaran boleh digunakan di luar talian selepas kursusnya disimpan pada peranti; video pilihan memerlukan internet."
   },
   "southeastAsia": {
     "switch": {

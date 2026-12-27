@@ -411,14 +411,50 @@
 }
 
 /* Where the settings an educator sets up once begin. */
-.tw-settings-more {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  padding-block-start: var(--space-4);
-  border-block-start: 2px solid var(--line);
+/* What an educator sets up once, folded away: its title is a card like the others, and its parts are cards under it, not cards in a card. */
+.tw-settings-more.tw-fold {
+  border: 0;
+  background: none;
 }
 
-.tw-settings-more .eyebrow {
-  margin: 0;
+.tw-settings-more > .tw-fold-summary {
+  padding: var(--space-5) var(--space-6);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: var(--paper);
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.tw-settings-more > .tw-fold-summary:hover {
+  background: var(--lavender-wash);
+}
+
+.tw-settings-more > .tw-fold-body {
+  gap: var(--space-6);
+  padding: var(--space-4) 0 0;
+}
+
+@media (min-width: 1100px) {
+  /* What educators set up: across the page, with its own two columns. */
+  .tw-settings > .tw-settings-more {
+    column-span: all;
+  }
+
+  .tw-settings-more > .tw-fold-body {
+    display: block;
+    column-count: 2;
+    column-gap: var(--space-6);
+  }
+
+  .tw-settings-more > .tw-fold-body > * {
+    break-inside: avoid;
+    margin-block-end: var(--space-6);
+  }
+
+  .tw-settings-more > .tw-fold-body > .tw-settings-help {
+    column-span: all;
+  }
 }

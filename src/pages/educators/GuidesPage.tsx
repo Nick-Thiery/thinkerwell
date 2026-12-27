@@ -3,7 +3,7 @@
  * lesson's teacher guide and print view, and each section check's answer
  * key, for every course: linked from the Educators page's "Teaching
  * materials". Justin's brief of 10 November 2026 put all four courses here
- * in the same shape (a course, its four sections, each section's lessons and
+ * in the same shape (a course, folded, its sections, each section's lessons and
  * its answer key), in the order the course choice has them, instead of at the
  * bottom of each course's own page.
  *
@@ -15,7 +15,7 @@
  * page come here: src/pages/course/CourseOverview.tsx). Nothing here saves or
  * changes anything.
  */
-import { useEffect, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { useLocation, useSearchParams } from 'react-router';
 import { answerKeyPath, educatorsPath, lessonPrintPath, teacherGuidePath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
@@ -56,6 +56,40 @@ interface GuideCourse {
   /** Every lesson on paper: another course's whole-course print view, none for Our World. */
   printPath: string | null;
   sections: readonly GuideSection[];
+}
+
+/**
+ * One course, folded away until opened (27 December 2026: seven courses'
+ * sections one after another made the page seven phone screens long). A link
+ * to the course or to one of its sections opens it.
+ */
+function GuideCourseFold({ course, startsOpen, children }: { course: GuideCourse; startsOpen: boolean; children: ReactNode }) {
+  const { t } = useI18n();
+  const [chosen, setChosen] = useState<boolean | null>(null);
+  const open = chosen ?? startsOpen;
+  return (
+    <details
+      id={course.id}
+      className="tw-fold tw-guides-course"
+      open={open}
+      onToggle={(event) => {
+        // A section inside opening or closing isn't this course's.
+        if (event.target !== event.currentTarget) return;
+        const isOpen = event.currentTarget.open;
+        if (isOpen !== open) setChosen(isOpen);
+      }}
+    >
+      <summary className="tw-fold-summary">
+        <Icon name="ChevronDown" size={20} className="tw-fold-chevron" />
+        <Icon name={course.icon} size={26} />
+        <div className="tw-guides-course-name">
+          <h2 className="h3">{course.title}</h2>
+          <p className="small tw-guides-range">{t('pages.guides.lessonCount', { count: course.lessonCount })}</p>
+        </div>
+      </summary>
+      <div className="tw-fold-body">{children}</div>
+    </details>
+  );
 }
 
 export function GuidesPage() {
@@ -142,7 +176,9 @@ export function GuidesPage() {
   useEffect(() => {
     if (!target) return undefined;
     if (!courses.some((course) => course.id === target)) return undefined;
-    const frame = requestAnimationFrame(() => document.getElementById(target)?.scrollIntoView({ block: 'start' }));
+    const fold = document.getElementById(target);
+    if (fold instanceof HTMLDetailsElement) fold.open = true;
+    const frame = requestAnimationFrame(() => fold?.scrollIntoView({ block: 'start' }));
     return () => cancelAnimationFrame(frame);
     // The courses are listed again once the outline has loaded: only then is a course other than Our World there to scroll to.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -159,36 +195,13 @@ export function GuidesPage() {
         </h1>
         <p className="body-lg">{t('pages.guides.intro')}</p>
       </header>
-      <nav aria-label={t('courseChoice.label')} className="tw-guides-jump">
-        <ul role="list">
-          {COURSES.filter((course) => course.id === DEFAULT_COURSE_ID || course.open).map((course) => {
-            const found = courses.find((c) => c.id === course.id);
-            const label = found ? found.title : named(courseSummaries[course.id]?.titles ?? {}).node;
-            return (
-              <li key={course.id}>
-                <a href={`#${course.id}`} className="tw-chip">
-                  <Icon name={found?.icon ?? ((course.icon ?? 'Globe') as IconName)} size={18} />
-                  {label}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
       {courses.map((course) => (
-        <section key={course.id} id={course.id} aria-labelledby={`${course.id}-guides-title`} className="tw-guides-course">
-          <div className="tw-guides-course-head">
-            <h2 id={`${course.id}-guides-title`} className="h2 tw-guides-course-title">
-              <Icon name={course.icon} size={26} />
-              {course.title}
-            </h2>
-            <p className="small tw-guides-range">{t('pages.guides.lessonCount', { count: course.lessonCount })}</p>
-            {course.printPath ? (
-              <Button variant="secondary" icon="Printer" href={course.printPath} aria-label={t('pages.guides.printAllLabel', { course: course.titleText })}>
-                {t('pages.guides.printAll')}
-              </Button>
-            ) : null}
-          </div>
+        <GuideCourseFold key={course.id} course={course} startsOpen={course.id === target || course.sections.some((section) => section.id === open)}>
+          {course.printPath ? (
+            <Button variant="secondary" icon="Printer" href={course.printPath} aria-label={t('pages.guides.printAllLabel', { course: course.titleText })} className="tw-guides-print-all">
+              {t('pages.guides.printAll')}
+            </Button>
+          ) : null}
           {course.sections.map((section) => (
             <LessonDisclosure
               key={section.id}
@@ -247,7 +260,7 @@ export function GuidesPage() {
               ) : null}
             </LessonDisclosure>
           ))}
-        </section>
+        </GuideCourseFold>
       ))}
       {failed ? <p className="body tw-guides-failed">{t('pages.guides.outlineFailed')}</p> : null}
       {!outlines && !failed ? <p className="small tw-guides-failed">{t('pages.guides.loading')}</p> : null}

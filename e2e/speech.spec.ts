@@ -58,7 +58,7 @@ test('with no device voice, on-device speech or microphone, only Listen (its rec
 
   // The educators' settings say this device hasn't been checked, offer the
   // check (not tapped here: it would ask the real browser) and the switch.
-  await page.goto('/settings');
+  await page.goto('/settings#say-it');
   await expect(page.getByRole('heading', { level: 1, name: 'Settings for this device' })).toBeVisible();
   await expect(page.getByRole('checkbox', { name: 'Allow online speech-to-text' })).not.toBeChecked();
   await expect(page.getByRole('status').filter({ hasText: "This device hasn't been checked yet" })).toBeVisible();
@@ -184,7 +184,7 @@ test('Say it shows in Write, Watch and Reflect once this device was checked, and
   expect(await recognitionLog(page)).toEqual(none);
 
   // An educator checks the device in Settings.
-  await page.goto('/settings');
+  await page.goto('/settings#say-it');
   await page.getByRole('button', { name: 'Check this device' }).click();
   await expect(page.getByRole('status').filter({ hasText: 'What learners say is not sent anywhere.' })).toBeVisible();
 

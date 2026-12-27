@@ -1,4 +1,5 @@
 import { render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router';
 import { describe, expect, it } from 'vitest';
 import { getSectionLessons, getSections } from '../../content';
@@ -6,6 +7,8 @@ import { I18nProvider } from '../../i18n';
 import { GuidesPage } from './GuidesPage';
 
 /** Teacher guides and answer keys (/educators/guides): the list the Educators page links to. */
+
+const course = (id: string) => document.getElementById(id)!;
 
 function renderAt(path = '/educators/guides', locale?: string) {
   const router = createMemoryRouter([{ path: '/educators/guides', element: <GuidesPage /> }], { initialEntries: [path] });
@@ -51,32 +54,36 @@ describe('the other courses’ teacher guides', () => {
     const names = ['Exploring Our World', 'Digital World', 'Southeast Asia Through Time', 'Art, Architecture and Society', 'World Geography: People and Places', 'World History', 'East Asian History'];
     await screen.findByRole('heading', { level: 2, name: 'Art, Architecture and Society' });
     expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(names);
-    const dw = screen.getByRole('region', { name: 'Digital World' });
-    expect(dw).toHaveAttribute('id', 'digital-world');
+    const dw = course('digital-world');
     expect(dw).toHaveTextContent('17 lessons');
     expect(within(dw).getByRole('link', { name: 'Print every lesson in Digital World' })).toHaveAttribute('href', '/course/digital-world/print');
     expect(within(dw).getByRole('link', { name: /^Teacher guide for Lesson 3: How AI learns/ })).toHaveAttribute('href', '/educators/lesson/dw-how-ai-learns');
     expect(within(dw).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
-    const sat = screen.getByRole('region', { name: 'Southeast Asia Through Time' });
+    const sat = course('southeast-asia-through-time');
     expect(within(sat).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
-    expect(within(screen.getByRole('region', { name: 'Art, Architecture and Society' })).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
-    const wg = screen.getByRole('region', { name: 'World Geography: People and Places' });
+    expect(within(course('art-architecture-society')).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
+    const wg = course('world-geography');
     expect(wg).toHaveTextContent('18 lessons');
     expect(within(wg).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
   });
 
-  it('has a jump list to each course', async () => {
+  it('folds every course away until it is opened, or a link goes to it or to one of its sections', async () => {
     renderAt();
-    await screen.findByRole('heading', { level: 2, name: 'Digital World' });
-    const nav = screen.getByRole('navigation', { name: 'Courses' });
-    expect(within(nav).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual([
-      '#our-world',
-      '#digital-world',
-      '#southeast-asia-through-time',
-      '#art-architecture-society',
-      '#world-geography',
-      '#world-history',
-      '#east-asian-history',
-    ]);
+    await screen.findByRole('heading', { level: 2, name: 'East Asian History' });
+    const folds = [...document.querySelectorAll('details.tw-guides-course')];
+    expect(folds).toHaveLength(7);
+    for (const fold of folds) expect(fold).not.toHaveAttribute('open');
+    await userEvent.click(within(course('digital-world')).getByRole('heading', { level: 2 }));
+    expect(course('digital-world')).toHaveAttribute('open');
+    expect(course('our-world')).not.toHaveAttribute('open');
+  });
+
+  it.each([
+    ['/educators/guides#world-history', 'world-history'],
+    ['/educators/guides?section=who-builds-ai', 'digital-world'],
+  ])('%s opens that course only', async (path, id) => {
+    renderAt(path);
+    await screen.findByRole('heading', { level: 2, name: 'East Asian History' });
+    expect([...document.querySelectorAll('details.tw-guides-course[open]')].map((fold) => fold.id)).toEqual([id]);
   });
 });

@@ -19,6 +19,7 @@ export const THINKERWELL_LINKEDIN = 'https://www.linkedin.com/company/thinkerwel
 export const PUBLIC_PAGES = [
   { key: 'home', path: '/', file: 'index.html' },
   { key: 'about', path: '/about', file: 'about.html' },
+  { key: 'courses', path: '/courses', file: 'courses.html' },
   { key: 'course', path: '/course', file: 'course.html' },
   { key: 'educators', path: '/educators', file: 'educators.html' },
   { key: 'organisations', path: '/organisations', file: 'organisations.html' },

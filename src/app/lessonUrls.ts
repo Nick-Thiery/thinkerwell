@@ -90,6 +90,12 @@ export function guidesPath(sectionId?: string): string {
 }
 
 /** The course page: /course. */
+/** Every course (the header's "Courses"). */
+export function coursesPath(): string {
+  return '/courses';
+}
+
+/** Exploring Our World's own page. */
 export function coursePath(): string {
   return '/course';
 }
