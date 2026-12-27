@@ -51,9 +51,15 @@ test('"Not now" to the class of a new profile is remembered', async ({ page }) =
   await standInForClasses(page);
   await addLearnerWithCode(page, 'Amira', FAKE_CODE);
   const card = page.getByRole('region', { name: 'Your class' });
+  await expect(card.getByRole('button', { name: 'Not now' })).toBeVisible();
+  // Leaves the page the moment the card has changed, as a quick tap would: the answer must already be saved.
+  await page.evaluate(() => {
+    new MutationObserver(() => {
+      if ([...document.querySelectorAll('button')].some((button) => button.textContent?.trim() === 'Join a class')) window.location.replace('/?again');
+    }).observe(document.body, { childList: true, subtree: true });
+  });
   await card.getByRole('button', { name: 'Not now' }).click();
-  await expect(card.getByRole('button', { name: 'Join a class' })).toBeVisible();
-  await page.goto('/');
+  await page.waitForURL('**/?again');
   await expect(card.getByRole('button', { name: 'Join a class' })).toBeVisible();
   await expect(card.getByText(FAKE_CLASS)).toHaveCount(0);
 });
