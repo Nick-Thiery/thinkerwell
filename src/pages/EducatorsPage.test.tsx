@@ -18,7 +18,7 @@ describe('EducatorsPage', () => {
     renderAt();
     expect(screen.getByRole('heading', { level: 1, name: 'For educators' })).toBeInTheDocument();
     expect(screen.getByText('Run a Thinkerwell lesson with your group')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Browse the courses' })).toHaveAttribute('href', '/course');
+    expect(screen.getByRole('link', { name: 'Browse the courses' })).toHaveAttribute('href', '/courses');
     expect(screen.getByRole('link', { name: 'Set up a device' })).toHaveAttribute('href', '/educators/setup');
     expect(screen.getByRole('link', { name: 'See a lesson on paper' })).toHaveAttribute('href', '/lesson/finding-out-about-the-past/print');
     expect(screen.getByText('One device for every 1 to 3 learners, or one big screen')).toBeInTheDocument();

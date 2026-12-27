@@ -23,7 +23,8 @@
     "source": "Home"
   },
   "nav.course": {
-    "source": "Course"
+    "source": "Courses",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "nav.journal": {
     "source": "My journal"
@@ -826,12 +827,6 @@
   "pages.home.dashboard.courseCount.other": {
     "source": "{completed} of {total} lessons"
   },
-  "pages.home.dashboard.openCourse": {
-    "source": "Open course"
-  },
-  "pages.home.dashboard.openCourseLabel": {
-    "source": "Open {course}"
-  },
   "pages.home.dashboard.journalTitle": {
     "source": "My journal"
   },
@@ -1265,11 +1260,6 @@
   },
   "organisationsPage.whatTitle": {
     "source": "What Thinkerwell offers"
-  },
-  "organisationsPage.whatBody": {
-    "flag": true,
-    "note": "Long paragraph with course names; check it reads naturally and the course names match the rest of the site.",
-    "source": "Seven courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. World Geography: People and Places: {geography} lessons about how places, people and environments are connected. World History offers {worldHistory} lessons from early migrations to global trade. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย and ភាសាខ្មែរ). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet. East Asian History has {eastAsianHistory} lessons from early settlements to 2000."
   },
   "organisationsPage.getTitle": {
     "source": "What you get"
@@ -2019,7 +2009,8 @@
     "source": "For educators setting up this device"
   },
   "pages.settings.moreIntro": {
-    "source": "Moving work to another device, the Listen voice, lesson audio for offline use and speech-to-text."
+    "source": "Suggestions for learners, moving work to another device, the Listen voice, courses and lesson audio for offline use, and speech-to-text.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "pages.settings.noStorage": {
     "source": "This browser window can't save settings."
@@ -2653,7 +2644,8 @@
     "source": "Teacher guides and answer keys"
   },
   "pages.guides.intro": {
-    "source": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Choose a course, then open a section to see its lessons."
+    "source": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Open a course, then a section, to see its lessons.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "pages.guides.lessons": {
     "source": "Lessons {range}"
@@ -3304,9 +3296,6 @@
   },
   "ds.course.lessonRow.status.completed": {
     "source": "Completed."
-  },
-  "ds.course.lessonRow.badge.notStarted": {
-    "source": "Not started"
   },
   "ds.course.lessonRow.badge.inProgress": {
     "source": "In progress · {count} of {total} steps"
@@ -6188,5 +6177,24 @@
   "classViews.teacher.intro": {
     "source": "This page is for one class. See how your learners are doing and choose what the class shares.",
     "flag": "New on 26 December 2026: says which page is for one class and which for all of them. Drafted by AI with no back-translation: check."
+  },
+  "organisationsPage.whatLead": {
+    "source": {
+      "one": "{count} course for learners aged about 10 to 17.",
+      "other": "{count} courses for learners aged about 10 to 17."
+    },
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "organisationsPage.whatRuns": {
+    "source": "Thinkerwell runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "seo.courses.title": {
+    "source": "Courses | Free Social Studies Lessons | Thinkerwell",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "seo.courses.description": {
+    "source": "See every free Thinkerwell course: social studies foundations, history, geography, art and architecture, and AI and the digital world.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   }
 }

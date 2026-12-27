@@ -24,8 +24,8 @@ function hasKey(key: string): boolean {
 
 describe('translate', () => {
   it('returns the English string', () => {
-    expect(translate('en', 'nav.course')).toBe('Course');
-    expect(t('nav.course')).toBe('Course');
+    expect(translate('en', 'nav.course')).toBe('Courses');
+    expect(t('nav.course')).toBe('Courses');
   });
 
   it('fills in {params}', () => {
@@ -139,7 +139,7 @@ describe('another language', () => {
   });
 
   it('English is always there', () => {
-    expect(translate(ENGLISH, 'nav.course')).toBe('Course');
+    expect(translate(ENGLISH, 'nav.course')).toBe('Courses');
   });
 });
 

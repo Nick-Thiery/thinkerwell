@@ -81,7 +81,7 @@ function devRoutes(): RouteObject[] {
 /**
  * Every route in the app. Exported on its own so tests can mount it in a
  * memory router. Matching is case-insensitive, and old Base44 paths
- * (/onboarding, /courses, /lesson/l6) redirect to their new places.
+ * (/onboarding, /lesson/l6) redirect to their new places.
  */
 export const routes: RouteObject[] = [
   {
@@ -92,6 +92,8 @@ export const routes: RouteObject[] = [
     children: [
       { index: true, element: <HomePage /> },
       { path: 'course', element: <CoursePage /> },
+      // Every course: where the header's "Courses" goes.
+      { path: 'courses', ...page(morePages, (m) => m.CoursesPage) },
       { path: 'lesson/:id', ...lesson },
       // Ranked above :stage (a fixed segment beats a dynamic one).
       { path: 'lesson/:id/print', ...page(teacherPages, (m) => m.LessonPrintRoute) },
@@ -147,7 +149,6 @@ export const routes: RouteObject[] = [
       { path: 'admin', ...page(previewPages, (m) => m.AdminRoute) },
       // Old Base44 paths.
       { path: 'onboarding', element: <Navigate replace to="/" /> },
-      { path: 'courses', element: <Navigate replace to="/course" /> },
       ...devRoutes(),
       { path: '*', element: <NotFoundPage /> },
     ],

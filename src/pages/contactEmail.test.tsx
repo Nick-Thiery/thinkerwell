@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react';
 import type { ReactNode } from 'react';
 import { createMemoryRouter, RouterProvider } from 'react-router';
+import { LearnerSessionProvider } from '../session';
 import { describe, expect, it } from 'vitest';
 import { CONTACT_EMAIL } from '../app/contact';
 import { EducatorsPage } from './EducatorsPage';
@@ -11,7 +12,11 @@ import { OrganisationsPage } from './OrganisationsPage';
 
 function renderAt(path: string, element: ReactNode) {
   const router = createMemoryRouter([{ path, element }], { initialEntries: [path] });
-  render(<RouterProvider router={router} />);
+  render(
+    <LearnerSessionProvider>
+      <RouterProvider router={router} />
+    </LearnerSessionProvider>,
+  );
 }
 
 describe('the contact address', () => {

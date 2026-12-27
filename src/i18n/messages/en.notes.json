@@ -216,7 +216,6 @@
   "pages.home.dashboard.latestEntry": "Where the latest saved writing is from: the step and the course name.",
   "pages.home.dashboard.offlinePartBadge": "The plural is chosen by {total}.",
   "pages.home.dashboard.offlineSaveLink": "A link to Settings.",
-  "pages.home.dashboard.openCourseLabel": "Screen-reader name of the Open course button; {course} is the course name.",
   "pages.home.dashboard.progressCount": "Across all the courses together. The plural is chosen by {total}.",
   "pages.home.dashboard.progressTitle": "Heading of the card with the progress bar on the learner home.",
   "pages.home.dashboard.resumeHere": "Small label above the one card that takes a learner back to where they stopped.",
@@ -418,5 +417,8 @@
   "classViews.sharing.turnOffQuestion": "Asked before it stops. {kind} as in turnOnQuestion. The server's copy is deleted.",
   "classViews.work.waiting": "{kinds} is a list made of classViews.sharing.scores, .answers and .writing.",
   "lessonPlayer.teacherReads": "In Write and Reflect, only for a learner who agreed to share their writing with their class.",
-  "pages.home.hero.stagesLabel": "Above four step badges on the home page (Read, Write, Speak, Reflect): the steps every lesson has. Some lessons also have a video, which this leaves out."
+  "pages.home.hero.stagesLabel": "Above four step badges on the home page (Read, Write, Speak, Reflect): the steps every lesson has. Some lessons also have a video, which this leaves out.",
+  "nav.course": "The header link to the page listing every course (/courses).",
+  "organisationsPage.whatLead": "Above a list of every course. {count} is how many there are.",
+  "organisationsPage.whatRuns": "Under that list: what it runs on, its languages and using it offline."
 }

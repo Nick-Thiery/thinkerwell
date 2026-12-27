@@ -1,0 +1,19 @@
+/* Every course (/courses): one calm column. */
+.tw-courses-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-inline-size: 860px;
+}
+
+.tw-courses-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-inline-size: var(--reading-measure);
+}
+
+.tw-courses-head h1,
+.tw-courses-head p {
+  margin: 0;
+}

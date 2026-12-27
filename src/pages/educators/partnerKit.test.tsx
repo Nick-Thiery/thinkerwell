@@ -1,6 +1,7 @@
 import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { createMemoryRouter, RouterProvider } from 'react-router';
+import { LearnerSessionProvider } from '../../session';
 import { describe, expect, it, vi } from 'vitest';
 import { OrganisationsPage } from '../OrganisationsPage';
 import { CodeCardsPage } from './CodeCardsPage';
@@ -12,7 +13,11 @@ vi.mock('../../app/contact', () => ({ CONTACT_EMAIL: null }));
 
 function renderAt(path: string, element: React.ReactElement) {
   const router = createMemoryRouter([{ path: path.replace(/\?.*$/, ''), element }], { initialEntries: [path] });
-  render(<RouterProvider router={router} />);
+  render(
+    <LearnerSessionProvider>
+      <RouterProvider router={router} />
+    </LearnerSessionProvider>,
+  );
   return router;
 }
 
@@ -22,10 +27,14 @@ describe('For organisations', () => {
     expect(screen.getByText('For learning organisations')).toBeInTheDocument();
     expect(screen.getByRole('heading', { level: 1, name: 'Use Thinkerwell with your learners' })).toBeInTheDocument();
     expect(screen.getByText(/Thinkerwell offers free social studies courses and educator resources for youth across Southeast Asia/)).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Browse the courses' })).toHaveAttribute('href', '/course');
+    expect(screen.getByRole('link', { name: 'Browse the courses' })).toHaveAttribute('href', '/courses');
     const who = screen.getByRole('region', { name: 'Who runs Thinkerwell?' });
     expect(within(who).getByText(/It is not a registered charity or nonprofit/)).toBeInTheDocument();
-    expect(screen.getByText(/Seven courses for learners aged about 10 to 17\. Exploring Our World: 24 lessons/)).toBeInTheDocument();
+    // Every course, as a list of links rather than one long paragraph.
+    const offers = screen.getByRole('region', { name: 'What Thinkerwell offers' });
+    expect(within(offers).getByText('7 courses for learners aged about 10 to 17.')).toBeInTheDocument();
+    expect(within(offers).getAllByRole('link')).toHaveLength(7);
+    expect(within(offers).getByRole('link', { name: /Exploring Our World.*24 lessons/ })).toHaveAttribute('href', '/course');
     // The platform isn't presented as a pilot: the one mention is the sentence about the initial pilot with selected partners.
     expect(document.body.textContent.match(/pilot/gi)).toHaveLength(2);
   });

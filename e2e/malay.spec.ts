@@ -260,7 +260,7 @@ test.describe('one language setting, changed anywhere, followed at once', () => 
     await fakeSpeechRecognition(page, 'available');
     await addLearner(page, 'Amina', en);
     await headerSwitch(page, MALAY);
-    await page.goto('/settings');
+    await page.goto('/settings#say-it');
     await page.getByRole('button', { name: msg(ms, 'pages.settings.sayIt.checkDevice') }).click();
     await expect.poll(async () => (await recognitionLangs(page)).asked).toEqual([['ms-MY']]);
     // The answer is kept (with its date) before leaving the page.

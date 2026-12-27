@@ -104,22 +104,28 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     );
   }
 
-  it('starts a new learner with a progress bar over all 206 lessons and a "Choose a course" card', async () => {
+  it('starts a new learner with one button to the first lesson, the other courses beside it, and no empty progress bar', async () => {
     renderWith(new Map());
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Amina' })).toBeInTheDocument();
-    const bar = screen.getByRole('progressbar', { name: 'Your progress' });
-    expect(bar).toHaveAttribute('aria-valuenow', '0');
-    expect(bar).toHaveAttribute('aria-valuemax', '206');
-    expect(screen.getByText('0 of 206 lessons completed')).toBeInTheDocument();
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();
     // The card's eyebrow, and Exploring Our World's badge in "Your courses".
     expect(screen.getAllByText('Start here')).toHaveLength(2);
-    expect(screen.getByText('Choose a course to start learning.')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: ourWorld[0]!.title })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Start lesson/ })).toHaveAttribute('href', `/lesson/${ourWorld[0]!.id}/read`);
     expect(screen.getByRole('button', { name: 'Choose a course' })).toBeInTheDocument();
     expect(screen.getByText('Nothing saved yet. Your writing and reflections show up here once you start.')).toBeInTheDocument();
   });
 
+  it('shows the progress of the course the learner is in, by name', () => {
+    renderWith(new Map([[dwIds[0]!, done(dwIds[0]!, '2026-09-05T00:00:00.000Z')], [ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
+    const card = screen.getByRole('region', { name: 'Your progress' });
+    expect(within(card).getByText('Digital World')).toBeInTheDocument();
+    expect(within(card).getByText('1 of 17 lessons completed')).toBeInTheDocument();
+    expect(within(card).getByRole('progressbar')).toHaveAttribute('aria-valuemax', '17');
+  });
+
   it('keeps the mascot decorative', () => {
-    renderWith(new Map());
+    renderWith(new Map([[ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
     const bar = screen.getByRole('progressbar');
     const mascot = bar.querySelector('img');
     expect(mascot).toHaveAttribute('aria-hidden', 'true');
@@ -130,21 +136,21 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     renderWith(new Map([[ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
     const subjects = [
       ['Social studies foundations', [['/course', '1 of 24 lessons']]],
-      ['History', [['/course/southeast-asia-through-time', '0 of 12 lessons'], ['/course/world-history', '0 of 60 lessons'], ['/course/east-asian-history', '0 of 55 lessons']]],
-      ['Geography', [['/course/world-geography', '0 of 18 lessons']]],
-      ['Arts and culture', [['/course/art-architecture-society', '0 of 20 lessons']]],
-      ['Technology and society', [['/course/digital-world', '0 of 17 lessons']]],
+      ['History', [['/course/southeast-asia-through-time', '12 lessons'], ['/course/world-history', '60 lessons'], ['/course/east-asian-history', '55 lessons']]],
+      ['Geography', [['/course/world-geography', '18 lessons']]],
+      ['Arts and culture', [['/course/art-architecture-society', '20 lessons']]],
+      ['Technology and society', [['/course/digital-world', '17 lessons']]],
     ] as const;
     for (const [name, courses] of subjects) {
       const rows = within(screen.getByRole('list', { name })).getAllByRole('listitem');
       expect(rows).toHaveLength(courses.length);
       for (const [index, [href, count]] of courses.entries()) {
         const row = within(rows[index]!);
-        expect(row.getByRole('link', { name: /^Open / })).toHaveAttribute('href', href);
+        expect(row.getByRole('link')).toHaveAttribute('href', href);
         expect(row.getByText(count)).toBeInTheDocument();
       }
     }
-    expect(screen.getByText('1 of 206 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('1 of 24 lessons completed')).toBeInTheDocument();
   });
 
   it('identifies the introductory course and shows the focused courses with descriptions', () => {
@@ -154,7 +160,7 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(intro.getByText('Start here')).toBeInTheDocument();
     expect(intro.getByText(/^Explore the foundations of history/)).toBeInTheDocument();
     const history = within(screen.getByRole('list', { name: 'History' }));
-    expect(history.getAllByText('Focused course')).toHaveLength(3);
+    expect(history.getAllByRole('link')).toHaveLength(3);
     const geography = within(screen.getByRole('list', { name: 'Geography' }));
     expect(geography.getByText(/^Build a deeper understanding of how places work/)).toBeInTheDocument();
   });

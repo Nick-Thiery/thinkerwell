@@ -1,4 +1,4 @@
-/* Teacher guides and answer keys (/educators/guides): four folded sections, one calm column. */
+/* Teacher guides and answer keys (/educators/guides): each course folded, then its sections, one calm column. */
 
 .tw-guides-page {
   display: flex;
@@ -110,49 +110,31 @@
   gap: var(--space-2);
 }
 
-/* Jump links to each course, in the order of the course choice: compact chips that wrap. */
-.tw-guides-jump ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tw-guides-jump a {
-  text-decoration: none;
-}
-
-/* One course: its heading with its lesson count and "Print all lessons", then its four sections. */
+/* One course, folded: its name and lesson count, then "Print all lessons" and its sections. */
 .tw-guides-course {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3);
-  margin-block-start: var(--space-4);
   scroll-margin-block-start: var(--space-4);
 }
 
-.tw-guides-course-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-2) var(--space-4);
-}
-
-.tw-guides-course-title {
-  display: flex;
-  align-items: center;
+.tw-guides-course > .tw-fold-summary {
   gap: var(--space-3);
+  padding: var(--space-4);
+}
+
+.tw-guides-course-name {
+  min-inline-size: 0;
+}
+
+.tw-guides-course-name h2,
+.tw-guides-course-name p {
   margin: 0;
 }
 
-.tw-guides-course-head .tw-guides-range {
-  margin: 0;
+.tw-guides-course > .tw-fold-body {
+  gap: var(--space-3);
 }
 
-.tw-guides-course-head .tw-btn {
-  margin-inline-start: auto;
+.tw-guides-print-all {
+  align-self: flex-start;
 }
 
 .tw-guides-failed {

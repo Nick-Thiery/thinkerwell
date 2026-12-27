@@ -113,7 +113,8 @@ test.describe('Teacher guides and Credits list every course', () => {
   test('an old course-page #teacher-guides link goes to that course on the guides page', async ({ page }) => {
     await page.goto('/course/digital-world#teacher-guides');
     await expect(page).toHaveURL(/\/educators\/guides#digital-world$/);
-    await expect(page.getByRole('heading', { level: 2, name: 'Digital World' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: 'Digital World' })).toBeInViewport();
+    await expect(page.locator('details#digital-world')).toHaveAttribute('open');
   });
 
   test('/credits groups sources, videos and pictures by course and keeps its anchors', async ({ page }) => {
@@ -160,17 +161,17 @@ async function seed(page: Page, learnerId: string, lessonId: string, record: { s
 }
 
 test.describe('the learner Home counts every course', () => {
-  test('a new learner sees 0 of 206, seven course rows grouped by field, and "Choose a course" moves to the list', async ({ page }) => {
+  test('a new learner sees the first lesson, seven course rows grouped by field, and "Choose a course" moves to the list', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('/');
     await addLearnerViaUi(page, 'Amina');
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1, name: 'Hi Amina' })).toBeVisible();
-    await expect(page.getByText('0 of 206 lessons completed')).toBeVisible();
-    await expect(page.getByRole('progressbar', { name: 'Your progress' })).toHaveAttribute('aria-valuemax', '206');
+    await expect(page.getByRole('link', { name: /Start lesson/ })).toHaveAttribute('href', '/lesson/finding-out-about-the-past/read');
+    await expect(page.getByRole('progressbar')).toHaveCount(0); // nothing done yet
     await expect(page.getByRole('navigation', { name: 'Courses' })).toHaveCount(0); // no duplicate course pills
     const catalog = page.getByRole('region', { name: 'Your courses' });
-    await expect(catalog.getByRole('link', { name: /^Open / })).toHaveCount(7);
+    await expect(catalog.getByRole('link')).toHaveCount(7);
     await expect(catalog.getByRole('list', { name: 'History' }).getByRole('link')).toHaveCount(3);
     await expect(page.getByText('Nothing saved yet. Your writing and reflections show up here once you start.')).toBeVisible();
     await page.getByRole('button', { name: 'Choose a course' }).click();
@@ -197,9 +198,10 @@ test.describe('the learner Home counts every course', () => {
     await seed(page, db.id, 'dw-what-ai-is', { stagesDone: ['read', 'write', 'speak', 'reflect'], currentStage: 'reflect', completed: true });
     await seed(page, db.id, 'dw-how-ai-learns', { stagesDone: ['read'], currentStage: 'write' });
     await page.goto('/');
-    await expect(page.getByText('1 of 206 lessons completed')).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Your progress' })).toContainText('Digital World');
+    await expect(page.getByText('1 of 17 lessons completed')).toBeVisible();
     await expect(page.getByText('Resume here')).toBeVisible();
     await expect(page.getByRole('link', { name: /Resume lesson/ })).toHaveAttribute('href', '/lesson/dw-how-ai-learns/write');
-    await expect(page.getByText('1 of 17 lessons')).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Your courses' }).getByText('1 of 17 lessons')).toBeVisible();
   });
 });

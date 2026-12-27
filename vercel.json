@@ -22,6 +22,7 @@
   ],
   "rewrites": [
     { "source": "/about", "destination": "/about.html" },
+    { "source": "/courses", "destination": "/courses.html" },
     { "source": "/course", "destination": "/course.html" },
     { "source": "/educators", "destination": "/educators.html" },
     { "source": "/organisations", "destination": "/organisations.html" },

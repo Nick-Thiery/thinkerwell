@@ -16,7 +16,7 @@ describe('loadLocale', () => {
     const locale = await first;
     expect(loadedLocale('en-XA')).toBe(locale);
     expect(locale.definition.code).toBe('en-XA');
-    expect(translate(locale, 'nav.course')).toBe('⟦Çööûûŕšé⟧');
+    expect(translate(locale, 'nav.course')).toBe('⟦Çööûûŕšéš⟧');
     expect(translate(locale, 'lesson.number', { number: 10 })).toBe('⟦Ļééššööñ 10⟧');
     expect(Object.keys(locale.messages)).toEqual(Object.keys(en));
     expect(locale.decorate?.('September')).toBe('Šééþţééɱƀééŕ');
@@ -29,7 +29,7 @@ describe('loadLocale', () => {
     expect(messageFileCodes()).not.toContain('so');
     const somali = await loadLocale('so');
     expect(somali.messages).toEqual({});
-    expect(translate(somali, 'nav.course')).toBe('Course');
+    expect(translate(somali, 'nav.course')).toBe('Courses');
   });
 
   it('refuses a language that is not listed', async () => {

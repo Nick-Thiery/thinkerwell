@@ -14,6 +14,6 @@ export function lazyChunkFor(pathname: string): 'lessonPages' | 'teacherPages' |
   if (/^\/lesson\/[^/]+\/print$/.test(path) || /^\/(journal|educators)(\/|$)/.test(path) || /^\/(organisations|credits|contact|privacy-and-safeguarding)$/.test(path))
     return 'teacherPages';
   if (/^\/lesson\/[^/]+(\/[^/]+)?$/.test(path) || /^\/section\/[^/]+\/check$/.test(path) || path === '/start-check') return 'lessonPages';
-  if (/^\/(about|settings)$/.test(path) || /^\/certificate\/(course|section\/[^/]+)$/.test(path)) return 'morePages';
+  if (/^\/(about|courses|settings)$/.test(path) || /^\/certificate\/(course|section\/[^/]+)$/.test(path)) return 'morePages';
   return null;
 }

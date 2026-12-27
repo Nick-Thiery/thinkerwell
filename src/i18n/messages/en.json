@@ -9,7 +9,7 @@
   "nav": {
     "label": "Main",
     "home": "Home",
-    "course": "Course",
+    "course": "Courses",
     "journal": "My journal",
     "educators": "For educators",
     "about": "About",
@@ -347,8 +347,6 @@
           "one": "{completed} of {total} lesson",
           "other": "{completed} of {total} lessons"
         },
-        "openCourse": "Open course",
-        "openCourseLabel": "Open {course}",
         "journalTitle": "My journal",
         "offlinePartBadge": {
           "one": "{ready} of {total} lesson ready offline",
@@ -796,7 +794,7 @@
       "title": "Settings for this device",
       "intro": "These settings are for teachers and volunteers. They apply to everyone who uses this device, and they stay on it.",
       "moreTitle": "For educators setting up this device",
-      "moreIntro": "Moving work to another device, the Listen voice, lesson audio for offline use and speech-to-text.",
+      "moreIntro": "Suggestions for learners, moving work to another device, the Listen voice, courses and lesson audio for offline use, and speech-to-text.",
       "noStorage": "This browser window can't save settings.",
       "saveFailed": "That change couldn't be saved. Try again.",
       "language": {
@@ -1059,7 +1057,7 @@
     "placeholder": "This page is coming soon.",
     "guides": {
       "title": "Teacher guides and answer keys",
-      "intro": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Choose a course, then open a section to see its lessons.",
+      "intro": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Open a course, then a section, to see its lessons.",
       "lessons": "Lessons {range}",
       "lesson": "Lesson {number}: {title}",
       "print": "Print",
@@ -1335,6 +1333,10 @@
     "privacy": {
       "title": "Privacy & Child Safeguarding | Thinkerwell",
       "description": "How Thinkerwell protects learners’ privacy and keeps children safe: what is saved on the device, which services are involved and who to contact."
+    },
+    "courses": {
+      "title": "Courses | Free Social Studies Lessons | Thinkerwell",
+      "description": "See every free Thinkerwell course: social studies foundations, history, geography, art and architecture, and AI and the digital world."
     }
   },
   "dev": {
@@ -1392,7 +1394,6 @@
           "completed": "Completed."
         },
         "badge": {
-          "notStarted": "Not started",
           "inProgress": "In progress · {count} of {total} steps",
           "completed": "Done"
         },
@@ -1924,7 +1925,6 @@
     "intro": "Thinkerwell offers free social studies courses and educator resources for youth across Southeast Asia. Use them with a group on shared devices or in print. Explore the courses and teaching materials, or get in touch about using Thinkerwell in your learning space.",
     "honesty": "Thinkerwell is a student-led platform. It is not a registered charity or nonprofit.",
     "whatTitle": "What Thinkerwell offers",
-    "whatBody": "Seven courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asia Through Time: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. World Geography: People and Places: {geography} lessons about how places, people and environments are connected. World History offers {worldHistory} lessons from early migrations to global trade. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย and ភាសាខ្មែរ). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet. East Asian History has {eastAsianHistory} lessons from early settlements to 2000.",
     "getTitle": "What you get",
     "get1": "Every course is free. No accounts, no ads, and nothing locked.",
     "get2": "A teacher guide for every lesson, answer keys for the section checks, and every lesson ready to print.",
@@ -1946,7 +1946,12 @@
     "contactBody": "Ask a question, or tell us about your organisation: where you are, and about how many learners would use Thinkerwell.",
     "getInTouch": "Get in touch",
     "whoTitle": "Who runs Thinkerwell?",
-    "pilotNote": "Thinkerwell’s initial pilot is for selected partner organisations. Lessons, timing, feedback, any data collection and required permissions are agreed directly with each organisation before its pilot begins."
+    "pilotNote": "Thinkerwell’s initial pilot is for selected partner organisations. Lessons, timing, feedback, any data collection and required permissions are agreed directly with each organisation before its pilot begins.",
+    "whatLead": {
+      "one": "{count} course for learners aged about 10 to 17.",
+      "other": "{count} courses for learners aged about 10 to 17."
+    },
+    "whatRuns": "Thinkerwell runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet."
   },
   "southeastAsia": {
     "switch": {

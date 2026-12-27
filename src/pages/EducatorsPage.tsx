@@ -6,7 +6,7 @@ import {
   codeCardsPath,
   feedbackSheetPath,
   contactPath,
-  coursePath,
+  coursesPath,
   guidesPath,
   lessonPrintPath,
   organisationsPath,
@@ -100,7 +100,7 @@ export function EducatorsPage() {
           <p className="h2 tw-edu-tagline">{t('pages.educators.heroTitle')}</p>
           <p className="body-lg">{t('pages.educators.heroBody')}</p>
           <div className="tw-edu-hero-actions">
-            <Button variant="primary" size="lg" icon="BookOpen" href={coursePath()}>
+            <Button variant="primary" size="lg" icon="BookOpen" href={coursesPath()}>
               {t('pages.educators.browseCourse')}
             </Button>
             <Button variant="secondary" size="lg" icon="ListChecks" href={setupPath()}>

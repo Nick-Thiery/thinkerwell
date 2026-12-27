@@ -23,6 +23,7 @@ async function openCourseFromHome(page: Page): Promise<void> {
   const menu = page.getByRole('button', { name: ui('ds.chrome.siteHeader.openMenu') });
   if (await menu.isVisible()) await menu.click();
   await page.getByRole('navigation', { name: ui('nav.label') }).getByRole('link', { name: ui('nav.course') }).click();
+  await page.locator('main a.tw-course-row[href="/course"]').click();
   await expect(page.locator('h1')).toHaveText('Exploring Our World');
 }
 

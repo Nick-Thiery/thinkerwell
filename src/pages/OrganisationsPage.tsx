@@ -16,17 +16,18 @@
  * stay on the device, except what an online class shares. The wording follows docs/content/PUBLIC_COPY.md.
  */
 import { useMemo } from 'react';
+import { CourseRows } from '../app/CourseRows';
 import { CONTACT_EMAIL } from '../app/contact';
 import {
   codeCardsPath,
   contactPath,
-  coursePath,
+  coursesPath,
   sessionGuidePath,
   setupPath,
 } from '../app/lessonUrls';
 import { useFullPageTitle } from '../app/usePageTitle';
 import { Button, Icon, type IconName } from '../components/ds';
-import { courseSummaries } from '../content/catalog';
+import { platformTotals } from '../content/platformCounts';
 import { useContent } from '../content/useContent';
 import { useI18n, withWords, type MessageKey } from '../i18n';
 import words from 'virtual:thinkerwell/messages/organisationsPage';
@@ -78,7 +79,7 @@ export function OrganisationsPage() {
           <Button variant="primary" icon="Mail" href={contactPath()}>
             {t('organisationsPage.getInTouch')}
           </Button>
-          <Button variant="secondary" icon="BookOpen" href={coursePath()}>
+          <Button variant="secondary" icon="BookOpen" href={coursesPath()}>
             {t('pages.educators.browseCourse')}
           </Button>
         </div>
@@ -88,15 +89,11 @@ export function OrganisationsPage() {
         <h2 id="org-what" className="h2">
           {t('organisationsPage.whatTitle')}
         </h2>
-        <p>{t('organisationsPage.whatBody', {
-            ourWorld: lessons.length,
-            digitalWorld: courseSummaries['digital-world']?.lessons ?? 0,
-            southeastAsia: courseSummaries['southeast-asia-through-time']?.lessons ?? 0,
-            art: courseSummaries['art-architecture-society']?.lessons ?? 0,
-            worldHistory: courseSummaries['world-history']?.lessons ?? 0,
-            eastAsianHistory: courseSummaries['east-asian-history']?.lessons ?? 0,
-            geography: courseSummaries['world-geography']?.lessons ?? 0,
-          })}</p>
+        <p>{t('organisationsPage.whatLead', { count: platformTotals(lessons.length).courses })}</p>
+        <div className="tw-org-courses">
+          <CourseRows descriptions="wide" />
+        </div>
+        <p>{t('organisationsPage.whatRuns')}</p>
       </section>
 
       {/* What an organisation gets, in under a minute. */}

@@ -1,5 +1,5 @@
 import { lazy, Suspense, useId, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
-import { CourseGroups } from '../../app/CourseGroups';
+import { CourseRows } from '../../app/CourseRows';
 import { useClassCardPlace, type ClassCardPlace } from '../../classes/useClassCardPlace';
 import { LanguageChoice, useHasLanguageChoice } from '../../app/LanguageChoice';
 import { lessonPath } from '../../app/lessonUrls';
@@ -8,23 +8,12 @@ import { COURSES, DEFAULT_COURSE_ID } from '../../content/courses';
 import { useCourseOutlines } from '../../content/outline';
 import { STAGES, STAGES_WITHOUT_WATCH, type StageId } from '../../content/stages';
 import { useCatalog } from '../../content/useCatalog';
-import { Badge, Button, Icon, StageDots, type IconName } from '../../components/ds';
-import { useI18n, type MessageKey } from '../../i18n';
+import { Badge, Button, StageDots } from '../../components/ds';
+import { useI18n } from '../../i18n';
 import { useLearnerSession } from '../../session';
 import { stagesDoneForLesson, type Learner, type ProgressByLessonId } from '../../storage';
 import { useSuggestionsOn } from '../../suggestions/useSuggestionsOn';
 import { courseCount, homeTarget, latestWriting, platformCount, type PlatformCourse } from './platformProgress';
-
-/** Each course's one-line description in "Your courses" (the handoff of December 2026). */
-const COURSE_DESCRIPTIONS: Readonly<Record<string, MessageKey>> = {
-  [DEFAULT_COURSE_ID]: 'pages.home.dashboard.courseDescriptions.ourWorld',
-  'digital-world': 'pages.home.dashboard.courseDescriptions.digitalWorld',
-  'southeast-asia-through-time': 'pages.home.dashboard.courseDescriptions.southeastAsia',
-  'art-architecture-society': 'pages.home.dashboard.courseDescriptions.artArchitecture',
-  'world-geography': 'pages.home.dashboard.courseDescriptions.worldGeography',
-  'world-history': 'pages.home.dashboard.courseDescriptions.worldHistory',
-  'east-asian-history': 'pages.home.dashboard.courseDescriptions.eastAsianHistory',
-};
 
 // The offline count reads what is kept on the device (the Cache API, the course list): loaded after the first paint, so a first visit doesn't download it.
 const OfflineStatus = lazy(() => import('./OfflineStatus'));
@@ -56,8 +45,8 @@ function useNamed() {
 
 /**
  * The learner Home once a profile is chosen (Justin's brief of 10 November
- * 2026, section 16): a greeting, one progress bar over every course, one card
- * for where to go next, the available courses, the journal and the language.
+ * 2026, section 16; simplified on 27 December 2026): a greeting, the progress of
+ * the course they are in, one card for where to go next, the available courses, the journal and the language.
  * Everything is worked out from the saved progress and the build-time lesson
  * lists (./platformProgress.ts), so no course has to be loaded to show it.
  */
@@ -93,12 +82,15 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
   };
   const courseOf = (lessonId: string) => courses.find((course) => course.lessonIds.includes(lessonId))!;
 
-  const totals = platformCount(courses, progress);
   const target = homeTarget(courses, progress, (lessonId) => stagesOf(courseOf(lessonId).id, lessonId));
 
   // The titles of lessons in the other courses come from their build-time outline, loaded only when the card needs one.
   const lessonCourse = target.kind === 'resume' || target.kind === 'next' ? target.courseId : null;
   const { outlines } = useCourseOutlines(lessonCourse !== null && lessonCourse !== DEFAULT_COURSE_ID);
+
+  // "Your progress" is the course the learner is in, a bar that moves: 1 of 206 said nothing. Every course, once all are finished.
+  const progressCourse = target.kind === 'resume' || target.kind === 'next' || target.kind === 'choose' ? courses.find((course) => course.id === target.courseId) : undefined;
+  const totals = progressCourse ? courseCount(progressCourse, progress) : platformCount(courses, progress);
 
   const courseName = (id: string) => (id === DEFAULT_COURSE_ID ? { node: <span {...contentLang}>{ourWorldTitle}</span>, text: ourWorldTitle } : named(courseSummaries[id]?.titles ?? {}));
 
@@ -128,7 +120,10 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
 
       {classCard('first')}
 
-      <ProgressCard completed={totals.completed} total={totals.total} />
+      {/* Nothing to show before the first lesson is started. */}
+      {target.kind === 'start' ? null : (
+        <ProgressCard course={progressCourse ? courseName(progressCourse.id).node : null} completed={totals.completed} total={totals.total} />
+      )}
 
       <NextCard
         target={target}
@@ -164,37 +159,7 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
             {t('pages.home.dashboard.coursesTitle')}
           </h2>
           <p className="tw-dash-courses-lead">{t('pages.home.dashboard.coursesLead')}</p>
-          <p className="tw-dash-courses-intro">{t('pages.home.dashboard.coursesIntro')}</p>
-          <CourseGroups courses={courses} listClassName="tw-dash-courses" heading="h3">
-            {(course) => {
-              const { completed, total } = courseCount(course, progress);
-              const name = courseName(course.id);
-              return (
-                <li key={course.id} className="tw-dash-course">
-                  <span className="tw-dash-course-icon">
-                    <Icon name={(course.id === DEFAULT_COURSE_ID ? 'Globe' : (course.icon ?? 'BookOpen')) as IconName} size={22} />
-                  </span>
-                  <span className="tw-dash-course-text">
-                    <span className="tw-dash-course-badge">
-                      <Badge tone={course.id === DEFAULT_COURSE_ID ? 'ink' : 'outline'}>
-                        {t(course.id === DEFAULT_COURSE_ID ? 'pages.course.startHereBadge' : 'pages.course.focusedBadge')}
-                      </Badge>
-                    </span>
-                    <span className="tw-dash-course-name">{name.node}</span>
-                    {COURSE_DESCRIPTIONS[course.id] ? <span className="small tw-dash-course-description">{t(COURSE_DESCRIPTIONS[course.id]!)}</span> : null}
-                    <span className="small tw-dash-course-count">{t('pages.home.dashboard.courseCount', { completed, total })}</span>
-                  </span>
-                  <Button
-                    variant="secondary"
-                    href={course.id === DEFAULT_COURSE_ID ? '/course' : `/course/${course.id}`}
-                    aria-label={t('pages.home.dashboard.openCourseLabel', { course: name.text })}
-                  >
-                    {t('pages.home.dashboard.openCourse')}
-                  </Button>
-                </li>
-              );
-            }}
-          </CourseGroups>
+          <CourseRows completedIn={(id) => courseCount(courses.find((course) => course.id === id)!, progress).completed} descriptions="wide" />
         </section>
         <aside className="tw-dash-aside">
           <JournalPreview courses={courses} progress={progress} courseName={courseName} />
@@ -210,12 +175,12 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
 }
 
 /**
- * "Your progress": lessons finished out of every lesson in every course, as a
- * slim bar. The mascot rides the end of the filled part as decoration only
+ * "Your progress": lessons finished in the course the learner is in (every
+ * course, once all of them are finished), as a slim bar. The mascot rides the end of the filled part as decoration only
  * (hidden from assistive technology); the bar itself is the progressbar. It
  * keeps inside the bar at none and at all, and doesn't glide with reduced motion.
  */
-function ProgressCard({ completed, total }: { completed: number; total: number }) {
+function ProgressCard({ course, completed, total }: { course: ReactNode; completed: number; total: number }) {
   const { t } = useI18n();
   const titleId = useId();
   const share = total > 0 ? completed / total : 0;
@@ -225,6 +190,7 @@ function ProgressCard({ completed, total }: { completed: number; total: number }
       <h2 id={titleId} className="h3">
         {t('pages.home.dashboard.progressTitle')}
       </h2>
+      {course ? <p className="tw-progress-course">{course}</p> : null}
       <p className="body-lg tw-progress-text">{text}</p>
       <div
         className="tw-progress-track"
@@ -255,16 +221,17 @@ interface NextCardProps {
   tx: ReturnType<typeof useI18n>['tx'];
 }
 
-/** The one card for where to go next: Start here, Resume here or Keep exploring. */
+/** The one card for where to go next: Start here (Exploring Our World's first lesson), Resume here or Keep exploring. */
 function NextCard({ target, courseName, lessonInfo, stagesOf, progress, onChoose, tx }: NextCardProps) {
   const { t } = useI18n();
   const headingId = useId();
-  const toLesson = target.kind === 'resume' || target.kind === 'next';
+  const toLesson = target.kind === 'start' || target.kind === 'resume' || target.kind === 'next';
 
   let eyebrow = t('pages.home.dashboard.startHere');
   let heading: ReactNode = t('pages.home.dashboard.chooseText');
   let sentence: string | null = null;
   let meta: ReactNode = null;
+  let other: ReactNode = null;
   let action: ReactNode = (
     <Button variant="primary" size="lg" iconRight="ChevronDown" onClick={onChoose}>
       {t('pages.home.dashboard.chooseCourse')}
@@ -279,14 +246,15 @@ function NextCard({ target, courseName, lessonInfo, stagesOf, progress, onChoose
     const info = lessonInfo(target.courseId, target.lessonId);
     const stages = stagesOf(target.courseId, target.lessonId, info?.video);
     const stage = target.kind === 'resume' ? target.stage : 'read';
-    eyebrow = t('pages.home.dashboard.resumeHere');
+    const isNew = target.kind === 'start';
+    if (!isNew) eyebrow = t('pages.home.dashboard.resumeHere');
     heading = info?.title ?? course.node;
-    sentence = t('pages.home.dashboard.resumeText');
+    sentence = isNew ? null : t('pages.home.dashboard.resumeText');
     meta = (
       <div className="tw-continue-meta">
         {info ? <span>{tx('pages.course.lessonLabel', { number: info.number, section: course.node })}</span> : null}
-        {info ? <StageDots done={stagesDoneForLesson(progress.get(target.lessonId)).filter((s) => stages.includes(s))} current={stage} stages={stages} /> : null}
-        <span>{t('lesson.nextStep', { stage: t(`stages.${stage}`) })}</span>
+        {info && !isNew ? <StageDots done={stagesDoneForLesson(progress.get(target.lessonId)).filter((s) => stages.includes(s))} current={stage} stages={stages} /> : null}
+        {isNew ? null : <span>{t('lesson.nextStep', { stage: t(`stages.${stage}`) })}</span>}
       </div>
     );
     action = (
@@ -294,6 +262,14 @@ function NextCard({ target, courseName, lessonInfo, stagesOf, progress, onChoose
         {t(target.kind === 'resume' ? 'pages.home.dashboard.resumeLesson' : 'pages.home.dashboard.startLesson')}
       </Button>
     );
+    // A new learner starts with one tap; the other courses are one more away.
+    if (isNew) {
+      other = (
+        <Button variant="ghost" iconRight="ChevronDown" onClick={onChoose}>
+          {t('pages.home.dashboard.chooseCourse')}
+        </Button>
+      );
+    }
   }
 
   return (
@@ -306,7 +282,10 @@ function NextCard({ target, courseName, lessonInfo, stagesOf, progress, onChoose
         {sentence ? <p className="body-lg tw-continue-sentence">{sentence}</p> : null}
         {meta}
       </div>
-      {action}
+      <div className="tw-continue-actions">
+        {action}
+        {other}
+      </div>
     </section>
   );
 }

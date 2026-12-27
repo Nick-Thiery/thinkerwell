@@ -21,10 +21,11 @@ const courseTitle = readJson<{ course: { title: string } }>('content', 'course.j
 const pages = seoPages({ messages, courseTitle, lessons });
 
 describe('the indexable pages', () => {
-  it('are the eight public pages and every lesson’s Read step, nothing else', () => {
+  it('are the nine public pages and every lesson’s Read step, nothing else', () => {
     expect(pages.map((page) => page.path)).toEqual([
       '/',
       '/about',
+      '/courses',
       '/course',
       '/educators',
       '/organisations',
@@ -33,7 +34,7 @@ describe('the indexable pages', () => {
       '/privacy-and-safeguarding',
       ...[...lessons].sort((a, b) => a.number - b.number).map((lesson) => `/lesson/${lesson.id}/read`),
     ]);
-    expect(pages).toHaveLength(8 + 24);
+    expect(pages).toHaveLength(9 + 24);
   });
 
   it('use the approved titles and descriptions (Thinkerwell_Google_SEO_and_LinkedIn_Handoff.md)', () => {
@@ -142,7 +143,7 @@ describe('the HTML heads', () => {
 
   it('swapping a head twice leaves one head', () => {
     const once = withHead(index, pageHead(pages[0]!, messages));
-    const twice = withHead(once, pageHead(pages[2]!, messages));
+    const twice = withHead(once, pageHead(pages.find((page) => page.path === '/course')!, messages));
     expect(twice.split(HEAD_START)).toHaveLength(2);
     expect(twice.split(HEAD_END)).toHaveLength(2);
     expect(twice).toContain('<title>Exploring Our World | Free Social Studies Course</title>');

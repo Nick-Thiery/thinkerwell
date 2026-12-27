@@ -30,9 +30,9 @@ test('a class code typed with a new profile opens on that class, at the top, and
   await addLearnerWithCode(page, 'Amira', 'k7mq4p');
   const card = page.getByRole('region', { name: 'Your class' });
   await expect(card.getByText(FAKE_CLASS)).toBeVisible();
-  // On the first screen, before the learner's progress.
-  const [cardBox, progressBox] = [await card.boundingBox(), await page.getByRole('region', { name: 'Your progress' }).boundingBox()];
-  expect(cardBox!.y).toBeLessThan(progressBox!.y);
+  // On the first screen, before where to go next.
+  const [cardBox, nextBox] = [await card.boundingBox(), await page.getByRole('link', { name: /Start lesson/ }).boundingBox()];
+  expect(cardBox!.y).toBeLessThan(nextBox!.y);
   // Only the code was looked up: they haven't joined yet.
   expect(seen.every((r) => r.method() === 'GET')).toBe(true);
   await card.getByRole('button', { name: 'Join this class' }).click();

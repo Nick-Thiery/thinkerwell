@@ -44,7 +44,9 @@ describe('creating a profile', () => {
     await user.click(screen.getByRole('button', { name: 'Create profile' }));
 
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Amina' })).toBeInTheDocument();
-    expect(screen.getByText('0 of 206 lessons completed')).toBeInTheDocument();
+    // Nothing done yet, so no progress bar: the first lesson, one tap away.
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Start lesson/ })).toHaveAttribute('href', '/lesson/finding-out-about-the-past/read');
     // The card's eyebrow, and Exploring Our World's badge in "Your courses".
     expect(screen.getAllByText('Start here')).toHaveLength(2);
     expect(router.state.location.pathname).toBe('/');
@@ -85,6 +87,8 @@ describe('creating a profile', () => {
       </I18nProvider>,
     );
     expect(await screen.findByRole('heading', { level: 1, name: 'Hi Cleo' })).toBeInTheDocument();
-    expect(screen.getByText('0 of 206 lessons completed')).toBeInTheDocument();
+    // Nothing done yet, so no progress bar: the first lesson, one tap away.
+    expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Start lesson/ })).toHaveAttribute('href', '/lesson/finding-out-about-the-past/read');
   });
 });

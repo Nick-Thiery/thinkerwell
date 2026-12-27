@@ -25,7 +25,7 @@ The partner organisations asked for a cleaner interface: learners with little ex
 
 ## The other pages
 
-- **Course**: each lesson says where the learner is in words ("Not started", "In progress · 2 of 5 steps", "Done") instead of five unlabelled dots (`LessonRow`). The Educators page's previews leave it out.
+- **Course**: each lesson says where the learner is in words ("In progress · 2 of 5 steps", "Done"; nothing on a lesson not started, since 27 December 2026) instead of five unlabelled dots (`LessonRow`). The Educators page's previews leave it out.
 - **Home, a new learner**: the name and Start come first; the colour ("Pick your colour (optional)"), the language ("Change language", starting as the language on screen) and the class code ("Have a class code?", opened by itself when the code needs fixing) are folded under Start. Nothing about them changed.
 - **For educators**: how a session works (with its video) and the lessons to preview come first, then following the group on this device, then "Starting a pilot". "Set up this device" is one entry, in "What you need" (it replaced "Settings for this device"; the checklist links to each part of Settings it needs).
 - **Teacher guide**: "Print teacher guide", "Print learner lesson" and "Preview learner lesson", so no Print can be read two ways.
@@ -43,3 +43,15 @@ New interface words are in `en.json` (`lessonPlayer.shell.stepOf`, `allSteps`, `
 ## Not changed yet
 
 The pilot-day guide and the setup checklist name nothing that moved. The "Run a session" video's pictures show the old lesson screens; its words are still true. Re-record it once these pages have settled.
+
+## Simpler pages (27 December 2026, Nick's call)
+
+After a look at every main page on a phone and a laptop. With 206 lessons in seven courses, pages made for one course had grown long.
+
+- **Learner Home.** The bar shows the course the learner is in, not "0 of 206"; there is none before the first lesson. "Start here" is one tap to Exploring Our World's first lesson, with "Choose a course" beside it (before, only "Choose a course"; Justin's follow-up of 10 November 2026 had taken the promise of Lesson 1 off the new-learner form, which still doesn't make it). Each course is one row that is itself the link; on a phone the descriptions are left out. 4.6 phone screens became 2.9.
+- **Courses** in the header goes to `/courses`, every course. It opened Exploring Our World, with the other six behind "Change course". `/courses` was an old Base44 address that redirected to `/course`.
+- **Course pages** label only what is in progress or done. "Not started" is still in each row's accessible name.
+- **For organisations**: the 150-word paragraph listing the courses is the same list of courses, and two sentences.
+- **Teacher guides**: each course is folded (7.6 phone screens became 1.7). A link to a course (`#world-history`) or a section (`?section=`) opens it. The chips that jumped to each course went, as the folded list is that.
+- **Settings**: what an educator sets up once is folded (7.4 phone screens became 2.3). Every part keeps its address, and a link to one opens the fold.
+- **Class codes**: `docs/notes/online-classes.md`.

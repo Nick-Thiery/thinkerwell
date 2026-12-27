@@ -154,7 +154,7 @@ function Shell({ devRtl, devLocale }: { devRtl: boolean; devLocale: string | nul
 
   const links = [
     { to: '/', label: t('nav.home') },
-    { to: '/course', label: t('nav.course') },
+    { to: '/courses', label: t('nav.course') },
     { to: '/journal', label: t('nav.journal') },
     { to: '/educators', label: t('nav.educators') },
     { to: '/about', label: t('nav.about') },
