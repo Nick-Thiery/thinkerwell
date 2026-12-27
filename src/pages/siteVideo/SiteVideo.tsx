@@ -351,6 +351,8 @@ export function SiteVideo({ video: id, watchVariant = 'primary', wide = false, h
           onReadInstead={readInstead}
           watching={shownView === 'player'}
           posterArt={<Poster src={video.poster} />}
+          // The still has words of its own in that corner, which the tag would cover.
+          optionalTag={false}
           player={player ?? undefined}
           actions={
             shownView === 'player' ? (

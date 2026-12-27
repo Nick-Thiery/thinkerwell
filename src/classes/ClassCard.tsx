@@ -1,15 +1,23 @@
-import { useEffect, useId, useMemo, useState, type FormEvent } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type FormEvent } from 'react';
 import words from 'virtual:thinkerwell/messages/classJoin';
 import { Button, TextField } from '../components/ds';
 import { useI18n, withWords } from '../i18n';
 import { useLearnerSession } from '../session';
 import { getStore, onSettingsSaved, type ClassLink, type Learner } from '../storage';
 import { ApiError, lookupClass, type ApiProblem } from './client';
-import { answerSharing, declineSharing, joinClass, leaveClass } from './links';
+import { answerSharing, declineSharing, forgetClassCode, joinClass, leaveClass } from './links';
 import { normaliseClassCode } from './protocol';
 import { sharedNow, stillToAsk, type ShareKind } from './sharing';
 
 type Step = { kind: 'idle' } | { kind: 'looking' } | { kind: 'found'; code: string; className: string; orgName: string; shares: ShareKind[] } | { kind: 'problem'; problem: ApiProblem | 'bad-code' };
+
+interface ClassCardProps {
+  learner: Learner;
+  /** A class code to ask about at once (./useClassCardPlace.ts). */
+  givenCode?: string | null;
+  /** Across the page rather than beside the journal. */
+  prominent?: boolean;
+}
 
 /**
  * "Your class" on the learner's Home (docs/notes/online-classes.md): join
@@ -17,12 +25,19 @@ type Step = { kind: 'idle' } | { kind: 'looking' } | { kind: 'found'; code: stri
  * stop, or learn that the class has ended. Nothing is sent until the learner
  * has seen what their teacher will see and tapped "Join this class". Loaded after
  * the first paint, with its own words.
+ *
+ * A learner who typed their class's code as they made their profile is asked
+ * straight away: the card opens on that class, found with the code alone (27
+ * December 2026: typing it there looked like joining, but didn't join).
  */
-export default function ClassCard({ learner }: { learner: Learner }) {
+export default function ClassCard({ learner, givenCode: given = null, prominent = false }: ClassCardProps) {
   const parent = useI18n();
   const { t, tx } = useMemo(() => withWords(parent, words), [parent]);
   const { storageAvailable } = useLearnerSession();
   const [link, setLink] = useState<ClassLink | null | undefined>(undefined);
+  // The code to ask about without a tap, until it is answered once.
+  const [givenCode, setGivenCode] = useState(given);
+  const titleRef = useRef<HTMLHeadingElement>(null);
   const titleId = useId();
   const fieldId = useId();
 
@@ -44,9 +59,15 @@ export default function ClassCard({ learner }: { learner: Learner }) {
 
   if (!storageAvailable || link === undefined) return null;
 
+  // The buttons that answered are gone, so the keyboard goes on from the card's title.
+  const answered = () => {
+    setGivenCode(null);
+    titleRef.current?.focus();
+  };
+
   return (
-    <section className="tw-class-card" aria-labelledby={titleId}>
-      <h2 id={titleId} className="h3">
+    <section className={prominent ? 'tw-class-card tw-class-card-prominent' : 'tw-class-card'} aria-labelledby={titleId}>
+      <h2 id={titleId} ref={titleRef} className="h3" tabIndex={-1}>
         {t('classJoin.title')}
       </h2>
       {link?.ended ? (
@@ -54,13 +75,23 @@ export default function ClassCard({ learner }: { learner: Learner }) {
       ) : link ? (
         <Sharing link={link} learnerId={learner.id} t={t} />
       ) : (
-        <Join learner={learner} fieldId={fieldId} t={t} />
+        <Join learner={learner} givenCode={givenCode} onAnswered={answered} fieldId={fieldId} t={t} />
       )}
     </section>
   );
 }
 
 type T = ReturnType<typeof useI18n>['t'];
+
+/** Looks a tidy code up: the class to ask about, or what went wrong. Sends the code and nothing about the learner. */
+async function findClass(code: string): Promise<Step> {
+  try {
+    const found = await lookupClass(code);
+    return { kind: 'found', code, ...found, shares: found.shares ?? [] };
+  } catch (error) {
+    return { kind: 'problem', problem: error instanceof ApiError ? error.problem : 'failed' };
+  }
+}
 
 /** What a class shares besides progress, in the learner's words, one line each. */
 function KindList({ kinds, t }: { kinds: readonly ShareKind[]; t: T }) {
@@ -73,11 +104,28 @@ function KindList({ kinds, t }: { kinds: readonly ShareKind[]; t: T }) {
   );
 }
 
-function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T }) {
-  const [open, setOpen] = useState(false);
-  const [code, setCode] = useState(learner.classCode ?? '');
-  const [step, setStep] = useState<Step>({ kind: 'idle' });
+interface JoinProps {
+  learner: Learner;
+  givenCode: string | null;
+  onAnswered: () => void;
+  fieldId: string;
+  t: T;
+}
+
+function Join({ learner, givenCode, onAnswered, fieldId, t }: JoinProps) {
+  const [open, setOpen] = useState(givenCode !== null);
+  const [code, setCode] = useState(givenCode ?? '');
+  const [step, setStep] = useState<Step>(givenCode ? { kind: 'looking' } : { kind: 'idle' });
   const [joining, setJoining] = useState(false);
+
+  useEffect(() => {
+    if (!givenCode) return undefined;
+    let alive = true;
+    void findClass(givenCode).then((next) => alive && setStep(next));
+    return () => {
+      alive = false;
+    };
+  }, [givenCode]);
 
   async function find(event: FormEvent) {
     event.preventDefault();
@@ -87,15 +135,7 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
       return;
     }
     setStep({ kind: 'looking' });
-    try {
-      const found = await lookupClass(normal);
-      setStep({ kind: 'found', code: normal, ...found, shares: found.shares ?? [] });
-    } catch (error) {
-      setStep({
-        kind: 'problem',
-        problem: error instanceof ApiError ? error.problem : 'failed',
-      });
-    }
+    setStep(await findClass(normal));
   }
 
   async function join(agreed: readonly ShareKind[]) {
@@ -103,10 +143,19 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
     setJoining(true);
     try {
       const store = await getStore();
+      onAnswered();
       await joinClass(store, learner.id, step, new Date(), agreed);
     } finally {
       setJoining(false);
     }
+  }
+
+  async function notNow() {
+    setStep({ kind: 'idle' });
+    setOpen(false);
+    setCode('');
+    onAnswered();
+    await forgetClassCode(await getStore(), learner.id);
   }
 
   if (!open) {
@@ -148,7 +197,7 @@ function Join({ learner, fieldId, t }: { learner: Learner; fieldId: string; t: T
           <Button variant="secondary" icon={step.shares.length > 0 ? undefined : 'Check'} onClick={() => void join([])} disabled={joining}>
             {step.shares.length > 0 ? t('classJoin.joinProgress') : t('classJoin.join')}
           </Button>
-          <Button variant="ghost" onClick={() => setStep({ kind: 'idle' })}>
+          <Button variant="ghost" onClick={() => void notNow()}>
             {t('classJoin.cancel')}
           </Button>
         </div>

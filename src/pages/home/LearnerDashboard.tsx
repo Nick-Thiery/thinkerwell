@@ -1,5 +1,6 @@
 import { lazy, Suspense, useId, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { CourseGroups } from '../../app/CourseGroups';
+import { useClassCardPlace, type ClassCardPlace } from '../../classes/useClassCardPlace';
 import { LanguageChoice, useHasLanguageChoice } from '../../app/LanguageChoice';
 import { lessonPath } from '../../app/lessonUrls';
 import { courseSummaries } from '../../content/catalog';
@@ -64,7 +65,8 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
   const { t, tx, contentLang, contentLocale } = useI18n();
   const catalog = useCatalog();
   const named = useNamed();
-  const { previewCourses } = useLearnerSession();
+  const { previewCourses, storageAvailable } = useLearnerSession();
+  const classSpot = useClassCardPlace(learner.id, storageAvailable);
   const hasLanguageChoice = useHasLanguageChoice();
   const suggestionsOn = useSuggestionsOn();
   const coursesRef = useId();
@@ -106,6 +108,13 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
     heading?.focus({ preventScroll: true });
   };
 
+  const classCard = (place: ClassCardPlace) =>
+    classSpot?.place === place ? (
+      <Suspense fallback={null}>
+        <ClassCard key={learner.id} learner={learner} givenCode={classSpot.givenCode} prominent={place !== 'aside'} />
+      </Suspense>
+    ) : null;
+
   return (
     <div className="tw-dash">
       <div className="tw-dash-head">
@@ -116,6 +125,8 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
           {t('pages.home.dashboard.savedBadge')}
         </Badge>
       </div>
+
+      {classCard('first')}
 
       <ProgressCard completed={totals.completed} total={totals.total} />
 
@@ -135,6 +146,8 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
         onChoose={focusCourses}
         tx={tx}
       />
+
+      {classCard('top')}
 
       {suggestionsOn ? (
         <Suspense fallback={null}>
@@ -185,9 +198,7 @@ export function LearnerDashboard({ learner, progress }: LearnerDashboardProps) {
         </section>
         <aside className="tw-dash-aside">
           <JournalPreview courses={courses} progress={progress} courseName={courseName} />
-          <Suspense fallback={null}>
-            <ClassCard learner={learner} />
-          </Suspense>
+          {classCard('aside')}
           {hasLanguageChoice ? <DashboardLanguage /> : null}
           <Suspense fallback={null}>
             <OfflineStatus courses={courses} />

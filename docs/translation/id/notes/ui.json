@@ -689,8 +689,8 @@
     "source": "Free social studies learning for youth across Southeast Asia, especially those facing barriers to education. Explore history, geography, culture and civic life at your own pace."
   },
   "pages.home.hero.stagesLabel": {
-    "back": "Every lesson has five steps",
-    "source": "Every lesson has five steps"
+    "source": "In every lesson",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
   },
   "pages.home.hero.footnote": {
     "source": "Over {lessons} lessons · {courses} courses · no account needed",
@@ -5949,11 +5949,6 @@
     "source": "Leave this empty",
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
   },
-  "pages.home.hero.stagesLabelNoWatch": {
-    "back": "Every lesson has four steps",
-    "source": "Every lesson has four steps",
-    "flag": "October 2026: lessons in Indonesian and Malay have no Watch step unless the language has an approved video of its own for the lesson, so these words say four steps or drop the video. Drafted by AI with no second AI review: check."
-  },
   "lessonPlayer.read.learnMore": {
     "back": "Learn more",
     "source": "Learn more",
@@ -7044,5 +7039,13 @@
   "classViews.teacher.intro": {
     "source": "This page is for one class. See how your learners are doing and choose what the class shares.",
     "flag": "New on 26 December 2026: says which page is for one class and which for all of them. Drafted by AI with no back-translation: check."
+  },
+  "aboutPage.lessonsIntro": {
+    "source": "Every lesson begins with a question and gives learners up to five ways to explore it. Each step asks them to work with an idea in a different way.",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
+  },
+  "aboutPage.steps.watch": {
+    "source": "In lessons with a video, see a relevant example, or choose Read instead.",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
   }
 }

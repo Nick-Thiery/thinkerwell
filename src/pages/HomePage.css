@@ -526,6 +526,16 @@
   margin: 0;
 }
 
+/* Across the page (not beside the journal): the words keep a readable width, and the way in sits beside them where there is room. */
+.tw-class-card-prominent > p,
+.tw-class-card-prominent .tw-class-confirm > p {
+  max-inline-size: 68ch;
+}
+
+.tw-class-card-prominent .tw-class-form {
+  max-inline-size: 420px;
+}
+
 .tw-class-name {
   display: flex;
   flex-direction: column;
