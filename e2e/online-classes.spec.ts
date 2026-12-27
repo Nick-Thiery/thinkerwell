@@ -15,6 +15,55 @@ async function addLearner(page: import('@playwright/test').Page, name: string) {
   await expect(page.getByRole('heading', { level: 1, name: `Hi ${name}` })).toBeVisible();
 }
 
+async function addLearnerWithCode(page: import('@playwright/test').Page, name: string, code: string) {
+  await page.goto('/');
+  await page.getByRole('button', { name: "I'm new here" }).click();
+  await page.getByLabel('First name or nickname').fill(name);
+  await page.locator('summary', { hasText: 'Have a class code?' }).click();
+  await page.getByLabel('Class code').fill(code);
+  await page.getByRole('button', { name: 'Create profile' }).click();
+  await expect(page.getByRole('heading', { level: 1, name: `Hi ${name}` })).toBeVisible();
+}
+
+test('a class code typed with a new profile opens on that class, at the top, and one tap joins it', async ({ page }) => {
+  const seen = await standInForClasses(page);
+  await addLearnerWithCode(page, 'Amira', 'k7mq4p');
+  const card = page.getByRole('region', { name: 'Your class' });
+  await expect(card.getByText(FAKE_CLASS)).toBeVisible();
+  // On the first screen, before the learner's progress.
+  const [cardBox, progressBox] = [await card.boundingBox(), await page.getByRole('region', { name: 'Your progress' }).boundingBox()];
+  expect(cardBox!.y).toBeLessThan(progressBox!.y);
+  // Only the code was looked up: they haven't joined yet.
+  expect(seen.every((r) => r.method() === 'GET')).toBe(true);
+  await card.getByRole('button', { name: 'Join this class' }).click();
+  await expect(card.getByRole('button', { name: 'Stop sharing' })).toBeVisible();
+  // Next time, it is with the journal and asks nothing.
+  await page.reload();
+  await expect(card.getByRole('button', { name: 'Stop sharing' })).toBeVisible();
+  await expect(card.getByRole('button', { name: 'Join this class' })).toHaveCount(0);
+  // Leaving doesn't bring the question back.
+  await card.getByRole('button', { name: 'Stop sharing' }).click();
+  await card.getByRole('button', { name: 'Stop sharing' }).click();
+  await expect(card.getByRole('button', { name: 'Join a class' })).toBeVisible();
+});
+
+test('"Not now" to the class of a new profile is remembered', async ({ page }) => {
+  await standInForClasses(page);
+  await addLearnerWithCode(page, 'Amira', FAKE_CODE);
+  const card = page.getByRole('region', { name: 'Your class' });
+  await expect(card.getByRole('button', { name: 'Not now' })).toBeVisible();
+  // Leaves the page the moment the card has changed, as a quick tap would: the answer must already be saved.
+  await page.evaluate(() => {
+    new MutationObserver(() => {
+      if ([...document.querySelectorAll('button')].some((button) => button.textContent?.trim() === 'Join a class')) window.location.replace('/?again');
+    }).observe(document.body, { childList: true, subtree: true });
+  });
+  await card.getByRole('button', { name: 'Not now' }).click();
+  await page.waitForURL('**/?again');
+  await expect(card.getByRole('button', { name: 'Join a class' })).toBeVisible();
+  await expect(card.getByText(FAKE_CLASS)).toHaveCount(0);
+});
+
 test('nothing is sent anywhere for a learner who hasn’t joined a class', async ({ page }) => {
   const seen = await standInForClasses(page);
   await addLearner(page, 'Amira');

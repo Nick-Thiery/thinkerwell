@@ -221,7 +221,6 @@
   "pages.home.dashboard.progressTitle": "Heading of the card with the progress bar on the learner home.",
   "pages.home.dashboard.resumeHere": "Small label above the one card that takes a learner back to where they stopped.",
   "pages.home.hero.footnote": "Under the first screen for a new visitor. {lessons} is the total rounded down to the nearest ten, so \"Over 70\".",
-  "pages.home.hero.stagesLabelNoWatch": "Above the step badges on the home page where the lessons have no Watch step (Indonesian and Malay, until a lesson has an approved video in that language).",
   "pages.home.lookAround": "A button for someone who wants to try the site without saving anything.",
   "pages.home.newLearner.classCodeInvalid": "Keep ABC-07 as it is.",
   "pages.home.newLearner.classCodePlaceholder": "ABC-07 is an example class code: keep it exactly as it is.",
@@ -418,5 +417,6 @@
   "classViews.sharing.turnOnQuestion": "Asked before a class starts sharing learners' scores, answers or writing. {kind} is one of classViews.sharing.scores, .answers or .writing.",
   "classViews.sharing.turnOffQuestion": "Asked before it stops. {kind} as in turnOnQuestion. The server's copy is deleted.",
   "classViews.work.waiting": "{kinds} is a list made of classViews.sharing.scores, .answers and .writing.",
-  "lessonPlayer.teacherReads": "In Write and Reflect, only for a learner who agreed to share their writing with their class."
+  "lessonPlayer.teacherReads": "In Write and Reflect, only for a learner who agreed to share their writing with their class.",
+  "pages.home.hero.stagesLabel": "Above four step badges on the home page (Read, Write, Speak, Reflect): the steps every lesson has. Some lessons also have a video, which this leaves out."
 }

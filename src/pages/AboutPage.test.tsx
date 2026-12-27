@@ -105,7 +105,7 @@ describe('AboutPage', () => {
     const lessons = screen.getByRole('region', { name: 'How our lessons work' });
     expect(
       within(lessons).getByText(
-        'Every lesson begins with a question and gives learners five ways to explore it. Each step asks them to work with an idea in a different way.',
+        'Every lesson begins with a question and gives learners up to five ways to explore it. Each step asks them to work with an idea in a different way.',
       ),
     ).toBeInTheDocument();
     const steps = within(lessons).getAllByRole('listitem').filter((item) => item.closest('ol'));
@@ -114,7 +114,7 @@ describe('AboutPage', () => {
       'Explore a short source, story, or explanation.',
       'Put an idea into your own words and use evidence.',
       'Explain your thinking with a partner or aloud.',
-      'See a relevant example, or choose Read instead.',
+      'In lessons with a video, see a relevant example, or choose Read instead.',
       'Revisit what you learned and what you still wonder.',
     ]);
     expect(within(lessons).getByText(/informs this design\.$/)).toBeInTheDocument();

@@ -69,6 +69,7 @@ For Nick or Justin, once HELP for Refugees has agreed in writing to use online c
 4. Tap **Copy**, and send the link to HELP's lead the way you agreed (WhatsApp to the lead directly, or email). **It is shown only this once.** If you lose it before sending, tap **New link** on HELP's row, then **Make a new link**: the page asks first, because the old link stops working.
 5. Tell the lead what to do with it: open the link (save it as a bookmark; anyone with it can see HELP's classes), type a class name for each group (for example "Morning group"), tap **Add class**, then send each class's **Teacher's link** to its teacher. Each class has a **class code** (like `K7M-Q4P`) for its learners.
 6. Each learner joins on their own Home on the device: choose their name under "Who's learning today?", then **Your class**, **Join a class**, type the code, **Find class**, read what their teacher will see, and **Join this class**.
+   Quicker for a new learner: type the code under **Have a class code?** while making the profile. Their Home then opens on that class, at the top, and one tap on **Join this class** joins it (27 December 2026: before, the code was only kept, and the card was far down the page). "Not now" is remembered. A learner in no class has the card right after where to go next; once in a class it is with the journal (`src/classes/useClassCardPlace.ts`).
 
 **Afterwards**
 
