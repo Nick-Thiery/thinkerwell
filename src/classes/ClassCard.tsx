@@ -152,10 +152,14 @@ function Join({ learner, givenCode, onAnswered, fieldId, t }: JoinProps) {
 
   async function notNow() {
     setStep({ kind: 'idle' });
-    setOpen(false);
-    setCode('');
-    onAnswered();
-    await forgetClassCode(await getStore(), learner.id);
+    // Saved before the card changes, so leaving straight after can't lose the answer and ask again.
+    try {
+      await forgetClassCode(await getStore(), learner.id);
+    } finally {
+      setOpen(false);
+      setCode('');
+      onAnswered();
+    }
   }
 
   if (!open) {
