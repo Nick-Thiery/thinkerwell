@@ -125,12 +125,12 @@ export const pageTour: TourStop[] = [
     },
   },
   {
-    name: 'course',
-    go: (page) => openPath(page, '/course', 'Exploring Our World'),
-  },
-  {
     name: 'every course',
     go: (page, { ui }) => openPath(page, '/courses', ui('courseChoice.label')),
+  },
+  {
+    name: 'course',
+    go: (page) => openPath(page, '/course', 'Exploring Our World'),
   },
   {
     name: 'course switcher open',
