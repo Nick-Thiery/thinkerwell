@@ -176,7 +176,7 @@ Lessons 2 and 4 have no picture file: their pictures are small enough to be inli
 | Request | When |
 | --- | --- |
 | `/assets/L{NN}-[hash].svg` | Read, Write and print show a lesson's picture (from the precache once it is there) |
-| `/images/sdg-04.png`, `sdg-10.png`, `sdg-16.png`, `sdg-17.png`, `/images/founder-justin-park.jpg`, `nick-thiery.jpg` | The About page |
+| `/images/sdg-04.png`, `sdg-10.png`, `sdg-16.png`, `sdg-17.png`, `/images/founder-justin-park.webp`, `nick-thiery.webp` | The About page |
 | `/sw.js` | The browser checks for a new version when a page opens, and the site checks once an hour while it is open, online and on screen |
 | `/manifest.webmanifest`, `/icons/*.png` | Only when someone installs the site or adds it to a home screen (the browser asks) |
 | `/assets/locales/{code}/[hash].js`, then `/assets/fonts-arabic/arabic-[hash].css` and its `vazirmatn-arabic-*.woff2` files | When a language other than English is shown: its messages (Indonesian, Malay and Vietnamese are offered, and once the service worker has installed they come from the precache), and for Dari or Arabic the Vazirmatn stylesheet, whose fonts load only for Arabic letters on screen. Neither Dari nor Arabic is offered, so the Arabic font is never fetched today |
@@ -260,7 +260,7 @@ Brought up to date on 20 November 2026 for the pilots with HELP for Refugees (Ja
 - [ ] **The partner in Malaysia:** nothing in the site is HELP-specific, but its own data-protection questions, the native-speaker review of the Malay it uses and its own devices need their own pass. See `docs/notes/malaysia-partner-notes.md`.
 - [ ] **Set up the contact form's email** if it isn't yet (the box under "Every network request"). Until then the form says it couldn't send and gives thinkerwell.hello@gmail.com.
 - [x] **Choose a contact email** (done 23 October 2026; since 31 October 2026 `thinkerwell.hello@gmail.com`, because hello@thinkerwell.app had no mailbox: the domain has no MX records) and set `CONTACT_EMAIL` in `src/app/contact.ts`. That turns on "Tell us what to fix" on the Educators page, the contact card on For organisations, the Privacy page's contact line and the session guide's contact line.
-  - ~~Nick's photo on the About page~~ Done: `public/images/nick-thiery.jpg`, made from `docs/design-system/assets/nick-thiery.jpg`.
+  - ~~Nick's photo on the About page~~ Done: `public/images/nick-thiery.webp`, made from `docs/design-system/assets/nick-thiery.jpg`.
 - [ ] **Decide the learner avatar colours**, and the other decisions still open in `docs/PRODUCT.md`.
 - [x] **Buy the domain**: thinkerwell.app, added in Vercel. The link-preview tags in `index.html` (`og:url`, `og:image`, `twitter:image`) use it.
 - [ ] **Check a link preview** on the live site: paste the address into WhatsApp (and, if you like, Facebook's Sharing Debugger or opengraph.xyz). It should show "Thinkerwell: Exploring Our World", the line under it and the lemon card with the mascot (`public/social-card.png`).

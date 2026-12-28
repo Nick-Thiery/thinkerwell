@@ -157,8 +157,8 @@ function LessonSteps({ t }: { t: I18nContextValue['t'] }) {
 
 /** Display order for "Who makes Thinkerwell". */
 const TEAM = [
-  { id: 'justin', photo: 'founder-justin-park.jpg', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
-  { id: 'nick', photo: 'nick-thiery.jpg', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
+  { id: 'justin', photo: 'founder-justin-park.webp', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
+  { id: 'nick', photo: 'nick-thiery.webp', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
   { id: 'thomas', photo: 'thomas-uhlmann.webp', linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
   { id: 'nirvan', photo: 'nirvan-anand.webp', linkedin: 'https://www.linkedin.com/in/nirvan-anand-597133407/' },
 ] as const;
