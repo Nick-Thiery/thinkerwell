@@ -100,11 +100,12 @@ def resized_palette_png(src: Path, dest: Path, box: int) -> None:
     lossless(dest)
 
 
-def resized_jpeg(src: Path, dest: Path, width: int) -> None:
+def resized_photo(src: Path, dest: Path, width: int) -> None:
+    """A team photo as WebP: about half the size of the same JPEG, and every one is in the offline copy."""
     image = Image.open(src).convert("RGB")
     height = round(image.height * width / image.width)
     image = image.resize((width, height), Image.Resampling.LANCZOS)
-    image.save(dest, quality=80, optimize=True, progressive=True)
+    image.save(dest.with_suffix(".webp"), quality=78, method=6)
 
 
 def resized_logo(src: Path, dest: Path, width: int) -> None:
@@ -158,7 +159,7 @@ def main() -> int:
     jobs = (
         [(name, lambda s, d: palette_png(s, d)) for name in MASCOTS]
         + [(name, lambda s, d: resized_palette_png(s, d, ICON_BOX)) for name in UN_GOALS]
-        + [(name, lambda s, d, w=w: resized_jpeg(s, d, w)) for name, w in PHOTOS.items()]
+        + [(name, lambda s, d, w=w: resized_photo(s, d, w)) for name, w in PHOTOS.items()]
         + [(name, lambda s, d, w=w: resized_logo(s, d, w)) for name, w in PARTNER_LOGOS.items()]
     )
     known = {name for name, _ in jobs} | {SOCIAL_CARD}
@@ -169,6 +170,8 @@ def main() -> int:
     for name, job in jobs:
         src, dest = SOURCE / name, OUT / name
         job(src, dest)
+        if name in PHOTOS:
+            dest = dest.with_suffix(".webp")
         print(f"{name}: {src.stat().st_size / 1024:.1f} kB -> {dest.stat().st_size / 1024:.1f} kB")
     card = ROOT / "public" / SOCIAL_CARD
     social_card(SOURCE / SOCIAL_CARD, card)

@@ -19,14 +19,14 @@ describe('AboutPage', () => {
     expect(justin).toHaveTextContent('sociology and the broader humanities');
     expect(justin).toHaveTextContent('free social studies course');
     expect(justin).toHaveTextContent('leadership roles');
-    expect(screen.getByRole('img', { name: 'Justin Park' })).toHaveAttribute('src', '/images/founder-justin-park.jpg');
+    expect(screen.getByRole('img', { name: 'Justin Park' })).toHaveAttribute('src', '/images/founder-justin-park.webp');
   });
 
   it('names Nick Thiery as CTO, with his photo', () => {
     render(<AboutPage />);
     expect(screen.getByRole('heading', { level: 3, name: 'Nick Thiery' })).toBeInTheDocument();
     expect(screen.getByText('Chief technology officer (CTO)')).toBeInTheDocument();
-    expect(screen.getByRole('img', { name: 'Nick Thiery' })).toHaveAttribute('src', '/images/nick-thiery.jpg');
+    expect(screen.getByRole('img', { name: 'Nick Thiery' })).toHaveAttribute('src', '/images/nick-thiery.webp');
   });
 
   it('shows Thomas Uhlmann as Program Lead after Justin and Nick', () => {
