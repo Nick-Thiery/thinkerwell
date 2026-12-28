@@ -1,11 +1,11 @@
 import { Icon } from '../../components/ds';
-import { useI18n } from '../../i18n';
+import { useAboutWords } from './words';
 import { PARTNERS, type Partner } from './partners';
 
 /** One organisation: its logo on a white tile, then its badge, name, place, description, date line and link. */
 function PartnerCard({ partner }: { partner: Partner }) {
-  const { t, formatDate } = useI18n();
-  const words = (part: 'name' | 'location' | 'description' | 'logoAlt') => t(`pages.about.partners.${partner.key}.${part}`);
+  const { t, formatDate } = useAboutWords();
+  const words = (part: 'name' | 'location' | 'description' | 'logoAlt') => t(`aboutPage.partners.${partner.key}.${part}`);
   const name = words('name');
   const headingId = `about-partner-${partner.key}`;
   return (
@@ -14,7 +14,7 @@ function PartnerCard({ partner }: { partner: Partner }) {
         <img src={partner.logo.src} alt={words('logoAlt')} width={partner.logo.width} height={partner.logo.height} />
       </div>
       <div className="tw-about-partner-text">
-        {partner.relationship ? <span className="tw-about-partner-badge">{t(`pages.about.partnerBadge.${partner.relationship}`)}</span> : null}
+        {partner.relationship ? <span className="tw-about-partner-badge">{t(`aboutPage.partnerBadge.${partner.relationship}`)}</span> : null}
         <h3 id={headingId} className="h2">
           {name}
         </h3>
@@ -23,7 +23,7 @@ function PartnerCard({ partner }: { partner: Partner }) {
         {partner.startsOn ? (
           <p className="tw-about-partner-date">
             <Icon name="Calendar" size={20} />
-            {t('pages.about.partnerStarting', { date: formatDate(partner.startsOn, { month: 'long', year: 'numeric' }) })}
+            {t('aboutPage.partnerStarting', { date: formatDate(partner.startsOn, { month: 'long', year: 'numeric' }) })}
           </p>
         ) : null}
         <a
@@ -31,9 +31,9 @@ function PartnerCard({ partner }: { partner: Partner }) {
           target="_blank"
           rel="noopener noreferrer"
           className="tw-about-linkedin tw-about-partner-link"
-          aria-label={t('pages.about.partnerVisitLabel', { name })}
+          aria-label={t('aboutPage.partnerVisitLabel', { name })}
         >
-          {t('pages.about.partnerVisit')}
+          {t('aboutPage.partnerVisit')}
           <Icon name="ArrowUpRight" size={20} />
         </a>
       </div>
@@ -47,15 +47,15 @@ function PartnerCard({ partner }: { partner: Partner }) {
  * is shown when the list is empty.
  */
 export function PartnerOrganisations() {
-  const { t } = useI18n();
+  const { t } = useAboutWords();
   if (PARTNERS.length === 0) return null;
   return (
     <section aria-labelledby="about-partners" className="tw-about-team tw-about-partners">
       <div className="tw-about-partners-head">
         <h2 id="about-partners" className="h2">
-          {t('pages.about.partnersTitle')}
+          {t('aboutPage.partnersTitle')}
         </h2>
-        <p>{t('pages.about.partnersIntro')}</p>
+        <p>{t('aboutPage.partnersIntro')}</p>
       </div>
       <div className="tw-about-partner-list">
         {PARTNERS.map((partner) => (

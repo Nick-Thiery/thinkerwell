@@ -412,13 +412,13 @@ export const pageTour: TourStop[] = [
   },
   {
     name: 'about',
-    go: (page, { ui }) => openPath(page, '/about', ui('pages.about.title')),
+    go: (page, { ui }) => openPath(page, '/about', ui('aboutPage.title')),
   },
   {
     // Credits, from the link at the end of About: every lesson's sources and video, and the rest.
     name: 'credits',
     go: async (page, { ui }) => {
-      await page.getByRole('link', { name: ui('pages.about.creditsLinkCta') }).click();
+      await page.getByRole('link', { name: ui('aboutPage.creditsLinkCta') }).click();
       await expect(page.locator('h1')).toHaveText(ui('creditsPage.title'));
     },
   },

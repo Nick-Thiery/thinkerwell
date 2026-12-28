@@ -21,7 +21,7 @@ export const LAZY_MESSAGE_GROUPS = [
   'pilotDay',
   // The session record and feedback sheet (src/pages/educators/FeedbackSheetPage.tsx), in the Educators chunk.
   'feedbackSheet',
-  // About's "How our lessons work" card, its research and the video's heading (src/pages/AboutPage.tsx), in the Settings and About chunk.
+  // About (src/pages/AboutPage.tsx, src/pages/about/), in the Settings and About chunk.
   'aboutPage',
   // The reviewers' page for local-language Watch videos (src/courses/video-review/, /review/videos): built into assets/preview/, never precached.
   'videoReview',
