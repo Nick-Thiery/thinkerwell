@@ -134,9 +134,9 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // six languages, which "Read instead" shows offline; the videos and their stills are never precached.
 // World History adds 20 more lessons and four review units. The offline catalog and source lists
 // include the new entries in six languages (about 1,891 kB total). The course media remain on demand.
-// The expanded Southeast Asian survey adds 48 lessons and eight checks to the offline
-// outline and credit records. The initial visit still fetches no survey images or audio.
-const PRECACHE_BUDGET = 1_914_000;
+// World Geography adds 42 titles and source records in six languages to the offline index.
+// The activities and 84 new figures stay in the optional course download.
+const PRECACHE_BUDGET = 1_922_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language

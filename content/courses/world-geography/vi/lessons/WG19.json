@@ -1,0 +1,109 @@
+{
+  "title": "Tìm vị trí bằng tọa độ",
+  "essentialQuestion": "Hai con số có thể chỉ một nơi trên Trái Đất thế nào?",
+  "learningGoal": "Dùng vĩ độ và kinh độ để tìm và so sánh vị trí hai điểm.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Hai con số có thể chỉ một nơi trên Trái Đất thế nào?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "5° bắc, 110° đông."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "5° bắc, 115° đông."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "10° bắc, 115° đông."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Đường vòng quanh giữa Trái Đất",
+        "text": "Tàu nghiên cứu lấy mẫu nước trên Biển Đông. Không thấy đất liền, thủy thủ báo vị trí bằng cách nào? Họ dùng hai số gọi là tọa độ. Số đầu là vĩ độ, đo góc về bắc hay nam so với đường Xích đạo. Đường tưởng tượng vòng quanh giữa Trái Đất này có vĩ độ 0 độ. Mỗi vĩ tuyến chạy theo hướng đông tây. Một con tàu đi về đông dọc vĩ tuyến sẽ giữ nguyên vĩ độ dù vị trí thay đổi. Mọi tàu trên vòng đó có thể báo cùng số đầu. Cần số thứ hai để biết tàu ở đâu trên vĩ tuyến.",
+        "simpler": "Tàu lấy mẫu nước xa bờ. Thủy thủ báo hai số gọi là tọa độ. Số đầu là vĩ độ. Nó cho biết tàu ở bao nhiêu độ về bắc hay nam so với Xích đạo. Đường này có vĩ độ 0 độ. Đi về đông dọc Xích đạo thì vĩ độ vẫn là 0."
+      },
+      {
+        "heading": "Từ cực này đến cực kia",
+        "text": "Các đường kinh tuyến nối hai cực. Kinh tuyến gốc có kinh độ 0 độ, đi qua Greenwich ở Anh. Kinh độ đo về đông hay tây từ đường đó. Trên lưới thực hành, tàu xuất phát tại A ở 5 độ bắc, 110 độ đông. Tàu đi về đông tới B rồi rẽ bắc tới C. Chặng đầu chỉ đổi kinh độ. Chặng sau chỉ đổi vĩ độ. Ở mỗi điểm dừng, thủy thủ ghi cả số và hướng. Đổi bắc thành nam sẽ đưa điểm lấy mẫu đầu sang phía kia Xích đạo.",
+        "simpler": "Số thứ hai là kinh độ. Kinh tuyến nối hai cực. Ta đo về đông hay tây từ kinh tuyến 0 độ qua Greenwich ở Anh. A ở 5 độ bắc, 110 độ đông. Đi đông tới B đổi kinh độ. Đi bắc tới C đổi vĩ độ. Nhớ ghi hướng vì 5 độ nam ở bên kia Xích đạo."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tọa độ",
+        "definition": "Bộ số xác định vị trí.",
+        "example": "Thủy thủ lưu tọa độ lấy mẫu."
+      },
+      {
+        "word": "vĩ độ",
+        "definition": "Góc về bắc hoặc nam so với Xích đạo.",
+        "example": "Hai tàu có cùng vĩ độ."
+      },
+      {
+        "word": "Xích đạo",
+        "definition": "Đường tưởng tượng ở vĩ độ 0 độ.",
+        "example": "Tàu vượt Xích đạo về nam."
+      },
+      {
+        "word": "kinh độ",
+        "definition": "Góc về đông hoặc tây so với kinh tuyến gốc.",
+        "example": "Đi đông làm thay đổi kinh độ."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Viết tọa độ B và C. Giải thích cách xác định hướng chặng hai.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "B ở 5° bắc, 115° đông. C ở 10° bắc, 115° đông. Kinh độ giữ nguyên. Vĩ độ bắc tăng nên tàu đi về bắc."
+  },
+  "speak": {
+    "partnerTask": "Dùng hướng và tọa độ để mô tả hành trình từ C qua B về A. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Dùng hướng và tọa độ để mô tả hành trình từ C qua B về A. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao một con số chưa đủ xác định vị trí tàu?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 2."
+  },
+  "visual": {
+    "alt": "Quả địa cầu có vòng ngang 0 độ và đường cong 0 độ nối hai cực.",
+    "caption": "Xích đạo vòng quanh Trái Đất. Kinh tuyến gốc nối hai cực."
+  },
+  "secondVisual": {
+    "alt": "Lưới có A ở 5° bắc, 110° đông, B ở 5° bắc, 115° đông và C ở 10° bắc, 115° đông.",
+    "caption": "Bắc ở trên, đông bên phải. Hãy theo hai chặng đi giả định."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · NOAA"
+    },
+    {
+      "label": "Nguồn 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng ngón tay lần theo các đường. Phân biệt hướng của đường với hướng số đo tăng."
+  ]
+}

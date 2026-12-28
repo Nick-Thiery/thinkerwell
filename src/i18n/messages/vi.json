@@ -226,6 +226,7 @@
     "technology": "Công nghệ và xã hội"
   },
   "courseChoice": {
+    "printWorksheets": "In phiếu học tập",
     "label": "Các khóa học",
     "change": "Đổi khóa học",
     "browse": "Xem các khóa học"
@@ -242,8 +243,7 @@
       "hero": {
         "tagline": "Khám phá thế giới của bạn.",
         "description": "Học khoa học xã hội miễn phí cho thanh thiếu niên khắp Đông Nam Á, nhất là các bạn gặp rào cản trong việc học. Khám phá lịch sử, địa lí, văn hóa và đời sống công dân theo nhịp của riêng bạn.",
-        "stagesLabel": "Bài học nào cũng có năm bước",
-        "stagesLabelNoWatch": "Bài học nào cũng có bốn bước",
+        "stagesLabel": "Trong mỗi bài học",
         "footnote": "Hơn {lessons} bài học · {courses} khóa học · không cần tài khoản"
       },
       "lookAround": "Chỉ xem qua (không lưu gì cả)",
@@ -345,8 +345,6 @@
         "courseCount": {
           "other": "{completed} trên {total} bài học"
         },
-        "openCourse": "Mở khóa học",
-        "openCourseLabel": "Mở {course}",
         "journalTitle": "Nhật ký của mình",
         "offlinePartBadge": {
           "other": "{ready} trên {total} bài học dùng được khi không có mạng"
@@ -784,7 +782,7 @@
       "title": "Cài đặt cho thiết bị này",
       "intro": "Các cài đặt này dành cho giáo viên và tình nguyện viên. Chúng áp dụng cho tất cả mọi người dùng thiết bị này và được giữ lại trên thiết bị.",
       "moreTitle": "Dành cho nhà giáo dục cài đặt thiết bị này",
-      "moreIntro": "Chuyển bài làm sang thiết bị khác, giọng đọc của Nghe, âm thanh bài học để dùng khi không có mạng và chuyển giọng nói thành chữ.",
+      "moreIntro": "Gợi ý cho người học, chuyển bài làm sang thiết bị khác, giọng đọc của Nghe, khóa học và âm thanh bài học để dùng khi không có mạng, và chuyển giọng nói thành chữ.",
       "noStorage": "Cửa sổ trình duyệt này không lưu được cài đặt.",
       "saveFailed": "Chưa lưu được thay đổi này. Thử lại.",
       "language": {
@@ -1009,7 +1007,7 @@
       "teamTitle": "Ai làm ra Thinkerwell",
       "justinRole": "Người sáng lập và giám đốc",
       "justinName": "Justin Park",
-      "justinBio": "Justin là học sinh ở Singapore, đồng thời là người sáng lập và giám đốc của Thinkerwell. Niềm yêu thích lịch sử và khoa học xã hội đã đưa bạn ấy đến việc bắt đầu một khóa học miễn phí cho thanh thiếu niên gặp rào cản trong việc học.",
+      "justinBio": "Justin là học sinh ở Singapore, đồng thời là người sáng lập và giám đốc của Thinkerwell. Niềm yêu thích xã hội học và các ngành nhân văn đã thôi thúc Justin mở một khóa học khoa học xã hội miễn phí cho thanh thiếu niên gặp khó khăn trong việc tiếp cận giáo dục. Justin cũng đảm nhiệm vai trò lãnh đạo tại một số câu lạc bộ khoa học xã hội và hội học thuật ở trường.",
       "justinAlt": "Justin Park",
       "nickRole": "Giám đốc công nghệ (CTO)",
       "nickName": "Nick Thiery",
@@ -1019,6 +1017,10 @@
       "thomasName": "Thomas Uhlmann",
       "thomasBio": "Thomas là học sinh ở Singapore và phụ trách các chương trình của Thinkerwell. Bạn ấy làm việc với các tổ chức đối tác và đang xây dựng hệ thống thu thập phản hồi từ các lớp thí điểm để cải thiện bài học. Trong hai năm học, Thomas đã dạy 40 học sinh cách đọc tiếng Anh theo phương pháp ngữ âm qua 32 buổi học trực tuyến của TASSEL Cambodia.",
       "thomasAlt": "Thomas Uhlmann",
+      "nirvanRole": "Phó giám đốc công nghệ (Deputy CTO)",
+      "nirvanName": "Nirvan Anand",
+      "nirvanBio": "Nirvan là học sinh ở Singapore và là thành viên nhỏ tuổi nhất của Thinkerwell, cùng Nick ứng dụng AI vào giáo dục và các hoạt động vì cộng đồng. Nirvan đã xây dựng chương trình dạy lập trình có sự hỗ trợ của AI cho thanh thiếu niên có hoàn cảnh khó khăn ở Singapore và từng là thành viên ban điều hành Code for All.",
+      "nirvanAlt": "Nirvan Anand",
       "linkedin": "LinkedIn",
       "linkedinLabel": "{name} trên LinkedIn (mở trong thẻ mới)",
       "partnersTitle": "Tổ chức đối tác",
@@ -1043,8 +1045,10 @@
     },
     "placeholder": "Trang này sắp ra mắt.",
     "guides": {
+      "backToCourses": "Quay lại danh sách khóa học",
+      "worksheetsIntro": "Chọn ngôn ngữ ở đầu trang. Mở một khóa học và một phần, rồi chọn In bên cạnh bài học. Bạn có thể in bài học hoặc lưu dưới dạng PDF.",
       "title": "Hướng dẫn giáo viên và đáp án",
-      "intro": "Hướng dẫn giáo viên của mỗi bài học có một kế hoạch buổi học, đáp án và ghi chú giảng dạy, và mỗi bài học đều in được. Chọn một khóa học, rồi mở một phần để xem các bài học của phần đó.",
+      "intro": "Hướng dẫn giáo viên của mỗi bài học có một kế hoạch buổi học, đáp án và ghi chú giảng dạy, và mỗi bài học đều in được. Mở một khóa học, rồi mở một phần, để xem các bài học của phần đó.",
       "lessons": "Các bài {range}",
       "lesson": "Bài {number}: {title}",
       "print": "In",
@@ -1319,6 +1323,10 @@
     "privacy": {
       "title": "Quyền riêng tư & Bảo vệ trẻ em | Thinkerwell",
       "description": "Cách Thinkerwell bảo vệ quyền riêng tư của người học và giữ an toàn cho trẻ em: những gì được lưu trên thiết bị, các dịch vụ liên quan và người để liên hệ."
+    },
+    "courses": {
+      "title": "Khóa học | Bài học khoa học xã hội miễn phí | Thinkerwell",
+      "description": "Xem mọi khóa học miễn phí của Thinkerwell: nền tảng khoa học xã hội, lịch sử, địa lí, nghệ thuật và kiến trúc, AI và thế giới số."
     }
   },
   "dev": {
@@ -1375,7 +1383,6 @@
           "completed": "Đã hoàn thành."
         },
         "badge": {
-          "notStarted": "Chưa bắt đầu",
           "inProgress": "Đang học · {count}/{total} bước",
           "completed": "Xong"
         },
@@ -1718,13 +1725,13 @@
   },
   "aboutPage": {
     "lessonsTitle": "Các bài học của chúng tôi diễn ra thế nào",
-    "lessonsIntro": "Mỗi bài học bắt đầu bằng một câu hỏi và cho người học năm cách để khám phá câu hỏi đó. Mỗi bước giúp các em làm việc với một ý tưởng theo một cách khác nhau.",
+    "lessonsIntro": "Mỗi bài học bắt đầu bằng một câu hỏi và cho người học tối đa năm cách để khám phá câu hỏi đó. Mỗi bước giúp các em làm việc với một ý tưởng theo một cách khác nhau.",
     "lessonsIntroNoWatch": "Mỗi bài học bắt đầu bằng một câu hỏi và cho người học bốn cách để khám phá nó. Mỗi bước yêu cầu các em làm việc với một ý tưởng theo một cách khác.",
     "steps": {
       "read": "Khám phá một nguồn tư liệu, câu chuyện hoặc lời giải thích ngắn.",
       "write": "Diễn đạt một ý tưởng bằng lời của em và dùng bằng chứng.",
       "speak": "Giải thích suy nghĩ của em với một bạn hoặc nói to lên.",
-      "watch": "Xem một ví dụ phù hợp, hoặc chọn “Đọc thay thế”.",
+      "watch": "Ở những bài học có video, xem một ví dụ phù hợp, hoặc chọn “Đọc thay thế”.",
       "reflect": "Nhìn lại những gì em đã học và những gì em vẫn còn thắc mắc."
     },
     "researchNote": "Các nghiên cứu về đọc hiểu giàu kiến thức, viết lại từ trí nhớ, tự giải thích, xem video có mục đích và suy ngẫm có hướng dẫn là cơ sở của thiết kế này.",
@@ -1900,7 +1907,6 @@
     "intro": "Thinkerwell có các khóa học khoa học xã hội miễn phí và tài liệu cho nhà giáo dục, dành cho thanh thiếu niên trên khắp Đông Nam Á. Hãy dùng chúng với một nhóm trên các thiết bị dùng chung hoặc trên giấy. Khám phá các khóa học và tài liệu giảng dạy, hoặc liên hệ với chúng tôi về việc dùng Thinkerwell trong không gian học tập của bạn.",
     "honesty": "Thinkerwell là một nền tảng do học sinh dẫn dắt. Đây không phải là tổ chức từ thiện đã đăng ký, cũng không phải tổ chức phi lợi nhuận đã đăng ký.",
     "whatTitle": "Thinkerwell có gì",
-    "whatBody": "Bảy khóa học cho người học khoảng 10 đến 17 tuổi. Khám phá thế giới của chúng ta: {ourWorld} bài học về lịch sử, địa lí, văn hóa và đời sống công dân. Thế giới số: {digitalWorld} bài học về AI và thế giới số. Lịch sử Đông Nam Á: {southeastAsia} bài học về quá khứ của khu vực, từ những đồ vật, bản đồ và lá thư có thật. Nghệ thuật, Kiến trúc và Xã hội: {art} bài học về các tác phẩm và công trình từ khắp nơi trên thế giới. Địa lí thế giới: Con người và nơi chốn: {geography} bài học về cách nơi chốn, con người và môi trường gắn kết với nhau. Lịch sử thế giới gồm {worldHistory} bài, từ những cuộc di cư đầu tiên của loài người đến thương mại toàn cầu. Hầu hết bài học có năm bước: đọc, viết, nói, xem và suy ngẫm (bốn bước khi bài học không có video, như mọi bài học bằng Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย và ភាសាខ្មែរ). Trang chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย hoặc ភាសាខ្មែរ. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng. Lịch sử Đông Á có {eastAsianHistory} bài học từ những khu định cư đầu tiên đến năm 2000.",
     "getTitle": "Bạn nhận được gì",
     "get1": "Tất cả các khóa học đều miễn phí. Không tài khoản, không quảng cáo, và không có gì bị khóa.",
     "get2": "Một hướng dẫn giáo viên cho mỗi bài học, đáp án cho các bài ôn tập phần, và mọi bài học đều sẵn sàng để in.",
@@ -1922,7 +1928,11 @@
     "contactBody": "Đặt một câu hỏi, hoặc cho chúng tôi biết về tổ chức của bạn: bạn ở đâu, và khoảng bao nhiêu người học sẽ dùng Thinkerwell.",
     "getInTouch": "Liên hệ với chúng tôi",
     "whoTitle": "Ai điều hành Thinkerwell?",
-    "pilotNote": "Chương trình thí điểm ban đầu của Thinkerwell dành cho một số tổ chức đối tác được chọn. Bài học, thời gian, phản hồi, mọi việc thu thập dữ liệu và các sự cho phép cần thiết được thống nhất trực tiếp với từng tổ chức trước khi chương trình thí điểm của họ bắt đầu."
+    "pilotNote": "Chương trình thí điểm ban đầu của Thinkerwell dành cho một số tổ chức đối tác được chọn. Bài học, thời gian, phản hồi, mọi việc thu thập dữ liệu và các sự cho phép cần thiết được thống nhất trực tiếp với từng tổ chức trước khi chương trình thí điểm của họ bắt đầu.",
+    "whatLead": {
+      "other": "{count} khóa học cho người học khoảng 10 đến 17 tuổi."
+    },
+    "whatRuns": "Thinkerwell chạy trong trình duyệt web trên các máy tính xách tay và máy tính bảng dùng chung, bằng tiếng Anh, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย hoặc ភាសាខ្មែរ. Các bài học dùng được khi không có mạng sau khi một khóa học đã được lưu trên thiết bị; các video tùy chọn cần có mạng."
   },
   "southeastAsia": {
     "switch": {

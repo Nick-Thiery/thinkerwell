@@ -25,7 +25,7 @@ export function courseCount(course: PlatformCourse, progress: ProgressByLessonId
   return { id: course.id, completed, total: course.lessonIds.length };
 }
 
-/** "N of 91 lessons completed": finished lessons over every lesson of every course shown. */
+/** "N of 206 lessons completed": finished lessons over every lesson of every course shown. */
 export function platformCount(courses: readonly PlatformCourse[], progress: ProgressByLessonId): { completed: number; total: number } {
   return courses.reduce(
     (sum, course) => {
@@ -38,7 +38,8 @@ export function platformCount(courses: readonly PlatformCourse[], progress: Prog
 
 /**
  * What the one card under "Your progress" offers:
- * - `start`: nothing done anywhere yet, so "Choose a course";
+ * - `start`: nothing done anywhere yet, so the first course's first lesson
+ *   (Exploring Our World's), with "Choose a course" beside it;
  * - `resume`: the lesson touched most recently is unfinished, so back to it
  *   at the step the learner was on;
  * - `next`: the lesson touched most recently is finished, so the next
@@ -47,10 +48,10 @@ export function platformCount(courses: readonly PlatformCourse[], progress: Prog
  * - `explore`: every lesson of every course is finished.
  */
 export type HomeTarget =
-  | { kind: 'start' }
+  | { kind: 'start'; courseId: string; lessonId: string }
   | { kind: 'resume'; courseId: string; lessonId: string; stage: StageId }
   | { kind: 'next'; courseId: string; lessonId: string }
-  | { kind: 'choose' }
+  | { kind: 'choose'; courseId: string }
   | { kind: 'explore' };
 
 export function homeTarget(
@@ -69,7 +70,7 @@ export function homeTarget(
       if (record && (!latest || record.updatedAt > latest.at)) latest = { course, index, at: record.updatedAt };
     });
   }
-  if (!latest) return { kind: 'start' };
+  if (!latest) return { kind: 'start', courseId: courses[0]!.id, lessonId: courses[0]!.lessonIds[0]! };
 
   const { course, index } = latest;
   const lessonId = course.lessonIds[index]!;
@@ -80,7 +81,7 @@ export function homeTarget(
     const id = course.lessonIds[(index + step) % course.lessonIds.length]!;
     if (!isLessonComplete(progress.get(id))) return { kind: 'next', courseId: course.id, lessonId: id };
   }
-  return { kind: 'choose' };
+  return { kind: 'choose', courseId: course.id };
 }
 
 export interface PlatformJournalEntry {

@@ -1,0 +1,109 @@
+{
+  "title": "Đọc bản đồ đường đồng mức ở thung lũng",
+  "essentialQuestion": "Thị trấn nên khảo sát chỗ nào để xây thư viện?",
+  "learningGoal": "Dùng độ cao, khoảng cách giữa các đường đồng mức và bản đồ ngập để so sánh hai khu đất.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Thị trấn nên khảo sát chỗ nào để xây thư viện?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Khu A",
+            "details": [
+              "Cao từ 10 đến 15 mét so với mặt biển."
+            ]
+          },
+          {
+            "caption": "Khu B",
+            "details": [
+              "Cao từ 20 đến 25 mét so với mặt biển."
+            ]
+          },
+          {
+            "caption": "Mô hình lũ",
+            "details": [
+              "Trong ví dụ này nước chỉ tới một khu."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Đọc độ cao trên mặt giấy",
+        "text": "Một thị trấn bên sông muốn xây thư viện gần trường học. Có hai khu đất A và B. Bản đồ đầu tiên cho biết độ cao của mặt đất so với mực nước biển. Mỗi đường đồng mức màu nâu nối các điểm có cùng độ cao. Các số ghi trên đường lần lượt là 10, 15 và 20 mét. Chênh lệch giữa hai đường kề nhau là 5 mét. Ta biết A cao từ 10 đến 15 mét dù chưa biết con số chính xác. B cao từ 20 đến 25 mét. Các đường càng sát nhau thì độ dốc càng lớn. Cùng đi một quãng đường ngang, bạn sẽ phải leo cao hơn ở đoạn này.",
+        "simpler": "Thị trấn cần thư viện gần trường. Hãy xem hai khu đất A và B. Nét nâu cho biết độ cao so với mặt biển. Đường đồng mức nối các chỗ cao bằng nhau. Lên một đường là lên 5 mét. A cao từ 10 đến 15 mét. B cao từ 20 đến 25 mét. Hai đường sát nhau cho thấy độ dốc lớn."
+      },
+      {
+        "heading": "Thêm một lớp thông tin",
+        "text": "Bản đồ thứ hai mô phỏng một trận lũ trong thung lũng ấy. Vùng tô màu bao trùm A trên đồng bằng ngập lũ, vùng đất thấp mà nước sông có thể tràn lên. Trong mô hình này, B vẫn khô ráo. Người dân còn cần đường đến thư viện. Đường quá dốc có thể gây khó khăn cho một số bạn đọc. Nhóm quy hoạch cần xem xét chi phí đi lại, khả năng thoát nước và những mực lũ khác. Ranh giới ngập phụ thuộc vào giả định về mưa, dòng chảy và địa hình. Lũ lớn hơn có thể tràn xa hơn.",
+        "simpler": "Bản đồ sau cho thấy một trận lũ giả định. A nằm trên đồng bằng ngập lũ bên sông. Nước tới A. B vẫn khô. Đường đến thư viện có thể quá dốc. Cần xem mọi người tới đó bằng cách nào. Lũ lớn hơn có thể ngập rộng hơn. Nước mưa cũng có thể đọng trên đường."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "độ cao",
+        "definition": "Khoảng cách theo chiều đứng so với một mốc, thường là mực biển.",
+        "example": "Đồi có độ cao 25 mét."
+      },
+      {
+        "word": "đường đồng mức",
+        "definition": "Đường nối các điểm cao bằng nhau trên bản đồ.",
+        "example": "Đường đồng mức 10 mét uốn theo sông."
+      },
+      {
+        "word": "độ dốc",
+        "definition": "Mức độ mặt đất nghiêng lên hoặc xuống.",
+        "example": "Các đường sát nhau cho thấy độ dốc lớn."
+      },
+      {
+        "word": "đồng bằng ngập lũ",
+        "definition": "Vùng đất thấp ven sông có thể bị ngập.",
+        "example": "Nước sông tràn lên đồng bằng ngập lũ."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bạn sẽ khảo sát khu nào trước? Dùng cả hai bản đồ và nêu một điều cần kiểm tra có thể khiến bạn đổi ý.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn B trước. Đất cao hơn 20 mét và nằm ngoài vùng ngập trong mô hình. Mình sẽ tìm đường tránh đoạn dốc nhất. Nếu con đường duy nhất bị ngập thì dù nhà vẫn khô, bạn đọc cũng khó tới. Mình sẽ cùng người đi xe lăn kiểm tra tuyến đường dự kiến."
+  },
+  "speak": {
+    "partnerTask": "Giải thích cách người đi bộ tìm đoạn dốc nhất trên bản đồ. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích cách người đi bộ tìm đoạn dốc nhất trên bản đồ. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn cần biết thêm gì trước khi dùng bản đồ ngập để chọn chỗ xây nhà?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 15."
+  },
+  "visual": {
+    "alt": "Sông uốn bên trái. A nằm giữa đường 10 và 15 mét, B giữa đường 20 và 25 mét.",
+    "caption": "Trong thung lũng giả định này, mỗi nét nâu nối các điểm cao bằng nhau. Hai đường kề nhau chênh 5 mét."
+  },
+  "secondVisual": {
+    "alt": "Màu xanh từ sông phủ A nhưng dừng trước B trên bản đồ thứ hai.",
+    "caption": "Màu xanh nhạt cho thấy phạm vi ngập trong một trận lũ mô phỏng. Hãy đối chiếu với bản đồ đầu."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · USGS"
+    },
+    {
+      "label": "Nguồn 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Chấp nhận cả hai lựa chọn nếu có cách kiểm tra rủi ro hợp lý. Bản đồ giả định chỉ dùng để học."
+  ]
+}

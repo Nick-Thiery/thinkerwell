@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-44",
+  "oldId": null,
+  "number": 44,
+  "section": "food-and-water",
+  "title": "From small farms and large estates to one mill",
+  "essentialQuestion": "How can farms of different sizes sell the same crop?",
+  "learningGoal": "Compare the land, labour and transport needs of two farming systems.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can farms of different sizes sell the same crop?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Small farms",
+            "details": [
+              "Four farms each supply two tonnes."
+            ]
+          },
+          {
+            "caption": "Shared truck",
+            "details": [
+              "One trip can carry eight tonnes."
+            ]
+          },
+          {
+            "caption": "Estate",
+            "details": [
+              "A single large farm can supply a full load."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Who grows a commercial crop?",
+        "text": "In Malaysia, oil palms grow on large estates and on smaller farms. A plantation is a large area managed to grow a crop for sale. On an oil palm estate, managers can arrange for teams of workers to harvest different blocks in turn. A smallholder farms a relatively small area, often with help from family members. Some hire workers too. Selling fruit can be an important source of income for these households. Both types of farm can be commercial. The size of a field tells us little about how much of the harvest a family sells or what it earns after paying its costs. Two similar fields can belong to growers with very different incomes.",
+        "simpler": "In Malaysia, large farms and small farms grow oil palms. A plantation is a large farm that grows a crop to sell. Teams of workers can pick the fruit in different fields. A smallholder farms less land. Family members may help with the work. Small farms can also be commercial. They sell fruit too. We need to know their costs to work out how much money they keep. A map alone cannot tell us that."
+      },
+      {
+        "heading": "A race to the mill",
+        "text": "After harvest, workers take heavy bunches of fruit to a mill where machines extract the oil. Delays and rough handling can lower the quality of oil from damaged fruit. This gives farms a reason to consider travel time when choosing a buyer. Imagine four neighbouring growers who each harvest two tonnes of fruit on the same morning. A truck can carry eight tonnes. Sharing one trip could reduce the transport cost for each grower. If one harvest is late, the others face a choice between waiting and sending a partly empty truck. A large estate may fill its own truck quickly, although a poor road can delay fruit from either system.",
+        "simpler": "A mill takes oil out of the fruit. If fruit gets damaged and waits too long, the oil can lose quality. Imagine four small farms. Each has two tonnes of fruit. Together they can fill a truck that carries eight tonnes. They could share the cost. If one farm is late, should the rest wait? A large farm may fill a truck by itself. A bad road can slow down any truck."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "plantation",
+        "definition": "A large farm growing a crop for sale.",
+        "example": "Workers harvest palms on the plantation."
+      },
+      {
+        "word": "smallholder",
+        "definition": "A farmer working a relatively small area of land.",
+        "example": "A smallholder can sell fruit to a mill."
+      },
+      {
+        "word": "commercial",
+        "definition": "Producing goods or services for sale.",
+        "example": "The family runs a commercial farm."
+      },
+      {
+        "word": "mill",
+        "definition": "A place where machines process material.",
+        "example": "The mill extracts oil from fruit."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how two types of farm can serve one market and why sharing a truck can involve a difficult choice.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Smallholders and plantation workers can both grow fruit for the same oil mill. Four growers can share a full truck and split the cost. If one grower is late, waiting could lower the quality of damaged fruit. The four farms supply two tonnes each, so one trip carries eight tonnes. The growers need to agree on a collection time."
+  },
+  "speak": {
+    "partnerTask": "Explain why the nearest mill on a map might take longer to reach by road. Take turns explaining the evidence.",
+    "independentTask": "Explain why the nearest mill on a map might take longer to reach by road. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you need to know before comparing the earnings of two farms?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 44."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Four separately marked plots on the left and one larger block on the right connect by road to the same mill.",
+    "src": "visuals/WG-48-A.svg",
+    "credit": null,
+    "alt": "Four separately marked plots on the left and one larger block on the right connect by road to the same mill.",
+    "caption": "Field boundaries show separate holdings in this sketch. They do not tell us how much each farmer earns."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Four loads of two tonnes combine to fill one truck with space for eight tonnes.",
+    "src": "visuals/WG-48-B.svg",
+    "credit": null,
+    "alt": "Four loads of two tonnes combine to fill one truck with space for eight tonnes.",
+    "caption": "In this example each small farm fills a quarter of the truck."
+  },
+  "sources": [
+    {
+      "label": "IIED · Oil palm development and smallholders in Malaysia",
+      "url": "https://www.fao.org/fileadmin/templates/tci/pdf/InternationalInvestment/IIED/MALAYSIA_OIL_PALM_STUDY_IIED_FINAL_MAY_2011__v2__-_LC_-_Clean.pdf"
+    },
+    {
+      "label": "FAO · Palm oil processing",
+      "url": "https://www.fao.org/4/Y4355E/y4355e04.htm"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Keep size, ownership and destination of the harvest separate. The truck loads are invented for the comparison."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

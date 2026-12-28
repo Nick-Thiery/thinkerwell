@@ -8,6 +8,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { COURSE_SECTION_LOOKS } from '../../src/courses/kit/courseLooks.ts';
 import { COURSES, DEFAULT_COURSE_ID } from '../../src/content/courses.ts';
+import { outlineQuestionId } from '../../src/content/outlineQuestionId.ts';
 import { LOCALES } from '../../src/i18n/locales.ts';
 import type {
   CourseCredits,
@@ -123,7 +124,8 @@ export function buildOutlines(root: string): CourseOutlines {
       (quizOf(sectionId) ?? [])
         .map((q, i) => {
           // The app works the id out from the order (src/suggestions/outlineSkills.ts), so it must follow it.
-          if (q.id !== `${sectionId}-${String(i + 1).padStart(2, '0')}`) throw new Error(`${course.id}/${sectionId}: question ${i + 1} should have the id ${sectionId}-${String(i + 1).padStart(2, '0')}, not ${q.id}`);
+          const expected = outlineQuestionId(sectionId, i);
+          if (q.id !== expected) throw new Error(`${course.id}/${sectionId}: question ${i + 1} should have the id ${expected}, not ${q.id}`);
           return `${q.skill[0]}${q.options.findIndex((o) => o.correct)}.${q.lesson}`;
         })
         .join(' ');

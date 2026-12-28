@@ -1,0 +1,109 @@
+{
+  "title": "Chia nước sông trong mùa khô",
+  "essentialQuestion": "Thị trấn và các nông trại nên chia dòng nước ít hơn thế nào?",
+  "learningGoal": "Cân đối nhu cầu với nguồn nước sông và giải thích sự đánh đổi.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Thị trấn và các nông trại nên chia dòng nước ít hơn thế nào?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Nguồn mỗi ngày",
+            "details": [
+              "90 đơn vị vào thung lũng."
+            ]
+          },
+          {
+            "caption": "Nhu cầu",
+            "details": [
+              "Trại muốn 50, thị trấn muốn 30."
+            ]
+          },
+          {
+            "caption": "Dòng hạ lưu",
+            "details": [
+              "Ít nhất 20 phải qua cả hai điểm lấy nước."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Ai phụ thuộc dòng chảy?",
+        "text": "Điểm lấy nước là nơi người ta rút nước sông. Hãy theo sông qua điểm lấy nước của trại rồi của thị trấn tới vùng đất ngập nước. Nông dân dùng nước tưới khi mưa ít. Thị trấn xử lí nước cấp cho nhà và trường. Ở hạ lưu, cá cần đủ nước để tới chỗ kiếm ăn giữa cây thủy sinh. Thời điểm cũng quan trọng. Xả nhiều nước khi cây đã khô héo có thể quá muộn cho vụ ấy. Khi quyết định lấy bao nhiêu, cần biết lượng nước trong tháng khô nhất. Tổng cả năm có thể che khuất nhiều tuần ít nước.",
+        "simpler": "Sông qua điểm lấy nước của trại rồi tới thị trấn. Nông dân cần nước tưới khi ít mưa. Nhà và trường cần nước đã xử lí. Cá cần nước để kiếm ăn ở vùng đất ngập nước. Nước về sau khi cây héo có thể quá muộn. Hãy xem tháng khô nhất."
+      },
+      {
+        "heading": "Cân bằng nước",
+        "text": "Trong thung lũng giả định, mỗi ngày 90 đơn vị nước vào đoạn sông. Thị trấn muốn 30, nông trại muốn 50. Kế hoạch giữ ít nhất 20 chảy tới vùng đất ngập nước. Tổng là 100, thiếu 10. Có thể sửa chỗ rò để thị trấn cấp đủ nước với lượng lấy ít hơn. Vụ sau có thể giảm diện tích cây cần nhiều nước nhưng thu nhập trại có thể giảm. Phép cân bằng nước này giả sử không có nước quay lại trước vùng đất ngập nước. Thực tế, một phần có thể chảy về sông. Chất lượng và thời gian nước trở về đều quan trọng.",
+        "simpler": "Mỗi ngày có 90 đơn vị nước. Thị trấn cần 30, trại cần 50 và vùng đất ngập nước cần ít nhất 20. Tổng 100, thiếu 10. Có thể sửa chỗ rò hoặc trồng ít cây cần nhiều nước hơn. Cân bằng nước này giả sử nước lấy đi không chảy về sông. Thực tế có thể khác."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "điểm lấy nước",
+        "definition": "Nơi nước đi vào ống hoặc kênh.",
+        "example": "Thị trấn có điểm lấy nước cạnh cầu."
+      },
+      {
+        "word": "nước tưới",
+        "definition": "Nước cung cấp cho cây trồng.",
+        "example": "Trại cần nước tưới trong mùa khô."
+      },
+      {
+        "word": "vùng đất ngập nước",
+        "definition": "Đất ngập hoặc đẫm nước cả năm hoặc một phần năm.",
+        "example": "Cá kiếm ăn ở vùng đất ngập nước."
+      },
+      {
+        "word": "cân bằng nước",
+        "definition": "Bảng tính nước vào, ra hoặc còn lại ở một nơi.",
+        "example": "Cân bằng nước cho thấy thiếu hụt."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Đề xuất cách chia 90 đơn vị mỗi ngày. Dùng số liệu bảo vệ phương án và nêu một chi phí hoặc điều chưa rõ.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình giữ 20 cho vùng đất ngập nước, 45 cho trại và 25 cho thị trấn, tổng 90. Hai bên đều giảm năm đơn vị. Mình sẽ kiểm tra sửa rò có tiết kiệm đủ năm đơn vị để các nhà đủ nước không."
+  },
+  "speak": {
+    "partnerTask": "Theo sông từ trại tới vùng đất ngập nước và giải thích một quyết định ảnh hưởng nơi khác thế nào. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Theo sông từ trại tới vùng đất ngập nước và giải thích một quyết định ảnh hưởng nơi khác thế nào. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Thông tin thiếu nào có thể làm kế hoạch của bạn thay đổi nhiều nhất?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 45."
+  },
+  "visual": {
+    "alt": "Sông từ đồi qua ruộng và thị trấn tới vùng đất ngập nước. Mũi tên chỉ hai lần lấy và dòng còn lại.",
+    "caption": "Theo dòng về hạ lưu. Hai điểm lấy nước có thể làm đổi lượng tới vùng đất ngập nước."
+  },
+  "secondVisual": {
+    "alt": "Nguồn 90 đơn vị thiếu 10 so với tổng nhu cầu 50, 30 và 20.",
+    "caption": "Thanh dưới lần lượt là nhu cầu trại, thị trấn và dòng giữ lại. Khoảng viền là phần thiếu."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · UN-Water"
+    },
+    {
+      "label": "Nguồn 2 · UN-Water"
+    }
+  ],
+  "educatorNotes": [
+    "Số liệu giả định. Chấp nhận phương án phù hợp nguồn, giữ dòng tối thiểu và xét hậu quả."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Perubahan jumlah penduduk",
+  "essentialQuestion": "Bagaimana kota tumbuh ketika banyak orang pergi?",
+  "learningGoal": "Hitung kelahiran, kematian dan perpindahan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana kota tumbuh ketika banyak orang pergi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kelahiran dan kematian",
+            "details": [
+              "90 lahir dan 40 meninggal."
+            ]
+          },
+          {
+            "caption": "Perpindahan",
+            "details": [
+              "60 datang dan 80 pergi."
+            ]
+          },
+          {
+            "caption": "Awal",
+            "details": [
+              "5.000 penduduk."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Penduduk kota",
+        "text": "Pada awal tahun terdapat 5.000 penduduk dalam batas kota. Catatan yang meliputi wilayah dan tahun yang sama menunjukkan 90 kelahiran dan 40 kematian. Selisihnya memberi perubahan alami sebesar 50 orang. Perubahan batas wilayah dapat mengubah perhitungan tanpa ada yang berpindah.",
+        "simpler": "Ada 5.000 penduduk dalam batas kota. Kelahiran menambah jumlahnya. Kematian mengurangi jumlahnya. Selisihnya disebut perubahan alami."
+      },
+      {
+        "heading": "Orang datang dan pergi",
+        "text": "Migrasi neto adalah jumlah orang yang masuk dikurangi jumlah yang keluar. Sebanyak 60 orang datang dan 80 pergi sehingga kota kehilangan 20 orang melalui migrasi. Tambahan alami 50 orang lebih besar daripada kehilangan ini. Perpindahan rumah di dalam batas kota tidak mengubah jumlah seluruh kota.",
+        "simpler": "Migrasi neto menghitung orang masuk dikurangi orang keluar. Ada 60 pendatang. Sebanyak 80 pergi. Kota kehilangan 20 orang lewat perpindahan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "penduduk",
+        "definition": "Orang yang tinggal di suatu tempat.",
+        "example": "Kota memiliki 5.000 penduduk."
+      },
+      {
+        "word": "perubahan alami",
+        "definition": "Kelahiran dikurangi kematian.",
+        "example": "Perubahan alami positif."
+      },
+      {
+        "word": "migrasi neto",
+        "definition": "Jumlah masuk dikurangi jumlah keluar.",
+        "example": "Migrasi neto bernilai negatif."
+      },
+      {
+        "word": "batas",
+        "definition": "Garis pemisah wilayah.",
+        "example": "Keluarga melintasi batas kota."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tunjukkan mengapa kota tetap tumbuh meski banyak orang pergi.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "90 dikurangi 40 menghasilkan 50. Sebanyak 60 datang dan 80 pergi sehingga berkurang 20. Kota bertambah 30 dari 5.000 menjadi 5.030 dalam tahun yang sama."
+  },
+  "speak": {
+    "partnerTask": "Bagaimana satu jalan mendapat penduduk baru tanpa menambah jumlah kota? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Bagaimana satu jalan mendapat penduduk baru tanpa menambah jumlah kota? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Catatan apa yang menguji dugaan pertumbuhan akibat pendatang?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 28."
+  },
+  "visual": {
+    "alt": "Batang pertama menunjukkan 90 lahir dan 40 meninggal. Pasangan kedua 60 datang dan 80 pergi.",
+    "caption": "Tanda tambah dan kurang menunjukkan operasi hitung."
+  },
+  "secondVisual": {
+    "alt": "Dua rumah di dalam batas kota. Panah mencatat 60 masuk dan 80 keluar.",
+    "caption": "Perpindahan di dalam kota tidak melintasi batasnya."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US Census Bureau"
+    },
+    {
+      "label": "Sumber 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Pastikan waktu dan batas wilayah sama."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Berbagi air sungai",
+  "essentialQuestion": "Bagaimana membagi air saat musim kering?",
+  "learningGoal": "Susun rencana dengan batas aliran hilir.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana membagi air saat musim kering?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Persediaan",
+            "details": [
+              "90 satuan sehari."
+            ]
+          },
+          {
+            "caption": "Permintaan",
+            "details": [
+              "Petani 50 dan kota 30."
+            ]
+          },
+          {
+            "caption": "Hilir",
+            "details": [
+              "Sedikitnya 20 melewati kedua titik."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mengikuti aliran",
+        "text": "Air dari bukit melewati titik pengambilan untuk irigasi sebelum mencapai kota dan lahan basah. Air yang dialihkan ke sawah dapat mengurangi aliran di hilir jika tidak kembali ke sungai. Tanaman dan hewan di hilir membutuhkan aliran yang cukup meskipun letaknya jauh dari sawah.",
+        "simpler": "Irigasi membawa air ke sawah. Titik pengambilan berada di hulu. Kota juga mengambil air. Lahan basah perlu air tersisa."
+      },
+      {
+        "heading": "Menghitung kebutuhan",
+        "text": "Neraca air membandingkan persediaan dengan pengambilan dan aliran yang harus tersisa. Dari 90 satuan per hari, petani meminta 50 dan kota meminta 30. Bila lahan basah memerlukan 20, kebutuhan mencapai 100 sehingga harus ada penghematan 10 satuan. Periksa kebocoran dan kebutuhan dasar sebelum memilih.",
+        "simpler": "Neraca air membandingkan persediaan dan kebutuhan. Ada 90 satuan. Diperlukan 100 satuan. Kekurangannya 10. Cari cara berhemat."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "titik pengambilan",
+        "definition": "Tempat air dialihkan.",
+        "example": "Kota memiliki titik pengambilan."
+      },
+      {
+        "word": "irigasi",
+        "definition": "Penyaluran air untuk tanaman.",
+        "example": "Sawah memakai irigasi."
+      },
+      {
+        "word": "lahan basah",
+        "definition": "Lahan yang sering jenuh air.",
+        "example": "Burung hidup di lahan basah."
+      },
+      {
+        "word": "neraca air",
+        "definition": "Perbandingan air masuk, keluar dan tersimpan.",
+        "example": "Neraca air menunjukkan kekurangan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Usulkan pembagian 90 satuan. Pertahankan dengan angka dan satu ketidakpastian.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku menyisakan 20 untuk lahan basah, memberi petani 45 dan kota 25. Jumlahnya 90. Keduanya mengurangi lima. Aku perlu memeriksa apakah perbaikan kebocoran dapat menghemat lima satuan tanpa mengurangi kebutuhan rumah."
+  },
+  "speak": {
+    "partnerTask": "Ikuti dampak keputusan petani sampai hilir. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti dampak keputusan petani sampai hilir. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Informasi apa yang bisa mengubah rencanamu?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 45."
+  },
+  "visual": {
+    "alt": "Sungai mengalir melewati sawah dan kota menuju lahan basah. Dua panah menunjukkan pengambilan.",
+    "caption": "Kedua pengambilan mengubah aliran hilir."
+  },
+  "secondVisual": {
+    "alt": "Persediaan 90 kurang 10 dari gabungan 50, 30 dan 20.",
+    "caption": "Batang bawah menunjukkan kebutuhan pertanian, kota dan aliran terlindung. Celah menunjukkan kekurangan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UN-Water"
+    },
+    {
+      "label": "Sumber 2 · UN-Water"
+    }
+  ],
+  "educatorNotes": [
+    "Contoh menganggap air yang diambil tidak kembali."
+  ]
+}

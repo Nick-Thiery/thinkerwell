@@ -65,6 +65,15 @@ export async function leaveClass(store: ThinkerwellStore, learnerId: string): Pr
     const removals = old && !old.ended ? [...(current.classRemovals ?? []), { id: old.id, secret: old.secret }] : current.classRemovals;
     return { classLinks: links, classRemovals: removals };
   });
+  await forgetClassCode(store, learnerId);
+}
+
+/**
+ * The learner said no to the class whose code they gave (or left it), so
+ * their Home stops asking about it. They can type a code again at any time.
+ */
+export async function forgetClassCode(store: ThinkerwellStore, learnerId: string): Promise<void> {
+  await store.updateLearner(learnerId, { classCode: undefined });
 }
 
 /**

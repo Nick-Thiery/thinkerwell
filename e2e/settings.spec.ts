@@ -51,7 +51,7 @@ test('Save data turns the videos off: Watch opens on the written version', async
 
 test('Check this device asks the browser only when tapped, and keeps the answer with the date', async ({ page }) => {
   await fakeSpeechRecognition(page, 'downloadable');
-  await page.goto('/settings');
+  await page.goto('/settings#say-it');
   const card = page.getByRole('region', { name: 'Say it: speech to text' });
   const status = card.getByRole('status');
   await expect(status).toHaveText(/This device hasn't been checked yet/);
@@ -75,4 +75,18 @@ test('Check this device asks the browser only when tapped, and keeps the answer 
   await expect(status).toContainText('after a one-time download');
   await expect(status).toContainText(/Checked on /);
   expect(await recognitionLog(page)).toEqual({ availableCalls: 0, installCalls: 0, constructed: 0, started: [] });
+});
+
+test('what an educator sets up once is folded away, and a link to one of its parts opens it there', async ({ page }) => {
+  await page.goto('/settings');
+  const fold = page.locator('details.tw-settings-more');
+  await expect(page.getByRole('region', { name: 'Language', exact: true })).toBeVisible();
+  await expect(fold).not.toHaveAttribute('open');
+  await expect(page.getByRole('heading', { name: 'Lesson audio' })).toBeHidden();
+  await fold.locator('summary').first().click();
+  await expect(page.getByRole('heading', { name: 'Lesson audio' })).toBeVisible();
+  await page.goto('/about');
+  await page.goto('/settings#lesson-audio');
+  await expect(fold).toHaveAttribute('open');
+  await expect(page.getByRole('heading', { name: 'Lesson audio' })).toBeInViewport();
 });

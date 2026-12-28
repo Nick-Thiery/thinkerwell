@@ -1,0 +1,109 @@
+{
+  "title": "Membaca piramid penduduk",
+  "essentialQuestion": "Apakah yang boleh diketahui tentang keperluan tempat di sekolah daripada lebar bar sesuatu kumpulan umur?",
+  "learningGoal": "Baca kedua-dua sisi piramid dan bandingkan kumpulan umur.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Apakah yang boleh diketahui tentang keperluan tempat di sekolah daripada lebar bar sesuatu kumpulan umur?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Umur 0 hingga 4",
+            "details": [
+              "60 lelaki dan 50 perempuan."
+            ]
+          },
+          {
+            "caption": "Umur 5 hingga 9",
+            "details": [
+              "40 lelaki dan 40 perempuan."
+            ]
+          },
+          {
+            "caption": "Lima tahun lagi",
+            "details": [
+              "Kumpulan termuda akan berumur 5 hingga 9 tahun."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mulakan dari tapak",
+        "text": "Perancang sekolah ingin tahu berapa ramai kanak-kanak mungkin memerlukan tempat di sekolah beberapa tahun lagi. Piramid penduduk menyusun penduduk mengikut umur dan biasanya mengikut jantina. Kumpulan termuda berada di tapak piramid. Kumpulan yang lebih tua berada di atasnya. Bar memanjang dari tengah ke tepi. Baca skala untuk mengetahui sama ada bar menunjukkan peratusan atau bilangan orang. Dalam bandar rekaan ini, bar menunjukkan bilangan lelaki di kiri dan perempuan di kanan. Bagi umur 0 hingga 4 tahun, tambahkan 60 di kiri dan 50 di kanan untuk mendapat 110 kanak-kanak.",
+        "simpler": "Piramid penduduk menyusun orang mengikut umur. Kanak-kanak termuda di tapak piramid. Baca skala. Di sini bar menunjukkan bilangan orang. Lelaki di kiri dan perempuan di kanan. Bagi umur 0 hingga 4 tahun, tambah 60 dan 50. Jumlahnya 110 kanak-kanak."
+      },
+      {
+        "heading": "Lima tahun kemudian",
+        "text": "Bagi umur 5 hingga 9 tahun, setiap sisi menunjukkan 40 orang. Jumlahnya 80 orang. Kumpulan yang lebih muda mempunyai 30 orang lebih ramai. Dalam lima tahun, kanak-kanak yang kini berumur 0 hingga 4 tahun akan berumur 5 hingga 9 tahun. Kumpulan yang lahir dalam tempoh yang sama dipanggil kohort. Jika semua terus tinggal di bandar itu dan masih hidup, kohort ini kekal seramai 110 orang. Namun, keluarga boleh berpindah. Ada juga yang bersekolah di luar bandar itu. Semak rekod pendaftaran sekolah untuk menguji anggaran ini.",
+        "simpler": "Bagi umur 5 hingga 9 tahun, tambah 40 dan 40. Jumlahnya 80 orang. Kumpulan yang lebih muda mempunyai 30 orang lebih ramai. Kanak-kanak yang lahir dalam tempoh yang sama membentuk satu kohort. Dalam lima tahun kumpulan termuda berumur 5 hingga 9 tahun. Keluarga mungkin berpindah. Semak rekod sekolah dahulu."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "piramid penduduk",
+        "definition": "Carta kumpulan umur penduduk, biasanya mengikut jantina.",
+        "example": "Baca piramid penduduk dari bawah."
+      },
+      {
+        "word": "tapak",
+        "definition": "Bahagian paling bawah sesuatu bentuk atau carta.",
+        "example": "Kanak-kanak termuda berada di tapak piramid."
+      },
+      {
+        "word": "skala",
+        "definition": "Nombor yang menunjukkan nilai bagi setiap jarak pada carta.",
+        "example": "Skala menggunakan selang sepuluh orang."
+      },
+      {
+        "word": "kohort",
+        "definition": "Kumpulan orang yang lahir dalam tempoh yang sama.",
+        "example": "Umur ahli kohort ini akan meningkat lima tahun."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Kira beza antara dua kumpulan termuda. Apakah yang boleh mengubah keperluan tempat di sekolah dalam lima tahun?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Kumpulan termuda mempunyai 60 campur 50, iaitu 110 orang. Kumpulan seterusnya mempunyai 40 campur 40, iaitu 80 orang. Bezanya 30 orang. Ada keluarga yang mungkin berpindah keluar dan ada kanak-kanak dari luar bandar yang mungkin bersekolah di sini. Saya akan menyemak pendaftaran sebelum menambah bilik darjah."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah bacaan pada satu sisi sahaja memberikan jumlah yang terlalu kecil? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah bacaan pada satu sisi sahaja memberikan jumlah yang terlalu kecil? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang boleh mengubah bilangan ahli kohort selepas kelahiran?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 29."
+  },
+  "visual": {
+    "alt": "Lelaki di kiri dan perempuan di kanan. Dua bar terbawah menunjukkan 60 dan 50, diikuti 40 dan 40.",
+    "caption": "Skala menggunakan selang sepuluh orang. Baris atas merangkumi semua yang berumur 20 tahun ke atas."
+  },
+  "secondVisual": {
+    "alt": "Anak panah menunjukkan 110 kanak-kanak berumur 0 hingga 4 tahun menjadi kumpulan berumur 5 hingga 9 tahun.",
+    "caption": "Anggaran ini mengandaikan semua kanak-kanak kekal di bandar selama lima tahun. Jumlah sebenar boleh berubah apabila keluarga berpindah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US Census Bureau"
+    },
+    {
+      "label": "Sumber 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Semak sama ada carta menggunakan bilangan atau peratusan. Gunakan kategori dalam carta sahaja tanpa bertanya tentang identiti peribadi."
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "title": "Cek bagian: Menjelaskan tempat",
-  "intro": "6 pertanyaan tentang Pelajaran 1–3. Tidak perlu terburu-buru. Kamu boleh melihat lagi pelajarannya dan mencoba lagi sesering yang kamu mau.",
+  "title": "Cek bagian: Peta dan keterampilan geografi",
+  "intro": "10 pertanyaan tentang Pelajaran 1–5. Tidak perlu terburu-buru. Kamu boleh melihat lagi pelajarannya dan mencoba lagi sesering yang kamu mau.",
   "questions": [
     {
       "question": "Apa fungsi legenda pada peta?",
@@ -41,11 +41,87 @@
       }
     },
     {
+      "question": "Titik berada di 4° selatan, 112° timur. Mana lintangnya?",
+      "options": [
+        {
+          "text": "4° selatan",
+          "feedback": "Benar. Lintang diukur ke utara atau selatan dari khatulistiwa."
+        },
+        {
+          "text": "112° timur",
+          "feedback": "Belum tepat. Lintang diukur ke utara atau selatan dari khatulistiwa. Lihat lagi Pelajaran 2."
+        },
+        {
+          "text": "4° timur",
+          "feedback": "Belum tepat. Lintang diukur ke utara atau selatan dari khatulistiwa. Lihat lagi Pelajaran 2."
+        }
+      ]
+    },
+    {
+      "question": "Kapal bergerak dari 6° selatan, 108° timur ke 2° selatan, 108° timur. Ke mana arahnya?",
+      "options": [
+        {
+          "text": "Selatan",
+          "feedback": "Belum tepat. Kedua titik di selatan khatulistiwa. Angka yang lebih kecil berarti lebih dekat ke utara. Lihat lagi Pelajaran 2."
+        },
+        {
+          "text": "Utara",
+          "feedback": "Benar. Kedua titik di selatan khatulistiwa. Angka yang lebih kecil berarti lebih dekat ke utara."
+        },
+        {
+          "text": "Timur",
+          "feedback": "Belum tepat. Kedua titik di selatan khatulistiwa. Angka yang lebih kecil berarti lebih dekat ke utara. Lihat lagi Pelajaran 2."
+        }
+      ]
+    },
+    {
+      "stimulus": {
+        "title": "Bukti untuk dibandingkan",
+        "items": [
+          "Skala garis — Satu batang mewakili 250 meter.",
+          "Garis lurus — A ke B lima batang.",
+          "Jalan kaki — Empat batang lalu tiga batang."
+        ]
+      },
+      "question": "Jalan sepanjang enam batang masing-masing 200 meter. Berapa panjangnya?",
+      "options": [
+        {
+          "text": "0,3 kilometer",
+          "feedback": "Belum tepat. Enam kali 200 sama dengan 1.200 meter. Bagi dengan 1.000. Lihat lagi Pelajaran 3."
+        },
+        {
+          "text": "12 kilometer",
+          "feedback": "Belum tepat. Enam kali 200 sama dengan 1.200 meter. Bagi dengan 1.000. Lihat lagi Pelajaran 3."
+        },
+        {
+          "text": "1,2 kilometer",
+          "feedback": "Benar. Enam kali 200 sama dengan 1.200 meter. Bagi dengan 1.000."
+        }
+      ]
+    },
+    {
+      "question": "Peta dan skalanya diperbesar dua kali. Jembatan semula tiga batang. Berapa sekarang?",
+      "options": [
+        {
+          "text": "Tiga batang",
+          "feedback": "Benar. Jembatan dan skala membesar dengan perbandingan sama."
+        },
+        {
+          "text": "Enam batang",
+          "feedback": "Belum tepat. Jembatan dan skala membesar dengan perbandingan sama. Lihat lagi Pelajaran 3."
+        },
+        {
+          "text": "Satu setengah batang",
+          "feedback": "Belum tepat. Jembatan dan skala membesar dengan perbandingan sama. Lihat lagi Pelajaran 3."
+        }
+      ]
+    },
+    {
       "question": "Apa itu kawasan?",
       "options": [
         {
           "text": "Negara mana pun yang punya pemerintahannya sendiri",
-          "feedback": "Belum tepat. Negara adalah wilayah politik. Kawasan dikelompokkan menurut ciri yang dipilih orang. Lihat lagi Pelajaran 2."
+          "feedback": "Belum tepat. Negara adalah wilayah politik. Kawasan dikelompokkan menurut ciri yang dipilih orang. Lihat lagi Pelajaran 4."
         },
         {
           "text": "Daerah yang dikelompokkan menurut ciri yang dipilih",
@@ -53,7 +129,7 @@
         },
         {
           "text": "Kelompok negara yang menandatangani perjanjian",
-          "feedback": "Belum tepat. Itu menggambarkan organisasi, seperti ASEAN. Kawasan dikelompokkan menurut ciri yang dipilih. Lihat lagi Pelajaran 2."
+          "feedback": "Belum tepat. Itu menggambarkan organisasi, seperti ASEAN. Kawasan dikelompokkan menurut ciri yang dipilih. Lihat lagi Pelajaran 4."
         }
       ]
     },
@@ -62,11 +138,11 @@
       "options": [
         {
           "text": "Pemerintah mana yang mengurus kota ini?",
-          "feedback": "Belum tepat. Peta perbatasan menunjukkan pemerintah mana yang bertanggung jawab. Peta daerah aliran sungai menunjukkan ke mana air mengalir. Lihat lagi Pelajaran 2."
+          "feedback": "Belum tepat. Peta perbatasan menunjukkan pemerintah mana yang bertanggung jawab. Peta daerah aliran sungai menunjukkan ke mana air mengalir. Lihat lagi Pelajaran 4."
         },
         {
           "text": "Di mana perbatasan negara-negara itu bertemu?",
-          "feedback": "Belum tepat. Itu pertanyaan untuk peta politik yang menunjukkan perbatasan. Lihat lagi Pelajaran 2."
+          "feedback": "Belum tepat. Itu pertanyaan untuk peta politik yang menunjukkan perbatasan. Lihat lagi Pelajaran 4."
         },
         {
           "text": "Tanah mana yang airnya mengalir ke sungai ini?",
@@ -83,11 +159,11 @@
         },
         {
           "text": "Mengambil kembali tanah dari negara tetangga",
-          "feedback": "Belum tepat. Reklamasi berarti membuat lahan dari air, bukan mengambil tanah dari pihak lain. Lihat lagi Pelajaran 3."
+          "feedback": "Belum tepat. Reklamasi berarti membuat lahan dari air, bukan mengambil tanah dari pihak lain. Lihat lagi Pelajaran 5."
         },
         {
           "text": "Menanam pohon di tanah yang gundul",
-          "feedback": "Belum tepat. Menanam pohon bukan reklamasi. Reklamasi membuat lahan di tempat yang dulu berupa air. Lihat lagi Pelajaran 3."
+          "feedback": "Belum tepat. Menanam pohon bukan reklamasi. Reklamasi membuat lahan di tempat yang dulu berupa air. Lihat lagi Pelajaran 5."
         }
       ]
     },
@@ -96,7 +172,7 @@
       "options": [
         {
           "text": "Mengapa setiap bagian pesisir berubah",
-          "feedback": "Belum tepat. Untuk tahu alasannya, kamu butuh catatan lain, seperti catatan proyek. Lihat lagi Pelajaran 3."
+          "feedback": "Belum tepat. Untuk tahu alasannya, kamu butuh catatan lain, seperti catatan proyek. Lihat lagi Pelajaran 5."
         },
         {
           "text": "Bahwa garis pantainya tampak berbeda",
@@ -104,14 +180,14 @@
         },
         {
           "text": "Perasaan setiap orang di sekitarnya",
-          "feedback": "Belum tepat. Citra satelit tidak bisa menunjukkan perasaan. Dibutuhkan jenis bukti lain. Lihat lagi Pelajaran 3."
+          "feedback": "Belum tepat. Citra satelit tidak bisa menunjukkan perasaan. Dibutuhkan jenis bukti lain. Lihat lagi Pelajaran 5."
         }
       ]
     }
   ],
   "results": {
-    "high": "Bagus sekali. Kamu tahu bagaimana peta, kawasan, dan citra membantu menjelaskan tempat.",
+    "high": "Bagus sekali. Coba jelaskan satu jawaban dengan bukti dari gambar.",
     "middle": "Kerja bagus. Kamu ingat banyak gagasan utama. Lihat lagi pelajaran mana pun yang ingin kamu periksa.",
-    "low": "Terima kasih sudah mencoba. Lihat lagi Pelajaran 1–3, lalu coba lagi kapan pun kamu mau."
+    "low": "Terima kasih sudah mencoba. Lihat lagi Pelajaran 1–5, lalu coba lagi kapan pun kamu mau."
   }
 }

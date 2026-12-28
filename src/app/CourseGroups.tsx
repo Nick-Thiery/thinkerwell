@@ -20,7 +20,7 @@ export function CourseDisciplineBadge({ discipline }: { discipline: CourseDiscip
 interface CourseGroupsProps<T> {
   courses: readonly T[];
   listClassName: string;
-  heading?: 'span' | 'h3';
+  heading?: 'span' | 'h2' | 'h3';
   children: (course: T) => ReactNode;
 }
 

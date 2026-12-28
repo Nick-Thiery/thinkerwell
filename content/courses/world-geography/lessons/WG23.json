@@ -1,0 +1,140 @@
+{
+  "id": "wg-field-08",
+  "oldId": null,
+  "number": 8,
+  "section": "plates-and-hazards",
+  "title": "One earthquake, different effects",
+  "essentialQuestion": "Why might two towns report different shaking from the same earthquake?",
+  "learningGoal": "Use magnitude, intensity and building evidence to compare the effects of shaking.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why might two towns report different shaking from the same earthquake?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "20 kilometres from the source, firm rock, moderate shaking."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "20 kilometres from the source, soft sediment, stronger shaking."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "45 kilometres from the source, firm rock, weaker shaking."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "One event on many instruments",
+        "text": "A fault is a break in rock along which the two sides have moved. When rocks suddenly slip along a fault, waves of energy travel out through Earth. Instruments at many stations can record the same earthquake. Scientists use those records to estimate its magnitude, a measure of the size of the event at its source. If more records arrive, the estimate may change. A station farther away often records weaker shaking than a station nearby. That does not give the earthquake a second magnitude. To describe the strength of shaking and its effects at a particular place, scientists use a different measure called intensity.",
+        "simpler": "Rocks can slip suddenly along a break called a fault. Waves spread out. Instruments in different towns record the same earthquake. Scientists use the records to work out its size at the source. This is its magnitude. They can improve the estimate with more records. Shaking can be stronger in one town than in another. The strength of shaking and its effects in one place help describe its intensity."
+      },
+      {
+        "heading": "Comparing three towns",
+        "text": "Consider three invented towns on an island. A and B lie equally far from the source. A stands on firm rock. B sits on a thick layer of soft sediment, loose material laid down by a river. Soft ground can increase some kinds of shaking. In this example B records stronger shaking than A. Town C, farther away on firm rock, records the weakest shaking. This pattern gives us a first explanation to test against observations from other sites. To explain damage, we need one more set of observations. Two buildings on the same street can respond differently because of their design, materials and condition. A map of damaged buildings alone cannot tell us how strongly the ground shook at each site.",
+        "simpler": "Imagine three towns. A and B are equally far from the source. A is on firm rock. B is on soft sediment. A river left this material behind. Soft ground can shake more strongly. Here B shakes more than A. C is farther away on rock. It shakes least. Buildings also matter. Two buildings on one street can have different designs. Even with the same shaking, one may have more damage."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "fault",
+        "definition": "A break in rock where the sides have moved.",
+        "example": "The fault runs through the valley."
+      },
+      {
+        "word": "magnitude",
+        "definition": "A measure of the size of an earthquake at its source.",
+        "example": "Several stations help estimate the magnitude."
+      },
+      {
+        "word": "intensity",
+        "definition": "A measure of shaking and its effects at a location.",
+        "example": "Towns can report different intensity levels."
+      },
+      {
+        "word": "sediment",
+        "definition": "Loose material such as sand or mud that can settle in layers.",
+        "example": "The river left sediment in the valley."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Compare A and B. Explain why distance alone cannot account for the difference and name another clue needed to study damage.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Both towns are 20 kilometres from the same source, yet B shakes more. Soft sediment under B could have increased the shaking. To compare damage I would also need to know whether buildings in the two towns had similar designs and materials. A map of the ground alone cannot tell me how well each building was made."
+  },
+  "speak": {
+    "partnerTask": "Describe why a map can give several intensity levels for one earthquake. Take turns explaining the evidence.",
+    "independentTask": "Describe why a map can give several intensity levels for one earthquake. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which two towns would you compare to investigate distance while keeping ground type similar?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 8."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Waves spread from one point below three towns. A and B lie equally far away. C is farther away.",
+    "src": "visuals/WG-23-A.svg",
+    "credit": null,
+    "alt": "Waves spread from one point below three towns. A and B lie equally far away. C is farther away.",
+    "caption": "The source is marked by a star. This simplified section shows distance from one earthquake."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Three example traces have the largest swings at B, smaller swings at A and the smallest at C.",
+    "src": "visuals/WG-23-B.svg",
+    "credit": null,
+    "alt": "Three example traces have the largest swings at B, smaller swings at A and the smallest at C.",
+    "caption": "These invented records share a scale. The lines compare ground motion at three sites."
+  },
+  "sources": [
+    {
+      "label": "USGS · Magnitude and intensity",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-earthquake-magnitude-and-earthquake-intensity-what-modified-mercalli"
+    },
+    {
+      "label": "USGS · Earthquake damage",
+      "url": "https://www.usgs.gov/faqs/what-magnitude-does-damage-begin-occur-earthquake"
+    }
+  ],
+  "sensitiveNotes": [
+    "Use only the supplied examples. No student needs to describe a personal experience of a disaster."
+  ],
+  "educatorNotes": [
+    "These are invented observations. Local ground is one possible explanation. The exercise does not predict damage to any building."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

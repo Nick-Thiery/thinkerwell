@@ -75,6 +75,7 @@ These are the approved titles and descriptions from the brief, in `en.json` unde
 |---|---|---|---|
 | `/` | Thinkerwell | Thinkerwell \| Free Social Studies Learning for Youth | Free social studies learning for youth across Southeast Asia, especially those facing barriers to education. Explore history, geography, culture and civic life. |
 | `/about` | Thinkerwell | About Thinkerwell \| Our Mission | Learn why Thinkerwell began and how its free digital platform makes social studies learning more accessible to youth facing barriers to education. |
+| `/courses` | (new, December 2026) | Courses \| Free Social Studies Lessons \| Thinkerwell | See every free Thinkerwell course: social studies foundations, history, geography, art and architecture, and AI and the digital world. |
 | `/course` | Thinkerwell | Exploring Our World \| Free Social Studies Course | Explore Thinkerwell's 24 free lessons in history, geography, culture and civic life. Learn independently or with an educator. |
 | `/educators` | Thinkerwell | For Educators \| Thinkerwell | Teach Thinkerwell's free social studies lessons with teacher guides, printable materials and flexible activities for shared devices. |
 | `/organisations` | Thinkerwell | For Organisations \| Thinkerwell | Use Thinkerwell's free social studies course and educator resources with your learners, on shared devices or in print. (October 2026; was "Learn how a pilot with Thinkerwell could…") |

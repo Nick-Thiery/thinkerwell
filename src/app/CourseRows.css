@@ -1,0 +1,79 @@
+/* Every course, one compact row each (CourseRows.tsx): the whole row is the link. */
+.tw-course-rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tw-course-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  min-block-size: var(--target-min);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.tw-course-row:hover {
+  border-color: var(--ink);
+  background: var(--lavender-wash);
+}
+
+.tw-course-row-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: var(--radius-pill);
+  background: var(--lemon-soft);
+}
+
+.tw-course-row-text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+
+.tw-course-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+}
+
+.tw-course-row-name {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.tw-course-row-description {
+  max-inline-size: 68ch;
+}
+
+.tw-course-row-count {
+  color: var(--ink-muted);
+}
+
+.tw-course-row-go {
+  flex: none;
+}
+
+[dir='rtl'] .tw-course-row-go {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 600px) {
+  .tw-course-row-description-wide {
+    display: none;
+  }
+}

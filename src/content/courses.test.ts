@@ -337,3 +337,57 @@ describe('visual sources for World Geography and World History', () => {
     }
   });
 });
+
+describe('World Geography', () => {
+  const dir = 'content/courses/world-geography';
+  const files = new Set(readdirSync(path.join(ROOT, dir, 'visuals')).map((name) => `visuals/${name}`));
+  const loaded = loadCourse('world-geography', read(dir, 'course.json'), readLessons(`${dir}/lessons`), {
+    pictures: files,
+    picturesRequired: true,
+  });
+  const checks = loadQuizzes(readLessons(`${dir}/quizzes`), loaded.lessons, 'world-geography');
+
+  it('retains all original saved-work keys and provides two visuals per lesson', () => {
+    const original = [
+      'wg-02-maps-scale-and-purpose',
+      'wg-03-regions-and-connections',
+      'wg-05-evidence-of-place-change',
+      'wg-06-rivers-deltas-and-people',
+      'wg-07-weather-climate-and-monsoons',
+      'wg-08-coasts-reefs-and-mangroves',
+      'wg-09-mountains-volcanoes-and-living-with-risk',
+      'wg-10-climate-change-and-coastal-adaptation',
+      'wg-11-where-people-live',
+      'wg-12-why-people-move',
+      'wg-13-how-cities-grow',
+      'wg-14-rural-urban-connections',
+      'wg-15-access-to-urban-services',
+      'wg-16-food-water-and-connections',
+      'wg-17-energy-and-place',
+      'wg-18-ports-and-global-connections',
+      'wg-19-landscapes-water-and-land-use',
+      'wg-20-explaining-connected-places',
+    ];
+    expect(loaded.lessons.map((l) => l.id)).toEqual(expect.arrayContaining(original));
+    expect(loaded.lessons).toHaveLength(60);
+    for (const lesson of loaded.lessons) {
+      expect(lesson.visual?.src).toBeTruthy();
+      expect(lesson.secondVisual?.src).toBeTruthy();
+      expect(lesson.secondVisual?.src).not.toBe(lesson.visual?.src);
+    }
+  });
+
+  it('has twelve five-lesson units, each testing every lesson twice', () => {
+    expect(loaded.sections.map((s) => s.lessons)).toEqual(
+      Array.from({ length: 12 }, (_, i) => Array.from({ length: 5 }, (_, j) => 5 * i + j + 1)),
+    );
+    expect(checks).toHaveLength(12);
+    for (const s of loaded.sections) {
+      const check = checks.find((q) => q.section === s.id)!;
+      expect(check.questions.map((q) => q.lesson)).toEqual(s.lessons.flatMap((n) => [n, n]));
+      if (['explaining-places', 'land-water-climate', 'population-movement-cities', 'resources-global-connections'].includes(s.id)) {
+        expect(check.questions.every((q) => q.id.startsWith(s.id + '-v2-'))).toBe(true);
+      }
+    }
+  });
+});

@@ -1,0 +1,112 @@
+{
+  "title": "Energi Bumi dan tindakan iklim",
+  "essentialQuestion": "Bagaimana dua perubahan mengurangi emisi?",
+  "learningGoal": "Hubungkan efek rumah kaca dan penggunaan listrik.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana dua perubahan mengurangi emisi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Awal",
+            "details": [
+              "100 kali 2 menghasilkan 200 satuan emisi."
+            ]
+          },
+          {
+            "caption": "Lampu hemat",
+            "details": [
+              "80 kali 2 menghasilkan 160."
+            ]
+          },
+          {
+            "caption": "Kedua perubahan",
+            "details": [
+              "80 kali 1 menghasilkan 80."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Energi yang keluar",
+        "text": "Sebagian sinar matahari dipantulkan sedangkan sisanya menghangatkan permukaan Bumi. Permukaan memancarkan radiasi inframerah yang sebagian diserap oleh gas rumah kaca seperti karbon dioksida. Gas memancarkan energi ke berbagai arah termasuk kembali ke bawah. Penambahan gas ini memperlambat pelepasan energi ke angkasa pada suhu yang sama sehingga Bumi menghangat.",
+        "simpler": "Matahari menghangatkan Bumi. Permukaan memancarkan radiasi inframerah. Karbon dioksida menyerap sebagian energi. Gas memancarkannya ke berbagai arah. Tambahan gas dapat meningkatkan suhu."
+      },
+      {
+        "heading": "Dua faktor",
+        "text": "Mitigasi mencakup pengurangan emisi gas rumah kaca dengan menghemat listrik atau memakai sumber yang menghasilkan lebih sedikit gas tiap satuan listrik. Kalikan penggunaan listrik sekolah dengan tingkat emisi per satuan. Lampu hemat mengubah faktor pertama dan pembangkit yang lebih bersih mengubah faktor kedua.",
+        "simpler": "Mitigasi membantu membatasi perubahan iklim. Lampu hemat mengurangi kebutuhan listrik. Sumber lebih bersih mengurangi emisi tiap satuan. Kedua cara dapat dipadukan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "radiasi inframerah",
+        "definition": "Energi tak terlihat yang dipancarkan permukaan hangat.",
+        "example": "Bumi memancarkan radiasi inframerah."
+      },
+      {
+        "word": "karbon dioksida",
+        "definition": "Gas rumah kaca yang juga dihasilkan pembakaran bahan bakar fosil.",
+        "example": "Karbon dioksida menyerap energi."
+      },
+      {
+        "word": "mitigasi",
+        "definition": "Upaya membatasi penyebab perubahan iklim.",
+        "example": "Penghematan mendukung mitigasi."
+      },
+      {
+        "word": "emisi",
+        "definition": "Pelepasan zat ke udara.",
+        "example": "Emisi berkurang."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan pengaruh tiap perubahan pada emisi harian sekolah.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Lampu mengurangi penggunaan listrik dari 100 menjadi 80 sehingga emisi turun dari 200 menjadi 160. Sumber baru mengurangi tingkat emisi dari 2 menjadi 1 sehingga total turun lagi menjadi 80."
+  },
+  "speak": {
+    "partnerTask": "Ikuti energi dari matahari ke tanah dan kembali ke angkasa. Jelaskan peran gas rumah kaca. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti energi dari matahari ke tanah dan kembali ke angkasa. Jelaskan peran gas rumah kaca. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa tagihan listrik saja belum menunjukkan sumber energi?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 56."
+  },
+  "visual": {
+    "alt": "Cahaya datang dan sebagian dipantulkan. Energi inframerah dapat keluar atau diserap dan dipancarkan lagi.",
+    "caption": "Panah lurus emas menunjukkan cahaya, panah bergelombang inframerah. Lebar tidak menunjukkan jumlah."
+  },
+  "secondVisual": {
+    "alt": "Batang turun dari 200 ke 160 lalu 80 sesuai 100 kali 2, 80 kali 2 dan 80 kali 1.",
+    "caption": "Lampu mengubah faktor pertama dan pembangkit faktor kedua dalam contoh rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NASA"
+    },
+    {
+      "label": "Sumber 2 · NASA"
+    },
+    {
+      "label": "Sumber 3 · IPCC"
+    }
+  ],
+  "educatorNotes": [
+    "Angka rekaan menunjukkan dua faktor berbeda."
+  ]
+}

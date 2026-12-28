@@ -1,0 +1,109 @@
+{
+  "title": "Mengukur jarak pada peta",
+  "essentialQuestion": "Mengapakah ada dua ukuran jarak bagi perjalanan yang sama?",
+  "learningGoal": "Gunakan skala lurus dan pilih jarak yang sesuai.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah ada dua ukuran jarak bagi perjalanan yang sama?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Skala lurus",
+            "details": [
+              "Satu bahagian mewakili 250 meter."
+            ]
+          },
+          {
+            "caption": "Garis lurus",
+            "details": [
+              "Dari A ke B ada lima bahagian."
+            ]
+          },
+          {
+            "caption": "Berjalan kaki",
+            "details": [
+              "Empat bahagian diikuti tiga bahagian."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dari peta ke lokasi sebenar",
+        "text": "Pada peta sekolah dan jeti feri, skala menghubungkan jarak di atas kertas dengan jarak sebenar di darat. Pada peta asal, satu sentimeter mewakili 250 meter. Maka empat sentimeter mewakili 1,000 meter atau satu kilometer. Untuk menggunakan skala lurus, tandakan kedua-dua hujungnya pada jalur kertas. Alihkan jalur itu sepanjang laluan yang hendak diukur.",
+        "simpler": "Skala menunjukkan jarak sebenar. Lihat skala lurus. Satu bahagian mewakili 250 meter. Empat bahagian mewakili satu kilometer. Salin tanda pada kertas."
+      },
+      {
+        "heading": "Mengikut laluan",
+        "text": "Garis lurus dari A ke B merentasi kawasan berpaya dan panjangnya lima bahagian skala, iaitu 1,250 meter. Pejalan kaki perlu mengelilingi kawasan itu. Laluan ini mempunyai dua bahagian yang masing-masing berukuran empat dan tiga bahagian skala. Jumlahnya tujuh bahagian atau 1,750 meter. Jika peta pada skrin dibesarkan, skala lurus turut membesar. Kita perlu membuat tanda baharu pada kertas walaupun jarak sebenar kekal sama.",
+        "simpler": "Jarak lurus ialah lima bahagian skala. Laluan berjalan kaki lebih panjang. Empat tambah tiga menjadi tujuh bahagian. Jaraknya 1,750 meter. Apabila peta dibesarkan, jarak sebenar kekal sama."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "skala",
+        "definition": "Hubungan antara jarak pada peta dengan jarak sebenar.",
+        "example": "Skala membantu kita mengukur jarak."
+      },
+      {
+        "word": "skala lurus",
+        "definition": "Garisan yang mewakili jarak tertentu.",
+        "example": "Salin panjang skala lurus."
+      },
+      {
+        "word": "kilometer",
+        "definition": "Unit panjang yang bersamaan dengan seribu meter.",
+        "example": "Jaraknya satu kilometer."
+      },
+      {
+        "word": "laluan",
+        "definition": "Jalan dari satu tempat ke tempat lain.",
+        "example": "Laluan itu berbelok."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jarak manakah yang akan kamu cetak dalam panduan berjalan kaki ke sekolah? Beri sebab dan satu perkara yang perlu disemak.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih 1,750 meter kerana laluan sepanjang tujuh bahagian mengelilingi kawasan berpaya. Saya akan menyemak sama ada laluan masih boleh digunakan selepas hujan lebat."
+  },
+  "speak": {
+    "partnerTask": "Terangkan cara mengukur laluan yang mempunyai dua selekoh dengan jalur kertas. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan cara mengukur laluan yang mempunyai dua selekoh dengan jalur kertas. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bilakah jarak lurus lebih berguna?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 3."
+  },
+  "visual": {
+    "alt": "Satu bahagian mewakili 250 meter. Empat bahagian berturutan mewakili 1,000 meter.",
+    "caption": "Ulang ukuran pendek untuk mengukur jarak yang lebih panjang."
+  },
+  "secondVisual": {
+    "alt": "A dan B dipisahkan oleh kawasan berpaya. Garis lurus berukuran lima bahagian. Laluan berbelok selepas empat bahagian dan bersambung tiga bahagian lagi.",
+    "caption": "Di bandar rekaan ini A ialah jeti feri dan B ialah sekolah. Satu bahagian mewakili 250 meter."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Pastikan murid menggunakan skala lurus yang turut membesar apabila peta dibesarkan."
+  ]
+}

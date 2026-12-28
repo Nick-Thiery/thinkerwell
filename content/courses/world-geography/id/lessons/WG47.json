@@ -1,0 +1,109 @@
+{
+  "title": "Perjalanan kota lebih cepat",
+  "essentialQuestion": "Bagian perjalanan mana yang sebaiknya dipersingkat?",
+  "learningGoal": "Bandingkan waktu dari rumah ke sekolah.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagian perjalanan mana yang sebaiknya dipersingkat?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Sekarang",
+            "details": [
+              "15 menit berjalan, 5 menunggu, 20 naik bus."
+            ]
+          },
+          {
+            "caption": "A",
+            "details": [
+              "5 berjalan, 5 menunggu, 20 naik bus."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "15 berjalan, 5 menunggu, 12 naik bus."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Menyeberangi kanal",
+        "text": "Rute terpendek pada peta belum tentu bisa dilewati karena kanal memisahkan rumah dari tempat bus berhenti. Penumpang berjalan 15 menit ke jembatan dan kembali ke seberang, menunggu 5 menit lalu naik bus 20 menit. Jembatan baru A mempersingkat waktu berjalan menjadi 5 menit.",
+        "simpler": "Kanal menghalangi rute langsung. Penumpang berjalan memutar. Jembatan baru mempersingkat jalan. Waktu menunggu tetap sama."
+      },
+      {
+        "heading": "Menentukan prioritas",
+        "text": "Jalur khusus B memberi prioritas kepada bus dan mengurangi waktu di kendaraan menjadi 12 menit. Transportasi berkelanjutan perlu mempertimbangkan kemudahan perjalanan bagi berbagai pengguna serta dampak lingkungan. Jembatan membantu warga dekat kanal sedangkan jalur khusus juga membantu penumpang yang naik kemudian.",
+        "simpler": "Jalur B memberi prioritas kepada bus. Perjalanan bus menjadi 12 menit. Transportasi berkelanjutan memperhatikan warga dan lingkungan. Hitung semua penumpang."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "rute",
+        "definition": "Jalur menuju tujuan.",
+        "example": "Rute melintasi kanal."
+      },
+      {
+        "word": "penumpang",
+        "definition": "Orang yang naik kendaraan.",
+        "example": "Penumpang menunggu bus."
+      },
+      {
+        "word": "prioritas",
+        "definition": "Hal yang didahulukan.",
+        "example": "Bus mendapat prioritas."
+      },
+      {
+        "word": "transportasi berkelanjutan",
+        "definition": "Perjalanan yang memenuhi kebutuhan dan menjaga lingkungan dalam jangka panjang.",
+        "example": "Berjalan mendukung transportasi berkelanjutan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih rencana pertama dengan membandingkan waktu, penerima manfaat dan satu fakta yang bisa mengubah pilihan.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih jembatan karena perjalanan warga seberang kanal turun dari 40 menjadi 30 menit. Jalur bus menghasilkan 32 menit. Jika banyak penumpang naik kemudian, jalur bus mungkin lebih bermanfaat."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan tiga tahap dan bagian yang berubah pada tiap rencana. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan tiga tahap dan bagian yang berubah pada tiap rencana. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa manfaat menghitung penumpang?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 40."
+  },
+  "visual": {
+    "alt": "Kanal memisahkan rumah dan tempat bus. Garis putus-putus A melintasi langsung.",
+    "caption": "A menambah jembatan pejalan kaki. B mengubah lalu lintas bus."
+  },
+  "secondVisual": {
+    "alt": "Batang menunjukkan 15, 5, 20 saat ini, 5, 5, 20 untuk A dan 15, 5, 12 untuk B.",
+    "caption": "Baca dari kiri sebagai berjalan, menunggu dan naik bus dalam menit."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · LTA"
+    },
+    {
+      "label": "Sumber 2 · LTA"
+    }
+  ],
+  "educatorNotes": [
+    "Bandingkan waktu seluruh perjalanan."
+  ]
+}

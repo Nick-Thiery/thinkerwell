@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-60",
+  "oldId": null,
+  "number": 60,
+  "section": "climate-and-planning",
+  "title": "A clinic for two villages",
+  "essentialQuestion": "Where would you build a clinic if the fastest route sometimes floods?",
+  "learningGoal": "Use a flood map and a travel survey to recommend a site, acknowledge a trade-off and identify missing evidence.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Where would you build a clinic if the fastest route sometimes floods?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Village 1",
+            "details": [
+              "600 residents. A takes 10 minutes and B takes 20."
+            ]
+          },
+          {
+            "caption": "Village 2",
+            "details": [
+              "400 residents. A takes 15 minutes and B takes 12."
+            ]
+          },
+          {
+            "caption": "Flood map",
+            "details": [
+              "A is inside the past flood area. B lies outside it."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Read the map before the table",
+        "text": "A fictional district has money for one clinic. A river runs along the valley floor between two villages. A shaded band on the map shows where water reached during one recorded flood. Site A lies near the river inside the band. Site B is on higher land outside it. The band records a past event. It cannot tell the council when the next flood will happen or where the water will stop. A building on higher land may still be hard to reach if the road to it crosses low ground. Follow each route from the village to the proposed entrance before judging the site. People who depend on different routes might judge the same places differently.",
+        "simpler": "Imagine two villages need a clinic. A map shows where water reached in one flood. Site A lies inside that area. Site B is higher up and outside it. A future flood may reach different places. Look at the roads too. Even if a clinic stays dry, water on the road could stop people from reaching it. Follow the route from each village. People may have different views of the same site."
+      },
+      {
+        "heading": "Whose trip gets longer?",
+        "text": "A survey estimates travel times on dry days. From village 1, with 600 residents, a trip takes ten minutes to A and twenty to B. From village 2, with 400 residents, it takes fifteen minutes to A and twelve to B. Choosing B would add ten minutes for each traveller from the larger village and save three for each from the smaller one. Residents may value a reliable route during heavy rain more than a short trip on a dry day. The council has no travel times during floods and no estimate of the cost of raising a road. A useful recommendation states which priority guided the choice and what evidence could change it.",
+        "simpler": "The survey covers dry days. Village 1 has 600 people. They take ten minutes to reach A and twenty to reach B. Village 2 has 400 people. They take fifteen minutes to A and twelve to B. B adds ten minutes for village 1. It saves three for village 2. Nobody has measured trips during floods. Make a recommendation. Say what you would check next."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "flood",
+        "definition": "Water covering land that is usually dry.",
+        "example": "The map shows the reach of one flood."
+      },
+      {
+        "word": "route",
+        "definition": "The path used for a journey.",
+        "example": "A route to high ground can cross a valley."
+      },
+      {
+        "word": "survey",
+        "definition": "A planned collection of information.",
+        "example": "The survey gives times on dry days."
+      },
+      {
+        "word": "recommendation",
+        "definition": "A proposed decision supported by reasons.",
+        "example": "The council wants a recommendation for one site."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Recommend A or B. Cite one map feature and travel figures from both villages. Explain who gives something up and name evidence that could change your decision.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would choose B because it lies outside the recorded flood area. Village 2 saves three minutes, from fifteen to twelve. The 600 residents in village 1 face twenty minutes instead of ten. I would check whether their road stays open in heavy rain. If it closes often, I would reconsider."
+  },
+  "speak": {
+    "partnerTask": "Present the strongest case for the site you did not choose. Respond with one piece of evidence from the map or survey. Take turns explaining the evidence.",
+    "independentTask": "Present the strongest case for the site you did not choose. Respond with one piece of evidence from the map or survey. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you measure on a wet day before advising the council?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 60."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Two villages stand on opposite sides of a river. A is inside the shaded flood band. B is above the band. A road from village 1 to B crosses the river.",
+    "src": "visuals/WG-60-A.svg",
+    "credit": null,
+    "alt": "Two villages stand on opposite sides of a river. A is inside the shaded flood band. B is above the band. A road from village 1 to B crosses the river.",
+    "caption": "The shading shows a single past flood in a fictional valley. Trace the roads from 1 and 2 to each site."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Dry travel times in minutes from village 1 are 10 to A and 20 to B. From village 2 they are 15 to A and 12 to B.",
+    "src": "visuals/WG-60-B.svg",
+    "credit": null,
+    "alt": "Dry travel times in minutes from village 1 are 10 to A and 20 to B. From village 2 they are 15 to A and 12 to B.",
+    "caption": "The first pair of bars represents 600 residents and the second 400. Bar length shows minutes, not population."
+  },
+  "sources": [
+    {
+      "label": "WHO · Measuring geographical access to health care",
+      "url": "https://www.who.int/tools/accessmod-geographic-access-to-health-care"
+    },
+    {
+      "label": "WHO · Climate-resilient health care facilities",
+      "url": "https://www.who.int/publications/i/item/9789240012226"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Accept either site with evidence, a trade-off and a limitation. Treat past inundation as evidence of exposure. Avoid declaring any site safe from future floods."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

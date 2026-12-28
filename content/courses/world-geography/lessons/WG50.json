@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-46",
+  "oldId": null,
+  "number": 46,
+  "section": "development-and-inequality",
+  "title": "What can output per person tell us?",
+  "essentialQuestion": "Can a smaller economy produce more per person?",
+  "learningGoal": "Calculate output per person and distinguish it from a household's income.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Can a smaller economy produce more per person?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Island A",
+            "details": [
+              "12 million coins and 6,000 people."
+            ]
+          },
+          {
+            "caption": "Island B",
+            "details": [
+              "9 million coins and 3,000 people."
+            ]
+          },
+          {
+            "caption": "Comparison",
+            "details": [
+              "Use one year, the same currency and similar prices."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Counting a bowl of noodles",
+        "text": "A farmer sells rice to a noodle maker. A stall buys the noodles, cooks them and sells a bowl to a customer. Adding the full price at each sale would count the rice several times. Economists can count the value of the final bowl instead. Another way is to add just the extra value created at each stage. The two methods give the same result in this simple example. Gross domestic product, or GDP, measures the value of final goods and services produced within a territory over a period such as a year. That includes services like carrying passengers as well as goods we can hold. Economists can then compare the resulting total with the number of people who live there.",
+        "simpler": "A farmer sells rice. A noodle maker turns the rice into noodles. A stall cooks the noodles and sells a bowl. The price of the bowl already includes the rice. Counting the rice again would be a mistake. GDP measures the value of the final goods and services a place produces over a period of time. A bus ride also counts."
+      },
+      {
+        "heading": "Comparing two islands",
+        "text": "Imagine that island A produces output worth 12 million coins in one year. Its population is 6,000. Island B produces 9 million coins for a population of 3,000. Both use the same currency and have similar prices. To compare output per person, divide each total by the population of that island. A produces 2,000 coins per person. B produces 3,000. The larger economy has the smaller figure per person. The phrase per capita means per person. A higher GDP per capita does not tell us how the money reaches households. We would need information about wages, profits and who receives them to understand how people share the gains.",
+        "simpler": "Two imaginary islands use the same kind of coin. Island A produces goods and services worth 12 million coins. It has 6,000 people. Divide 12 million by 6,000 to get 2,000 coins per person. Island B has 9 million coins of output and 3,000 people. That is 3,000 per person. B produces less in total but more per person. Per capita means per person. A family may earn much less than this average. We would have to ask families what they earn."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "final goods",
+        "definition": "Products bought for use rather than for making other goods for sale.",
+        "example": "Bowls of noodles sold to diners are final goods."
+      },
+      {
+        "word": "services",
+        "definition": "Work done for other people or organisations.",
+        "example": "Bus companies provide transport services."
+      },
+      {
+        "word": "output",
+        "definition": "The goods and services produced in a period.",
+        "example": "The islands compare a year of output."
+      },
+      {
+        "word": "per capita",
+        "definition": "For each person on average.",
+        "example": "Output per capita rises if output grows while population stays the same."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Show how island B can produce less in total but more per person. Explain one limit of the comparison.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A produces 12 million coins of output, against 9 million on B. Dividing by each population gives 2,000 per person on A and 3,000 on B. A has twice as many people. The averages cannot tell us how much a particular worker earns. For that I would need evidence about how the income is shared among people on each island."
+  },
+  "speak": {
+    "partnerTask": "Explain how you could count the value of one bowl without counting the rice twice. Take turns explaining the evidence.",
+    "independentTask": "Explain how you could count the value of one bowl without counting the rice twice. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which household information would help you interpret output per person?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 46."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Rice worth one coin becomes noodles worth three and a cooked bowl worth five. The extra values are one, two and two.",
+    "src": "visuals/WG-50-A.svg",
+    "credit": null,
+    "alt": "Rice worth one coin becomes noodles worth three and a cooked bowl worth five. The extra values are one, two and two.",
+    "caption": "In this made-up example, adding the extra value at each stage gives the final five coins."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Island A leads B by 12 to 9 in millions of coins. B leads A by 3,000 to 2,000 coins per person.",
+    "src": "visuals/WG-50-B.svg",
+    "credit": null,
+    "alt": "Island A leads B by 12 to 9 in millions of coins. B leads A by 3,000 to 2,000 coins per person.",
+    "caption": "Compare A and B within each pair of bars. The left pair shows total output in millions. The right pair shows output per person."
+  },
+  "sources": [
+    {
+      "label": "IMF · Gross domestic product",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-gdp"
+    },
+    {
+      "label": "World Bank · GDP per capita",
+      "url": "https://databank.worldbank.org/metadataglossary/sustainable-development-goals-%28sdgs%29/series/NY.GDP.PCAP.KD"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use fictional coins to focus on division. Comparing countries with different prices or years requires further adjustments."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

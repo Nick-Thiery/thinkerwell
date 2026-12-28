@@ -116,13 +116,12 @@ export function LessonRow({
               {time}
             </span>
           ) : null}
-          {isQuiz ? null : (
+          {/* Only what has been started is labelled: "Not started" on every row of a 60-lesson course said nothing. */}
+          {isQuiz || status === 'not-started' ? null : (
             <span className={cx('tw-row-status', `tw-row-status-${status}`)}>
               {status === 'completed'
                 ? t('ds.course.lessonRow.badge.completed')
-                : status === 'in-progress'
-                  ? t('ds.course.lessonRow.badge.inProgress', { count: doneStages.length, total: stages.length })
-                  : t('ds.course.lessonRow.badge.notStarted')}
+                : t('ds.course.lessonRow.badge.inProgress', { count: doneStages.length, total: stages.length })}
             </span>
           )}
           {meta ? <span>{meta}</span> : null}

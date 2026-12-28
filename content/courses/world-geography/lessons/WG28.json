@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-15",
+  "oldId": null,
+  "number": 15,
+  "section": "rivers-and-coasts",
+  "title": "Reading a valley on a contour map",
+  "essentialQuestion": "Which site should a town investigate for a new library?",
+  "learningGoal": "Use the height and spacing of contours with a flood map to compare building sites.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Which site should a town investigate for a new library?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Plot A",
+            "details": [
+              "Between 10 and 15 metres above sea level."
+            ]
+          },
+          {
+            "caption": "Plot B",
+            "details": [
+              "Between 20 and 25 metres above sea level."
+            ]
+          },
+          {
+            "caption": "Flood model",
+            "details": [
+              "The water reaches only one plot in this example."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Finding height on a flat page",
+        "text": "Imagine a town beside a river in a broad valley. People want a library close to the school. They have found two plots, A and B. The first map shows the elevation of the land, or its height above sea level. Each brown contour joins points at the same height. The labels rise from 10 to 15 to 20 metres. This difference of 5 metres between neighbouring lines is the contour interval. Point A lies between the 10 and 15 metre lines. We can give a range for its height even though we cannot give an exact value. Point B lies between the 20 and 25 metre lines. Where the lines crowd together, the slope is steeper. A short walk across them means a bigger climb than a walk of the same length on gentler ground.",
+        "simpler": "A town wants a library near its school. It has two places to choose from, A and B. The brown lines show elevation, or height above sea level. Each contour joins places at the same height. Follow the numbers. Each step from one line to the next adds 5 metres as you go uphill. A is between 10 and 15 metres high. B is between 20 and 25 metres high. Close lines show a steep slope."
+      },
+      {
+        "heading": "Adding a second layer",
+        "text": "The second map shows the same valley during one modelled flood. The shaded area reaches A on the floodplain, the low ground that the river can cover when it rises. B stays above the water in this model. A road still has to reach the library. A route up a steep slope could make the trip difficult for some visitors. Planners would also check other flood levels, drainage and the cost of access. The outline of a modelled flood depends on assumptions about rainfall, river flow and the shape of the surrounding landscape. A larger flood could reach farther.",
+        "simpler": "The next map shows where water might go in one flood. A sits on the floodplain beside the river. Water reaches A. B stays dry in this example. The town must also plan a road to the library. A steep road can be hard to use. The town needs to check how people would reach the library. A bigger flood could cover more land. Rain can also collect on the road."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "elevation",
+        "definition": "Height above a chosen level, often sea level.",
+        "example": "The hill has an elevation of 25 metres."
+      },
+      {
+        "word": "contour",
+        "definition": "A line joining places of equal height on a map.",
+        "example": "The 10 metre contour curves along the river."
+      },
+      {
+        "word": "slope",
+        "definition": "How steeply the land rises or falls.",
+        "example": "Close contours mark a steep slope."
+      },
+      {
+        "word": "floodplain",
+        "definition": "Low ground beside a river that can flood.",
+        "example": "The river spread over the floodplain."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Which plot would you study first? Use evidence from both maps. Describe one more check that could change your choice.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would study B first. Its elevation is above 20 metres and the model puts it outside the flooded area. I would look for a route that avoids the steepest ground. If the only road floods, people may be unable to reach the library even when the building stays dry. I would also check the proposed route with people who use wheelchairs."
+  },
+  "speak": {
+    "partnerTask": "Explain how a walker could tell which part of a hill is steepest. Take turns explaining the evidence.",
+    "independentTask": "Explain how a walker could tell which part of a hill is steepest. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you want to know before trusting a flood map for a new building?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 15."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A river bends along the left of a contour map. A lies between 10 and 15 metres and B between 20 and 25 metres.",
+    "src": "visuals/WG-28-A.svg",
+    "credit": null,
+    "alt": "A river bends along the left of a contour map. A lies between 10 and 15 metres and B between 20 and 25 metres.",
+    "caption": "In this invented valley, each brown line follows land at one height. The contour interval is 5 metres."
+  },
+  "secondVisual": {
+    "type": "map",
+    "description": "Blue shading spreads from the river across A but stops before B on a second map of the valley.",
+    "src": "visuals/WG-28-B.svg",
+    "credit": null,
+    "alt": "Blue shading spreads from the river across A but stops before B on a second map of the valley.",
+    "caption": "The pale blue area shows the reach of one modelled flood. Compare the two plots with the first map."
+  },
+  "sources": [
+    {
+      "label": "USGS · Topographic map symbols",
+      "url": "https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf"
+    },
+    {
+      "label": "USGS · Flood inundation mapping",
+      "url": "https://www.usgs.gov/mission-areas/water-resources/science/flood-inundation-mapping-fim-program"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Accept either site with a reasoned plan for checking risk. Treat the maps as a fictional exercise, separate from local flood advice."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

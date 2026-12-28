@@ -5,7 +5,7 @@ import { uiText } from './uiText';
 
 // Justin's course layout and resource organisation brief (10 November 2026): the
 // course overviews (seven including East Asian History) share Exploring Our World's layout, the Teacher guides and Credits
-// pages list all 254 lessons by course, and the learner Home shows one progress over
+// pages list all 296 lessons by course, and the learner Home shows one progress over
 // every course. Runs at all three sizes.
 
 test.describe.configure({ timeout: 60_000 });
@@ -15,7 +15,7 @@ const COURSES = [
   { id: 'digital-world', path: '/course/digital-world', title: 'Digital World', section: 'who-builds-ai', lessons: 17 },
   { id: 'southeast-asia-through-time', path: '/course/southeast-asia-through-time', title: 'Southeast Asian History', section: 'trade-and-power', lessons: 60 },
   { id: 'art-architecture-society', path: '/course/art-architecture-society', title: 'Art, Architecture and Society', section: 'buildings-belief-places', lessons: 20 },
-  { id: 'world-geography', path: '/course/world-geography', title: 'World Geography: People and Places', section: 'land-water-climate', lessons: 18 },
+  { id: 'world-geography', path: '/course/world-geography', title: 'World Geography: People and Places', section: 'land-water-climate', lessons: 60 },
   { id: 'world-history', path: '/course/world-history', title: 'World History', section: 'empires-and-frontiers', lessons: 60 },
   { id: 'east-asian-history', path: '/course/east-asian-history', title: 'East Asian History', section: 'tang-silla-heian', lessons: 55 },
 ];
@@ -97,13 +97,13 @@ test.describe('course switcher at 320px', { tag: '@own-size' }, () => {
 });
 
 test.describe('Teacher guides and Credits list every course', () => {
-  test('/educators/guides has a teacher guide and a print link for each of the 254 lessons, and answer keys only where checks exist', async ({ page }) => {
+  test('/educators/guides has a teacher guide and a print link for each of the 296 lessons, and answer keys only where checks exist', async ({ page }) => {
     await page.goto('/educators/guides');
     await expect(page.getByRole('heading', { level: 2, name: 'Art, Architecture and Society' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2 })).toHaveText(COURSES.map((course) => course.title));
-    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(254);
-    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(254);
-    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(51);
+    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(296);
+    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(296);
+    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(59);
     for (const course of COURSES.slice(1)) {
       await expect(page.locator(`a[href="/course/${course.id}/print"]`)).toHaveCount(1);
     }
@@ -113,7 +113,8 @@ test.describe('Teacher guides and Credits list every course', () => {
   test('an old course-page #teacher-guides link goes to that course on the guides page', async ({ page }) => {
     await page.goto('/course/digital-world#teacher-guides');
     await expect(page).toHaveURL(/\/educators\/guides#digital-world$/);
-    await expect(page.getByRole('heading', { level: 2, name: 'Digital World' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 2, name: 'Digital World' })).toBeInViewport();
+    await expect(page.locator('details#digital-world')).toHaveAttribute('open');
   });
 
   test('/credits groups sources, videos and pictures by course and keeps its anchors', async ({ page }) => {
@@ -160,17 +161,17 @@ async function seed(page: Page, learnerId: string, lessonId: string, record: { s
 }
 
 test.describe('the learner Home counts every course', () => {
-  test('a new learner sees 0 of 254, seven course rows grouped by field, and "Choose a course" moves to the list', async ({ page }) => {
+  test('a new learner sees the first lesson, seven course rows grouped by field, and "Choose a course" moves to the list', async ({ page }) => {
     const errors = watchErrors(page);
     await page.goto('/');
     await addLearnerViaUi(page, 'Amina');
     await page.goto('/');
     await expect(page.getByRole('heading', { level: 1, name: 'Hi Amina' })).toBeVisible();
-    await expect(page.getByText('0 of 254 lessons completed')).toBeVisible();
-    await expect(page.getByRole('progressbar', { name: 'Your progress' })).toHaveAttribute('aria-valuemax', '254');
+    await expect(page.getByRole('link', { name: /Start lesson/ })).toHaveAttribute('href', '/lesson/finding-out-about-the-past/read');
+    await expect(page.getByRole('progressbar')).toHaveCount(0); // nothing done yet
     await expect(page.getByRole('navigation', { name: 'Courses' })).toHaveCount(0); // no duplicate course pills
     const catalog = page.getByRole('region', { name: 'Your courses' });
-    await expect(catalog.getByRole('link', { name: /^Open / })).toHaveCount(7);
+    await expect(catalog.getByRole('link')).toHaveCount(7);
     await expect(catalog.getByRole('list', { name: 'History' }).getByRole('link')).toHaveCount(3);
     await expect(page.getByText('Nothing saved yet. Your writing and reflections show up here once you start.')).toBeVisible();
     await page.getByRole('button', { name: 'Choose a course' }).click();
@@ -197,9 +198,10 @@ test.describe('the learner Home counts every course', () => {
     await seed(page, db.id, 'dw-what-ai-is', { stagesDone: ['read', 'write', 'speak', 'reflect'], currentStage: 'reflect', completed: true });
     await seed(page, db.id, 'dw-how-ai-learns', { stagesDone: ['read'], currentStage: 'write' });
     await page.goto('/');
-    await expect(page.getByText('1 of 254 lessons completed')).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Your progress' })).toContainText('Digital World');
+    await expect(page.getByText('1 of 17 lessons completed')).toBeVisible();
     await expect(page.getByText('Resume here')).toBeVisible();
     await expect(page.getByRole('link', { name: /Resume lesson/ })).toHaveAttribute('href', '/lesson/dw-how-ai-learns/write');
-    await expect(page.getByText('1 of 17 lessons')).toBeVisible();
+    await expect(page.getByRole('region', { name: 'Your courses' }).getByText('1 of 17 lessons')).toBeVisible();
   });
 });

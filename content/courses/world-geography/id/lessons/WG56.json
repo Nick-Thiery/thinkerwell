@@ -1,0 +1,108 @@
+{
+  "title": "Perjalanan kemeja katun",
+  "essentialQuestion": "Bagaimana menelusuri asal barang?",
+  "learningGoal": "Hubungkan catatan perdagangan dan produksi.",
+  "evidence": {
+    "question": "Bagaimana menelusuri asal barang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Perdagangan",
+            "details": [
+              "Vietnam mengimpor kain tenun kapas dari Cina pada 2023."
+            ]
+          },
+          {
+            "caption": "Pengiriman rekaan",
+            "details": [
+              "Kelompok 27 diterima."
+            ]
+          },
+          {
+            "caption": "Pemotongan rekaan",
+            "details": [
+              "Kain 27 untuk pesanan 84."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dari kapas ke kain",
+        "text": "Kapas dipintal menjadi benang lalu ditenun menjadi kain sebelum dipotong dan dijahit. Setiap tahap rantai pasok dapat berlangsung di lokasi berbeda. Catatan impor menunjukkan bahwa Vietnam menerima kain tenun kapas dari Cina pada 2023 tetapi tidak menunjukkan asal setiap kemeja di toko.",
+        "simpler": "Kapas menjadi benang. Benang menjadi kain. Penjahit membuat kemeja. Tahap ini membentuk rantai pasok. Impor berarti barang masuk dari luar negeri."
+      },
+      {
+        "heading": "Memeriksa nomor",
+        "text": "Dalam contoh rekaan pabrik menerima kelompok kain dengan kode 27. Catatan pemotongan menunjukkan penggunaan kain kelompok 27 untuk pesanan 84. Nomor yang cocok menghubungkan dua catatan tetapi masih dibutuhkan bukti dari pemasok untuk mengetahui asal serat kapas.",
+        "simpler": "Kelompok kain berkode 27 tiba. Pekerja memotongnya untuk pesanan 84. Nomor cocok. Asal kapas belum diketahui."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "benang",
+        "definition": "Serat panjang hasil pemintalan.",
+        "example": "Benang ditenun."
+      },
+      {
+        "word": "rantai pasok",
+        "definition": "Tahap penyediaan barang hingga pembeli.",
+        "example": "Toko bagian dari rantai pasok."
+      },
+      {
+        "word": "impor",
+        "definition": "Barang atau jasa dari luar negeri.",
+        "example": "Kain termasuk impor."
+      },
+      {
+        "word": "kelompok",
+        "definition": "Sejumlah barang dengan satu kode pelacakan.",
+        "example": "Kelompok 27 berisi kain."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apa yang dibuktikan catatan nasional dan bagaimana menelusuri pesanan 84?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Catatan nasional menunjukkan perdagangan kain dari Cina ke Vietnam. Catatan penerimaan menunjukkan kelompok 27 dan pemotongan menghubungkannya dengan pesanan 84. Asal kelompok 27 masih perlu diperiksa."
+  },
+  "speak": {
+    "partnerTask": "Telusuri kemeja dari toko ke kebun dan sebutkan bukti tiap tahap. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Telusuri kemeja dari toko ke kebun dan sebutkan bukti tiap tahap. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang belum diketahui dari label saja?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 52."
+  },
+  "visual": {
+    "alt": "Kapas menuju gulungan benang, kain tenun dan kemeja.",
+    "caption": "Penanaman, pemintalan, penenunan dan penjahitan bisa terpisah."
+  },
+  "secondVisual": {
+    "alt": "Pengiriman 27 terhubung dengan pemotongan 27 dan 84 lalu label 84.",
+    "caption": "Nomor menghubungkan catatan rekaan. Kebun kapas belum diketahui."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank WITS"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan catatan nasional dari contoh pabrik rekaan."
+  ]
+}

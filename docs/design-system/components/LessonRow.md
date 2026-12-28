@@ -6,3 +6,5 @@ Props: `number`, `title`, `question`, `time`, `status` not-started | in-progress
 
 - Every lesson row is a link. Nothing is locked.
 - Completed lessons show a check in the number disc and say "Review".
+
+A lesson not started has no status badge (27 December 2026): only "In progress" and "Done" are shown. Its accessible name still says "Not started".

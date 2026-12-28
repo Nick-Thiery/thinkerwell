@@ -1,0 +1,109 @@
+{
+  "title": "Hujan di pegunungan",
+  "essentialQuestion": "Mengapa satu lereng lebih basah?",
+  "learningGoal": "Gunakan arah angin dan dua pengukur hujan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa satu lereng lebih basah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Angin",
+            "details": [
+              "Dari barat ke timur."
+            ]
+          },
+          {
+            "caption": "Barat",
+            "details": [
+              "180 milimeter."
+            ]
+          },
+          {
+            "caption": "Timur",
+            "details": [
+              "60 milimeter."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Udara naik",
+        "text": "Relief pulau memaksa udara lembap dari barat naik di lereng hadap angin. Udara mengembang dan mendingin sehingga uap mengembun dan sebagian air turun sebagai hujan. Dalam contoh satu bulan pengukur di barat mencatat 180 milimeter hujan.",
+        "simpler": "Relief adalah bentuk permukaan tanah. Udara naik di lereng hadap angin. Udara mendingin. Hujan turun di barat."
+      },
+      {
+        "heading": "Udara turun",
+        "text": "Di lereng belakang angin udara yang turun menghangat sehingga awan lebih sulit terbentuk. Daerah kering ini disebut bayangan hujan. Pengukur timur mencatat 60 milimeter atau sepertiga curah hujan barat. Arah angin dapat berubah sehingga data satu bulan belum mewakili sepanjang tahun.",
+        "simpler": "Udara turun di lereng belakang angin. Udara menghangat. Awan lebih jarang. Daerah ini bisa menjadi bayangan hujan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "relief",
+        "definition": "Perbedaan tinggi permukaan bumi.",
+        "example": "Relief memengaruhi angin."
+      },
+      {
+        "word": "hadap angin",
+        "definition": "Sisi yang menerima angin datang.",
+        "example": "Lereng hadap angin basah."
+      },
+      {
+        "word": "belakang angin",
+        "definition": "Sisi terlindung dari angin datang.",
+        "example": "Udara turun di sisi belakang angin."
+      },
+      {
+        "word": "bayangan hujan",
+        "definition": "Daerah lebih kering di balik gunung.",
+        "example": "Lembah berada di bayangan hujan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Gunakan kedua angka untuk menjelaskan peran pegunungan.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Barat menerima 180 milimeter dan timur 60. Selisihnya 120. Udara naik dan mendingin di barat sehingga hujan turun. Udara turun dan menghangat di timur sehingga terbentuk bayangan hujan."
+  },
+  "speak": {
+    "partnerTask": "Ikuti udara bila angin datang dari timur. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti udara bila angin datang dari timur. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa satu bulan belum mewakili pulau ini?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 18."
+  },
+  "visual": {
+    "alt": "Panah naik di lereng hijau berawan dan turun di lereng kering sebelah kanan.",
+    "caption": "Udara naik di sisi hadap angin. Sisi lain bisa mengalami bayangan hujan."
+  },
+  "secondVisual": {
+    "alt": "A di barat mencatat 180 milimeter dan B di timur 60.",
+    "caption": "Skala sama. Dalam contoh ini hujan A tiga kali hujan B."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Weather Service"
+    },
+    {
+      "label": "Sumber 2 · NASA"
+    }
+  ],
+  "educatorNotes": [
+    "Periksa arah asal angin dahulu."
+  ]
+}

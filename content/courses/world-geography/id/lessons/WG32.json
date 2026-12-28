@@ -1,0 +1,112 @@
+{
+  "title": "Perkembangan siklon tropis",
+  "essentialQuestion": "Mengapa peta lintasan belum cukup?",
+  "learningGoal": "Hubungkan panas laut dengan dampak badai.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa peta lintasan belum cukup?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Laut melebihi pasang perkiraan."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Hujan lebat di pedalaman."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Air sungai hilir naik kemudian."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Panas dari laut",
+        "text": "Siklon tropis adalah badai dengan angin berputar mengelilingi pusat tekanan rendah. Penguapan dari laut hangat memasok uap air yang melepaskan panas saat mengembun menjadi awan. Panas ini membantu udara naik. Rotasi Bumi membelokkan angin, tetapi efek ini lemah dekat khatulistiwa sehingga badai jarang terbentuk di sana.",
+        "simpler": "Siklon tropis adalah badai berputar. Penguapan membawa uap air dari laut. Udara naik dan mendingin. Tetes air terbentuk. Panas dilepaskan."
+      },
+      {
+        "heading": "Melampaui garis",
+        "text": "Lintasan menghubungkan posisi pusat badai dari waktu ke waktu. Hujan jauh dari garis itu dapat menaikkan air sungai di hilir. Angin yang mendorong air laut ke daratan menimbulkan lonjakan badai di atas pasang yang diperkirakan. Topan di Filipina bisa melemah di darat tetapi hujan masih dapat berlanjut.",
+        "simpler": "Lintasan menunjukkan pusat badai. Hujan bisa jauh dari garis. Angin mendorong air ke pantai. Kenaikan ini disebut lonjakan badai. Sungai juga dapat meluap."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "siklon tropis",
+        "definition": "Badai berputar bertekanan rendah.",
+        "example": "Siklon tropis tumbuh di laut hangat."
+      },
+      {
+        "word": "penguapan",
+        "definition": "Perubahan air menjadi uap.",
+        "example": "Panas membantu penguapan."
+      },
+      {
+        "word": "lintasan",
+        "definition": "Jalur gerak pusat badai.",
+        "example": "Lintasan melewati pulau."
+      },
+      {
+        "word": "lonjakan badai",
+        "definition": "Kenaikan laut akibat badai di atas pasang biasa.",
+        "example": "Pelabuhan mengalami lonjakan badai."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Gunakan ketiga lokasi untuk menjelaskan keterbatasan garis lintasan.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Garis hanya mengikuti pusat badai. Angin menaikkan laut di A. Hujan di B mengalir ke sungai dan menaikkan air di C kemudian. Setiap lokasi membutuhkan pengukuran berbeda."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan hubungan penguapan dan awan dengan kekuatan badai. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan hubungan penguapan dan awan dengan kekuatan badai. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bagaimana membedakan lonjakan badai dari banjir sungai?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 20."
+  },
+  "visual": {
+    "alt": "Panah naik dari laut hangat ke awan tinggi. Udara masuk dari dua sisi.",
+    "caption": "Uap membawa energi. Tetes terbentuk saat udara naik dan mendingin."
+  },
+  "secondVisual": {
+    "alt": "Lintasan putus-putus melintasi pulau rekaan. Awan meluas ke pelabuhan A, bukit B dan sungai C.",
+    "caption": "Arsiran menunjukkan hujan jauh dari jalur pusat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NOAA"
+    },
+    {
+      "label": "Sumber 2 · PAGASA"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gunakan contoh rekaan. Ikuti arahan resmi setempat saat keadaan darurat."
+  ],
+  "educatorNotes": [
+    "Pisahkan waktu hujan dari kenaikan sungai."
+  ]
+}

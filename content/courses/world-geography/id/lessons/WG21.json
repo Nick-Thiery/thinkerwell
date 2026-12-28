@@ -1,0 +1,109 @@
+{
+  "title": "Bagian dalam Bumi yang bergerak",
+  "essentialQuestion": "Bagaimana batuan padat dapat berpindah?",
+  "learningGoal": "Kenali lapisan Bumi dan hitung laju gerakan lempeng.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana batuan padat dapat berpindah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Tahun 0",
+            "details": [
+              "Penanda pada dua lempeng."
+            ]
+          },
+          {
+            "caption": "Tahun 5",
+            "details": [
+              "Jarak bertambah 15 sentimeter."
+            ]
+          },
+          {
+            "caption": "Tahun 10",
+            "details": [
+              "Jarak bertambah 30 sentimeter."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Lapisan Bumi",
+        "text": "Lapisan batuan paling luar disebut kerak dan biasanya lebih tipis di bawah samudra daripada di bawah benua. Di bawah kerak terdapat mantel yang tebal dan sebagian besar padat. Bagian tengah Bumi berupa inti logam dengan bagian luar cair dan bagian dalam padat.",
+        "simpler": "Kerak adalah lapisan luar. Di bawahnya ada mantel. Kebanyakan batuannya padat. Inti Bumi terdiri dari logam. Luarnya cair. Dalamnya padat."
+      },
+      {
+        "heading": "Gerakan kecil",
+        "text": "Kerak bergerak bersama bagian paling atas mantel yang kaku. Setiap kepingan besar lapisan kaku ini disebut lempeng tektonik. Batuan panas di bawahnya dapat mengalir sangat lambat meski tetap padat. Jika jarak dua penanda pada lempeng yang berlainan bertambah tiga sentimeter setahun, dalam sepuluh tahun jarak itu bertambah tiga puluh sentimeter.",
+        "simpler": "Kerak dan mantel paling atas bergerak bersama. Satu keping besar disebut lempeng tektonik. Batuan di bawahnya dapat melentur. Jarak bertambah tiga sentimeter setahun. Dalam sepuluh tahun bertambah tiga puluh sentimeter."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kerak",
+        "definition": "Lapisan batuan terluar Bumi.",
+        "example": "Kerak samudra tipis."
+      },
+      {
+        "word": "mantel",
+        "definition": "Lapisan batuan di bawah kerak.",
+        "example": "Mantel sangat tebal."
+      },
+      {
+        "word": "inti",
+        "definition": "Pusat Bumi yang kaya logam.",
+        "example": "Inti luar cair."
+      },
+      {
+        "word": "lempeng tektonik",
+        "definition": "Kepingan besar lapisan kaku Bumi.",
+        "example": "Dua lempeng tektonik bergerak."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Lapisan mana bergerak bersama? Gunakan dua pengamatan untuk menjelaskan perubahan jarak.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Kerak dan mantel paling atas bergerak bersama. Pertambahan 15 sentimeter dalam lima tahun dan 30 dalam sepuluh tahun sesuai dengan tiga sentimeter setahun. Laju itu belum tentu tetap."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan cara memakai dua tanda untuk menguji gerakan lempeng. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan cara memakai dua tanda untuk menguji gerakan lempeng. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa kelebihan catatan sepuluh tahun?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 6."
+  },
+  "visual": {
+    "alt": "Penampang Bumi memperlihatkan tepi tipis, batuan tebal dan pusat logam dua bagian.",
+    "caption": "A kerak, B mantel, C inti luar cair dan D inti dalam padat. Kerak diperbesar agar jelas."
+  },
+  "secondVisual": {
+    "alt": "Dua penanda saling menjauh. Kurung mencakup kerak dan mantel paling atas.",
+    "caption": "Kurung menandai satu lempeng. Batuan di bawahnya kebanyakan padat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan lapisan berdasarkan bahan dan sifat mekanisnya."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Mengukur jarak pada peta",
+  "essentialQuestion": "Mengapa ada dua ukuran jarak untuk perjalanan yang sama?",
+  "learningGoal": "Gunakan skala garis dan pilih jarak yang sesuai.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa ada dua ukuran jarak untuk perjalanan yang sama?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Skala garis",
+            "details": [
+              "Satu batang mewakili 250 meter."
+            ]
+          },
+          {
+            "caption": "Garis lurus",
+            "details": [
+              "A ke B lima batang."
+            ]
+          },
+          {
+            "caption": "Jalan kaki",
+            "details": [
+              "Empat batang lalu tiga batang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dari peta ke lapangan",
+        "text": "Pada peta sekolah dan dermaga feri, skala menghubungkan jarak pada kertas dengan jarak nyata. Satu sentimeter mewakili 250 meter sehingga empat sentimeter mewakili 1.000 meter atau satu kilometer. Untuk memakai skala garis, tandai kedua ujungnya pada sepotong kertas. Pindahkan tanda itu sepanjang jalur yang ingin diukur.",
+        "simpler": "Skala menunjukkan jarak nyata. Lihat skala garis. Satu garis berarti 250 meter. Empat garis berarti satu kilometer. Salin tanda pada kertas."
+      },
+      {
+        "heading": "Mengikuti jalan",
+        "text": "Garis lurus dari A ke B sepanjang lima batang skala melintasi lahan basah. Jaraknya hanya 1.250 meter, tetapi jalan yang mengitari lahan itu memiliki dua ruas sepanjang empat dan tiga batang. Jumlahnya tujuh batang atau 1.750 meter. Jika peta diperbesar, skala garis ikut membesar sehingga kita perlu membuat tanda baru pada kertas.",
+        "simpler": "Jarak lurusnya lima batang skala. Jalan memutar lebih panjang. Empat ditambah tiga menjadi tujuh batang. Itu berarti 1.750 meter. Saat gambar membesar, jarak nyata tetap sama."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "skala",
+        "definition": "Hubungan jarak pada peta dengan jarak nyata.",
+        "example": "Skala membantu mengukur jalan."
+      },
+      {
+        "word": "skala garis",
+        "definition": "Garis yang mewakili jarak tertentu.",
+        "example": "Salin panjang skala garis."
+      },
+      {
+        "word": "kilometer",
+        "definition": "Satuan sepanjang seribu meter.",
+        "example": "Jaraknya satu kilometer."
+      },
+      {
+        "word": "jalan",
+        "definition": "Jalur untuk berpindah tempat.",
+        "example": "Jalan itu berbelok."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jarak mana yang akan kamu cetak dalam panduan berjalan ke sekolah? Beri alasan dan satu hal yang perlu diperiksa.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih 1.750 meter karena jalan sepanjang tujuh batang mengitari lahan basah. Aku akan memeriksa apakah jalan tetap terbuka setelah hujan lebat."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan cara mengukur jalan dengan dua belokan memakai kertas. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan cara mengukur jalan dengan dua belokan memakai kertas. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Kapan jarak lurus lebih berguna?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 3."
+  },
+  "visual": {
+    "alt": "Satu batang 250 meter. Empat batang berurutan mencapai 1.000 meter.",
+    "caption": "Ulangi batang pendek untuk mengukur jarak panjang."
+  },
+  "secondVisual": {
+    "alt": "A dan B dipisahkan lahan. Garis lurus lima batang. Jalan berbelok setelah empat batang lalu berlanjut tiga batang.",
+    "caption": "Di kota rekaan ini A dermaga feri dan B sekolah. Satu batang 250 meter."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Pastikan siswa memakai skala yang ikut membesar."
+  ]
+}

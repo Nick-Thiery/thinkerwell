@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-35",
+  "oldId": null,
+  "number": 35,
+  "section": "migration-and-borders",
+  "title": "Living across a national border",
+  "essentialQuestion": "How can a border separate two countries while linking the daily lives of people nearby?",
+  "learningGoal": "Distinguish a political boundary from a region defined by daily journeys.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How can a border separate two countries while linking the daily lives of people nearby?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Woodlands",
+            "details": [
+              "About 96,000 daily public transport crossings in December 2023."
+            ]
+          },
+          {
+            "caption": "Fictional hour",
+            "details": [
+              "40 crossings one way and 30 the other."
+            ]
+          },
+          {
+            "caption": "Fictional difference",
+            "details": [
+              "One direction had 10 more crossings."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "One crossing, two governments",
+        "text": "A political boundary marks where the authority of one government ends and another begins. Between Johor Bahru in Malaysia and Woodlands in Singapore, a road called the Causeway crosses a narrow stretch of water. The international border runs across this route. Travellers pass through a checkpoint where officials check documents. A commuter might live on one side and work on the other. Some people make the journey to visit family, study or shop. A border map shows where each country's rules apply. A map of daily journeys might group neighbourhoods on both sides into one region because so many trips link them. A short trip across water can reach another country while a longer trip inland can stay inside Malaysia. Each map answers a different question about the same place.",
+        "simpler": "Johor Bahru is in Malaysia. Woodlands is in Singapore. A road crosses the water between them. It crosses a political boundary. Each country has its own rules. A checkpoint is a place where officials check travel papers. A commuter travels between home and work. Some people live on one side and work on the other. A map can show both the border and these trips."
+      },
+      {
+        "heading": "Counting journeys",
+        "text": "Singapore's Ministry of Transport reported about 96,000 traveller crossings a day by public transport at Woodlands in December 2023, counting both directions together. Pay attention to the unit. A person who goes to work and returns home crosses twice. The total does not tell us the number of different workers. It also leaves out people travelling by private car. In a smaller invented example, 40 journeys go one way and 30 go the other way in one hour. The total flow is 70 crossings, although the difference between directions is only 10. A transport planner would need the timing and direction of trips to decide how many buses to run.",
+        "simpler": "In December 2023 about 96,000 trips crossed at Woodlands each day by public transport. This count includes both ways. It leaves out people who drove their own cars. One person going to work and back makes two trips. The flow counts trips across a line. Imagine 40 trips one way and 30 back. This makes 70 crossings. The difference is 10 trips. A bus planner needs to know which way people go and when. The morning may be busier than the afternoon."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "political boundary",
+        "definition": "A line separating areas under different governments.",
+        "example": "The road crosses a political boundary."
+      },
+      {
+        "word": "checkpoint",
+        "definition": "A place where officials check people, vehicles or goods.",
+        "example": "The bus stopped at a checkpoint."
+      },
+      {
+        "word": "commuter",
+        "definition": "A person who regularly travels between home and work.",
+        "example": "A commuter can cross a border twice a day."
+      },
+      {
+        "word": "flow",
+        "definition": "Movement measured across a place over time.",
+        "example": "The morning flow included journeys in both directions."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "A headline says 70 different people crossed in one hour. Would you publish it? Use the example counts and explain how the Causeway connects communities across a border.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would change the headline to say 70 crossings. The Causeway joins homes and workplaces even though the route crosses from one country to another. The example has 40 trips one way and 30 back, so the total is 70 crossings. A person can travel twice within a period. The count alone cannot tell us how many different people made those trips or why they travelled."
+  },
+  "speak": {
+    "partnerTask": "Describe one reason a map of journeys could group two places in different countries together. Take turns explaining the evidence.",
+    "independentTask": "Describe one reason a map of journeys could group two places in different countries together. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What additional information would help a planner choose when to add buses?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 35."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A road crosses water and a dashed international border between Johor Bahru and Woodlands.",
+    "src": "visuals/WG-44-A.svg",
+    "credit": null,
+    "alt": "A road crosses water and a dashed international border between Johor Bahru and Woodlands.",
+    "caption": "This sketch shows the connection between Malaysia and Singapore. It does not show exact boundary positions or distances."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Opposing arrows across a dashed line show 40 journeys one way and 30 the other during an hour.",
+    "src": "visuals/WG-44-B.svg",
+    "credit": null,
+    "alt": "Opposing arrows across a dashed line show 40 journeys one way and 30 the other during an hour.",
+    "caption": "These invented counts give 70 crossings. They are separate from the official figures for Woodlands."
+  },
+  "sources": [
+    {
+      "label": "Singapore Ministry of Transport · Public transport at Woodlands Checkpoint",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-questions-on-travellers-crossing-land-border-at-woodlands-checkpoint-by-public-transport/"
+    },
+    {
+      "label": "Land Transport Authority · Johor Bahru and Singapore connections",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/rail_expansion/JB-Singapore_RTS_link.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Keep the official December 2023 figure separate from the fictional hour. Focus on travel patterns and avoid requesting personal travel or document details."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

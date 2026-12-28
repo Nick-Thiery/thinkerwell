@@ -1,7 +1,7 @@
 {
   "id": "wg-05-evidence-of-place-change",
   "oldId": null,
-  "number": 3,
+  "number": 5,
   "section": "explaining-places",
   "title": "How can we explain a changing coastline?",
   "essentialQuestion": "How can we explain a changing coastline?",
@@ -96,15 +96,14 @@
     "checks": []
   },
   "write": {
-    "prompt": "Explain one change in the shoreline that you can observe in the two images, using the written project account. Add one wider connection that helps explain why it matters. Three short sentences are enough.",
+    "prompt": "Choose a change on Singapore’s coast to explain to a visitor. What can the two images establish, what does the written account add, and whose experience is still missing?",
     "sentenceStarters": [
-      "I can observe ...",
-      "The written source helps explain ...",
-      "This matters for a wider area because ..."
+      "I would choose ...",
+      "One limit is ..."
     ],
     "planningBoxes": [],
     "selfCheck": [],
-    "example": "I can observe that the coast in the south and east reaches farther out in the 2018 image than in the 1973 image. The written source helps explain this, because Singapore's official account says reclaimed land was used for places like Changi Airport and Tuas Port. This matters for a wider area because the port connects Singapore with shipping routes through the nearby straits. The images alone cannot tell us how the change affected people living nearby."
+    "example": "I would point to the coast in the east, which reaches farther into the sea in 2018 than in 1973. The project account explains how reclaimed land helped build Changi Airport. The images show a change in shape, but they cannot tell me what a fishing family experienced. I would look for an interview with someone who worked on that coast."
   },
   "speak": {
     "partnerTask": "With a partner, explain why an image's date and colours matter when you compare two images.",
@@ -118,7 +117,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 3. You compared two dated images and used a written source to explain a changing coast."
+    "completionMessage": "You finished Lesson 5. You compared two dated images and used a written source to explain a changing coast."
   },
   "visual": {
     "type": "photo",

@@ -12,7 +12,7 @@ describe('the courses’ outline', () => {
     const outlines = await loadCourseOutlines();
     expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history', 'east-asian-history']);
     for (const [id, outline] of Object.entries(outlines)) {
-      expect(outline.sections).toHaveLength(id === 'east-asian-history' ? 11 : id === 'world-history' || id === 'southeast-asia-through-time' ? 12 : 4);
+      expect(outline.sections).toHaveLength(id === 'east-asian-history' ? 11 : id === 'world-history' || id === 'world-geography' || id === 'southeast-asia-through-time' ? 12 : 4);
       expect(outline.lessons.map((lesson) => lesson.id)).toEqual(courseSummaries[id]!.lessonIds);
       expect(outline.sections.flatMap((section) => section.lessons)).toEqual(outline.lessons.map((lesson) => lesson.number));
     }
@@ -34,9 +34,11 @@ describe('the courses’ outline', () => {
     }
     expect(credits['digital-world']!.every((lesson) => lesson.pictures.length === 0)).toBe(true);
     const geography = credits['world-geography']!;
-    expect(geography).toHaveLength(18);
+    expect(geography).toHaveLength(60);
+    expect(geography.flatMap((l) => l.pictures).filter((p) => p.credit !== null)).toHaveLength(24);
     for (const lesson of geography) {
-      expect(lesson.pictures.some((picture) => picture.credit?.licence), lesson.id).toBe(true);
+      expect(lesson.pictures.map((picture) => picture.slot), lesson.id).toEqual(['visual', 'secondVisual']);
+      for (const picture of lesson.pictures) if (picture.credit) expect(picture.credit.licence).toBeTruthy();
     }
 
     const regional = credits['southeast-asia-through-time']!;
@@ -74,10 +76,10 @@ describe('the credits records', () => {
 });
 
 describe('the platform’s size', () => {
-  it('is 254 lessons in 7 courses, so the visitor home says “Over 250”', () => {
+  it('is 296 lessons in 7 courses, so the visitor home says “Over 290”', () => {
     expect(openCourseIds()).toHaveLength(7);
     const totals = platformTotals(24);
-    expect(totals).toEqual({ lessons: 254, courses: 7 });
-    expect(roundedDownToTen(totals.lessons)).toBe(250);
+    expect(totals).toEqual({ lessons: 296, courses: 7 });
+    expect(roundedDownToTen(totals.lessons)).toBe(290);
   });
 });

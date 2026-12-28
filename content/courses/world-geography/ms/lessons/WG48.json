@@ -1,0 +1,109 @@
+{
+  "title": "Dari kebun ke kilang",
+  "essentialQuestion": "Bagaimana kebun kecil dan besar membekalkan pasaran yang sama?",
+  "learningGoal": "Bandingkan sistem pertanian dan pengangkutan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana kebun kecil dan besar membekalkan pasaran yang sama?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kebun kecil",
+            "details": [
+              "Empat kebun masing-masing dua tan."
+            ]
+          },
+          {
+            "caption": "Lori bersama",
+            "details": [
+              "Satu perjalanan lapan tan."
+            ]
+          },
+          {
+            "caption": "Kebun besar",
+            "details": [
+              "Satu kebun mengisi lori."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua skala usaha",
+        "text": "Ladang besar mengurus tanah luas manakala pekebun kecil mengusahakan tanah yang lebih kecil. Kedua-duanya dapat menanam kelapa sawit untuk dijual sehingga sama-sama bersifat komersial. Keluasan tanah sahaja tidak menunjukkan jumlah kos pengeluaran atau keuntungan setiap petani.",
+        "simpler": "Ladang besar menanam sawit. Pekebun kecil juga menanamnya. Kedua-duanya menjual buah. Itu kegiatan komersial."
+      },
+      {
+        "heading": "Berkongsi kenderaan",
+        "text": "Kilang memproses buah sawit menjadi minyak. Empat kebun yang masing-masing menghasilkan dua tan dapat berkongsi lori berkapasiti lapan tan. Menunggu buah dari kebun terakhir mengurangkan kos perjalanan setiap tan tetapi mutu buah yang rosak boleh merosot jika dibiarkan terlalu lama. Perjalanan juga dipengaruhi keadaan jalan.",
+        "simpler": "Kilang membuat minyak. Lori memuatkan lapan tan. Empat pekebun berkongsi kos. Menunggu terlalu lama boleh merosakkan buah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ladang",
+        "definition": "Kebun luas untuk tanaman tertentu.",
+        "example": "Ladang menghasilkan sawit."
+      },
+      {
+        "word": "pekebun kecil",
+        "definition": "Petani yang mengurus kebun kecil.",
+        "example": "Pekebun kecil berkongsi lori."
+      },
+      {
+        "word": "komersial",
+        "definition": "Bertujuan menjual hasil.",
+        "example": "Pertanian komersial membekalkan pasaran."
+      },
+      {
+        "word": "kilang",
+        "definition": "Tempat pemprosesan bahan.",
+        "example": "Kilang menghasilkan minyak."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bagaimana dua jenis kebun memenuhi keperluan satu pasaran? Jelaskan dilema berkongsi lori.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Kedua-duanya membekalkan buah ke kilang yang sama. Empat pekebun dapat berkongsi kos satu lori penuh. Jika seorang pekebun lewat, mutu buah yang rosak boleh turun selama menunggu."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah perjalanan ke kilang terdekat mungkin mengambil masa lebih lama? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah perjalanan ke kilang terdekat mungkin mengambil masa lebih lama? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang diperlukan untuk membandingkan pendapatan kebun?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 44."
+  },
+  "visual": {
+    "alt": "Empat kebun di kiri dan satu kebun besar di kanan menuju kilang yang sama.",
+    "caption": "Sempadan kebun tidak menunjukkan pendapatan."
+  },
+  "secondVisual": {
+    "alt": "Empat muatan dua tan memenuhi lori lapan tan.",
+    "caption": "Setiap kebun kecil mengisi suku lori."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · IIED"
+    },
+    {
+      "label": "Sumber 2 · FAO"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan keluasan ladang dengan tujuan pengeluaran."
+  ]
+}

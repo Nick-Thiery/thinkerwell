@@ -26,7 +26,7 @@ test("a learner's work saved to a file on one device loads on a fresh one", asyn
   await reflectAnswer.blur();
 
   // Save her work to a file.
-  await page.goto('/settings');
+  await page.goto('/settings#move-work');
   const card = page.getByRole('region', { name: 'Move work to another device' });
   await expect(card.getByRole('radio', { name: 'Amina' })).toBeChecked();
   await expect(card.getByText('Recordings stay on this device.')).toBeVisible();
@@ -51,7 +51,7 @@ test("a learner's work saved to a file on one device loads on a fresh one", asyn
     await expect(fresh.getByRole('button', { name: /^Amina/ })).toHaveCount(0);
 
     // "Load my work" opens the file chooser; the file is checked and shown before anything changes.
-    await fresh.goto('/settings');
+    await fresh.goto('/settings#move-work');
     const freshCard = fresh.getByRole('region', { name: 'Move work to another device' });
     await expect(freshCard.getByText("There's no saved work on this device yet.")).toBeVisible();
     const choosing = fresh.waitForEvent('filechooser');
@@ -97,7 +97,7 @@ test("a learner's work saved to a file on one device loads on a fresh one", asyn
 
 test('a file that is not Thinkerwell work is refused, and changes nothing', async ({ page }) => {
   await addLearnerViaUi(page, 'Omar');
-  await page.goto('/settings');
+  await page.goto('/settings#move-work');
   const card = page.getByRole('region', { name: 'Move work to another device' });
   await card.locator('input[type="file"]').setInputFiles({
     name: 'thinkerwell-omar-2026-09-28.json',

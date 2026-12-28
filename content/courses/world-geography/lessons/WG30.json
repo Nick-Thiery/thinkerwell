@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-18",
+  "oldId": null,
+  "number": 18,
+  "section": "land-water-climate",
+  "title": "Why one side of a mountain gets more rain",
+  "essentialQuestion": "How can two nearby valleys have different rainfall patterns?",
+  "learningGoal": "Link wind direction and relief to the formation of a rain shadow.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can two nearby valleys have different rainfall patterns?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Wind",
+            "details": [
+              "It blows mainly from west to east in the example month."
+            ]
+          },
+          {
+            "caption": "Western gauge",
+            "details": [
+              "180 millimetres of rain."
+            ]
+          },
+          {
+            "caption": "Eastern gauge",
+            "details": [
+              "60 millimetres of rain."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Air moving uphill",
+        "text": "A traveller crossing the Cascade Range in Oregon can see thick forests on the west side and much drier land to the east. A satellite view from NASA shows the contrast. The shape and height of the land are called relief. To understand how relief affects rainfall, start with the direction of the wind. Moist air from the Pacific Ocean meets the western slopes first. This is the windward side. As the air rises over the mountains, pressure falls. The air expands and cools. If it cools enough, water vapour turns into tiny drops or ice crystals. Clouds form and some of the water falls as rain or snow.",
+        "simpler": "The Cascade Range is a chain of mountains in Oregon. Forests cover much of the west side. The east is drier. Relief means the shape and height of land. Wind from the ocean blows against one side. We call it the windward side. Wet air rises. It spreads out and cools. Small drops form clouds. Rain or snow may fall."
+      },
+      {
+        "heading": "Down the far slope",
+        "text": "Beyond the high ridge lies the leeward side. The air that passes over the crest may already have lost water. As it descends it warms, making cloud formation less likely. A relatively dry area beyond a mountain barrier is called a rain shadow. Consider an invented island with a ridge running north to south. In one month the wind blows mainly from the west. A western gauge records 180 millimetres of rain and an eastern gauge records 60. The difference fits the model. Two gauges placed at the same height would help us compare the effect of wind direction. If the wind reverses during another season, the eastern slope can become the windward side.",
+        "simpler": "The far side is the leeward side. Air sinks and warms there. It may have lost water on the way up. Fewer clouds form. The drier area is a rain shadow. Imagine an island with a high ridge. Wind comes from the west. The west gets 180 millimetres of rain. The east gets 60. The gauges are on opposite slopes of the same ridge. Now the wind changes. If it comes from the east, that side faces the wind first."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "relief",
+        "definition": "The shape of the land and differences in height.",
+        "example": "A high ridge is part of the island's relief."
+      },
+      {
+        "word": "windward",
+        "definition": "Facing the incoming wind.",
+        "example": "Air rises up the windward slope."
+      },
+      {
+        "word": "leeward",
+        "definition": "On the side sheltered from the incoming wind.",
+        "example": "Air can warm on the leeward slope."
+      },
+      {
+        "word": "rain shadow",
+        "definition": "An area that gets less rain because mountains block moist air.",
+        "example": "The dry valley lies in a rain shadow."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how a ridge could help account for the difference between the gauges. Use both readings.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The west receives 180 millimetres and the east receives 60, a difference of 120. Moist air from the west rises and cools. Some water falls on that slope. Air sinking in the east warms, so clouds form less easily. The east may be in a rain shadow. To test the explanation I would compare other months when the wind came from a different direction."
+  },
+  "speak": {
+    "partnerTask": "Trace the journey of moist air across the ridge when wind comes from the east. Take turns explaining the evidence.",
+    "independentTask": "Trace the journey of moist air across the ridge when wind comes from the east. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might one month of rain give an incomplete picture of this island?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 18."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Arrows rise over a green slope under clouds and descend over a dry slope on the right.",
+    "src": "visuals/WG-30-A.svg",
+    "credit": null,
+    "alt": "Arrows rise over a green slope under clouds and descend over a dry slope on the right.",
+    "caption": "Moist air rises on the windward side. The leeward slope can lie in a rain shadow."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Two rain gauges show 180 millimetres at A in the west and 60 at B in the east.",
+    "src": "visuals/WG-30-B.svg",
+    "credit": null,
+    "alt": "Two rain gauges show 180 millimetres at A in the west and 60 at B in the east.",
+    "caption": "These invented monthly totals use the same vertical scale. A receives three times as much rain as B."
+  },
+  "sources": [
+    {
+      "label": "National Weather Service · Rain shadow",
+      "url": "https://forecast.weather.gov/glossary.php?word=rain+shadow"
+    },
+    {
+      "label": "NASA · Oregon rain shadow",
+      "url": "https://science.nasa.gov/earth/earth-observatory/oregon-rain-shadow-79247/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Avoid treating west as permanently windward. The gauge readings are practice data, separate from the Oregon example."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

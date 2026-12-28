@@ -5,6 +5,7 @@ import { walkTour } from './pageTour';
 // trackers). Every request the app makes must go to its own origin.
 const routes = [
   '/',
+  '/courses',
   '/course',
   '/journal',
   '/educators',
@@ -49,7 +50,8 @@ test('every request stays on the site itself', async ({ page, baseURL }) => {
   }
   // Follow a link too, so client-side navigation is covered.
   await openMobileNavIfPresent(page);
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Course' }).click();
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Courses' }).click();
+  await page.locator('main a.tw-course-row[href="/course"]').click();
   await expect(page.locator('h1')).toHaveText('Exploring Our World');
   await page.waitForLoadState('networkidle');
 

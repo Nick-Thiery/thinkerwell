@@ -13,6 +13,7 @@ import '../../app/lazy/lessonPages';
 import '../../app/lazy/teacherPages';
 import words from 'virtual:thinkerwell/course-messages/world-geography';
 import { createPreviewCourse } from '../kit';
+import { SecondPicture } from '../kit/Pictures';
 import { courseStylesheetsReady } from '../kit/stylesheet';
 import { COURSE_ID, COURSE_PATH, COURSE_PRINT_PATH, worldGeography, worldGeographyIn } from './content';
 
@@ -22,6 +23,8 @@ export const course = createPreviewCourse(
     content: worldGeography,
     contentFor: worldGeographyIn,
     words,
+    lessonSlot: (lesson, name) =>
+      name === 'write:before-prompt' && lesson.secondVisual ? <SecondPicture visual={lesson.secondVisual} /> : null,
     wordKeys: {
       switchOnBody: 'worldGeography.switch.onBody',
       switchReviewNote: 'worldGeography.switch.reviewNote',

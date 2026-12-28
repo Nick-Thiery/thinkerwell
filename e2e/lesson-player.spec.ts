@@ -196,7 +196,8 @@ test('look-around saves nothing', async ({ page }) => {
   // Look-around lives in memory, so reach the lesson by client-side links.
   const menuButton = page.getByRole('button', { name: 'Open navigation menu' });
   if (await menuButton.isVisible()) await menuButton.click();
-  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Course' }).click();
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Courses' }).click();
+  await page.locator('main a.tw-course-row[href="/course"]').click();
   await page.getByRole('region', { name: 'Geography & Our Environment' }).getByRole('button', { name: 'Show 5 lessons' }).click();
   await page.getByRole('link', { name: /^Lesson 10:/ }).click();
   await expect(page.locator('h1')).toHaveText(L10.title);

@@ -1,0 +1,112 @@
+{
+  "title": "Lahan kota dan harga ruang",
+  "essentialQuestion": "Mengapa toko memilih lokasi mahal?",
+  "learningGoal": "Hitung sewa dan bandingkan kebutuhan usaha.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa toko memilih lokasi mahal?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "30 satuan per meter persegi sebulan dekat stasiun."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "12 satuan per meter persegi dekat jalan truk."
+            ]
+          },
+          {
+            "caption": "Toko",
+            "details": [
+              "Perlu 20 meter persegi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Pembeli di jalan",
+        "text": "Sebuah toko roti dekat stasiun dapat menarik pembeli yang lewat sehingga penjualan tambahan mungkin menutup sewa tinggi. Untuk membandingkan lokasi dengan adil, kalikan harga setiap meter persegi dengan luas ruang yang sama dan gunakan periode pembayaran yang sama.",
+        "simpler": "Pembeli yang lewat mungkin membeli roti. Toko dekat stasiun ramai. Sewa bisa mahal. Kalikan luas dengan harga."
+      },
+      {
+        "heading": "Kebutuhan ruang",
+        "text": "Gudang biasanya memerlukan ruang luas dan jalan yang mudah dilalui truk. Di dekat jalan truk harga sewa hanya 12 satuan per meter persegi dibanding 30 dekat stasiun. Aturan zonasi menentukan kegiatan yang diizinkan sehingga harga saja tidak cukup untuk memilih.",
+        "simpler": "Gudang memerlukan ruang luas. Truk perlu jalan masuk. Periksa zonasi. Beberapa usaha mungkin dibatasi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pembeli yang lewat",
+        "definition": "Orang yang mampir saat melintas.",
+        "example": "Toko menarik pembeli yang lewat."
+      },
+      {
+        "word": "sewa",
+        "definition": "Bayaran untuk memakai ruang.",
+        "example": "Sewa dibayar bulanan."
+      },
+      {
+        "word": "gudang",
+        "definition": "Bangunan penyimpanan barang.",
+        "example": "Truk menuju gudang."
+      },
+      {
+        "word": "zonasi",
+        "definition": "Aturan penggunaan lahan menurut wilayah.",
+        "example": "Zonasi mengatur kegiatan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hitung selisih sewa bulanan dan jelaskan pilihan toko roti serta gudang.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A membutuhkan 20 kali 30 yaitu 600. B membutuhkan 20 kali 12 yaitu 240. Selisih 360 bisa ditutup penjualan kepada penumpang. Gudang lebih cocok di B karena murah dan mudah dicapai truk."
+  },
+  "speak": {
+    "partnerTask": "Bagaimana stasiun baru mengubah permintaan ruang? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Bagaimana stasiun baru mengubah permintaan ruang? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Usaha mana dapat berbagi gedung dan apa yang harus diperiksa?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 37."
+  },
+  "visual": {
+    "alt": "A dekat stasiun dan jalur pejalan kaki. B dekat jalan truk.",
+    "caption": "Kawasan rekaan menunjukkan dua jenis akses."
+  },
+  "secondVisual": {
+    "alt": "Sewa toko 20 meter persegi mencapai 600 di A dan 240 di B. Selisih 360.",
+    "caption": "Bandingkan luas sama per bulan dalam satuan rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · University of Washington"
+    },
+    {
+      "label": "Sumber 2 · Singapore Urban Redevelopment Authority"
+    },
+    {
+      "label": "Sumber 3 · Singapore Urban Redevelopment Authority"
+    }
+  ],
+  "educatorNotes": [
+    "Samakan luas dan waktu saat membandingkan harga."
+  ]
+}

@@ -54,6 +54,7 @@ describe('top-level routes', () => {
   // titles (en.json seo.*, docs/notes/seo.md), the others "<page> | Thinkerwell".
   const pages: Array<[string, string, string]> = [
     ['/', t('pages.home.title'), t('seo.home.title')],
+    ['/courses', t('courseChoice.label'), t('seo.courses.title')],
     ['/course', t('pages.course.title'), t('seo.course.title')],
     ['/journal', t('pages.journal.title'), `${t('pages.journal.title')} | Thinkerwell`],
     ['/educators', t('pages.educators.title'), t('seo.educators.title')],
@@ -88,10 +89,11 @@ describe('top-level routes', () => {
     const nav = screen.getByRole('navigation', { name: t('nav.label') });
     const current = nav.querySelectorAll('[aria-current="page"]');
     expect(current).toHaveLength(1);
-    expect(current[0]).toHaveAttribute('href', path);
+    // Exploring Our World's own page is under "Courses".
+    expect(current[0]).toHaveAttribute('href', path === '/course' ? '/courses' : path);
   });
 
-  it('marks Course as the current page in the menu on a lesson page, where the header steps back', async () => {
+  it('marks Courses as the current page in the menu on a lesson page, where the header steps back', async () => {
     const user = userEvent.setup();
     await renderAt('/lesson/towns-near-rivers/read');
     // Inside a lesson the header is compact at every width: the links are behind a labelled Menu.
@@ -302,10 +304,14 @@ describe('old Base44 paths', () => {
     await waitFor(() => expect(heading()).toHaveTextContent(t('pages.home.title')));
   });
 
-  it('/courses redirects to the course map', async () => {
+  it('/courses lists every course, and stays there', async () => {
     const router = await renderAt('/courses');
-    await waitFor(() => expect(where(router)).toBe('/course'));
-    await waitFor(() => expect(heading()).toHaveTextContent(t('pages.course.title')));
+    await waitFor(() => expect(heading()).toHaveTextContent(t('courseChoice.label')));
+    expect(where(router)).toBe('/courses');
+    expect(screen.getByRole('link', { name: 'Print worksheets' })).toHaveAttribute('href', '/educators/guides?print=1');
+    const links = [...document.querySelectorAll('main a.tw-course-row')].map((a) => a.getAttribute('href'));
+    expect(links).toHaveLength(7);
+    expect(links[0]).toBe('/course');
   });
 });
 
@@ -365,7 +371,7 @@ describe('focus after navigation', () => {
     const user = userEvent.setup();
     await renderAt('/');
     await user.click(screen.getByRole('link', { name: t('nav.course') }));
-    await waitFor(() => expect(heading()).toHaveTextContent(t('pages.course.title')));
+    await waitFor(() => expect(heading()).toHaveTextContent(t('courseChoice.label')));
     expect(heading()).toHaveFocus();
   });
 

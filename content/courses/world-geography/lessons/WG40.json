@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-30",
+  "oldId": null,
+  "number": 30,
+  "section": "population-movement-cities",
+  "title": "The demographic transition",
+  "essentialQuestion": "When could population growth speed up even as the birth rate falls?",
+  "learningGoal": "Use the gap between birth and death rates to explain changes in natural growth.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "When could population growth speed up even as the birth rate falls?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Period A",
+            "details": [
+              "36 births and 32 deaths per 1,000."
+            ]
+          },
+          {
+            "caption": "Period B",
+            "details": [
+              "30 births and 12 deaths per 1,000."
+            ]
+          },
+          {
+            "caption": "Period C",
+            "details": [
+              "12 births and 10 deaths per 1,000."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Compare rates on the same scale",
+        "text": "Two countries can record the same number of births even if one has twice as many residents. A birth rate helps us compare them. It gives births in a year for every 1,000 people. The death rate measures deaths in the same way. Both rates use the whole population as a base. They also refer to the same year and the same area. In a classroom model, a country begins with 36 births and 32 deaths per 1,000 people each year. The gap is 4 per 1,000. Later, the birth rate falls to 30 and the death rate falls to 12. The new gap is 18. Although the birth rate has fallen, the death rate has dropped farther. The population now grows faster through natural increase.",
+        "simpler": "The birth rate counts births per 1,000 people each year. The death rate counts deaths the same way. Imagine a country with 36 births and 32 deaths per 1,000. The gap is 4. Later there are 30 births and 12 deaths per 1,000. The gap grows to 18. Both rates fell. The death rate fell more. Growth from births and deaths speeds up."
+      },
+      {
+        "heading": "A pattern with many paths",
+        "text": "The demographic transition describes a long shift from high birth and death rates to low ones. Better food supplies, clean water and health care can help more people survive. Birth rates may fall later as more children survive, education expands and people have greater choice about when to have children. In the last period of the model, there are 12 births and 10 deaths per 1,000. The gap narrows to 2. At this point the population is still growing through natural increase, although more slowly than before. Countries differ in the timing and speed of these changes. Migration can also affect population growth. The model leaves those moves out so we can study births and deaths separately.",
+        "simpler": "Over many years high rates can become low. This change is called the demographic transition. It can take many years. It may start at different times in nearby places. Clean water and better food can help people live longer. Parents may have fewer children later on. In the last period there are 12 births and 10 deaths per 1,000. The gap is now 2. Each country has its own story. Migration also matters. People can move in or out. Our model leaves these moves out. It shows how births and deaths affect growth."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "birth rate",
+        "definition": "Births each year per 1,000 people.",
+        "example": "The birth rate fell from 36 to 30."
+      },
+      {
+        "word": "death rate",
+        "definition": "Deaths each year per 1,000 people.",
+        "example": "The death rate fell faster at first."
+      },
+      {
+        "word": "demographic transition",
+        "definition": "A long shift from high birth and death rates to low rates.",
+        "example": "The demographic transition can take many decades."
+      },
+      {
+        "word": "migration",
+        "definition": "Moving from one place to live in another.",
+        "example": "Migration can change the size of a town."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "A writer claims that the period with the highest birth rate must have the fastest growth. How would you judge this claim? Use two periods and name one missing measure.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A has the highest birth rate, but its gap is only 4 per 1,000. B has a lower birth rate and a gap of 18. B has faster natural growth. I would need to compare net migration as well before deciding which period had the fastest total population growth. For example, a large number of arrivals in A might reverse the comparison."
+  },
+  "speak": {
+    "partnerTask": "Describe how the gap between the two lines changes as you move from A to C. Take turns explaining the evidence.",
+    "independentTask": "Describe how the gap between the two lines changes as you move from A to C. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could make two countries follow different paths through this transition?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 30."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "The solid line for births falls from 36 to 30 to 12. The dashed line for deaths falls from 32 to 12 to 10.",
+    "src": "visuals/WG-40-A.svg",
+    "credit": null,
+    "alt": "The solid line for births falls from 36 to 30 to 12. The dashed line for deaths falls from 32 to 12 to 10.",
+    "caption": "The vertical scale shows annual rates per 1,000 people for three invented periods. The lines join the observations."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Bars for periods A, B and C reach 4, 18 and 2 per 1,000 respectively.",
+    "src": "visuals/WG-40-B.svg",
+    "credit": null,
+    "alt": "Bars for periods A, B and C reach 4, 18 and 2 per 1,000 respectively.",
+    "caption": "Each bar shows the birth rate minus the death rate in one period. The tallest bar marks the fastest natural growth."
+  },
+  "sources": [
+    {
+      "label": "Our World in Data · Demographic transition",
+      "url": "https://ourworldindata.org/demographic-transition"
+    },
+    {
+      "label": "UN DESA · World population prospects 2024",
+      "url": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Periods A, B and C are invented snapshots. Do not treat the model as a timetable or a ranking of societies."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

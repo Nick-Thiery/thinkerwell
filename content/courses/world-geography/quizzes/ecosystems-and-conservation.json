@@ -1,0 +1,276 @@
+{
+  "section": "ecosystems-and-conservation",
+  "title": "Section check: Ecosystems and biodiversity",
+  "intro": "10 questions about Lessons 21–25. Take your time. You can look back at the lessons and try again as often as you like.",
+  "questions": [
+    {
+      "lesson": 21,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "A — Leaves feed caterpillars and grasshoppers.",
+          "B and C — Both insects are food for a bird.",
+          "D and E — The bird eats both kinds of insect. The lizard eats grasshoppers."
+        ]
+      },
+      "question": "A diagram has an arrow from a grasshopper to a lizard. What does it show?",
+      "options": [
+        {
+          "text": "The grasshopper eats the lizard.",
+          "correct": false,
+          "feedback": "Not quite. The arrow runs from the food to the animal that eats it. Look back at Lesson 21."
+        },
+        {
+          "text": "The two animals eat the same leaves.",
+          "correct": false,
+          "feedback": "Not quite. The arrow runs from the food to the animal that eats it. Look back at Lesson 21."
+        },
+        {
+          "text": "The lizard gets energy by eating the grasshopper.",
+          "correct": true,
+          "feedback": "Yes. The arrow runs from the food to the animal that eats it."
+        }
+      ],
+      "id": "ecosystems-and-conservation-01"
+    },
+    {
+      "lesson": 21,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "A bird eats two kinds of insect. One becomes scarce. Which observation best tests whether the bird switches food?",
+      "options": [
+        {
+          "text": "Counts of each insect type in the bird's diet before and after the change",
+          "correct": true,
+          "feedback": "Yes. Comparing diets over time can reveal a shift towards the other insect."
+        },
+        {
+          "text": "A single count of the trees in the forest",
+          "correct": false,
+          "feedback": "Not quite. Comparing diets over time can reveal a shift towards the other insect. Look back at Lesson 21."
+        },
+        {
+          "text": "A map of where the two insects were first recorded",
+          "correct": false,
+          "feedback": "Not quite. Comparing diets over time can reveal a shift towards the other insect. Look back at Lesson 21."
+        }
+      ],
+      "id": "ecosystems-and-conservation-02"
+    },
+    {
+      "lesson": 22,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "A young tree gets more light after a storm. Which change best explains this?",
+      "options": [
+        {
+          "text": "More leaves fell on the soil.",
+          "correct": false,
+          "feedback": "Not quite. A gap allows more sunlight to reach plants below the canopy. Look back at Lesson 22."
+        },
+        {
+          "text": "A gap opened in the canopy.",
+          "correct": true,
+          "feedback": "Yes. A gap allows more sunlight to reach plants below the canopy."
+        },
+        {
+          "text": "Roots took up more water.",
+          "correct": false,
+          "feedback": "Not quite. A gap allows more sunlight to reach plants below the canopy. Look back at Lesson 22."
+        }
+      ],
+      "id": "ecosystems-and-conservation-03"
+    },
+    {
+      "lesson": 22,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "In a forest plot, fallen leaves are removed each day. Which part of the cycle is most directly reduced?",
+      "options": [
+        {
+          "text": "The capture of sunlight by tall trees",
+          "correct": false,
+          "feedback": "Not quite. Removing dead leaves takes away material that fungi and bacteria could break down on the forest floor. Look back at Lesson 22."
+        },
+        {
+          "text": "The movement of rain through the canopy",
+          "correct": false,
+          "feedback": "Not quite. Removing dead leaves takes away material that fungi and bacteria could break down on the forest floor. Look back at Lesson 22."
+        },
+        {
+          "text": "The return of nutrients from old leaves to the soil",
+          "correct": true,
+          "feedback": "Yes. Removing dead leaves takes away material that fungi and bacteria could break down on the forest floor."
+        }
+      ],
+      "id": "ecosystems-and-conservation-04"
+    },
+    {
+      "id": "ecosystems-and-conservation-05",
+      "lesson": 23,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "UNESCO says Tubbataha's reefs help sea life spread beyond the park. What does this show?",
+      "options": [
+        {
+          "text": "The reef is only useful to tourists",
+          "correct": false,
+          "feedback": "Not quite. The reef also supports fishing far beyond the park. Look back at Lesson 23."
+        },
+        {
+          "text": "Fish never leave the protected park",
+          "correct": false,
+          "feedback": "Not quite. Sea life spreads out from the park. That is the point. Look back at Lesson 23."
+        },
+        {
+          "text": "A protected place can help a wider sea",
+          "correct": true,
+          "feedback": "Yes. Young sea life from the reef helps fisheries outside the park."
+        }
+      ]
+    },
+    {
+      "id": "ecosystems-and-conservation-06",
+      "lesson": 23,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "How can mangroves help a coast?",
+      "options": [
+        {
+          "text": "Their roots hold mud and shelter animals",
+          "correct": true,
+          "feedback": "Yes. Mangroves can reduce erosion and give sheltered habitat."
+        },
+        {
+          "text": "They stop every storm from causing harm",
+          "correct": false,
+          "feedback": "Not quite. Mangroves can help protect a shore, but no forest can stop every storm. Look back at Lesson 23."
+        },
+        {
+          "text": "They are built by tiny sea animals",
+          "correct": false,
+          "feedback": "Not quite. That describes coral reefs. Mangroves are trees and shrubs. Look back at Lesson 23."
+        }
+      ]
+    },
+    {
+      "lesson": 24,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Map A — One block contains sixteen forest squares.",
+          "Map B — Four patches each contain four forest squares.",
+          "Counting rule — An interior square has green neighbours on all four sides."
+        ]
+      },
+      "question": "A road divides a forest into two patches. Which measurement best captures the new separation?",
+      "options": [
+        {
+          "text": "The distance between the patches",
+          "correct": true,
+          "feedback": "Yes. The distance across the gap gives a measure of the separation animals face."
+        },
+        {
+          "text": "The average height of the trees",
+          "correct": false,
+          "feedback": "Not quite. The distance across the gap gives a measure of the separation animals face. Look back at Lesson 24."
+        },
+        {
+          "text": "The age of the tallest trees",
+          "correct": false,
+          "feedback": "Not quite. The distance across the gap gives a measure of the separation animals face. Look back at Lesson 24."
+        }
+      ],
+      "id": "ecosystems-and-conservation-07"
+    },
+    {
+      "lesson": 24,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A forest block is three squares wide and three squares long. How many squares touch forest on all four sides?",
+      "options": [
+        {
+          "text": "Three",
+          "correct": false,
+          "feedback": "Not quite. Only the centre square has a forest neighbour above, below, to the left and to the right. Look back at Lesson 24."
+        },
+        {
+          "text": "One",
+          "correct": true,
+          "feedback": "Yes. Only the centre square has a forest neighbour above, below, to the left and to the right."
+        },
+        {
+          "text": "Four",
+          "correct": false,
+          "feedback": "Not quite. Only the centre square has a forest neighbour above, below, to the left and to the right. Look back at Lesson 24."
+        }
+      ],
+      "id": "ecosystems-and-conservation-08"
+    },
+    {
+      "lesson": 25,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "A — Animals appeared on eight of ten nights by a vegetable field.",
+          "B — Animals appeared on five of ten nights beside a stream.",
+          "Local access — People use the stream path to reach a well."
+        ]
+      },
+      "question": "Which observation gives the strongest evidence that a corridor links two habitats for a particular animal?",
+      "options": [
+        {
+          "text": "Several animals feed near one entrance.",
+          "correct": false,
+          "feedback": "Not quite. Tracking one animal from one forest to the other shows a complete crossing. Look back at Lesson 25."
+        },
+        {
+          "text": "New trees grow quickly along the route.",
+          "correct": false,
+          "feedback": "Not quite. Tracking one animal from one forest to the other shows a complete crossing. Look back at Lesson 25."
+        },
+        {
+          "text": "The same marked animal reaches the other forest through it.",
+          "correct": true,
+          "feedback": "Yes. Tracking one animal from one forest to the other shows a complete crossing."
+        }
+      ],
+      "id": "ecosystems-and-conservation-09"
+    },
+    {
+      "lesson": 25,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "One camera records animals on six of ten nights. Another records them on seven of twenty nights. Which has the higher share of nights with sightings?",
+      "options": [
+        {
+          "text": "The second camera",
+          "correct": false,
+          "feedback": "Not quite. Six out of ten is 60 per cent. Seven out of twenty is 35 per cent. Look back at Lesson 25."
+        },
+        {
+          "text": "The first camera",
+          "correct": true,
+          "feedback": "Yes. Six out of ten is 60 per cent. Seven out of twenty is 35 per cent."
+        },
+        {
+          "text": "Both have the same share",
+          "correct": false,
+          "feedback": "Not quite. Six out of ten is 60 per cent. Seven out of twenty is 35 per cent. Look back at Lesson 25."
+        }
+      ],
+      "id": "ecosystems-and-conservation-10"
+    }
+  ],
+  "results": {
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
+    "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
+    "low": "Thank you for trying. Look back at Lessons 21–25, then try again whenever you like."
+  }
+}

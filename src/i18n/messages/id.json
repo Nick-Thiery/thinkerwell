@@ -226,6 +226,7 @@
     "technology": "Teknologi dan masyarakat"
   },
   "courseChoice": {
+    "printWorksheets": "Cetak lembar kerja",
     "label": "Kursus",
     "change": "Ganti kursus",
     "browse": "Jelajahi kursus"
@@ -238,8 +239,7 @@
       "hero": {
         "tagline": "Jelajahi duniamu.",
         "description": "Belajar IPS gratis untuk remaja di Asia Tenggara, terutama mereka yang menghadapi hambatan dalam pendidikan. Jelajahi sejarah, geografi, budaya, dan kehidupan bermasyarakat sesuai kecepatanmu sendiri.",
-        "stagesLabel": "Setiap pelajaran punya lima langkah",
-        "stagesLabelNoWatch": "Setiap pelajaran punya empat langkah",
+        "stagesLabel": "Di setiap pelajaran",
         "footnote": "Lebih dari {lessons} pelajaran · {courses} kursus · tidak perlu akun"
       },
       "lookAround": "Lihat-lihat saja (tanpa menyimpan)",
@@ -341,8 +341,6 @@
         "courseCount": {
           "other": "{completed} dari {total} pelajaran"
         },
-        "openCourse": "Buka kursus",
-        "openCourseLabel": "Buka {course}",
         "journalTitle": "Jurnalku",
         "offlinePartBadge": {
           "other": "{ready} dari {total} pelajaran siap dibuka tanpa internet"
@@ -784,7 +782,7 @@
       "title": "Pengaturan perangkat ini",
       "intro": "Pengaturan ini untuk guru dan relawan. Pengaturan ini berlaku untuk semua orang yang memakai perangkat ini, dan tetap tersimpan di perangkat ini.",
       "moreTitle": "Untuk pendidik yang menyiapkan perangkat ini",
-      "moreIntro": "Memindahkan pekerjaan ke perangkat lain, suara Dengarkan, audio pelajaran untuk dipakai tanpa internet, dan suara ke teks.",
+      "moreIntro": "Saran untuk pelajar, memindahkan pekerjaan ke perangkat lain, suara Dengarkan, kursus dan audio pelajaran untuk dipakai tanpa internet, dan suara ke teks.",
       "noStorage": "Jendela browser ini tidak bisa menyimpan pengaturan.",
       "saveFailed": "Perubahan itu belum tersimpan. Coba lagi.",
       "language": {
@@ -1009,7 +1007,7 @@
       "teamTitle": "Siapa yang membuat Thinkerwell",
       "justinRole": "Pendiri dan direktur",
       "justinName": "Justin Park",
-      "justinBio": "Justin adalah pelajar di Singapura sekaligus pendiri dan direktur Thinkerwell. Minatnya pada sejarah dan IPS membuatnya memulai kursus gratis untuk remaja yang menghadapi hambatan dalam pendidikan.",
+      "justinBio": "Justin adalah pelajar di Singapura sekaligus pendiri dan direktur Thinkerwell. Minatnya pada sosiologi dan bidang humaniora lainnya mendorongnya untuk memulai kursus IPS gratis bagi remaja yang menghadapi hambatan dalam mengakses pendidikan. Di sekolah, ia juga memegang peran kepemimpinan di beberapa klub IPS dan perkumpulan akademik.",
       "justinAlt": "Justin Park",
       "nickRole": "Kepala teknologi (CTO)",
       "nickName": "Nick Thiery",
@@ -1019,6 +1017,10 @@
       "thomasName": "Thomas Uhlmann",
       "thomasBio": "Thomas adalah pelajar di Singapura sekaligus kepala program Thinkerwell. Ia bekerja sama dengan organisasi mitra dan membangun sistem untuk mengumpulkan masukan dari kelas uji coba agar tim dapat memperbaiki materi pelajaran. Melalui TASSEL Cambodia, ia mengajarkan hubungan antara huruf dan bunyi dalam bahasa Inggris kepada 40 siswa lewat 32 sesi daring selama dua tahun ajaran.",
       "thomasAlt": "Thomas Uhlmann",
+      "nirvanRole": "Wakil kepala teknologi (Deputy CTO)",
+      "nirvanName": "Nirvan Anand",
+      "nirvanBio": "Nirvan adalah pelajar di Singapura dan anggota termuda tim Thinkerwell yang bekerja bersama Nick dalam pemanfaatan AI untuk pendidikan dan kepentingan sosial. Ia mengembangkan kurikulum pemrograman berbantuan AI bagi remaja kurang mampu di Singapura dan pernah menjadi pengurus Code for All.",
+      "nirvanAlt": "Nirvan Anand",
       "linkedin": "LinkedIn",
       "linkedinLabel": "{name} di LinkedIn (terbuka di tab baru)",
       "partnersTitle": "Organisasi mitra",
@@ -1043,8 +1045,10 @@
     },
     "placeholder": "Halaman ini segera hadir.",
     "guides": {
+      "backToCourses": "Kembali ke daftar kursus",
+      "worksheetsIntro": "Pilih bahasa di bagian atas halaman. Buka kursus dan bagian, lalu pilih Cetak di samping pelajaran. Anda dapat mencetaknya atau menyimpannya sebagai PDF.",
       "title": "Panduan guru dan kunci jawaban",
-      "intro": "Panduan guru setiap pelajaran berisi rencana sesi, jawaban, dan catatan mengajar, dan setiap pelajaran bisa dicetak. Pilih satu kursus, lalu buka satu bagian untuk melihat pelajarannya.",
+      "intro": "Panduan guru setiap pelajaran berisi rencana sesi, jawaban, dan catatan mengajar, dan setiap pelajaran bisa dicetak. Buka satu kursus, lalu satu bagian, untuk melihat pelajarannya.",
       "lessons": "Pelajaran {range}",
       "lesson": "Pelajaran {number}: {title}",
       "print": "Cetak",
@@ -1319,6 +1323,10 @@
     "privacy": {
       "title": "Privasi & Perlindungan Anak | Thinkerwell",
       "description": "Cara Thinkerwell melindungi privasi pelajar dan menjaga keselamatan anak: apa yang disimpan di perangkat, layanan apa yang terlibat, dan siapa yang bisa dihubungi."
+    },
+    "courses": {
+      "title": "Kursus | Pelajaran IPS Gratis | Thinkerwell",
+      "description": "Lihat semua kursus gratis Thinkerwell: dasar-dasar IPS, sejarah, geografi, seni dan arsitektur, serta AI dan dunia digital."
     }
   },
   "dev": {
@@ -1378,7 +1386,6 @@
         "ariaLabelLessonQuestion": "Pelajaran {number}: {title}. {status} {cta} {question}",
         "ariaLabelQuiz": "{title}. {status} {cta}",
         "badge": {
-          "notStarted": "Belum dimulai",
           "inProgress": "Sedang dikerjakan · {count} dari {total} langkah",
           "completed": "Selesai"
         }
@@ -1718,13 +1725,13 @@
   },
   "aboutPage": {
     "lessonsTitle": "Cara kerja pelajaran kami",
-    "lessonsIntro": "Setiap pelajaran dimulai dengan sebuah pertanyaan dan memberi pelajar lima cara untuk menjelajahinya. Setiap langkah mengajak mereka mengolah sebuah gagasan dengan cara yang berbeda.",
+    "lessonsIntro": "Setiap pelajaran dimulai dengan sebuah pertanyaan dan memberi pelajar hingga lima cara untuk menjelajahinya. Setiap langkah mengajak mereka mengolah sebuah gagasan dengan cara yang berbeda.",
     "lessonsIntroNoWatch": "Setiap pelajaran dimulai dengan sebuah pertanyaan dan memberi pelajar empat cara untuk menjelajahinya. Setiap langkah mengajak mereka mengolah sebuah gagasan dengan cara yang berbeda.",
     "steps": {
       "read": "Jelajahi sebuah sumber, cerita, atau penjelasan singkat.",
       "write": "Tuliskan sebuah gagasan dengan kata-katamu sendiri dan gunakan bukti.",
       "speak": "Jelaskan pemikiranmu kepada teman atau dengan suara lantang.",
-      "watch": "Lihat contoh yang sesuai, atau pilih “Baca saja”.",
+      "watch": "Di pelajaran yang punya video, lihat contoh yang sesuai, atau pilih “Baca saja”.",
       "reflect": "Ingat kembali apa yang kamu pelajari dan apa yang masih ingin kamu ketahui."
     },
     "researchNote": "Desain ini berpijak pada penelitian tentang literasi yang kaya isi, menulis dari ingatan, menjelaskan kepada diri sendiri, video yang bertujuan, dan refleksi terpandu.",
@@ -1900,7 +1907,6 @@
     "intro": "Thinkerwell menyediakan kursus IPS gratis dan bahan untuk pendidik, bagi remaja di seluruh Asia Tenggara. Pakai bersama kelompok di perangkat yang dipakai bergantian, atau dalam bentuk cetak. Lihat kursus dan bahan mengajarnya, atau hubungi kami tentang memakai Thinkerwell di tempat belajar Anda.",
     "honesty": "Thinkerwell adalah platform yang dipimpin oleh pelajar. Thinkerwell bukan lembaga amal atau organisasi nirlaba yang terdaftar.",
     "whatTitle": "Yang ditawarkan Thinkerwell",
-    "whatBody": "Tujuh kursus untuk pelajar berusia sekitar 10 sampai 17 tahun. Menjelajahi Dunia Kita: {ourWorld} pelajaran tentang sejarah, geografi, budaya, dan kehidupan bermasyarakat. Dunia Digital: {digitalWorld} pelajaran tentang AI dan dunia digital. Sejarah Asia Tenggara: {southeastAsia} pelajaran tentang masa lalu kawasan ini, dari benda, peta, dan surat yang nyata. Seni, Arsitektur, dan Masyarakat: {art} pelajaran tentang karya dan bangunan dari berbagai penjuru dunia. Geografi Dunia: Manusia dan Tempat: {geography} pelajaran tentang bagaimana tempat, manusia, dan lingkungan saling terhubung. Pelajaran biasanya punya lima langkah: baca, tulis, bicara, tonton, dan refleksi (empat jika pelajaran tidak punya video, seperti semua pelajaran dalam Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, dan ភាសាខ្មែរ). Semuanya berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, atau ភាសាខ្មែរ. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet. Sejarah Dunia memuat {worldHistory} pelajaran dari perpindahan manusia purba hingga perdagangan global. Sejarah Asia Timur berisi {eastAsianHistory} pelajaran dari permukiman awal hingga tahun 2000.",
     "getTitle": "Yang Anda dapatkan",
     "get1": "Semua kursus gratis. Tanpa akun, tanpa iklan, dan tidak ada yang dikunci.",
     "get2": "Panduan guru untuk setiap pelajaran, kunci jawaban untuk cek bagian, dan setiap pelajaran siap dicetak.",
@@ -1922,7 +1928,11 @@
     "contactBody": "Ajukan pertanyaan, atau ceritakan tentang organisasi Anda: lokasi Anda, dan kira-kira berapa pelajar yang akan memakai Thinkerwell.",
     "getInTouch": "Hubungi kami",
     "whoTitle": "Siapa yang menjalankan Thinkerwell?",
-    "pilotNote": "Pilot awal Thinkerwell ditujukan bagi organisasi mitra yang dipilih. Pelajaran, waktu, umpan balik, pengumpulan data apa pun, dan izin yang diperlukan disepakati langsung dengan masing-masing organisasi sebelum pilotnya dimulai."
+    "pilotNote": "Pilot awal Thinkerwell ditujukan bagi organisasi mitra yang dipilih. Pelajaran, waktu, umpan balik, pengumpulan data apa pun, dan izin yang diperlukan disepakati langsung dengan masing-masing organisasi sebelum pilotnya dimulai.",
+    "whatLead": {
+      "other": "{count} kursus untuk pelajar berusia sekitar 10 sampai 17 tahun."
+    },
+    "whatRuns": "Thinkerwell berjalan di browser web pada laptop dan tablet yang dipakai bersama, dalam bahasa Inggris, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย, atau ភាសាខ្មែរ. Pelajaran bisa dipakai tanpa internet setelah kursusnya tersimpan di perangkat; video pilihan butuh internet."
   },
   "southeastAsia": {
     "switch": {

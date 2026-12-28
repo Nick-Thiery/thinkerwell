@@ -56,7 +56,7 @@ describe('I18nProvider', () => {
         <Probe />
       </I18nProvider>,
     );
-    expect(await screen.findByText('⟦Çööûûŕšé⟧')).toBeInTheDocument();
+    expect(await screen.findByText('⟦Çööûûŕšéš⟧')).toBeInTheDocument();
     expect(document.documentElement.lang).toBe('en-XA');
     expect(document.documentElement.dir).toBe('ltr');
     // The lesson title keeps English, marked as English; the message around it is the language's.
@@ -104,7 +104,7 @@ describe('I18nProvider', () => {
         <Probe />
       </I18nProvider>,
     );
-    await screen.findByText('⟦Çööûûŕšé⟧');
+    await screen.findByText('⟦Çööûûŕšéš⟧');
     rerender(
       <I18nProvider locale="en">
         <Probe />

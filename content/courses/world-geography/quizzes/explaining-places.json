@@ -1,10 +1,10 @@
 {
   "section": "explaining-places",
-  "title": "Section check: Explaining places",
-  "intro": "6 questions about Lessons 1–3. Take your time. You can look back at the lessons and try again as often as you like.",
+  "title": "Section check: Maps and geographical skills",
+  "intro": "10 questions about Lessons 1–5. Take your time. You can look back at the lessons and try again as often as you like.",
   "questions": [
     {
-      "id": "explaining-places-01",
+      "id": "explaining-places-v2-01",
       "lesson": 1,
       "skill": "vocabulary",
       "stimulus": null,
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "id": "explaining-places-02",
+      "id": "explaining-places-v2-02",
       "lesson": 1,
       "skill": "apply",
       "stimulus": {
@@ -56,8 +56,112 @@
       ]
     },
     {
-      "id": "explaining-places-03",
       "lesson": 2,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "A point is 4° south, 112° east. Which part gives its latitude?",
+      "options": [
+        {
+          "text": "4° south",
+          "correct": true,
+          "feedback": "Yes. Latitude measures an angle north or south of the Equator."
+        },
+        {
+          "text": "112° east",
+          "correct": false,
+          "feedback": "Not quite. Latitude measures an angle north or south of the Equator. Look back at Lesson 2."
+        },
+        {
+          "text": "4° east",
+          "correct": false,
+          "feedback": "Not quite. Latitude measures an angle north or south of the Equator. Look back at Lesson 2."
+        }
+      ],
+      "id": "explaining-places-v2-03"
+    },
+    {
+      "lesson": 2,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A boat moves from 6° south, 108° east to 2° south, 108° east. Which way does it move?",
+      "options": [
+        {
+          "text": "South",
+          "correct": false,
+          "feedback": "Not quite. Both points lie south of the Equator. A smaller southern latitude puts the boat farther north. Look back at Lesson 2."
+        },
+        {
+          "text": "North",
+          "correct": true,
+          "feedback": "Yes. Both points lie south of the Equator. A smaller southern latitude puts the boat farther north."
+        },
+        {
+          "text": "East",
+          "correct": false,
+          "feedback": "Not quite. Both points lie south of the Equator. A smaller southern latitude puts the boat farther north. Look back at Lesson 2."
+        }
+      ],
+      "id": "explaining-places-v2-04"
+    },
+    {
+      "lesson": 3,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Scale bar — One bar represents 250 metres.",
+          "Straight line — A to B measures five bars.",
+          "Walking route — The two sections measure four bars and three bars."
+        ]
+      },
+      "question": "A path measures six bars of 200 metres each. How long is it?",
+      "options": [
+        {
+          "text": "0.3 kilometres",
+          "correct": false,
+          "feedback": "Not quite. Six times 200 is 1,200 metres. Divide by 1,000 to get kilometres. Look back at Lesson 3."
+        },
+        {
+          "text": "12 kilometres",
+          "correct": false,
+          "feedback": "Not quite. Six times 200 is 1,200 metres. Divide by 1,000 to get kilometres. Look back at Lesson 3."
+        },
+        {
+          "text": "1.2 kilometres",
+          "correct": true,
+          "feedback": "Yes. Six times 200 is 1,200 metres. Divide by 1,000 to get kilometres."
+        }
+      ],
+      "id": "explaining-places-v2-05"
+    },
+    {
+      "lesson": 3,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A map and its scale bar double in width on a phone. A bridge was three bars long. How long is it now in bars?",
+      "options": [
+        {
+          "text": "Three bars",
+          "correct": true,
+          "feedback": "Yes. The bridge and the scale bar grow by the same factor on the screen."
+        },
+        {
+          "text": "Six bars",
+          "correct": false,
+          "feedback": "Not quite. The bridge and the scale bar grow by the same factor on the screen. Look back at Lesson 3."
+        },
+        {
+          "text": "One and a half bars",
+          "correct": false,
+          "feedback": "Not quite. The bridge and the scale bar grow by the same factor on the screen. Look back at Lesson 3."
+        }
+      ],
+      "id": "explaining-places-v2-06"
+    },
+    {
+      "id": "explaining-places-v2-07",
+      "lesson": 4,
       "skill": "understand",
       "stimulus": null,
       "question": "What is a region?",
@@ -65,7 +169,7 @@
         {
           "text": "Any country with its own government",
           "correct": false,
-          "feedback": "Not quite. A country is a political area. A region is grouped by features people choose. Look back at Lesson 2."
+          "feedback": "Not quite. A country is a political area. A region is grouped by features people choose. Look back at Lesson 4."
         },
         {
           "text": "An area grouped by chosen features",
@@ -75,13 +179,13 @@
         {
           "text": "A group of countries that signed an agreement",
           "correct": false,
-          "feedback": "Not quite. That describes an organisation, like ASEAN. A region is grouped by chosen features. Look back at Lesson 2."
+          "feedback": "Not quite. That describes an organisation, like ASEAN. A region is grouped by chosen features. Look back at Lesson 4."
         }
       ]
     },
     {
-      "id": "explaining-places-04",
-      "lesson": 2,
+      "id": "explaining-places-v2-08",
+      "lesson": 4,
       "skill": "evidence",
       "stimulus": null,
       "question": "A river basin map and a border map show the same area. Which question needs the basin map?",
@@ -89,12 +193,12 @@
         {
           "text": "Which government looks after this town?",
           "correct": false,
-          "feedback": "Not quite. Border maps show which government is responsible. Basin maps show where water drains. Look back at Lesson 2."
+          "feedback": "Not quite. Border maps show which government is responsible. Basin maps show where water drains. Look back at Lesson 4."
         },
         {
           "text": "Where do the countries' borders meet?",
           "correct": false,
-          "feedback": "Not quite. That is a question for a political map with borders. Look back at Lesson 2."
+          "feedback": "Not quite. That is a question for a political map with borders. Look back at Lesson 4."
         },
         {
           "text": "Which land drains into this river?",
@@ -104,8 +208,8 @@
       ]
     },
     {
-      "id": "explaining-places-05",
-      "lesson": 3,
+      "id": "explaining-places-v2-09",
+      "lesson": 5,
       "skill": "vocabulary",
       "stimulus": null,
       "question": "What is land reclamation?",
@@ -118,18 +222,18 @@
         {
           "text": "Taking land back from a neighbour country",
           "correct": false,
-          "feedback": "Not quite. Reclamation is about making land from water, not taking land from others. Look back at Lesson 3."
+          "feedback": "Not quite. Reclamation is about making land from water, not taking land from others. Look back at Lesson 5."
         },
         {
           "text": "Planting trees on land that was bare",
           "correct": false,
-          "feedback": "Not quite. Planting trees is not reclamation. Reclamation makes land where water was. Look back at Lesson 3."
+          "feedback": "Not quite. Planting trees is not reclamation. Reclamation makes land where water was. Look back at Lesson 5."
         }
       ]
     },
     {
-      "id": "explaining-places-06",
-      "lesson": 3,
+      "id": "explaining-places-v2-10",
+      "lesson": 5,
       "skill": "evidence",
       "stimulus": null,
       "question": "Two satellite images show a coast in 1973 and 2018. What can they show on their own?",
@@ -137,7 +241,7 @@
         {
           "text": "Why each part of the coast changed",
           "correct": false,
-          "feedback": "Not quite. To know why, you need other records, such as project records. Look back at Lesson 3."
+          "feedback": "Not quite. To know why, you need other records, such as project records. Look back at Lesson 5."
         },
         {
           "text": "That the shoreline looks different",
@@ -147,14 +251,14 @@
         {
           "text": "How every person nearby felt about it",
           "correct": false,
-          "feedback": "Not quite. Satellite images cannot show feelings. Other kinds of evidence are needed. Look back at Lesson 3."
+          "feedback": "Not quite. Satellite images cannot show feelings. Other kinds of evidence are needed. Look back at Lesson 5."
         }
       ]
     }
   ],
   "results": {
-    "high": "Well done. You know how maps, regions and images help explain places.",
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
     "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
-    "low": "Thank you for trying. Look back at Lessons 1–3, then try again whenever you like."
+    "low": "Thank you for trying. Look back at Lessons 1–5, then try again whenever you like."
   }
 }

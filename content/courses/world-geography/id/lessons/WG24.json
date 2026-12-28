@@ -1,0 +1,112 @@
+{
+  "title": "Membaca peta bahaya tsunami",
+  "essentialQuestion": "Mengapa jumlah orang yang terpapar bisa berubah?",
+  "learningGoal": "Bandingkan model genangan dengan jumlah orang di tiap lokasi.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa jumlah orang yang terpapar bisa berubah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A, pasar",
+            "details": [
+              "80 orang siang dan 5 malam."
+            ]
+          },
+          {
+            "caption": "B, rumah",
+            "details": [
+              "20 orang siang dan 70 malam."
+            ]
+          },
+          {
+            "caption": "C, sekolah",
+            "details": [
+              "Di luar wilayah berarsir pada contoh ini."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Air dari laut",
+        "text": "Gempa yang mengangkat atau menurunkan dasar laut dapat memindahkan banyak air dan menghasilkan rangkaian gelombang yang disebut tsunami. Air dapat menjangkau dataran rendah di pesisir. Ilmuwan membuat model untuk memperkirakan daerah genangan akibat satu kejadian. Kejadian lain mungkin menghasilkan batas berbeda.",
+        "simpler": "Dasar laut bergerak. Air berpindah. Gelombang tsunami dapat terbentuk. Model menunjukkan kemungkinan genangan di darat. Setiap kejadian berbeda."
+      },
+      {
+        "heading": "Waktu dan tempat",
+        "text": "Di kota rekaan ini pasar A dan rumah B berada dalam daerah berarsir, sedangkan sekolah C di luarnya. Paparan bergantung pada siapa yang hadir ketika bahaya terjadi. Siang hari ada 80 orang di A dan 20 di B. Malam hari jumlahnya berubah menjadi 5 dan 70. Perencana juga perlu mengetahui siapa yang menerima peringatan. Ikuti arahan resmi setempat dalam keadaan darurat.",
+        "simpler": "Pasar dan rumah berada dalam wilayah bahaya. Sekolah di luar. Paparan berubah menurut waktu. Pasar lebih ramai siang hari. Rumah lebih ramai malam hari. Ikuti arahan resmi setempat."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tsunami",
+        "definition": "Serangkaian gelombang akibat perpindahan air mendadak.",
+        "example": "Gempa dapat memicu tsunami."
+      },
+      {
+        "word": "model",
+        "definition": "Gambaran sederhana suatu proses.",
+        "example": "Model memperkirakan batas air."
+      },
+      {
+        "word": "genangan",
+        "definition": "Air yang menutupi daratan.",
+        "example": "Wilayah genangan diarsir."
+      },
+      {
+        "word": "paparan",
+        "definition": "Keberadaan orang atau benda di wilayah bahaya.",
+        "example": "Paparan berubah saat pasar tutup."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih A atau B untuk dua kunjungan penelitian paparan. Gunakan dua angka dan jelaskan satu batas peta.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih A karena jumlah orang turun dari 80 menjadi 5, selisih 75. Di B selisihnya 50. Peta hanya menunjukkan satu kemungkinan dan tidak menjelaskan siapa yang mendengar peringatan."
+  },
+  "speak": {
+    "partnerTask": "Bedakan informasi peta bahaya dan catatan jumlah orang. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Bedakan informasi peta bahaya dan catatan jumlah orang. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang terlewat bila survei hanya dilakukan siang hari?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 10."
+  },
+  "visual": {
+    "alt": "Arsiran mengikuti sungai ke daratan. A dan B di dalam, C di luar.",
+    "caption": "Peta rekaan ini menunjukkan satu model genangan. Jangan gunakan untuk evakuasi."
+  },
+  "secondVisual": {
+    "alt": "Batang berpasangan menunjukkan 80 dan 5 di A, 20 dan 70 di B.",
+    "caption": "Matahari berarti siang dan bulan berarti malam. Angka ini rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNESCO IOC"
+    },
+    {
+      "label": "Sumber 2 · UNESCO IOC"
+    }
+  ],
+  "sensitiveNotes": [
+    "Peta rekaan ini bukan panduan evakuasi. Jangan meminta pengalaman bencana."
+  ],
+  "educatorNotes": [
+    "Bandingkan perubahan jumlah dengan jumlah pada satu waktu."
+  ]
+}

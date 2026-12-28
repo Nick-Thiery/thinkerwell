@@ -75,13 +75,12 @@
     ]
   },
   "write": {
-    "prompt": "Hãy giải thích một thay đổi của đường bờ biển mà bạn quan sát được trong hai bức ảnh, dùng lời giải thích bằng văn bản về dự án. Thêm một mối kết nối rộng hơn giúp giải thích vì sao điều đó quan trọng. Ba câu ngắn là đủ.",
+    "prompt": "Chọn một thay đổi ở bờ biển Singapore để giải thích cho khách. Hai ảnh cho biết gì, tài liệu bổ sung gì và còn thiếu trải nghiệm của ai?",
     "sentenceStarters": [
-      "Mình quan sát thấy ...",
-      "Nguồn viết giúp giải thích ...",
-      "Điều này quan trọng với một khu vực rộng hơn vì ..."
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
     ],
-    "example": "Mình quan sát thấy bờ biển ở phía nam và phía đông vươn ra xa hơn trong ảnh năm 2018 so với ảnh năm 1973. Nguồn viết giúp giải thích điều này, vì lời giải thích chính thức của Singapore cho biết đất lấn biển đã được dùng cho những nơi như sân bay Changi và cảng Tuas. Điều này quan trọng với một khu vực rộng hơn vì cảng nối Singapore với các tuyến hàng hải qua những eo biển gần đó. Chỉ riêng các bức ảnh thì không cho ta biết sự thay đổi đã ảnh hưởng đến người sống gần đó ra sao."
+    "example": "Mình chọn bờ phía đông. Năm 2018 bờ vươn xa ra biển hơn năm 1973. Tài liệu giải thích việc dùng đất lấn biển để xây sân bay Changi. Ảnh cho thấy hình dạng thay đổi nhưng mình vẫn muốn phỏng vấn một gia đình đánh cá ở đây."
   },
   "speak": {
     "partnerTask": "Cùng một bạn học, hãy giải thích vì sao ngày chụp và màu sắc của ảnh lại quan trọng khi bạn so sánh hai bức ảnh.",
@@ -93,7 +92,7 @@
         "text": "Hãy nêu một câu hỏi về bờ biển đang thay đổi mà tự những bức ảnh này không trả lời được."
       }
     ],
-    "completionMessage": "Bạn đã hoàn thành Bài 3. Bạn đã so sánh hai bức ảnh có ghi ngày và dùng một nguồn viết để giải thích một bờ biển đang thay đổi."
+    "completionMessage": "Bạn đã hoàn thành Bài 5. Bạn đã so sánh hai bức ảnh có ghi ngày và dùng một nguồn viết để giải thích một bờ biển đang thay đổi."
   },
   "visual": {
     "alt": "Ảnh vệ tinh đã qua xử lí của Singapore năm 1973, với đường bờ biển phía nam và phía đông chưa vươn ra xa như trong ảnh năm 2018 đi kèm.",

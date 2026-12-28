@@ -1,0 +1,36 @@
+/* Every course (/courses): one calm column. */
+.tw-courses-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  max-inline-size: 860px;
+}
+
+.tw-courses-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.tw-courses-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.tw-courses-title .tw-btn {
+  max-inline-size: 100%;
+  white-space: normal;
+  padding-block: var(--space-2);
+}
+
+.tw-courses-head p {
+  max-inline-size: var(--reading-measure);
+}
+
+.tw-courses-head h1,
+.tw-courses-head p {
+  margin: 0;
+}

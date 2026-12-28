@@ -160,6 +160,7 @@ const TEAM = [
   { id: 'justin', photo: 'founder-justin-park.jpg', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
   { id: 'nick', photo: 'nick-thiery.jpg', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
   { id: 'thomas', photo: 'thomas-uhlmann.webp', linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
+  { id: 'nirvan', photo: 'nirvan-anand.webp', linkedin: 'https://www.linkedin.com/in/nirvan-anand-597133407/' },
 ] as const;
 
 /**
@@ -283,13 +284,9 @@ export function AboutPage() {
             const headingId = `about-${id}`;
             return (
               <article key={id} aria-labelledby={headingId} className="tw-about-person">
-                <img
-                  src={`/images/${photo}`}
-                  alt={t(`pages.about.${id}Alt`)}
-                  className="tw-about-photo"
-                  width={104}
-                  height={104}
-                />
+                <span className="tw-about-photo">
+                  <img src={`/images/${photo}`} alt={t(`pages.about.${id}Alt`)} width={104} height={104} />
+                </span>
                 <span className="eyebrow">{t(`pages.about.${id}Role`)}</span>
                 <h3 id={headingId} className="h2">
                   {name}

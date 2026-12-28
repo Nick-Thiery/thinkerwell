@@ -1,0 +1,108 @@
+{
+  "title": "Batas lempeng",
+  "essentialQuestion": "Apa arti pasangan panah pada bentang alam?",
+  "learningGoal": "Hubungkan tiga gerakan dengan bentuk muka bumi.",
+  "evidence": {
+    "question": "Apa arti pasangan panah pada bentang alam?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Panah menjauhi garis."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Panah menuju garis."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Panah sejajar garis dan berlawanan arah."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membuka dan menutup",
+        "text": "Pada batas divergen dua lempeng saling menjauh sehingga batuan panas naik dan sebagian mencair ketika tekanan turun. Saat mendingin, bahan cair membentuk kerak baru seperti di dasar Atlantik. Pada batas konvergen lempeng saling mendekat. Di selatan Jawa satu lempeng menunjam di bawah lempeng lain dan membentuk palung.",
+        "simpler": "Dua lempeng bertemu di batas. Pada batas divergen keduanya menjauh. Kerak baru dapat terbentuk. Pada batas konvergen keduanya mendekat. Palung terbentuk di selatan Jawa."
+      },
+      {
+        "heading": "Bergeser",
+        "text": "Pada batas transform dua lempeng bergeser sejajar batas ke arah berlawanan. Aliran sungai yang melintasinya dapat bergeser sehingga kedua bagian salurannya tidak lagi segaris. Bila batuan tersangkut lalu terlepas mendadak, gempa dapat terjadi. Ketiga jenis batas bisa mengalami gempa sehingga arah gerakan diperlukan untuk membedakannya.",
+        "simpler": "Di batas transform lempeng saling bergeser. Sungai bisa bergeser juga. Batuan kadang tersangkut. Pelepasan mendadak dapat memicu gempa. Semua jenis batas bisa mengalami gempa."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "batas",
+        "definition": "Tempat dua lempeng bertemu.",
+        "example": "Panah mengikuti batas."
+      },
+      {
+        "word": "divergen",
+        "definition": "Bergerak saling menjauh.",
+        "example": "Kerak terbentuk di batas divergen."
+      },
+      {
+        "word": "konvergen",
+        "definition": "Bergerak saling mendekat.",
+        "example": "Ada palung di batas konvergen."
+      },
+      {
+        "word": "transform",
+        "definition": "Bergeser sejajar garis pertemuan.",
+        "example": "Sungai melintasi batas transform."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Cocokkan ketiga pasangan panah dengan jenis batas. Mengapa sungai bergeser di C?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A divergen, B konvergen dan C transform. Batuan di kedua sisi C bergeser berlawanan arah sehingga bagian sungai yang melintasinya ikut bergeser."
+  },
+  "speak": {
+    "partnerTask": "Peragakan tiap gerakan dengan tangan dan sebutkan satu hasilnya. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Peragakan tiap gerakan dengan tangan dan sebutkan satu hasilnya. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa gempa saja tidak cukup untuk mengenali jenis batas?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 7."
+  },
+  "visual": {
+    "alt": "Panah menjauh di A, mendekat di B dan bergeser di C.",
+    "caption": "Garis gelap adalah batas. Panah menunjukkan gerakan dari atas."
+  },
+  "secondVisual": {
+    "alt": "Dua bagian sungai bergeser di sepanjang sesar.",
+    "caption": "Sketsa batas transform menunjukkan pergeseran alur sungai."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Park Service"
+    },
+    {
+      "label": "Sumber 2 · National Park Service"
+    }
+  ],
+  "educatorNotes": [
+    "Perhatikan gerakan relatif kedua sisi."
+  ]
+}

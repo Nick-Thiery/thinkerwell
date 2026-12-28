@@ -339,9 +339,17 @@
   width: 104px;
   height: 104px;
   border-radius: var(--radius-lg);
-  object-fit: cover;
+  overflow: hidden;
+  flex: none;
   display: block;
   margin-block-end: var(--space-1);
+}
+
+.tw-about-photo img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* LinkedIn, under each name: a quiet pill like a chip, the logo in ink

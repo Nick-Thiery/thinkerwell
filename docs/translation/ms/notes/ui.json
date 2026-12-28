@@ -30,8 +30,8 @@
     "source": "Home"
   },
   "nav.course": {
-    "back": "Course",
-    "source": "Course"
+    "source": "Courses",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "nav.journal": {
     "back": "My journal",
@@ -702,8 +702,8 @@
     "source": "Free social studies learning for youth across Southeast Asia, especially those facing barriers to education. Explore history, geography, culture and civic life at your own pace."
   },
   "pages.home.hero.stagesLabel": {
-    "back": "Every lesson has five steps",
-    "source": "Every lesson has five steps"
+    "source": "In every lesson",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
   },
   "pages.home.hero.footnote": {
     "source": "Over {lessons} lessons · {courses} courses · no account needed",
@@ -1446,10 +1446,6 @@
     "back": "What Thinkerwell offers",
     "source": "What Thinkerwell offers",
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
-  },
-  "organisationsPage.whatBody": {
-    "source": "Seven courses for learners aged about 10 to 17. Exploring Our World: {ourWorld} lessons about history, geography, culture and civic life. Digital World: {digitalWorld} lessons about AI and the digital world. Southeast Asian History: {southeastAsia} lessons about the region's past, from real objects, maps and letters. Art, Architecture and Society: {art} lessons about works and buildings from around the world. World Geography: People and Places: {geography} lessons about how places, people and environments are connected. World History offers {worldHistory} lessons from early migrations to global trade. Most lessons have five steps: read, write, speak, watch and reflect (four where a lesson has no video, as every lesson does in Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย and ភាសាខ្មែរ). It runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet. East Asian History has {eastAsianHistory} lessons from early settlements to 2000.",
-    "flag": true
   },
   "organisationsPage.getTitle": {
     "back": "What you get",
@@ -3080,8 +3076,25 @@
     "source": "Justin Park"
   },
   "pages.about.justinBio": {
-    "back": "Justin is a student in Singapore as well as the founder and director of Thinkerwell. His interest in history and social studies drove him to start free courses for youth who face educational barriers.",
-    "source": "Justin is a student in Singapore and Thinkerwell's founder and director. His interest in history and social studies led him to start a free course for youth who face barriers to education."
+    "source": "Justin is a student in Singapore and Thinkerwell's founder and director. His interest in sociology and the broader humanities led him to start a free social studies course for youth facing barriers to education. He also holds leadership roles in several social studies clubs and academic societies at his school.",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
+  },
+  "pages.about.nirvanRole": {
+    "source": "Deputy chief technology officer (Deputy CTO)",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
+  },
+  "pages.about.nirvanName": {
+    "source": "Nirvan Anand"
+  },
+  "pages.about.nirvanBio": {
+    "source": "Nirvan, a student in Singapore and Thinkerwell's youngest team member, works with Nick on AI for education and social good. He developed an AI-assisted coding curriculum for underserved youth in Singapore and has served as an officer with Code for All.",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
+  },
+  "pages.about.nirvanAlt": {
+    "source": "Nirvan Anand"
   },
   "pages.about.justinAlt": {
     "back": "Justin Park",
@@ -5021,12 +5034,6 @@
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check.",
     "note": "New in October 2026: pilot measurement (Settings, for educators). Drafted by AI, not yet reviewed. Register: anda, for adults."
   },
-  "ds.course.lessonRow.badge.notStarted": {
-    "source": "Not started",
-    "back": "Not started yet",
-    "flag": true,
-    "note": "New or changed in October 2026: simpler pages (docs/notes/simpler-lessons.md). Drafted by AI, back-translation by the same drafter; not yet reviewed by a native speaker."
-  },
   "ds.course.lessonRow.badge.inProgress": {
     "source": "In progress · {count} of {total} steps",
     "back": "In progress · {count} of {total} steps",
@@ -5082,8 +5089,8 @@
     "note": "New or changed in October 2026: simpler pages (docs/notes/simpler-lessons.md). Drafted by AI, back-translation by the same drafter; not yet reviewed by a native speaker."
   },
   "pages.settings.moreIntro": {
-    "source": "Moving work to another device, the Listen voice, lesson audio for offline use and speech-to-text.",
-    "flag": "November 2026: changed when the optional learning study pages were retired. Drafted by AI with no back-translation: check."
+    "source": "Suggestions for learners, moving work to another device, the Listen voice, courses and lesson audio for offline use, and speech-to-text.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "lessonPlayer.shell.stepOf": {
     "source": "Step {number} of {total} · {stage}",
@@ -5258,10 +5265,8 @@
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
   },
   "pages.guides.intro": {
-    "source": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Choose a course, then open a section to see its lessons.",
-    "back": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Choose a course, then open a section to see its lessons.",
-    "flag": true,
-    "note": "Added 10 November 2026 for the course layout brief: drafted by AI, not yet reviewed by a native speaker."
+    "source": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Open a course, then a section, to see its lessons.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
   },
   "pages.guides.lessons": {
     "back": "Lessons {range}",
@@ -5474,11 +5479,6 @@
     "source": "Leave this empty",
     "flag": "Rewritten in October 2026, when the public pages stopped calling the platform a pilot, or added then (the contact form, the guides list). Drafted by AI with no second AI review: check."
   },
-  "pages.home.hero.stagesLabelNoWatch": {
-    "back": "Every lesson has four steps",
-    "source": "Every lesson has four steps",
-    "flag": "October 2026: lessons in Indonesian and Malay have no Watch step unless the language has an approved video of its own for the lesson, so these words say four steps or drop the video. Drafted by AI with no second AI review: check."
-  },
   "lessonPlayer.read.learnMore": {
     "back": "Find out more",
     "source": "Learn more",
@@ -5680,18 +5680,6 @@
   "pages.home.dashboard.courseCount": {
     "source": "{\"one\": \"{completed} of {total} lesson\", \"other\": \"{completed} of {total} lessons\"}",
     "back": "{\"one\": \"{completed} of {total} lesson\", \"other\": \"{completed} of {total} lessons\"}",
-    "flag": true,
-    "note": "Added 10 November 2026 for the course layout brief: drafted by AI, not yet reviewed by a native speaker."
-  },
-  "pages.home.dashboard.openCourse": {
-    "source": "Open course",
-    "back": "Open course",
-    "flag": true,
-    "note": "Added 10 November 2026 for the course layout brief: drafted by AI, not yet reviewed by a native speaker."
-  },
-  "pages.home.dashboard.openCourseLabel": {
-    "source": "Open {course}",
-    "back": "Open {course}",
     "flag": true,
     "note": "Added 10 November 2026 for the course layout brief: drafted by AI, not yet reviewed by a native speaker."
   },
@@ -6567,6 +6555,45 @@
   "classViews.teacher.intro": {
     "source": "This page is for one class. See how your learners are doing and choose what the class shares.",
     "flag": "New on 26 December 2026: says which page is for one class and which for all of them. Drafted by AI with no back-translation: check."
+  },
+  "aboutPage.lessonsIntro": {
+    "source": "Every lesson begins with a question and gives learners up to five ways to explore it. Each step asks them to work with an idea in a different way.",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
+  },
+  "aboutPage.steps.watch": {
+    "source": "In lessons with a video, see a relevant example, or choose Read instead.",
+    "flag": "27 December 2026: most lessons have no video, so the words no longer say every lesson has five steps. Drafted by AI with no back-translation: check."
+  },
+  "organisationsPage.whatLead": {
+    "source": {
+      "one": "{count} course for learners aged about 10 to 17.",
+      "other": "{count} courses for learners aged about 10 to 17."
+    },
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "organisationsPage.whatRuns": {
+    "source": "Thinkerwell runs in a web browser on shared laptops and tablets, in English, Bahasa Indonesia, Bahasa Melayu, Tiếng Việt, ภาษาไทย or ភាសាខ្មែរ. Lessons work offline once a course is saved on the device; the optional videos need the internet.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "seo.courses.title": {
+    "source": "Courses | Free Social Studies Lessons | Thinkerwell",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "seo.courses.description": {
+    "source": "See every free Thinkerwell course: social studies foundations, history, geography, art and architecture, and AI and the digital world.",
+    "flag": "27 December 2026: shorter pages (the course list, Settings, For organisations). Drafted by AI with no back-translation: check."
+  },
+  "courseChoice.printWorksheets": {
+    "source": "Print worksheets",
+    "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
+  },
+  "pages.guides.backToCourses": {
+    "source": "Back to courses",
+    "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
+  },
+  "pages.guides.worksheetsIntro": {
+    "source": "Choose a language at the top of the page. Open a course and a section, then choose Print beside a lesson. You can print it or save it as a PDF.",
+    "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
   },
   "pages.home.dashboard.courseDescriptions.southeastAsia": {
     "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",

@@ -1,0 +1,109 @@
+{
+  "title": "Kehidupan kedua beg sekolah",
+  "essentialQuestion": "Bagaimana mengurangkan barang terbuang?",
+  "learningGoal": "Bezakan pembaikan dengan pemprosesan bahan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana mengurangkan barang terbuang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Sedia",
+            "details": [
+              "35 beg sedia digunakan."
+            ]
+          },
+          {
+            "caption": "Dapat dibaiki",
+            "details": [
+              "40 perlu pembaikan dan 20 dapat ditangani sekarang."
+            ]
+          },
+          {
+            "caption": "Rosak teruk",
+            "details": [
+              "25 belum dapat membawa buku."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Menggunakan semula",
+        "text": "Guna semula mengekalkan fungsi beg sekolah ketika bertukar tangan. Pembaikan zip dapat memulihkan fungsi beg tanpa mengubah kain menjadi bahan baharu. Daripada 100 beg yang terkumpul, 35 sedia digunakan dan 40 masih dapat dibaiki. Selebihnya rosak teruk.",
+        "simpler": "Guna semula memberi beg pengguna baharu. Pembaikan menggantikan bahagian rosak. Ada 35 beg sedia guna. Sebanyak 40 perlu dibaiki."
+      },
+      {
+        "heading": "Memulihkan bahan",
+        "text": "Kitar semula memproses bahan daripada barang yang tidak lagi dapat digunakan. Dalam ekonomi kitaran orang berusaha mengekalkan kegunaan barang dan bahan selama mungkin. Bila bengkel mampu membaiki 20 beg sekarang, sebanyak 55 beg sedia digunakan dan 20 masih menunggu. Semak juga sama ada ada yang memerlukannya.",
+        "simpler": "Kitar semula memulihkan bahan. Ekonomi kitaran mengekalkan kegunaan barang. Bengkel membaiki 20 beg. Kini 55 sedia digunakan. Semak keperluan pengguna."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pembaikan",
+        "definition": "Tindakan memulihkan fungsi barang.",
+        "example": "Pembaikan menolong pemilik beg."
+      },
+      {
+        "word": "guna semula",
+        "definition": "Penggunaan barang untuk fungsi yang sama.",
+        "example": "Guna semula memanjangkan umur beg."
+      },
+      {
+        "word": "kitar semula",
+        "definition": "Pemprosesan bahan terpakai menjadi bahan baharu.",
+        "example": "Kain dapat melalui kitar semula."
+      },
+      {
+        "word": "ekonomi kitaran",
+        "definition": "Sistem yang memastikan barang dan bahan kekal berguna.",
+        "example": "Pembaikan menyokong ekonomi kitaran."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih tambahan dana untuk pembaikan atau pemprosesan bahan. Gunakan angka dan soalan susulan.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih pembaikan kerana 20 beg masih menunggu. Bila semua mendapat pengguna, 75 daripada 100 dapat digunakan semula. Pusat kitar semula dapat menangani 25 yang rosak teruk. Berapa ramai yang memerlukan beg?"
+  },
+  "speak": {
+    "partnerTask": "Jelaskan dua laluan bagi beg rosak. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan dua laluan bagi beg rosak. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa jumlah beg terkumpul belum mengukur kejayaan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 55."
+  },
+  "visual": {
+    "alt": "Laluan atas membaiki zip kemudian menggunakan beg. Laluan bawah memisahkan kain dan aksesori.",
+    "caption": "Laluan pertama mengekalkan beg dan laluan kedua memulihkan bahan."
+  },
+  "secondVisual": {
+    "alt": "Daripada 100 beg ada 35 sedia, 40 perlu pembaikan dan 25 rosak teruk. Kumpulan 40 dibahagi dua kumpulan 20.",
+    "caption": "Selepas 20 pembaikan ada 55 sedia dan 20 masih menunggu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US EPA"
+    },
+    {
+      "label": "Sumber 2 · US EPA"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan beg yang sedia dengan beg yang benar-benar digunakan."
+  ]
+}

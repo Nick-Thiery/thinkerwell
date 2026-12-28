@@ -1,0 +1,109 @@
+{
+  "title": "Đọc hồ sơ phát triển con người",
+  "essentialQuestion": "Hai nơi thu nhập tương đương có thể khác nhau thế nào về giáo dục và sức khỏe?",
+  "learningGoal": "Giải thích tuổi thọ dự kiến và hai thước đo học tập.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Hai nơi thu nhập tương đương có thể khác nhau thế nào về giáo dục và sức khỏe?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Nước A",
+            "details": [
+              "Người lớn trung bình đã học 8 năm. Trẻ mới đi học dự kiến 13."
+            ]
+          },
+          {
+            "caption": "Nước B",
+            "details": [
+              "Người lớn trung bình đã học 10 năm. Trẻ mới đi học dự kiến 12."
+            ]
+          },
+          {
+            "caption": "Thu nhập",
+            "details": [
+              "Hai nước giả định có thu nhập mỗi người tương đương."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Ba phần của một chỉ số",
+        "text": "Làm sao so sánh cơ hội dành cho trẻ ở hai nước? Ngoài thu nhập, bạn có thể xét người dân sống bao lâu và đi học mấy năm. Chương trình Phát triển Liên Hợp Quốc kết hợp ba mặt này trong Chỉ số Phát triển Con người, viết tắt HDI. Một chỉ số gộp nhiều thước đo thành một con số. Về sức khỏe, HDI dùng tuổi thọ dự kiến lúc sinh, tức số năm một trẻ sơ sinh có thể sống nếu mức tử ở từng độ tuổi hiện nay giữ nguyên. Về mức sống, HDI dùng tổng thu nhập quốc dân bình quân đầu người, có tính thu nhập cư dân nhận từ nước ngoài và trừ thu nhập trả ra nước ngoài.",
+        "simpler": "Chỉ số HDI gộp sức khỏe, giáo dục và thu nhập. Tuổi thọ dự kiến lúc sinh cho biết trẻ có thể sống bao lâu nếu mức tử ở từng tuổi không đổi. Mức sống được đo bằng thu nhập quốc dân mỗi người, có tính cả khoản nhận và trả ngoài nước."
+      },
+      {
+        "heading": "Hai cách đo việc đi học",
+        "text": "Một chỉ báo giáo dục là số năm học trung bình đã hoàn thành của người từ 25 tuổi. Chỉ báo kia ước tính số năm trẻ mới vào trường có thể học nếu tình hình nhập học giữ nguyên. Giả sử hai nước thu nhập mỗi người gần nhau. Ở A người lớn đã học tám năm, trẻ mới đi học dự kiến học mười ba năm. Ở B là mười và mười hai. Người lớn B đã học lâu hơn nhưng trẻ A có thể học lâu hơn trong điều kiện hiện tại. Muốn biết học được bao nhiêu, có thể so kĩ năng đọc. Sổ trường từng tỉnh còn cho thấy những nơi trẻ nghỉ học sớm hơn mức chung.",
+        "simpler": "Chỉ báo thứ nhất đếm số năm đã học của người từ 25 tuổi. Chỉ báo sau ước tính số năm trẻ có thể học nếu tình hình nhập học như cũ. A có tám và mười ba năm. B có mười và mười hai. Người lớn B học lâu hơn. Trẻ A có thể học lâu hơn. Cần xem thêm kĩ năng đọc."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "chỉ số",
+        "definition": "Một số kết hợp nhiều thước đo.",
+        "example": "Chỉ số này gộp ba mặt phát triển."
+      },
+      {
+        "word": "tuổi thọ dự kiến",
+        "definition": "Số năm sống trung bình theo mức tử ở từng tuổi đã cho.",
+        "example": "Tuổi thọ dự kiến lúc sinh giúp so sức khỏe."
+      },
+      {
+        "word": "chỉ báo",
+        "definition": "Số đo cung cấp bằng chứng về một tình trạng.",
+        "example": "Số năm học là một chỉ báo giáo dục."
+      },
+      {
+        "word": "nhập học",
+        "definition": "Đăng kí làm học sinh ở một cơ sở giáo dục.",
+        "example": "Số người nhập học có thể đổi hằng năm."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Dùng hai chỉ báo giải thích vì sao nhận định B dẫn đầu về học tập cần nói rõ hơn.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Người lớn B đã học trung bình mười năm, hơn A hai năm. Nhưng trẻ A dự kiến học mười ba năm, hơn B một năm. Kết luận tùy nhóm so sánh. Cả hai số chưa đo điều học sinh học được."
+  },
+  "speak": {
+    "partnerTask": "Đặt một câu hỏi cho từng phần trong ba phần HDI. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Đặt một câu hỏi cho từng phần trong ba phần HDI. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Thông tin nào giúp bạn đánh giá trẻ học được bao nhiêu ở trường?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 47."
+  },
+  "visual": {
+    "alt": "Trái tim, sách và đồng tiền nối với một vòng tròn giữa.",
+    "caption": "Sức khỏe, giáo dục và thu nhập đóng góp vào chỉ số. Hình không thể hiện công thức."
+  },
+  "secondVisual": {
+    "alt": "Cặp cột người lớn cho thấy A 8 năm và B 10. Cặp trẻ mới nhập học có A 13 và B 12.",
+    "caption": "Thứ tự đổi từ số năm hoàn thành bên trái sang số năm dự kiến bên phải. Hồ sơ giả định."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · UNDP"
+    },
+    {
+      "label": "Nguồn 2 · UNDP"
+    }
+  ],
+  "educatorNotes": [
+    "Hồ sơ chưa đủ để xếp hạng HDI. Số năm dự kiến phụ thuộc tình hình nhập học hiện nay."
+  ]
+}

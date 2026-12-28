@@ -1,0 +1,109 @@
+{
+  "title": "Dari sawah ke pasar",
+  "essentialQuestion": "Bagaimana pekerjaan berubah?",
+  "learningGoal": "Bandingkan jumlah pekerja dan bagiannya.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana pekerjaan berubah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Survei pertama",
+            "details": [
+              "40 pertanian, 20 industri, 40 jasa."
+            ]
+          },
+          {
+            "caption": "Survei kedua",
+            "details": [
+              "50 pertanian, 50 industri, 100 jasa."
+            ]
+          },
+          {
+            "caption": "Jumlah",
+            "details": [
+              "Dari 100 menjadi 200 pekerja."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tiga sektor",
+        "text": "Menanam padi termasuk sektor pertanian sedangkan penggilingan yang mengolah gabah menjadi beras termasuk industri. Pengangkut dan pengecer yang menjual beras kepada pembeli termasuk jasa. Dengan mengikuti perjalanan beras kita dapat melihat bagaimana satu produk menghubungkan pekerjaan yang berbeda.",
+        "simpler": "Sektor mengelompokkan pekerjaan. Sawah termasuk pertanian. Penggilingan termasuk industri. Pengecer menjual beras. Penjualan termasuk jasa."
+      },
+      {
+        "heading": "Pekerjaan baru",
+        "text": "Survei pertama menemukan 40 pekerja pertanian, 20 industri dan 40 jasa dari 100 pekerja. Pada survei berikutnya jumlahnya menjadi 50, 50 dan 100 dari 200. Bagian pertanian dapat mengecil meskipun jumlah pekerjanya bertambah karena sektor lain tumbuh lebih cepat. Jumlah pekerjaan belum menunjukkan upah atau keamanan kerja.",
+        "simpler": "Pekerja bertambah dari 100 ke 200. Pertanian naik dari 40 ke 50. Jasa tumbuh lebih cepat. Bandingkan bagian tiap sektor."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sektor",
+        "definition": "Kelompok kegiatan ekonomi.",
+        "example": "Ada tiga sektor dalam contoh."
+      },
+      {
+        "word": "pertanian",
+        "definition": "Kegiatan menanam atau memelihara ternak.",
+        "example": "Padi hasil pertanian."
+      },
+      {
+        "word": "industri",
+        "definition": "Kegiatan mengolah bahan menjadi barang.",
+        "example": "Penggilingan bagian dari industri."
+      },
+      {
+        "word": "pengecer",
+        "definition": "Penjual kepada pemakai akhir.",
+        "example": "Pengecer menjual beras."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa bagian pertanian turun saat pekerjanya bertambah? Gunakan kedua jumlah.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Awalnya 40 dari 100 berarti 40 persen. Kemudian 50 dari 200 berarti 25 persen. Pertanian mendapat sepuluh pekerja tambahan tetapi jasa sendiri bertambah 60 sehingga bagian pertanian turun."
+  },
+  "speak": {
+    "partnerTask": "Ikuti hasil panen melalui tiga sektor dan sebutkan tugasnya. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti hasil panen melalui tiga sektor dan sebutkan tugasnya. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang perlu ditanyakan untuk menilai mutu pekerjaan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 49."
+  },
+  "visual": {
+    "alt": "Tanaman padi menuju penggilingan lalu truk dan pasar. Dua terakhir satu kelompok.",
+    "caption": "Dari kiri ke kanan terlihat pertanian, industri dan jasa."
+  },
+  "secondVisual": {
+    "alt": "Batang 100 dibagi 40, 20, 40. Batang 200 dibagi 50, 50, 100.",
+    "caption": "Setiap batang menunjukkan semua pekerja kota rekaan itu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · ILO"
+    },
+    {
+      "label": "Sumber 2 · ILO"
+    }
+  ],
+  "educatorNotes": [
+    "Gunakan jumlah seluruh pekerja pada waktu yang sesuai."
+  ]
+}

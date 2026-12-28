@@ -1,0 +1,140 @@
+{
+  "id": "wg-field-20",
+  "oldId": null,
+  "number": 20,
+  "section": "land-water-climate",
+  "title": "How tropical cyclones grow",
+  "essentialQuestion": "Why can a storm affect places far from its centre?",
+  "learningGoal": "Trace energy from the sea into a storm and distinguish wind, rain and coastal flooding.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why can a storm affect places far from its centre?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "A harbour measures sea level above the predicted tide."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "An inland gauge records heavy rain."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "A river rises downstream later in the day."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Energy from warm water",
+        "text": "Weather reports in the Philippines often mention tropical cyclones. A tropical cyclone is a large storm with winds turning around a centre of low air pressure. Over a warm ocean, water enters the air as vapour through evaporation. When moist air rises, it cools. The vapour turns into cloud droplets and releases heat. This heat can help more air rise. More air then flows towards the low pressure near the surface. Earth's rotation helps turn the moving air. The effect is weak close to the Equator, which is one reason these storms rarely form there. Strong changes in wind speed or direction with height can pull a growing storm apart.",
+        "simpler": "A tropical cyclone is a large storm. Winds turn around a centre of low air pressure. Over warm seas, water rises as vapour. This is evaporation. Moist air rises and cools. Drops form. Heat comes out as the drops form. More air can rise. Air flows in near the sea. Earth turns and helps the wind turn. This effect is weak near the Equator."
+      },
+      {
+        "heading": "Reading beyond the track",
+        "text": "On a storm map, a track joins the positions of the centre over time. A narrow line can hide the size of the storm. Bands of cloud and rain may extend far beyond the centre. Heavy rain in mountain valleys can raise rivers downstream. Along a coast, winds can drive water towards land and lift the sea above the expected tide. This rise is called a storm surge. A strong tropical cyclone in the western North Pacific is called a typhoon. A typhoon can weaken after moving over land and losing its supply of warm ocean water. Rain can continue even as winds slow. To study the effects in one town, compare the track with rainfall, river and sea level records.",
+        "simpler": "A track shows where the storm centre moves. The storm can be much wider than the line. Rain can fall far from the line. It can fill rivers. Wind can push water towards the coast. The sea can rise above the expected tide. This rise is a storm surge. Over land the storm loses heat from warm seas. Winds can slow while rain still falls. Check rain and water records as well as the track."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tropical cyclone",
+        "definition": "A large rotating storm with low pressure at its centre over warm seas.",
+        "example": "A tropical cyclone can bring heavy rain."
+      },
+      {
+        "word": "evaporation",
+        "definition": "The change of liquid water into water vapour.",
+        "example": "Warm seas supply moisture through evaporation."
+      },
+      {
+        "word": "track",
+        "definition": "A line joining successive positions of a storm centre.",
+        "example": "The track crosses the island."
+      },
+      {
+        "word": "storm surge",
+        "definition": "A storm's rise of sea level above the expected tide.",
+        "example": "A storm surge can flood low coastal land."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Use the example sites to explain why a storm track cannot show the full pattern of flooding.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The track only follows the centre. Winds can raise sea level at the harbour at A. Rain at B can drain into a river and raise water farther downstream at C. The sites need different measurements even during the same storm. A tide gauge could help at the harbour. A river gauge could help at the downstream settlement."
+  },
+  "speak": {
+    "partnerTask": "Explain how evaporation and cloud formation help a storm grow over warm water. Take turns explaining the evidence.",
+    "independentTask": "Explain how evaporation and cloud formation help a storm grow over warm water. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What evidence would help you tell a storm surge from river flooding?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 20."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Arrows rise from a warm ocean into tall clouds. Air flows towards the storm from both sides.",
+    "src": "visuals/WG-32-A.svg",
+    "credit": null,
+    "alt": "Arrows rise from a warm ocean into tall clouds. Air flows towards the storm from both sides.",
+    "caption": "Water vapour carries energy from the sea. Droplets form as moist air rises and cools."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A dotted track crosses an imagined island. Clouds extend beyond it over a harbour A, uplands B and a downstream river C.",
+    "src": "visuals/WG-32-B.svg",
+    "credit": null,
+    "alt": "A dotted track crosses an imagined island. Clouds extend beyond it over a harbour A, uplands B and a downstream river C.",
+    "caption": "The line marks the centre's path. The shaded area shows how rain can reach places away from it."
+  },
+  "sources": [
+    {
+      "label": "NOAA · Tropical cyclone introduction",
+      "url": "https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction"
+    },
+    {
+      "label": "PAGASA · About tropical cyclones",
+      "url": "https://www.pagasa.dost.gov.ph/information/about-tropical-cyclone"
+    }
+  ],
+  "sensitiveNotes": [
+    "Use the fictional sites only. Follow official weather and emergency agencies for any real warning."
+  ],
+  "educatorNotes": [
+    "Use these diagrams as process models. A surge can combine with a high tide and river flooding."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

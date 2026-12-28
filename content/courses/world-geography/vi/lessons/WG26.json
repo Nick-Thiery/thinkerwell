@@ -1,0 +1,109 @@
+{
+  "title": "Theo một khúc uốn của sông",
+  "essentialQuestion": "Vì sao lòng sông có thể dịch ngang trong khi nước chảy xuôi?",
+  "learningGoal": "Dùng mặt cắt sông và hai lần đo để giải thích xói mòn, bồi tụ ở hai bờ.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao lòng sông có thể dịch ngang trong khi nước chảy xuôi?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Bờ ngoài",
+            "details": [
+              "Nước thường sâu và nhanh hơn."
+            ]
+          },
+          {
+            "caption": "Bờ trong",
+            "details": [
+              "Cát tích ở nước nông."
+            ]
+          },
+          {
+            "caption": "Khảo sát",
+            "details": [
+              "Khoảng cách từ cọc đến mép nước bờ trong tăng từ 10 lên 13 mét."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Hai bờ một khúc sông",
+        "text": "Từ cầu nhìn xuống một khúc uốn, bạn thấy một bên bờ dốc sát nước sâu. Bên kia là dải cát thoải nhô lên mặt nước. Cả hai có thể hình thành khi nước chảy qua đoạn cong. Ở bờ ngoài, dòng nước thường nhanh hơn và có thể cuốn vật liệu ở chân bờ. Đất bên trên có thể sụt xuống lòng sông. Quá trình xói mòn làm bờ ngoài lùi dần. Nước mang theo bùn mịn và có thể đẩy các hạt lớn lăn dưới đáy.",
+        "simpler": "Tại một khúc uốn, bờ ngoài thường dốc, nước sâu và chảy nhanh. Nước cuốn đất ở chân bờ đi. Đất phía trên có thể rơi xuống sông. Đó là xói mòn. Nước mang theo bùn và làm hạt lớn lăn trên đáy."
+      },
+      {
+        "heading": "Khi cát lắng xuống",
+        "text": "Ở bờ trong, nước thường nông và chậm hơn. Một số hạt lắng xuống đáy. Đó là bồi tụ. Cát và sỏi tích thành bãi bồi ở bờ trong. Một bờ mất đất, bờ kia nhận cát nên lòng sông có thể dịch ngang. Trong khảo sát giả định, nhóm đo ngang khúc uốn từ một cọc cố định. Mép nước gần cọc cách cọc 10 mét năm trước và 13 mét năm nay. Cần so sánh khi mực nước tương tự vì nước rút cũng có thể làm lộ thêm cát.",
+        "simpler": "Ở bờ trong, nước nông và chảy chậm. Cát lắng xuống gọi là bồi tụ. Cát và sỏi tạo bãi bồi. Mép nước từng cách cọc 10 mét. Giờ là 13 mét. Nước rút cũng làm lộ cát. Hãy đo lúc mực nước như nhau."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "khúc uốn",
+        "definition": "Đoạn sông cong.",
+        "example": "Đường mòn men theo khúc uốn."
+      },
+      {
+        "word": "xói mòn",
+        "definition": "Quá trình vật liệu bị bào mòn và cuốn đi.",
+        "example": "Xói mòn khoét bờ ngoài."
+      },
+      {
+        "word": "bồi tụ",
+        "definition": "Sự lắng đọng vật liệu do nước, gió hoặc băng mang tới.",
+        "example": "Bồi tụ thêm cát cho bờ trong."
+      },
+      {
+        "word": "bãi bồi",
+        "definition": "Dải cát hoặc sỏi thấp phía trong khúc sông cong.",
+        "example": "Hạt lắng xuống làm bãi bồi rộng ra."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Vì sao khúc sông có thể dịch ngang? Tại sao mỗi lần đo phải ghi mực nước?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Nước lấy đất bờ ngoài trong khi cát lắng ở bờ trong. Lòng sông dịch về bờ ngoài. Khoảng cách từ cọc tăng ba mét nhưng nước rút cũng có thể làm lộ cát. So cùng mực nước cho bằng chứng chắc hơn."
+  },
+  "speak": {
+    "partnerTask": "Theo một hạt từ bờ thượng lưu tới bãi bồi. Khi nào hạt di chuyển và khi nào lắng xuống? Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Theo một hạt từ bờ thượng lưu tới bãi bồi. Khi nào hạt di chuyển và khi nào lắng xuống? Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao một ảnh đơn lẻ khó chứng minh lòng sông thay đổi?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 12."
+  },
+  "visual": {
+    "alt": "Sông cong có dải cát ở A phía trong và bờ dốc ở B phía ngoài.",
+    "caption": "Mũi tên theo dòng chảy quanh khúc uốn. A là bãi bồi."
+  },
+  "secondVisual": {
+    "alt": "Mặt cắt có nước nông trên cát ở A và nước sâu sát bờ dốc ở B.",
+    "caption": "Nhìn ngang cùng khúc sông giúp hiểu vì sao một bờ thoải, một bờ dốc."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · National Park Service"
+    },
+    {
+      "label": "Nguồn 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Đây là dạng thường gặp. Vật liệu bờ và thay đổi dòng chảy có thể làm từng nơi khác nhau."
+  ]
+}

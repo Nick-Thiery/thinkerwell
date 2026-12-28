@@ -36,6 +36,7 @@ npm run audio:generate -- --lang ms    # only Malay
 npm run audio:generate -- --all-courses             # the preview courses (Digital World, Southeast Asia Through Time), into public/audio/<lang>/<course>/
 npm run audio:generate -- --course digital-world --lang id   # one course, one language
 npm run audio:generate -- --lang vi    # only Vietnamese
+npm run audio:update                   # only the sections whose words changed, in every course; needs no .audio-cache/ from an earlier run
 AUDIO_THREADS=1 npm run audio:generate -- --lang en   # one CPU thread (run en and id side by side)
 ```
 

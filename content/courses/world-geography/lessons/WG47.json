@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-40",
+  "oldId": null,
+  "number": 40,
+  "section": "urban-life",
+  "title": "A faster journey across town",
+  "essentialQuestion": "Which change would do most to help people reach school?",
+  "learningGoal": "Compare travel times for a whole journey and choose a transport improvement.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Which change would do most to help people reach school?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Today",
+            "details": [
+              "15 minutes walking, 5 waiting and 20 riding."
+            ]
+          },
+          {
+            "caption": "Plan A",
+            "details": [
+              "5 minutes walking, 5 waiting and 20 riding."
+            ]
+          },
+          {
+            "caption": "Plan B",
+            "details": [
+              "15 minutes walking, 5 waiting and 12 riding."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "From the door to the bus",
+        "text": "Imagine a school bus that speeds along a clear road but takes ages to reach. A canal separates the houses from the bus stop. Students who can see the stop from home must walk along the canal to a distant bridge, then double back. A map of the bus route alone would miss this part of their journey. Singapore's Land Transport Authority works on several parts of a trip. It provides sheltered paths for people walking to transport stops. On certain roads, bus lanes give buses priority over other traffic. The first change can make a walk more comfortable in heavy rain. The second can reduce delays in traffic. The effects depend on where passengers start their trips.",
+        "simpler": "A canal lies between some homes and a bus stop. The stop looks close. Students must walk a long way to a bridge and back. A bus route map may leave out that walk. Singapore builds paths with roofs near transport stops. The roofs keep off rain. Some roads have lanes that give buses priority. These can help buses get through traffic faster. Each change helps a different part of the trip."
+      },
+      {
+        "heading": "Two ways to save time",
+        "text": "Consider two plans for a fictional town. Today the walk takes 15 minutes, the wait takes 5 and the ride takes 20. Add the three stages to get 40 minutes. Plan A adds a footbridge, cutting the walk to 5 minutes. Plan B adds a bus lane, cutting the ride to 12 minutes. The bridge saves more time for students across the canal. The lane could help a larger group, including passengers who join the bus later. A sustainable transport plan also considers how many people can travel together and whether a safe walking route could replace some short car trips. A passenger count at each stop could change the decision.",
+        "simpler": "In a made-up town the walk takes 15 minutes. The wait takes 5. The ride takes 20. That adds up to 40 minutes. A new bridge could save 10 minutes of walking. A bus lane could save 8 minutes on the bus. People at other stops could use the lane too. Count how many people each plan helps. A passenger count helps us plan sustainable transport. Safe paths can replace short car trips."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "route",
+        "definition": "The path taken from one place to another.",
+        "example": "The route follows the canal."
+      },
+      {
+        "word": "priority",
+        "definition": "The right to go before others.",
+        "example": "The lane gives buses priority."
+      },
+      {
+        "word": "passenger",
+        "definition": "A person who travels in a vehicle without driving it.",
+        "example": "A passenger boards at the next stop."
+      },
+      {
+        "word": "sustainable transport",
+        "definition": "Travel that meets people's needs while limiting harm over time.",
+        "example": "A cycle path can support sustainable transport."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Which plan should the town fund first? Use the times, identify who benefits and name one fact that might change your choice.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would build the bridge first. The journey from across the canal falls from 40 to 30 minutes. A bus lane brings it down to 32. If far more people join the bus after this stop, the lane might save more time across the town. Counting people at each stop would help me work out how many travellers benefit from each plan."
+  },
+  "speak": {
+    "partnerTask": "Describe a journey in three stages and explain which stage each plan changes. Take turns explaining the evidence.",
+    "independentTask": "Describe a journey in three stages and explain which stage each plan changes. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could a passenger count add to the time comparison?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 40."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A canal divides homes and a bus stop. A long path crosses on the left. A dashed line at A would cross directly.",
+    "src": "visuals/WG-47-A.svg",
+    "credit": null,
+    "alt": "A canal divides homes and a bus stop. A long path crosses on the left. A dashed line at A would cross directly.",
+    "caption": "In this fictional town, A adds a footbridge. B changes traffic on the bus road."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Three journey bars show 15, 5 and 20 minutes today, 5, 5 and 20 for A, and 15, 5 and 12 for B.",
+    "src": "visuals/WG-47-B.svg",
+    "credit": null,
+    "alt": "Three journey bars show 15, 5 and 20 minutes today, 5, 5 and 20 for A, and 15, 5 and 12 for B.",
+    "caption": "Read each bar from left to right as walking, waiting and riding. The full length gives the total time in minutes."
+  },
+  "sources": [
+    {
+      "label": "LTA · Bus priority schemes",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/public_transport_system/bus/bus_priority_schemes.html"
+    },
+    {
+      "label": "LTA · Walking",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/getting_around/active_mobility/walking_cycling_infrastructure/walking.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Accept either plan with a reason. The estimates belong to a fictional town and do not describe travel times in Singapore."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

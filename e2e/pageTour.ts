@@ -125,6 +125,10 @@ export const pageTour: TourStop[] = [
     },
   },
   {
+    name: 'every course',
+    go: (page, { ui }) => openPath(page, '/courses', ui('courseChoice.label')),
+  },
+  {
     name: 'course',
     go: (page) => openPath(page, '/course', 'Exploring Our World'),
   },
@@ -359,6 +363,7 @@ export const pageTour: TourStop[] = [
     go: async (page, { ui }) => {
       await page.getByRole('link', { name: ui('pages.educators.guidesCta') }).click();
       await expect(page.locator('h1')).toHaveText(ui('pages.guides.title'));
+      await page.locator('#our-world > summary').click();
       await page.locator('#our-world details.tw-guides-geography > summary').click();
       await expect(page.locator('#our-world').getByRole('link', { name: ui('pages.guides.teacherGuideLabel', { number: 10, title: L10.title }) })).toBeVisible();
     },
@@ -527,7 +532,11 @@ export const pageTour: TourStop[] = [
   },
   {
     name: 'settings',
-    go: (page, { ui }) => openPath(page, '/settings', ui('pages.settings.title')),
+    go: async (page, { ui }) => {
+      await openPath(page, '/settings', ui('pages.settings.title'));
+      // With what educators set up opened, so everything on the page is looked at.
+      await page.locator('details.tw-settings-more > summary').click();
+    },
   },
   {
     // "Load my work" with a file chosen: what it holds, before anything changes.
@@ -617,7 +626,7 @@ export const pageTour: TourStop[] = [
     // Last, because it turns Suggestions on for the device: "Give me a hint", both steps open.
     name: 'lesson: quick check with hints (Suggestions on)',
     go: async (page, { ui }) => {
-      await openPath(page, '/settings', ui('pages.settings.title'));
+      await openPath(page, '/settings#suggestions', ui('pages.settings.title'));
       await page.getByLabel(ui('suggestions.settings.show')).check();
       await expect.poll(() => storedSetting(page, 'suggestions')).toBe(true);
       await page.goto('/lesson/towns-near-rivers/read?part=check');

@@ -1,0 +1,108 @@
+{
+  "title": "Aliran tenaga dalam hutan",
+  "essentialQuestion": "Bagaimanakah kekurangan daun boleh menjejaskan haiwan yang tidak makan tumbuhan?",
+  "learningGoal": "Jejaki dua laluan tenaga dalam siratan makanan.",
+  "evidence": {
+    "question": "Bagaimanakah kekurangan daun boleh menjejaskan haiwan yang tidak makan tumbuhan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Daun dimakan oleh ulat beluncas dan belalang."
+            ]
+          },
+          {
+            "caption": "B dan C",
+            "details": [
+              "Kedua-dua serangga dimakan oleh burung."
+            ]
+          },
+          {
+            "caption": "D dan E",
+            "details": [
+              "Burung makan kedua-duanya. Cicak makan belalang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Cahaya dan daun",
+        "text": "Hutan hujan di Borneo dan di Amazon mempunyai spesies yang berlainan. Kedua-duanya panas, menerima banyak hujan dan mempunyai beberapa lapisan pokok. Bioma ialah jenis persekitaran yang luas dengan iklim dan hidupan yang tersendiri. Di hutan hujan tropika, pucuk pokok tinggi menerima lebih banyak cahaya daripada tumbuhan di bawah naungannya. Pokok ialah pengeluar kerana daun hijau menggunakan cahaya untuk menghasilkan gula daripada air dan karbon dioksida. Apabila ulat beluncas makan daun, sebahagian tenaga dalam daun berpindah kepada ulat itu.",
+        "simpler": "Hutan hujan tropika ialah sejenis bioma. Pokok ialah pengeluar. Daunnya menggunakan cahaya untuk membuat makanan. Ulat beluncas mendapat tenaga apabila makan daun."
+      },
+      {
+        "heading": "Laluan tenaga",
+        "text": "Haiwan yang mendapat tenaga dengan memakan hidupan lain ialah pengguna. Dalam contoh siratan makanan ini, ulat beluncas dan belalang makan daun. Burung makan kedua-duanya. Cicak pula makan belalang. Anak panah menunjukkan aliran tenaga daripada makanan kepada haiwan yang memakannya. Jika cuaca kering mengurangkan pertumbuhan daun baharu, serangga mungkin kekurangan makanan. Burung mungkin beralih kepada buah atau serangga lain. Untuk menguji jangkaan ini, penyelidik perlu mengira daun, serangga dan burung beberapa kali.",
+        "simpler": "Pengguna memakan hidupan lain. Siratan makanan menghubungkan beberapa rantai makanan. Ulat beluncas dan belalang makan daun. Burung makan kedua-duanya. Cicak makan belalang. Jika daun berkurang, burung mungkin mencari makanan lain."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "bioma",
+        "definition": "Jenis persekitaran luas dengan iklim dan hidupan yang tersendiri.",
+        "example": "Hutan hujan tropika ialah satu bioma."
+      },
+      {
+        "word": "pengeluar",
+        "definition": "Hidupan yang menghasilkan makanan sendiri.",
+        "example": "Pokok ialah pengeluar."
+      },
+      {
+        "word": "pengguna",
+        "definition": "Hidupan yang memakan hidupan lain.",
+        "example": "Burung ialah pengguna."
+      },
+      {
+        "word": "siratan makanan",
+        "definition": "Beberapa rantai makanan yang saling berkait.",
+        "example": "Siratan makanan menunjukkan dua laluan tenaga ke burung."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jejaki dua laluan daripada daun ke burung. Apakah kesan jika daun berkurang? Mengapakah kesannya belum pasti?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Tenaga sampai kepada burung melalui ulat beluncas atau belalang. Jika daun berkurang, bilangan serangga mungkin berkurang juga. Burung mungkin mendapat makanan lain yang tiada dalam rajah. Oleh itu, bilangan burung belum tentu menurun."
+  },
+  "speak": {
+    "partnerTask": "Terangkan arah anak panah apabila cicak makan belalang. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan arah anak panah apabila cicak makan belalang. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Hubungan makanan lain yang manakah boleh mengubah jangkaan kamu tentang burung?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 21."
+  },
+  "visual": {
+    "alt": "Pucuk pokok tinggi menerima cahaya matahari. Pokok kecil dan lantai hutan lebih teduh.",
+    "caption": "Cahaya yang diterima tumbuhan berbeza mengikut lapisan hutan."
+  },
+  "secondVisual": {
+    "alt": "Anak panah dari daun A menuju ulat beluncas B dan belalang C. Kedua-duanya menuju burung D. C juga menuju cicak E.",
+    "caption": "Ikut anak panah daripada makanan kepada pengguna. Ada sumber makanan lain di luar rajah ini."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NASA"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Anak panah menunjukkan aliran tenaga. Spesies dan makanannya berbeza mengikut hutan."
+  ]
+}

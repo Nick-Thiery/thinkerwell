@@ -1,0 +1,109 @@
+{
+  "title": "Sản lượng mỗi người cho biết gì?",
+  "essentialQuestion": "Nền kinh tế nhỏ hơn có thể sản xuất nhiều hơn trên mỗi người không?",
+  "learningGoal": "Tính sản lượng mỗi người và phân biệt với thu nhập hộ gia đình.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Nền kinh tế nhỏ hơn có thể sản xuất nhiều hơn trên mỗi người không?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Đảo A",
+            "details": [
+              "12 triệu đồng và 6.000 dân."
+            ]
+          },
+          {
+            "caption": "Đảo B",
+            "details": [
+              "9 triệu đồng và 3.000 dân."
+            ]
+          },
+          {
+            "caption": "So sánh",
+            "details": [
+              "Cùng một năm, cùng đồng tiền và giá gần nhau."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tính giá trị một bát phở",
+        "text": "Nông dân bán gạo cho người làm bánh phở. Quán mua bánh, nấu và bán một bát phở cho khách. Nếu cộng toàn bộ giá mỗi lần bán, ta sẽ tính gạo nhiều lần. Có thể chỉ tính giá trị bát phở cuối cùng hoặc cộng phần giá trị tăng thêm ở từng khâu. Trong ví dụ này hai cách cho cùng kết quả. Tổng sản phẩm trong nước, gọi tắt là GDP, đo giá trị hàng hóa cuối cùng và dịch vụ được tạo ra trong một lãnh thổ trong một khoảng thời gian như một năm. GDP gồm cả việc chở khách và các vật phẩm cầm được. Ta có thể so tổng ấy với dân số.",
+        "simpler": "Gạo thành bánh phở, rồi thành bát phở cho khách. Giá bát đã gồm tiền gạo. Nếu cộng lại giá gạo ta sẽ tính trùng. GDP đo giá trị hàng hóa cuối cùng và dịch vụ làm ra trong một vùng, chẳng hạn trong một năm. Chở khách cũng được tính."
+      },
+      {
+        "heading": "So sánh hai đảo",
+        "text": "Trong một năm, đảo A có sản lượng trị giá 12 triệu đồng tiền với 6.000 dân. B có 9 triệu với 3.000 dân. Hai đảo giả định dùng cùng đồng tiền và giá cả gần nhau. Chia tổng sản lượng cho dân số để tìm sản lượng bình quân đầu người. A được 2.000 đồng mỗi người, B được 3.000. Nền kinh tế lớn hơn lại có mức bình quân thấp hơn. GDP bình quân đầu người cao hơn chưa cho biết tiền đến tay các gia đình thế nào. Cần biết lương, lợi nhuận và ai nhận chúng.",
+        "simpler": "A có sản lượng 12 triệu đồng và 6.000 dân. B có 9 triệu và 3.000 dân. Chia sản lượng cho dân số để được số bình quân đầu người. A được 2.000, B được 3.000. Tổng của B thấp hơn nhưng mỗi người cao hơn. Muốn biết gia đình nhận bao nhiêu, phải xem thu nhập."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "hàng hóa cuối cùng",
+        "definition": "Sản phẩm mua để dùng thay vì để làm hàng khác đem bán.",
+        "example": "Bát phở bán cho khách là hàng hóa cuối cùng."
+      },
+      {
+        "word": "dịch vụ",
+        "definition": "Công việc làm cho người khác hoặc tổ chức.",
+        "example": "Hãng xe cung cấp dịch vụ vận tải."
+      },
+      {
+        "word": "sản lượng",
+        "definition": "Hàng hóa và dịch vụ tạo ra trong một khoảng thời gian.",
+        "example": "Hai đảo so sản lượng một năm."
+      },
+      {
+        "word": "bình quân đầu người",
+        "definition": "Mức trung bình tính cho mỗi người.",
+        "example": "Sản lượng tăng, dân số giữ nguyên thì mức bình quân đầu người tăng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Giải thích vì sao B sản xuất ít hơn tổng cộng nhưng nhiều hơn mỗi người. Nêu một giới hạn.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "A có 12 triệu, B có 9 triệu. Dân số A gấp đôi B. Chia cho dân số từng đảo được 2.000 ở A và 3.000 ở B. Các số trung bình không cho biết một lao động cụ thể kiếm bao nhiêu."
+  },
+  "speak": {
+    "partnerTask": "Giải thích cách tính giá trị bát phở mà không tính gạo hai lần. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích cách tính giá trị bát phở mà không tính gạo hai lần. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Thông tin hộ gia đình nào giúp bạn hiểu mức sản lượng mỗi người?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 46."
+  },
+  "visual": {
+    "alt": "Gạo giá một đồng thành bánh phở ba đồng và bát phở năm đồng. Giá trị tăng thêm lần lượt một, hai và hai.",
+    "caption": "Trong ví dụ giả định, cộng giá trị tăng thêm mỗi khâu được năm đồng."
+  },
+  "secondVisual": {
+    "alt": "A hơn B về tổng với 12 so với 9 triệu đồng. B hơn A về bình quân với 3.000 so với 2.000.",
+    "caption": "So A với B trong từng cặp cột. Cặp trái là tổng theo triệu đồng. Cặp phải là mức mỗi người."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · IMF"
+    },
+    {
+      "label": "Nguồn 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng tiền giả định để tập trung vào phép chia. So sánh giữa các năm hoặc mức giá khác nhau cần điều chỉnh thêm."
+  ]
+}

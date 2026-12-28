@@ -84,13 +84,12 @@
     ]
   },
   "write": {
-    "prompt": "Terangkan satu perubahan garis pantai yang dapat kamu perhatikan dalam dua imej itu, dengan menggunakan penerangan bertulis tentang projek itu. Tambah satu hubungan yang lebih luas yang membantu menerangkan mengapa perubahan itu penting. Tiga ayat pendek sudah memadai.",
+    "prompt": "Pilih satu perubahan pantai Singapura untuk diterangkan kepada pelawat. Apakah bukti daripada kedua-dua gambar dan catatan bertulis? Pengalaman siapakah yang belum kelihatan?",
     "sentenceStarters": [
-      "Saya dapat memerhatikan ...",
-      "Sumber bertulis itu membantu menerangkan ...",
-      "Perkara ini penting bagi kawasan yang lebih luas kerana ..."
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
     ],
-    "example": "Saya dapat memerhatikan bahawa pantai di selatan dan di timur menganjur lebih jauh ke laut dalam imej 2018 berbanding imej 1973. Sumber bertulis itu membantu menerangkan perkara ini, kerana penerangan rasmi Singapura menyatakan bahawa tanah tambak digunakan untuk tempat seperti Lapangan Terbang Changi dan Pelabuhan Tuas. Perkara ini penting bagi kawasan yang lebih luas kerana pelabuhan itu menghubungkan Singapura dengan laluan perkapalan melalui selat yang berdekatan. Imej-imej itu sahaja tidak dapat memberitahu kita bagaimana perubahan itu menjejaskan orang yang tinggal berdekatan."
+    "example": "Saya memilih pantai timur yang lebih menganjur ke laut pada 2018 berbanding 1973. Catatan projek menerangkan penggunaan tanah tambakan untuk Lapangan Terbang Changi. Gambar menunjukkan perubahan bentuk tetapi saya masih perlu mendengar cerita keluarga nelayan di sana."
   },
   "speak": {
     "partnerTask": "Bersama rakan, terangkan mengapa tarikh dan warna sesebuah imej penting apabila kamu membandingkan dua imej.",
@@ -102,7 +101,7 @@
         "text": "Namakan satu soalan tentang pantai yang berubah itu yang tidak dapat dijawab oleh imej-imej ini sahaja."
       }
     ],
-    "completionMessage": "Kamu telah menamatkan Pelajaran 3. Kamu membandingkan dua imej yang bertarikh dan menggunakan sumber bertulis untuk menerangkan pantai yang berubah."
+    "completionMessage": "Kamu telah menamatkan Pelajaran 5. Kamu membandingkan dua imej yang bertarikh dan menggunakan sumber bertulis untuk menerangkan pantai yang berubah."
   },
   "visual": {
     "alt": "Pandangan satelit Singapura pada tahun 1973 yang telah diproses, dengan garis pantai selatan dan timur yang kurang menganjur berbanding pandangan 2018 yang dipadankan dengannya.",

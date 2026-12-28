@@ -4,7 +4,7 @@ Last updated 27 December 2026.
 
 ## What it is
 
-Thinkerwell offers 254 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asian History (60), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
+Thinkerwell offers 296 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asian History (60), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (60), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.
@@ -190,7 +190,10 @@ Details and the reasons are in `docs/notes/local-language-videos.md`. A lesson's
 
 The [60-lesson survey](../content/courses/southeast-asia-through-time/README.md) expands the existing course in place. The course URL, all twelve original lesson IDs and all four original section routes remain valid. Lesson numbers and section membership change. The course has twelve sections with ten review questions apiece. See the [review record](content/southeast-asia-through-time/survey-review.md) for checks and remaining human review.
 
-### Southeast Asia Through Time (1 November 2026)
+### Southeast Asian History (28 December 2026; Southeast Asia Through Time until then)
+
+**Expanded by Justin from 12 lessons to 60**, in 12 sections of five, each with a ten-question check, in all six languages. The address, the first 12 lessons and their saved work are unchanged. The four original checks have new questions, with new question ids, so answers from before stay out of the new ones. What follows is the course as it was first built.
+
 
 **Decision (Justin), superseded on 9 November 2026 by the whole-platform pilot (below):** on 1 November the pilot was to be three courses, Our World, Southeast Asia Through Time and Digital World. Southeast Asia Through Time was built from Justin's brief of 28 October 2026 and is now open on every device (`/course/southeast-asia-through-time`): 12 case studies in four sections of three (Evidence and early connections: Ban Chiang, Butuan, Melaka; Trade, power and everyday lives: Banda, rubber, Kartini; War, independence and rebuilding: Singapore 1942, Indonesia and Malaya, Timor-Leste's schools; People, memory and shared histories: Hội An, Borobudur, a shared-history exhibit). Each lesson has two pictures: an original Thinkerwell diagram, and a real photo or map from Wikimedia Commons with its caption, a "Look closely" question and its full credit (CC BY and CC BY-SA). **English videos are allowed** (Nick, 1 November 2026, against the brief's "no Watch without an approved video"): like Digital World's, chosen from the brief's candidates or found, not yet watched by a person, and marked so in the teacher notes. Indonesian and Malay get no video unless one in that language is approved, as for Our World. A lesson with no video at all (`watch: null`) has four steps. Still to do: the four section checks (the brief's section 4; preview courses can't show checks yet), the Indonesian and Malay lessons and diagram labels, credits on `/credits`, and a historian's and Justin's review before learners use it. The other preview course's parts moved into a shared kit (`src/courses/kit/`) so the two sit side by side.
 
@@ -198,13 +201,13 @@ The [60-lesson survey](../content/courses/southeast-asia-through-time/README.md)
 
 ### World Geography: People and Places (December 2026)
 
-**Built from Justin's handoff of December 2026 (it replaces the earlier geography draft) and open on every device** (`/course/world-geography`, Nick's call: open to everyone, in all five languages at once). A focused geography course: 18 lessons in four sections (Explaining places, 1–3; Land, water and climate, 4–8; Population, movement and cities, 9–13; Resources and global connections, 14–18), most grounded in Southeast Asia with comparisons from around the world. The handoff's stable lesson ids are kept (not consecutive); lessons are numbered 1–18.
+The [geography course](../content/courses/world-geography/README.md) is open on every device at `/course/world-geography`. Its 60 lessons in 12 units move from reading maps to investigating hazards, population, cities, development, trade and climate planning. The 18 original lesson links remain valid.
 
-- **Read teaches; it asks nothing**, as the handoff asks: no warm-up and no quick check. **Four section checks** (36 questions, two per lesson) were added at Nick's request, although the handoff asked for no extra quizzes; like every check, they never block anything.
-- **Two pictures per lesson**: 25 real, credited photos, maps and satellite images (Wikimedia Commons, NASA, USGS, NOAA, EIA), resized and served from this site, and 11 original diagrams, translated into each language.
-- **No Watch step**: no video has been screened. The handoff's written alternatives are kept in the course README.
-- **Translated** into Indonesian, Malay, Vietnamese and Thai by AI, flagged for native-speaker review like the other courses. **Not recorded yet**: Listen uses the device's voice until the recordings are made.
-- **Still to do**: four pictures still to be downloaded (one, the coral reef, needs a new licensed photo), a geography teacher's check of the facts, and a check of Exploring Our World's readings for passages the geography lessons repeat (the handoff asks for this before publication).
+- Learners can use a standard or simpler reading, work from two local figures and respond in writing and speech. Fifteen investigations invite a supported judgement or a discussion of limits.
+- Each optional unit check has ten questions with feedback. Every lesson contributes two questions.
+- The 120 figures include 24 credited images and 96 original maps and diagrams. The lesson files provide sources and guidance for sensitive topics.
+- Indonesian, Malay, Vietnamese, Thai and Khmer drafts need native-speaker review. Listen uses the device voice. The course has no Watch step.
+
 - **Where to start** (the handoff's wording, applied at Nick's request): Exploring Our World is the introductory course ("Start here", "An introduction to social studies", a new course-page paragraph) and every other course a focused course ("Focused course" badge, a one-line description on the learner Home, World Geography's learning-path note). The learner Home's course list carries the catalogue line "Start with the foundations. Explore a subject further." and its paragraph; the Educators page says how the courses fit together. The handoff's age range ("approximately 11–15") was not used: the site keeps "about 10 to 17" until the team decides.
 
 ### Art, Architecture and Society (8 November 2026)

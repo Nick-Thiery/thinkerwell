@@ -1,0 +1,109 @@
+{
+  "title": "Pantai yang terhakis",
+  "essentialQuestion": "Bagaimanakah kita memilih cara melindungi pantai?",
+  "learningGoal": "Bandingkan dua lokasi dan pertimbangkan bukti yang ada.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimanakah kita memilih cara melindungi pantai?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Jalan di tepi pantai sempit yang menerima ombak kuat."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Pantai berlumpur yang luas di teluk terlindung."
+            ]
+          },
+          {
+            "caption": "Tinjauan",
+            "details": [
+              "Gunakan pancang dan aras air yang sama setiap bulan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Melindungi jalan",
+        "text": "Ombak boleh membawa pasir dari pantai ke laut dan arus pula boleh membawanya di sepanjang pesisir. Apabila lebih banyak pasir hilang daripada yang terkumpul, hakisan pantai berlaku. Tembok laut boleh melindungi jalan di A tetapi turut mengehadkan ruang untuk pantai beralih ke darat. Pasir di hadapan tembok masih boleh hilang walaupun jalan di belakangnya kekal utuh.",
+        "simpler": "Hakisan membawa pasir pergi. Tembok laut boleh melindungi jalan. Pantai masih boleh menjadi sempit. Ukur lebar pantai pada aras air yang sama."
+      },
+      {
+        "heading": "Akar di teluk",
+        "text": "Di teluk yang terlindung, perlindungan semula jadi boleh menggunakan tumbuhan tempatan. Akar memerangkap sedimen dan menyediakan habitat untuk haiwan kecil. Tumbuhan memerlukan masa untuk membesar dan ombak kuat boleh mencabutnya. Ukuran bulanan dari pancang tetap pada aras air yang sama membantu kita membezakan perubahan jangka panjang dengan kesan pasang surut.",
+        "simpler": "Perlindungan semula jadi menggunakan tumbuhan. Akar menahan lumpur. Tumbuhan menjadi habitat haiwan. Ombak kuat boleh mencabut tumbuhan itu."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "hakisan",
+        "definition": "Proses mengikis dan memindahkan bahan permukaan.",
+        "example": "Ombak menyebabkan hakisan."
+      },
+      {
+        "word": "tembok laut",
+        "definition": "Dinding yang dibina untuk melindungi tanah di tepi laut.",
+        "example": "Tembok laut melindungi jalan."
+      },
+      {
+        "word": "perlindungan semula jadi",
+        "definition": "Cara melindungi pantai dengan tumbuhan dan bahan alam.",
+        "example": "Akar memberi perlindungan semula jadi kepada pantai."
+      },
+      {
+        "word": "habitat",
+        "definition": "Tempat hidup sesuatu organisma.",
+        "example": "Lumpur menjadi habitat ketam."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih cara melindungi satu lokasi. Jelaskan manfaat, kelemahan dan bukti yang boleh mengubah keputusan kamu.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih perlindungan semula jadi di B. Akar boleh menahan lumpur apabila ombak kecil. Tumbuhan mengambil masa untuk membesar. Saya akan menilai semula pilihan ini jika ribut kerap mencabut tumbuhan muda."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah jalan boleh kekal utuh walaupun pantai semakin sempit? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah jalan boleh kekal utuh walaupun pantai semakin sempit? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah faedah membuat ukuran setiap bulan selepas ribut?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 14."
+  },
+  "visual": {
+    "alt": "Ombak melanda pantai sempit di bawah tembok dan jalan di A.",
+    "caption": "Tembok boleh melindungi jalan tetapi mengurangkan ruang untuk pantai beralih ke darat."
+  },
+  "secondVisual": {
+    "alt": "Ombak kecil menghampiri akar di pesisir berlumpur di B.",
+    "caption": "Di teluk rekaan ini, akar membantu menahan sedimen."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NOAA Fisheries"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan perlindungan jalan dengan usaha mengekalkan pantai."
+  ]
+}

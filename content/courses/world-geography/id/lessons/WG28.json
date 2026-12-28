@@ -1,0 +1,109 @@
+{
+  "title": "Peta kontur lembah",
+  "essentialQuestion": "Di mana lokasi perpustakaan yang sesuai?",
+  "learningGoal": "Bandingkan ketinggian dan banjir pada dua peta.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Di mana lokasi perpustakaan yang sesuai?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "10 sampai 15 meter di atas laut."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "20 sampai 25 meter di atas laut."
+            ]
+          },
+          {
+            "caption": "Model banjir",
+            "details": [
+              "Air mencapai satu lokasi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membaca garis",
+        "text": "Garis kontur menghubungkan titik dengan ketinggian sama di atas permukaan laut. Pada peta ini selisih antarangka adalah lima meter. Tanah A berada antara 10 dan 15 meter sedangkan B antara 20 dan 25 meter. Kita hanya mengetahui kisaran tinggi setiap lokasi.",
+        "simpler": "Kontur menghubungkan titik dengan ketinggian sama. Selisihnya lima meter. A lebih rendah. B lebih tinggi."
+      },
+      {
+        "heading": "Jalan menuju gedung",
+        "text": "Garis yang rapat menunjukkan lereng curam karena tinggi berubah cepat dalam jarak pendek. Dataran banjir di sisi sungai dapat tergenang ketika air meluap. Peta kedua menunjukkan satu contoh banjir yang mencapai A. Periksa juga apakah jalan menuju B tetap terbuka dan mudah digunakan dengan kursi roda.",
+        "simpler": "Kontur rapat menandai lereng curam. Dataran banjir dekat sungai bisa tergenang. A terkena air. B tetap kering. Periksa jalannya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ketinggian",
+        "definition": "Tinggi tempat dari permukaan laut.",
+        "example": "Ketinggian B melebihi 20 meter."
+      },
+      {
+        "word": "kontur",
+        "definition": "Garis penghubung titik sama tinggi.",
+        "example": "Kontur tidak saling memotong di peta ini."
+      },
+      {
+        "word": "lereng",
+        "definition": "Permukaan tanah yang miring.",
+        "example": "Lereng itu curam."
+      },
+      {
+        "word": "dataran banjir",
+        "definition": "Tanah di sisi sungai yang bisa terendam.",
+        "example": "Air menutupi dataran banjir."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Lokasi mana yang akan kamu kaji dahulu? Gunakan kedua peta dan sebutkan satu pemeriksaan tambahan.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih B karena tingginya melebihi 20 meter dan berada di luar genangan pada model. Aku akan memeriksa jalan menuju lokasi bersama pengguna kursi roda. Jalan curam atau terendam bisa mengubah pilihan."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan cara menemukan lereng paling curam. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan cara menemukan lereng paling curam. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang perlu diketahui sebelum memakai peta banjir?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 15."
+  },
+  "visual": {
+    "alt": "Sungai di kiri. A antara 10 dan 15 meter, B antara 20 dan 25 meter.",
+    "caption": "Garis cokelat mengikuti ketinggian sama. Selang kontur 5 meter."
+  },
+  "secondVisual": {
+    "alt": "Warna biru dari sungai menutupi A tetapi tidak mencapai B.",
+    "caption": "Bandingkan model banjir di lembah rekaan ini dengan peta pertama."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Periksa jarak garis dan selisih ketinggian."
+  ]
+}

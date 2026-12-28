@@ -1,76 +1,88 @@
 {
-  "title": "Semakan bahagian: Sumber dan hubungan global",
-  "intro": "10 soalan tentang Pelajaran 14–18. Tidak perlu tergesa-gesa. Kamu boleh melihat semula pelajaran dan cuba lagi seberapa kerap yang kamu mahu.",
+  "title": "Semakan bahagian: Industri, perdagangan dan globalisasi",
+  "intro": "10 soalan tentang Pelajaran 51–55. Tidak perlu tergesa-gesa. Kamu boleh melihat semula pelajaran dan cuba lagi seberapa kerap yang kamu mahu.",
   "questions": [
     {
-      "question": "Apakah pengairan?",
+      "stimulus": {
+        "title": "Bukti untuk dibandingkan",
+        "items": [
+          "A — 20 masuk, 50 keluar dan 20 sewa.",
+          "B — 50 masuk, 20 keluar dan 30 sewa.",
+          "Tambahan — Bas untuk A berharga 15 unit sehari."
+        ]
+      },
+      "question": "Mengapa kos pengangkutan awal sama?",
       "options": [
         {
-          "text": "Mengalirkan air berlebihan keluar dari tanah",
-          "feedback": "Belum tepat. Itu saliran. Pengairan membawa air kepada tanaman. Lihat semula Pelajaran 14."
+          "text": "Jarak ke pelabuhan sama.",
+          "feedback": "Belum tepat. 20 ditambah 50 sama dengan 50 ditambah 20. Lihat semula Pelajaran 51."
         },
         {
-          "text": "Membawa air kepada tanaman",
-          "feedback": "Betul. Pengairan memberi tanaman air apabila hujan tidak mencukupi."
+          "text": "Sewa menutup beza pengangkutan.",
+          "feedback": "Belum tepat. 20 ditambah 50 sama dengan 50 ditambah 20. Lihat semula Pelajaran 51."
         },
         {
-          "text": "Memindahkan barangan dari satu kapal ke kapal lain",
-          "feedback": "Belum tepat. Itu pemindahan kapal. Pengairan membawa air kepada tanaman. Lihat semula Pelajaran 14."
+          "text": "Penjimatan satu perjalanan sama dengan tambahan perjalanan lain.",
+          "feedback": "Betul. 20 ditambah 50 sama dengan 50 ditambah 20."
         }
       ]
     },
     {
-      "question": "Mengapakah menanam makanan yang cukup tidak menerangkan siapa yang boleh mendapatkannya?",
+      "question": "Lokasi pertama berkos 85 ditambah elektrik 20. Kedua 95 ditambah 5. Mana lebih murah?",
       "options": [
         {
-          "text": "Ladang sentiasa menanam terlalu sedikit",
-          "feedback": "Belum tepat. Perkara utamanya bukan saiz hasil tuaian sahaja. Lihat semula Pelajaran 14."
+          "text": "Kedua lebih murah 5",
+          "feedback": "Betul. Jumlahnya 105 dan 100."
         },
         {
-          "text": "Makanan tidak pernah meninggalkan ladang",
-          "feedback": "Belum tepat. Makanan bergerak melalui kilang, pasar dan dapur. Lihat semula Pelajaran 14."
+          "text": "Pertama lebih murah 10",
+          "feedback": "Belum tepat. Jumlahnya 105 dan 100. Lihat semula Pelajaran 51."
         },
         {
-          "text": "Orang juga perlukan jalan raya, kedai dan wang",
-          "feedback": "Betul. Mendapatkan makanan juga bergantung pada jalan raya, penyimpanan dan kemampuan untuk membayar."
-        }
-      ]
-    },
-    {
-      "question": "Apakah tenaga geoterma?",
-      "options": [
-        {
-          "text": "Tenaga daripada haba di dalam Bumi",
-          "feedback": "Betul. Air panas atau wap dari bawah tanah boleh membantu menjana elektrik."
-        },
-        {
-          "text": "Tenaga daripada air sungai yang mengalir",
-          "feedback": "Belum tepat. Tenaga geoterma menggunakan haba dari dalam Bumi, bukan sungai. Lihat semula Pelajaran 15."
-        },
-        {
-          "text": "Tenaga daripada membakar kayu",
-          "feedback": "Belum tepat. Tenaga geoterma menggunakan haba dari dalam Bumi. Lihat semula Pelajaran 15."
+          "text": "Kedua lebih murah 15",
+          "feedback": "Belum tepat. Jumlahnya 105 dan 100. Lihat semula Pelajaran 51."
         }
       ]
     },
     {
       "stimulus": {
-        "title": "Pulau rekaan",
-        "body": "Sebuah pulau kecil sangat cerah. Penduduknya memasang panel suria di banyak bumbung. Pada waktu malam panel itu tidak menghasilkan kuasa, tetapi orang masih memerlukan lampu."
+        "title": "Bukti untuk dibandingkan",
+        "items": [
+          "Perdagangan — Vietnam mengimport kain tenun kapas dari China pada 2023.",
+          "Penghantaran rekaan — Kumpulan 27 diterima.",
+          "Pemotongan rekaan — Kain 27 untuk pesanan 84."
+        ]
       },
-      "question": "Apakah yang boleh membantu pulau itu pada waktu malam?",
+      "question": "Bukti mana menghubungkan gulungan kain dengan pesanan?",
       "options": [
         {
-          "text": "Lebih banyak panel suria di lebih banyak bumbung",
-          "feedback": "Belum tepat. Panel suria tidak menghasilkan kuasa pada waktu malam, walau berapa banyak pun. Lihat semula Pelajaran 15."
+          "text": "Berat seluruh import",
+          "feedback": "Belum tepat. Kedua-dua kod menunjukkan barang yang digunakan. Lihat semula Pelajaran 52."
         },
         {
-          "text": "Penyimpanan atau sumber kuasa lain",
-          "feedback": "Betul. Penyimpanan, grid atau sumber lain boleh membantu apabila hasil suria rendah."
+          "text": "Rekod pemotongan dengan kedua-dua nombor",
+          "feedback": "Betul. Kedua-dua kod menunjukkan barang yang digunakan."
         },
         {
-          "text": "Mematikan grid",
-          "feedback": "Belum tepat. Grid membantu memadankan bekalan dengan permintaan. Ia tidak perlu dimatikan. Lihat semula Pelajaran 15."
+          "text": "Alamat kilang",
+          "feedback": "Belum tepat. Kedua-dua kod menunjukkan barang yang digunakan. Lihat semula Pelajaran 52."
+        }
+      ]
+    },
+    {
+      "question": "Penghantaran merekodkan kumpulan 16. Jahitan menghubungkan 61 dengan pesanan 9. Apakah bukti yang kurang?",
+      "options": [
+        {
+          "text": "Jumlah kemeja pesanan 9",
+          "feedback": "Belum tepat. Kod 16 dan 61 berbeza. Lihat semula Pelajaran 52."
+        },
+        {
+          "text": "Jarak dari kedai ke kilang",
+          "feedback": "Belum tepat. Kod 16 dan 61 berbeza. Lihat semula Pelajaran 52."
+        },
+        {
+          "text": "Rekod penggunaan kain kumpulan 16 untuk pesanan 9",
+          "feedback": "Betul. Kod 16 dan 61 berbeza."
         }
       ]
     },
@@ -79,11 +91,11 @@
       "options": [
         {
           "text": "Kapal yang menggunakan pelabuhan itu",
-          "feedback": "Belum tepat. Kawasan pedalaman ialah tanah, bukan kapal. Lihat semula Pelajaran 16."
+          "feedback": "Belum tepat. Kawasan pedalaman ialah tanah, bukan kapal. Lihat semula Pelajaran 53."
         },
         {
           "text": "Laluan laut berdekatan pelabuhan itu",
-          "feedback": "Belum tepat. Kawasan pedalaman ialah kawasan darat yang dihubungkan oleh pelabuhan. Lihat semula Pelajaran 16."
+          "feedback": "Belum tepat. Kawasan pedalaman ialah kawasan darat yang dihubungkan oleh pelabuhan. Lihat semula Pelajaran 53."
         },
         {
           "text": "Kawasan darat yang dihubungkan oleh pelabuhan",
@@ -100,94 +112,102 @@
         },
         {
           "text": "Kapal tidak menggunakan Selat Melaka",
-          "feedback": "Belum tepat. Selat ini laluan penting untuk perkapalan. Lihat semula Pelajaran 16."
+          "feedback": "Belum tepat. Selat ini laluan penting untuk perkapalan. Lihat semula Pelajaran 53."
         },
         {
           "text": "Pelabuhan hanya memerlukan titik pada peta",
-          "feedback": "Belum tepat. Pelabuhan ialah satu set hubungan, bukan sekadar titik. Lihat semula Pelajaran 16."
-        }
-      ]
-    },
-    {
-      "question": "UNESCO berkata terusan, sawah dan kuil air di Bali ialah bahagian satu landskap. Apakah yang ditunjukkan oleh perkara ini?",
-      "options": [
-        {
-          "text": "Setiap ladang bekerja sebagai petak yang berasingan",
-          "feedback": "Belum tepat. Air bergerak antara sawah yang berhubung, jadi ladang-ladang itu berkait. Lihat semula Pelajaran 17."
-        },
-        {
-          "text": "Ladang, air dan kuil saling berkait",
-          "feedback": "Betul. Pertubuhan subak menghubungkan pertanian, perkongsian air dan kuil."
-        },
-        {
-          "text": "Hanya alam semula jadi yang membentuk landskap itu",
-          "feedback": "Belum tepat. Kerja dan keputusan manusia juga membentuknya. Lihat semula Pelajaran 17."
-        }
-      ]
-    },
-    {
-      "question": "Pada tahun 2025, sebuah jawatankuasa UNESCO bimbang tentang bangunan baharu untuk pelancong di Bali. Apakah yang ditunjukkan oleh perkara ini?",
-      "options": [
-        {
-          "text": "Sesetengah guna tanah baharu memberi tekanan kepada subak",
-          "feedback": "Betul. Rekod itu menerangkan tekanan tertentu terhadap landskap."
-        },
-        {
-          "text": "Setiap pelawat merosakkan sawah padi",
-          "feedback": "Belum tepat. Rekod itu tidak berkata setiap pelawat membawa kesan yang sama. Lihat semula Pelajaran 17."
-        },
-        {
-          "text": "Pelancongan langsung tidak membawa manfaat",
-          "feedback": "Belum tepat. Pelancongan boleh menyokong mata pencarian. Rekod itu tentang tekanan tertentu. Lihat semula Pelajaran 17."
-        }
-      ]
-    },
-    {
-      "question": "Apakah fungsi Empangan Marina di Singapura?",
-      "options": [
-        {
-          "text": "Ia menghapuskan setiap jenis risiko banjir",
-          "feedback": "Belum tepat. Ia membantu mengawal banjir, tetapi bukan setiap jenis risiko banjir. Lihat semula Pelajaran 18."
-        },
-        {
-          "text": "Ia hanya memberi orang tempat untuk bermain",
-          "feedback": "Belum tepat. Ia juga menyokong bekalan air dan kawalan banjir. Lihat semula Pelajaran 18."
-        },
-        {
-          "text": "Ia membantu bekalan air dan mengawal banjir",
-          "feedback": "Betul. PUB berkata ia juga memberi tempat untuk beriadah."
+          "feedback": "Belum tepat. Pelabuhan ialah satu set hubungan, bukan sekadar titik. Lihat semula Pelajaran 53."
         }
       ]
     },
     {
       "stimulus": {
-        "title": "Perbandingan rekaan",
+        "title": "Bukti untuk dibandingkan",
         "items": [
-          "Bandar A menyimpan hujan lebat di dataran awam.",
-          "Bandar B menggunakan empangan dengan pintu dan pam.",
-          "Kedua-dua bandar menghadapi masalah air."
+          "Jambatan — A menghantar 50 dan B 30 tayar sehari.",
+          "Jalan lain — C menghantar 20 sehari.",
+          "Feri — B boleh menghantar 15 sehari semasa jambatan ditutup."
         ]
       },
-      "question": "Apakah cara terbaik untuk membandingkan dua bandar itu?",
+      "question": "Peta mana menunjukkan risiko bersama?",
       "options": [
         {
-          "text": "Tentukan bandar mana yang menang",
-          "feedback": "Belum tepat. Perbandingan yang baik tidak perlu menyusun bandar mengikut kedudukan. Lihat semula Pelajaran 18."
+          "text": "Jalan dan lintasan setiap lori",
+          "feedback": "Betul. Laluan menunjukkan titik yang digunakan bersama."
         },
         {
-          "text": "Terangkan persamaan dan perbezaannya",
-          "feedback": "Betul. Perbandingan menunjukkan cabaran yang dikongsi dan susunan yang berbeza."
+          "text": "Lokasi bengkel sahaja",
+          "feedback": "Belum tepat. Laluan menunjukkan titik yang digunakan bersama. Lihat semula Pelajaran 54."
         },
         {
-          "text": "Tiru rancangan Bandar A di setiap bandar",
-          "feedback": "Belum tepat. Satu rancangan tidak akan berfungsi dengan cara yang sama di setiap bandar. Lihat semula Pelajaran 18."
+          "text": "Jumlah pekerja setiap bandar",
+          "feedback": "Belum tepat. Laluan menunjukkan titik yang digunakan bersama. Lihat semula Pelajaran 54."
+        }
+      ]
+    },
+    {
+      "question": "Keperluan 60 alat ganti sehari dan penghantaran 40. Berapa lama 80 alat ganti tambahan menutup kekurangan?",
+      "options": [
+        {
+          "text": "Dua hari",
+          "feedback": "Belum tepat. Kekurangan 20 sehari. Bahagikan 80 dengan 20. Lihat semula Pelajaran 54."
+        },
+        {
+          "text": "Empat hari",
+          "feedback": "Betul. Kekurangan 20 sehari. Bahagikan 80 dengan 20."
+        },
+        {
+          "text": "Enam hari",
+          "feedback": "Belum tepat. Kekurangan 20 sehari. Bahagikan 80 dengan 20. Lihat semula Pelajaran 54."
+        }
+      ]
+    },
+    {
+      "stimulus": {
+        "title": "Bukti untuk dibandingkan",
+        "items": [
+          "Sedia — 35 beg sedia digunakan.",
+          "Dapat dibaiki — 40 perlu pembaikan dan 20 dapat ditangani sekarang.",
+          "Rosak teruk — 25 belum dapat membawa buku."
+        ]
+      },
+      "question": "Cara mana mengekalkan beg dengan perubahan terkecil?",
+      "options": [
+        {
+          "text": "Mengubah kain menjadi gentian baharu",
+          "feedback": "Belum tepat. Penggantian memulihkan fungsi beg yang sama. Lihat semula Pelajaran 55."
+        },
+        {
+          "text": "Memotong kain menjadi bekas kecil",
+          "feedback": "Belum tepat. Penggantian memulihkan fungsi beg yang sama. Lihat semula Pelajaran 55."
+        },
+        {
+          "text": "Menggantikan zip rosak",
+          "feedback": "Betul. Penggantian memulihkan fungsi beg yang sama."
+        }
+      ]
+    },
+    {
+      "question": "Daripada 70 beg, 18 sedia, 32 perlu pembaikan dan 20 rosak teruk. Separuh daripada 32 dibaiki. Berapa yang sedia?",
+      "options": [
+        {
+          "text": "50 beg",
+          "feedback": "Belum tepat. Tambahkan 16 pada 18. Lihat semula Pelajaran 55."
+        },
+        {
+          "text": "34 beg",
+          "feedback": "Betul. Tambahkan 16 pada 18."
+        },
+        {
+          "text": "44 beg",
+          "feedback": "Belum tepat. Tambahkan 16 pada 18. Lihat semula Pelajaran 55."
         }
       ]
     }
   ],
   "results": {
-    "high": "Syabas. Kamu boleh menerangkan cara sumber, laluan dan keputusan menghubungkan tempat.",
+    "high": "Syabas. Cuba terangkan satu jawapan dengan bukti daripada rajah.",
     "middle": "Bagus. Kamu ingat banyak idea utama. Lihat semula mana-mana pelajaran yang ingin kamu semak.",
-    "low": "Terima kasih kerana mencuba. Lihat semula Pelajaran 14–18, kemudian cuba lagi bila-bila masa kamu mahu."
+    "low": "Terima kasih kerana mencuba. Lihat semula Pelajaran 51–55, kemudian cuba lagi bila-bila masa kamu mahu."
   }
 }
