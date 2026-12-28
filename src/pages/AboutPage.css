@@ -339,9 +339,23 @@
   width: 104px;
   height: 104px;
   border-radius: var(--radius-lg);
-  object-fit: cover;
+  overflow: hidden;
+  flex: none;
   display: block;
   margin-block-end: var(--space-1);
+}
+
+.tw-about-photo img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Frame the speaker in the classroom photo at the same scale as the portraits. */
+.tw-about-photo img[src="/images/nirvan-anand.webp"] {
+  transform: scale(3.1);
+  transform-origin: 47% 23%;
 }
 
 /* LinkedIn, under each name: a quiet pill like a chip, the logo in ink

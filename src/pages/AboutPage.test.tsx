@@ -15,6 +15,10 @@ describe('AboutPage', () => {
     render(<AboutPage />);
     expect(screen.getByRole('heading', { level: 3, name: 'Justin Park' })).toBeInTheDocument();
     expect(screen.getByText('Founder and director')).toBeInTheDocument();
+    const justin = screen.getByRole('article', { name: 'Justin Park' });
+    expect(justin).toHaveTextContent('sociology and the broader humanities');
+    expect(justin).toHaveTextContent('free social studies course');
+    expect(justin).toHaveTextContent('leadership roles');
     expect(screen.getByRole('img', { name: 'Justin Park' })).toHaveAttribute('src', '/images/founder-justin-park.jpg');
   });
 
@@ -33,6 +37,19 @@ describe('AboutPage', () => {
     expect(within(thomas).getByText('Program Lead')).toBeInTheDocument();
     expect(within(thomas).getByRole('img', { name: 'Thomas Uhlmann' })).toHaveAttribute('src', '/images/thomas-uhlmann.webp');
     expect(thomas).toHaveTextContent('TASSEL Cambodia');
+  });
+
+  it('places Nirvan next to Thomas and below Nick in the two-column team grid', () => {
+    render(<AboutPage />);
+    const team = within(screen.getByRole('region', { name: 'Who makes Thinkerwell' }));
+    expect(team.getAllByRole('heading', { level: 3 }).map((heading) => heading.textContent)).toEqual([
+      'Justin Park', 'Nick Thiery', 'Thomas Uhlmann', 'Nirvan Anand',
+    ]);
+    const nirvan = team.getByRole('article', { name: 'Nirvan Anand' });
+    expect(within(nirvan).getByText('Deputy chief technology officer (Deputy CTO)')).toBeInTheDocument();
+    expect(within(nirvan).getByRole('img', { name: 'Nirvan Anand' })).toHaveAttribute('src', '/images/nirvan-anand.webp');
+    expect(nirvan).toHaveTextContent('Code for All');
+    expect(nirvan).toHaveTextContent('AI-assisted coding curriculum');
   });
 
   it('lists Friends of Thai Daughters under "Partner organisations", right after the team', () => {
@@ -145,6 +162,7 @@ describe('AboutPage', () => {
       ['Justin Park', 'https://www.linkedin.com/in/justin-park-a567b03a5/'],
       ['Nick Thiery', 'https://www.linkedin.com/in/nicholasthiery/'],
       ['Thomas Uhlmann', 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/'],
+      ['Nirvan Anand', 'https://www.linkedin.com/in/nirvan-anand-597133407/'],
     ] as const) {
       const link = screen.getByRole('link', { name: `${name} on LinkedIn (opens in a new tab)` });
       expect(link).toHaveAttribute('href', href);
