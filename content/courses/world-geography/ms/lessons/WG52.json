@@ -1,0 +1,109 @@
+{
+  "title": "Purata dan ketidaksamaan wilayah",
+  "essentialQuestion": "Apakah yang tersembunyi di sebalik satu angka?",
+  "learningGoal": "Gabungkan data dua kawasan secara adil.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Apakah yang tersembunyi di sebalik satu angka?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "72 daripada 80 rumah mempunyai pili."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "8 daripada 20 mempunyai pili."
+            ]
+          },
+          {
+            "caption": "Daerah",
+            "details": [
+              "80 daripada 100 mempunyai pili."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mengira peratusan",
+        "text": "Tinjauan isi rumah merekodkan bahawa 72 daripada 80 rumah di A mempunyai pili manakala di B hanya 8 daripada 20 rumah. Untuk mendapatkan peratusan, bahagikan bilangan rumah yang mempunyai pili dengan jumlah rumah di kawasan itu kemudian darabkan dengan seratus. Hasilnya 90 peratus di A dan 40 peratus di B.",
+        "simpler": "Kira isi rumah dengan pili. Bahagikan dengan jumlah rumah. Darabkan dengan seratus untuk mendapat peratusan. A mencapai 90 peratus. B hanya 40 peratus."
+      },
+      {
+        "heading": "Menggabungkan dua wilayah",
+        "text": "Beza antara 90 dan 40 peratus dipanggil 50 mata peratusan. Purata mudah sebanyak 65 peratus mengabaikan bahawa jumlah rumah di A empat kali ganda jumlah di B. Gabungkan dahulu semua rumah kemudian kira kembali. Angka gabungan dapat menyembunyikan ketidaksamaan antara wilayah.",
+        "simpler": "Bezanya 50 mata peratusan. Jumlah rumah berbeza. Gabungkan rumah dahulu. Semak ketidaksamaan antara kedua-dua wilayah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "isi rumah",
+        "definition": "Orang yang mengatur keperluan bersama.",
+        "example": "Satu isi rumah menggunakan pili."
+      },
+      {
+        "word": "peratusan",
+        "definition": "Bahagian daripada seratus.",
+        "example": "Peratusan A lebih tinggi."
+      },
+      {
+        "word": "mata peratusan",
+        "definition": "Unit beza dua peratusan.",
+        "example": "Bezanya 50 mata peratusan."
+      },
+      {
+        "word": "ketidaksamaan",
+        "definition": "Perbezaan akses atau keadaan antara kumpulan.",
+        "example": "Peta menunjukkan ketidaksamaan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa daerah mencapai 80 peratus dan bukan 65? Apakah manfaat menyimpan angka setempat?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Jumlah rumah dengan pili ialah 80 daripada 100. Angka 65 memberi pemberat sama kepada A dan B walaupun A lebih besar. Angka setempat menunjukkan kurang daripada separuh rumah di B mempunyai pili."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan masalah peta satu warna untuk seluruh daerah. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan masalah peta satu warna untuk seluruh daerah. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang belum diketahui tentang bekalan air?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 48."
+  },
+  "visual": {
+    "alt": "Grid menunjukkan 80 rumah di A dan 20 di B. Kotak berwarna mewakili 72 rumah di A dan 8 di B.",
+    "caption": "Kotak kosong bermakna rumah tanpa pili."
+  },
+  "secondVisual": {
+    "alt": "Peta pertama menunjukkan 80 peratus. Peta kedua menunjukkan 90 peratus di A dan 40 peratus di B.",
+    "caption": "Paparan terperinci menunjukkan perbezaan. Luas gambar tidak mewakili jumlah rumah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WHO and UNICEF"
+    },
+    {
+      "label": "Sumber 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan mata peratusan dengan peratus perubahan."
+  ]
+}

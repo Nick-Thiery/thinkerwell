@@ -1,0 +1,109 @@
+{
+  "title": "Hasil pengeluaran bagi setiap orang",
+  "essentialQuestion": "Adakah jumlah pengeluaran terbesar selalu memberikan hasil per kapita tertinggi?",
+  "learningGoal": "Kira dan tafsirkan hasil per kapita.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Adakah jumlah pengeluaran terbesar selalu memberikan hasil per kapita tertinggi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Pulau A",
+            "details": [
+              "12 juta syiling dan 6,000 orang."
+            ]
+          },
+          {
+            "caption": "Pulau B",
+            "details": [
+              "9 juta syiling dan 3,000 orang."
+            ]
+          },
+          {
+            "caption": "Perbandingan",
+            "details": [
+              "Tahun dan mata wang sama, harga serupa."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mengelakkan kiraan ganda",
+        "text": "Nilai pengeluaran merangkumi barang akhir dan perkhidmatan yang dihasilkan dalam suatu tempoh. Beras bernilai satu syiling diproses menjadi mi bernilai tiga syiling kemudian dijual sebagai hidangan lima syiling. Menambahkan semua harga akan mengira beras berulang kali. Nilai ditambah setiap tahap ialah satu, dua dan dua.",
+        "simpler": "Barang akhir sedia digunakan. Perkhidmatan juga bernilai. Harga hidangan sudah merangkumi beras. Kira hasil pengeluaran sekali."
+      },
+      {
+        "heading": "Membahagi dengan jumlah penduduk",
+        "text": "Hasil per kapita diperoleh dengan membahagi nilai pengeluaran dengan jumlah penduduk. Pulau A menghasilkan 12 juta syiling untuk 6,000 orang dan B menghasilkan 9 juta untuk 3,000 orang. Bandingkan tahun, mata wang dan paras harga yang sesuai. Purata tidak menunjukkan agihan pendapatan.",
+        "simpler": "Per kapita bermakna bagi setiap orang. A mempunyai lebih banyak penduduk. Jumlah pengeluaran B lebih rendah. Purata B lebih tinggi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "barang akhir",
+        "definition": "Barang untuk pengguna terakhir.",
+        "example": "Hidangan ialah barang akhir."
+      },
+      {
+        "word": "perkhidmatan",
+        "definition": "Pekerjaan yang memberi manfaat kepada pengguna.",
+        "example": "Penghantaran termasuk perkhidmatan."
+      },
+      {
+        "word": "pengeluaran",
+        "definition": "Kegiatan menghasilkan barang dan perkhidmatan.",
+        "example": "Nilai pengeluaran dikira setahun."
+      },
+      {
+        "word": "per kapita",
+        "definition": "Untuk setiap orang secara purata.",
+        "example": "Hasil per kapita B lebih tinggi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa B menghasilkan kurang tetapi lebih banyak bagi setiap orang? Jelaskan satu had.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "A menghasilkan 12 juta dibahagi 6,000 iaitu 2,000 bagi setiap orang. B menghasilkan 9 juta dibahagi 3,000 iaitu 3,000. Bilangan penduduk A dua kali ganda bilangan penduduk B. Purata tidak menunjukkan upah individu."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan cara mengira harga hidangan tanpa mengira beras dua kali. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan cara mengira harga hidangan tanpa mengira beras dua kali. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah data keluarga yang melengkapi hasil per kapita?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 46."
+  },
+  "visual": {
+    "alt": "Beras satu syiling menjadi mi tiga syiling dan hidangan lima syiling.",
+    "caption": "Nilai ditambah 1, 2 dan 2 berjumlah lima syiling."
+  },
+  "secondVisual": {
+    "alt": "Jumlah A dan B ialah 12 dan 9 juta. Bagi setiap orang A 2,000 dan B 3,000.",
+    "caption": "Bandingkan pasangan kiri untuk jumlah dan kanan untuk hasil per kapita."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · IMF"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan nilai pengeluaran dengan pendapatan individu."
+  ]
+}

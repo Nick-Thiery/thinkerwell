@@ -1,0 +1,142 @@
+{
+  "id": "wg-field-56",
+  "oldId": null,
+  "number": 56,
+  "section": "climate-and-planning",
+  "title": "Earth's energy balance and climate action",
+  "essentialQuestion": "How can a change in energy use affect warming?",
+  "learningGoal": "Explain how greenhouse gases affect energy flow and compare two ways to lower emissions.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can a change in energy use affect warming?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Before",
+            "details": [
+              "100 electricity units times 2 gives 200 emission units."
+            ]
+          },
+          {
+            "caption": "Efficient lights only",
+            "details": [
+              "80 electricity units times 2 gives 160 emission units."
+            ]
+          },
+          {
+            "caption": "Both changes",
+            "details": [
+              "80 electricity units times 1 gives 80 emission units."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Energy in and energy out",
+        "text": "Sunlight reaches Earth. Clouds, ice and other bright surfaces reflect some of it back into space. Land, water and the atmosphere absorb the rest. The warm surface releases energy as infrared radiation, which is invisible to our eyes. Greenhouse gases such as carbon dioxide absorb some of this radiation and send energy out in different directions, including back towards the surface. This natural greenhouse effect keeps the surface warmer than it would otherwise be. Burning coal, oil and gas adds carbon dioxide to the air. With more greenhouse gases, less energy escapes to space at first. The planet gains energy and warms until outgoing energy once again balances the energy absorbed from sunlight. The new balance occurs at a higher temperature.",
+        "simpler": "Earth receives sunlight. Some light bounces back into space. The land, sea and air take in the rest. The warm ground sends out energy we cannot see. This is infrared radiation. Gases such as carbon dioxide take in some of it. They send energy out in many directions. Some comes back down. This greenhouse effect keeps Earth warm. Burning coal adds more carbon dioxide. Less energy escapes at first, so Earth warms."
+      },
+      {
+        "heading": "Reducing emissions",
+        "text": "Climate mitigation means limiting the causes of climate change. A school might replace old lights with efficient ones. A power company might also generate more electricity from wind instead of coal. Both actions can lower emissions, but they change different parts of the calculation. Imagine a school uses 100 units of electricity a day. Each unit causes two units of emissions at the power station. The total is 200. New lights cut electricity use to 80 units. If the power station also cuts emissions to one unit per unit of electricity, the daily total falls to 80. These invented figures help separate energy use from the way power is made.",
+        "simpler": "Climate mitigation helps limit warming. A school can use lights that need less power. A power company can use wind in place of coal. Imagine the school uses 100 units of electricity a day. Each causes two units of emissions. That makes 200. New lights cut use to 80. Cleaner power cuts emissions to one unit for each unit of electricity. Together the changes bring emissions down to 80."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "infrared radiation",
+        "definition": "Energy in waves beyond the red end of visible light.",
+        "example": "The warm ground gives off infrared radiation."
+      },
+      {
+        "word": "carbon dioxide",
+        "definition": "A gas that absorbs some of the infrared energy Earth releases.",
+        "example": "Burning coal adds carbon dioxide to the air."
+      },
+      {
+        "word": "mitigation",
+        "definition": "Action to limit climate change by reducing its causes.",
+        "example": "Cleaner power can contribute to mitigation."
+      },
+      {
+        "word": "emissions",
+        "definition": "Substances released into the environment, here gases entering the air.",
+        "example": "An efficient lamp can reduce emissions from a power plant."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why efficient lights and cleaner generation can work together. Show the effect of each change on the school's daily emissions.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The lights cut the amount of electricity used. At the old rate the total falls from 200 to 160 units. Changing the source reduces emissions for each unit of power, taking the total from 160 to 80. Both reduce the gases added to the air. The first change affects demand. The second changes how much gas is released to meet that demand."
+  },
+  "speak": {
+    "partnerTask": "Trace energy from sunlight to the ground and back towards space. Describe what a greenhouse gas does along the way. Take turns explaining the evidence.",
+    "independentTask": "Trace energy from sunlight to the ground and back towards space. Describe what a greenhouse gas does along the way. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why would an electricity bill alone tell you little about how the power was generated?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 56."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Sunlight arrives at Earth. Some reflects away. Upward infrared energy from the ground can escape or be absorbed and emitted in different directions.",
+    "src": "visuals/WG-59-A.svg",
+    "credit": null,
+    "alt": "Sunlight arrives at Earth. Some reflects away. Upward infrared energy from the ground can escape or be absorbed and emitted in different directions.",
+    "caption": "The straight golden arrows trace sunlight. Wavy arrows trace infrared energy. Their widths do not represent amounts."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Three bars descend from 200 emission units to 160 and then 80. The calculations are 100 times 2, 80 times 2 and 80 times 1.",
+    "src": "visuals/WG-59-B.svg",
+    "credit": null,
+    "alt": "Three bars descend from 200 emission units to 160 and then 80. The calculations are 100 times 2, 80 times 2 and 80 times 1.",
+    "caption": "New lights change the first factor. Cleaner generation changes the second factor in this fictional example."
+  },
+  "sources": [
+    {
+      "label": "NASA · The greenhouse effect",
+      "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+    },
+    {
+      "label": "NASA · Energy budget",
+      "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"
+    },
+    {
+      "label": "IPCC · Mitigation of climate change",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/summary-for-policymakers/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The arrows show energy pathways without exact proportions. The fictional calculation covers generation only and excludes producing or disposing of equipment."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

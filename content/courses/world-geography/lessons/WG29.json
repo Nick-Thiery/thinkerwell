@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-16",
+  "oldId": null,
+  "number": 16,
+  "section": "land-water-climate",
+  "title": "Sunlight and moving air",
+  "essentialQuestion": "Why are some belts of Earth wetter than others?",
+  "learningGoal": "Link the angle of sunlight to unequal heating, rising air and sinking air.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "Why are some belts of Earth wetter than others?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Direct light covers a smaller patch."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Slanting light covers a larger patch."
+            ]
+          },
+          {
+            "caption": "Circulation",
+            "details": [
+              "Air tends to rise near the Equator and sink around 30 degrees north and south."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "The shape of a sunbeam",
+        "text": "Shine a torch straight down on a sheet of paper. Now tilt the torch while keeping it the same distance from the centre of the patch. The patch grows longer and dimmer. The same light spreads across more paper. Sunlight reaches different parts of our curved planet at different angles. Near the Equator, sunlight arrives more directly on average over the year than it does near the poles. The energy reaching a square metre of ground helps explain why low latitudes are often warmer. A mountain village in the tropics may still feel cold in the early morning. Height above sea level, clouds and ocean currents can also change the temperature of a place.",
+        "simpler": "Shine a torch straight down on paper. Now tilt it. The light spreads out. Each small part gets less light. Earth is curved. Near the Equator the Sun often shines from high in the sky. Near the poles the same light spreads over more land. This helps explain why places near the Equator are often warmer. A mountain town can still be cool. Clouds and height also matter."
+      },
+      {
+        "heading": "A loop through the tropics",
+        "text": "Near the Equator, winds meet and warm, moist air rises. As air rises into lower pressure, it expands and cools. Water vapour can turn into tiny droplets by condensation. Clouds form and rain may fall. High above the ground, air spreads towards both poles. Much of it sinks again near 30 degrees north and south. Sinking air warms as it is squeezed by greater pressure. Clouds are less likely to form there. Near the surface some air returns towards the Equator as the trade winds. This loop is called a Hadley cell. Its position shifts with the seasons, so the wettest belt does not stay in one place.",
+        "simpler": "Winds meet near the Equator. Warm, wet air rises. It spreads out and cools. Water vapour turns into tiny drops. This is condensation. Clouds form. Rain may fall. High up, air moves away from the Equator. Much of it sinks around 30 degrees north and south. It warms as it sinks. Some air flows back as the trade winds. This loop is a Hadley cell. It shifts with the seasons."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "Equator",
+        "definition": "The line at zero degrees latitude.",
+        "example": "A belt of rising air lies near the Equator."
+      },
+      {
+        "word": "condensation",
+        "definition": "The change of a gas into a liquid.",
+        "example": "Condensation forms water drops in a cloud."
+      },
+      {
+        "word": "trade winds",
+        "definition": "Winds that blow towards the equatorial region from the east.",
+        "example": "The trade winds meet near the Equator."
+      },
+      {
+        "word": "Hadley cell",
+        "definition": "A large loop of rising, spreading, sinking and returning air in the tropics.",
+        "example": "A Hadley cell carries heat away from the Equator."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why clouds often form in the rising part of a Hadley cell. Compare this with the sinking part.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "As moist air rises it expands and cools. Water vapour can condense into droplets and form clouds. Air sinking around 30 degrees warms as pressure increases. Clouds are less likely to form in that warming air. That difference helps explain why a map of rainfall can show a wet belt near the Equator and drier land farther away."
+  },
+  "speak": {
+    "partnerTask": "Follow a parcel of air around one loop. Explain where it rises, cools, sinks and warms. Take turns explaining the evidence.",
+    "independentTask": "Follow a parcel of air around one loop. Explain where it rises, cools, sinks and warms. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might two places at the same latitude have different temperatures?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 16."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Equal beams strike a surface directly at A and at an angle at B. The patch is wider at B.",
+    "src": "visuals/WG-29-A.svg",
+    "credit": null,
+    "alt": "Equal beams strike a surface directly at A and at an angle at B. The patch is wider at B.",
+    "caption": "Compare the length of ground lit by each beam."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Two loops share a rising branch at zero degrees and sink near 30 degrees on each side.",
+    "src": "visuals/WG-29-B.svg",
+    "credit": null,
+    "alt": "Two loops share a rising branch at zero degrees and sink near 30 degrees on each side.",
+    "caption": "The diagram shows average circulation with south on the left and north on the right. The belts shift during the year."
+  },
+  "sources": [
+    {
+      "label": "Met Office · Global circulation patterns",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/global-circulation-patterns"
+    },
+    {
+      "label": "Met Office · Intertropical convergence zone",
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/atmosphere/intertropical-convergence-zone"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The loop represents an average. The belt of rising air moves and does not stay exactly on the Equator."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

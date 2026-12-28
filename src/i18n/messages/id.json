@@ -226,6 +226,7 @@
     "technology": "Teknologi dan masyarakat"
   },
   "courseChoice": {
+    "printWorksheets": "Cetak lembar kerja",
     "label": "Kursus",
     "change": "Ganti kursus",
     "browse": "Jelajahi kursus"
@@ -1044,6 +1045,8 @@
     },
     "placeholder": "Halaman ini segera hadir.",
     "guides": {
+      "backToCourses": "Kembali ke daftar kursus",
+      "worksheetsIntro": "Pilih bahasa di bagian atas halaman. Buka kursus dan bagian, lalu pilih Cetak di samping pelajaran. Anda dapat mencetaknya atau menyimpannya sebagai PDF.",
       "title": "Panduan guru dan kunci jawaban",
       "intro": "Panduan guru setiap pelajaran berisi rencana sesi, jawaban, dan catatan mengajar, dan setiap pelajaran bisa dicetak. Buka satu kursus, lalu satu bagian, untuk melihat pelajarannya.",
       "lessons": "Pelajaran {range}",

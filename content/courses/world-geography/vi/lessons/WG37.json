@@ -1,0 +1,109 @@
+{
+  "title": "So sánh mật độ dân số trên bản đồ",
+  "essentialQuestion": "Vì sao huyện ít người hơn có thể được tô đậm hơn?",
+  "learningGoal": "Tính số dân trên mỗi kilômét vuông và đọc bản đồ tô màu.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao huyện ít người hơn có thể được tô đậm hơn?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Huyện A",
+            "details": [
+              "600 người trên 3 kilômét vuông."
+            ]
+          },
+          {
+            "caption": "Huyện B",
+            "details": [
+              "800 người trên 8 kilômét vuông."
+            ]
+          },
+          {
+            "caption": "Quy ước",
+            "details": [
+              "Màu đậm bắt đầu từ 150 người trên mỗi kilômét vuông."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một huyện, một số trung bình",
+        "text": "Trên một đảo giả định ở Đông Nam Á, huyện A có 600 người trên 3 kilômét vuông đất. Huyện B có 800 người trên 8 kilômét vuông. Huyện nào đông dân hơn? Huyện nào có nhiều người hơn trên mỗi kilômét vuông? Muốn tính mật độ dân số, hãy chia dân số cho diện tích đất. Hình dung ta chia đều dân cư trên toàn huyện. Ở A, lấy 600 chia 3 được trung bình 200 người mỗi kilômét vuông. Ở B, lấy 800 chia 8 được 100. B đông người hơn nhưng diện tích lớn nên mật độ chỉ bằng nửa A. Ta dùng cùng đơn vị diện tích để so sánh.",
+        "simpler": "Trên một đảo có hai huyện giả định. A có 600 người trên 3 kilômét vuông. B có 800 người trên 8 kilômét vuông. Tính mật độ bằng cách lấy số người chia cho diện tích đất. Ở A, 600 chia 3 được trung bình 200 người mỗi kilômét vuông. Ở B, 800 chia 8 được 100."
+      },
+      {
+        "heading": "Đọc sắc độ",
+        "text": "Bản đồ có thể xếp các huyện vào từng khoảng mật độ. Đọc chú giải trước khi so màu. Trong ví dụ này, màu đậm dành cho nơi có từ 150 người trên mỗi kilômét vuông. A được tô đậm, B tô nhạt. Màu đổi theo ranh giới huyện. Hai bên một con phố có thể có nhà gần nhau như nhau. Bản đồ từng tòa nhà có thể cho thấy một làng đông đúc ở huyện tô nhạt. Người lập tuyến xe buýt còn cần biết đường nào dẫn tới làng.",
+        "simpler": "Chú giải cho biết ý nghĩa mỗi màu. Màu đậm chỉ nơi có từ 150 người mỗi kilômét vuông. A đậm, B nhạt. B đông dân hơn nhưng cũng rộng hơn. Mỗi huyện chỉ có một màu. B vẫn có thể có phố đông đúc. Hãy xem bản đồ nhà ở để tìm các phố đó."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "huyện",
+        "definition": "Một đơn vị lãnh thổ có ranh giới riêng.",
+        "example": "Sông đánh dấu ranh giới huyện."
+      },
+      {
+        "word": "mật độ",
+        "definition": "Số người trên một đơn vị diện tích.",
+        "example": "Huyện nhỏ có mật độ cao hơn."
+      },
+      {
+        "word": "trung bình",
+        "definition": "Giá trị khi chia đều tổng số cho các đơn vị.",
+        "example": "Mỗi kilômét vuông có trung bình 200 người."
+      },
+      {
+        "word": "chú giải",
+        "definition": "Phần giải thích kí hiệu hoặc màu trên bản đồ.",
+        "example": "Chú giải ghi khoảng giá trị cho mỗi màu."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Trình bày cách chọn màu cho từng huyện. Người lập tuyến xe buýt cần biết thêm gì?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "A có 600 chia 3 bằng 200 người mỗi kilômét vuông nên tô đậm. B có 800 chia 8 bằng 100 nên tô nhạt. Mình muốn biết nhà ở tập trung tại đâu. Bến xa nhà có thể ít khách. Một làng ở B có thể có nhiều nhà gần nơi đặt bến."
+  },
+  "speak": {
+    "partnerTask": "Giải thích vì sao huyện rộng hơn có thể nhiều dân hơn mà mật độ thấp hơn. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích vì sao huyện rộng hơn có thể nhiều dân hơn mà mật độ thấp hơn. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn có thể bỏ sót gì nếu chỉ xem các vùng đậm màu nhất?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 27."
+  },
+  "visual": {
+    "alt": "Lưới có ba ô ở A và tám ô ở B. A có 600 người và B có 800.",
+    "caption": "Một ô là một kilômét vuông. Dân số là số liệu giả định."
+  },
+  "secondVisual": {
+    "alt": "A tô đậm, B tô nhạt. Chú giải chia hai mức ở 150 người mỗi kilômét vuông.",
+    "caption": "Huyện đậm hơn có mật độ trung bình cao hơn. Bản đồ không cho biết vị trí từng nhà."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · World Bank"
+    },
+    {
+      "label": "Nguồn 2 · New Mexico Department of Health"
+    }
+  ],
+  "educatorNotes": [
+    "Giữ đơn vị trong từng câu trả lời. Ranh giới huyện giả định giống nhau trên hai bản đồ."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Đọc tháp dân số",
+  "essentialQuestion": "Độ rộng một nhóm tuổi cho người lập kế hoạch trường học biết gì?",
+  "learningGoal": "Đọc cả hai bên tháp và so sánh các nhóm tuổi.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Độ rộng một nhóm tuổi cho người lập kế hoạch trường học biết gì?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "0 đến 4 tuổi",
+            "details": [
+              "60 nam và 50 nữ."
+            ]
+          },
+          {
+            "caption": "5 đến 9 tuổi",
+            "details": [
+              "40 nam và 40 nữ."
+            ]
+          },
+          {
+            "caption": "Năm năm sau",
+            "details": [
+              "Nhóm nhỏ nhất hiện nay sẽ từ 5 đến 9 tuổi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Bắt đầu từ đáy",
+        "text": "Người lập kế hoạch muốn biết vài năm nữa có bao nhiêu trẻ cần chỗ học. Tháp dân số chia cư dân theo tuổi và thường cả giới tính. Nhóm trẻ nhất ở đáy. Nhóm lớn tuổi hơn ở trên. Mỗi thanh từ giữa vươn ra ngoài. Đọc thang đo để biết thanh biểu thị tỉ lệ phần trăm hay số người. Thị trấn giả định này dùng số người. Bên trái là nam, bên phải là nữ. Nhóm 0 đến 4 tuổi có 60 nam và 50 nữ, cộng lại là 110 trẻ. Xem nhãn để biết mỗi thanh gồm những tuổi nào.",
+        "simpler": "Thị trấn cần tính số chỗ học. Tháp dân số chia người theo tuổi. Nhóm trẻ nhất ở đáy. Nhóm lớn tuổi hơn ở trên. Thang đo cho biết chiều dài thanh nghĩa là gì. Ở đây ta đếm người. Nam bên trái, nữ bên phải. Nhóm 0 đến 4 tuổi có 60 cộng 50 bằng 110 trẻ."
+      },
+      {
+        "heading": "Theo một nhóm qua thời gian",
+        "text": "Nhóm 5 đến 9 tuổi có 40 người mỗi bên, tổng là 80 trẻ. Nhóm nhỏ tuổi hơn đông hơn 30 trẻ. Sau năm năm, trẻ hiện từ 0 đến 4 tuổi sẽ được 5 đến 9 tuổi. Những người sinh cùng một giai đoạn tạo thành một nhóm cùng thế hệ. Nếu tất cả còn sống và ở lại, nhóm vẫn có 110 người. Tuy nhiên, các gia đình có thể di chuyển. Một số trẻ học ngoài thị trấn. Tháp giúp ước tính ban đầu, còn sổ nhà trường cho biết số nhập học thực tế.",
+        "simpler": "Nhóm 5 đến 9 tuổi có 40 cộng 40 bằng 80 trẻ. Nhóm nhỏ tuổi hơn đông hơn 30. Trẻ sinh cùng thời gian tạo thành nhóm cùng thế hệ. Sau năm năm nhóm trẻ nhất sẽ từ 5 đến 9 tuổi. Có nhà chuyển đi. Có trẻ học nơi khác. Hãy xem sổ trường trước khi thêm chỗ."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tháp dân số",
+        "definition": "Biểu đồ các nhóm tuổi, thường chia theo giới tính.",
+        "example": "Tháp dân số có đáy rộng."
+      },
+      {
+        "word": "đáy",
+        "definition": "Phần dưới cùng của hình.",
+        "example": "Trẻ nhỏ nhất ở đáy."
+      },
+      {
+        "word": "thang đo",
+        "definition": "Dãy số cho biết chiều dài biểu thị bao nhiêu.",
+        "example": "Thang đo chia mỗi vạch mười người."
+      },
+      {
+        "word": "nhóm cùng thế hệ",
+        "definition": "Những người sinh trong cùng giai đoạn.",
+        "example": "Sau năm năm, nhóm cùng thế hệ này lớn thêm năm tuổi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tính chênh lệch giữa hai nhóm nhỏ tuổi nhất. Vì sao sau năm năm số chỗ học cần thiết có thể khác dự kiến?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Nhóm nhỏ nhất có 60 cộng 50 bằng 110 trẻ. Nhóm kế có 40 cộng 40 bằng 80. Hai nhóm chênh 30 trẻ. Sau năm năm nhóm nhỏ nhất sẽ từ 5 đến 9 tuổi. Có nhà chuyển đi và có trẻ từ nơi khác đến học. Mình sẽ kiểm tra số đăng kí trước khi thêm lớp."
+  },
+  "speak": {
+    "partnerTask": "Vì sao chỉ đọc một bên tháp sẽ cho tổng số quá thấp? Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Vì sao chỉ đọc một bên tháp sẽ cho tổng số quá thấp? Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Điều gì có thể làm quy mô một thế hệ thay đổi sau khi sinh?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 29."
+  },
+  "visual": {
+    "alt": "Nam bên trái, nữ bên phải. Hai thanh dưới cùng tới 60 và 50. Hai thanh kế đều tới 40.",
+    "caption": "Tháp giả định chia vạch theo chục người. Hàng trên cùng gộp mọi người từ 20 tuổi trở lên."
+  },
+  "secondVisual": {
+    "alt": "Mũi tên đưa nhóm 110 trẻ từ 0 đến 4 tuổi sang 5 đến 9 tuổi sau năm năm.",
+    "caption": "Dự tính này giả định nhóm trẻ ở lại. Con số thực tế có thể đổi khi gia đình di chuyển."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · US Census Bureau"
+    },
+    {
+      "label": "Nguồn 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng số người và hai nhóm giới tính trong biểu đồ giả định. Tránh hỏi về bản dạng cá nhân."
+  ]
+}

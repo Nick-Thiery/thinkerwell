@@ -1,0 +1,112 @@
+{
+  "title": "Đọc bản đồ nguy cơ sóng thần",
+  "essentialQuestion": "Vì sao cùng một hiểm họa có thể ảnh hưởng số người khác nhau?",
+  "learningGoal": "Đối chiếu mô hình ngập với số người có mặt ở từng nơi.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao cùng một hiểm họa có thể ảnh hưởng số người khác nhau?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A, chợ",
+            "details": [
+              "80 người buổi trưa và 5 buổi tối."
+            ]
+          },
+          {
+            "caption": "B, nhà ở",
+            "details": [
+              "20 người buổi trưa và 70 buổi tối."
+            ]
+          },
+          {
+            "caption": "C, trường",
+            "details": [
+              "Ngoài vùng tô màu trong kịch bản này."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Ý nghĩa vùng tô màu",
+        "text": "Động đất đột ngột nâng hoặc hạ một phần đáy biển có thể làm dịch chuyển lượng nước lớn. Chuỗi sóng sinh ra gọi là sóng thần. Ở bờ biển, nước có thể tràn qua đất thấp và theo sông vào đất liền. Nhà khoa học nghiên cứu độ cao đất, hình dạng đáy biển và dấu tích các sự kiện cũ. Họ dùng mô hình máy tính để xem điều gì có thể xảy ra trong những điều kiện cụ thể. Bản đồ thể hiện vùng có thể bị ngập lụt trong kịch bản ấy. Đường bao vùng tô màu có thể khác đi trong một sự kiện khác.",
+        "simpler": "Đáy biển đột ngột nâng hoặc hạ có thể đẩy nước và gây một chuỗi sóng thần. Nước tràn lên đất thấp hoặc theo sông vào bờ. Nhà khoa học dùng mô hình máy tính để xem nơi nào có thể bị ngập lụt. Vùng tô màu chỉ ứng với một tình huống."
+      },
+      {
+        "heading": "Thêm người vào bản đồ",
+        "text": "Ở thị trấn ven biển giả định, vùng tô màu gồm chợ cá A và dãy nhà B. Trường C nằm ngoài. Buổi trưa có 80 người ở chợ và 20 người ở nhà, tính cả khách từ nơi khác. Buổi tối hai nơi có 5 và 70 người. Bản đồ hiểm họa giữ nguyên nhưng mức phơi nhiễm thay đổi khi mọi người di chuyển. Để ước tính khả năng bị thiệt hại, người lập kế hoạch còn xét tình trạng nhà cửa và khả năng nhận cảnh báo. Khi có tình huống khẩn cấp thật, hãy theo hướng dẫn chính thức tại địa phương. Sơ đồ lớp học không chỉ đường sơ tán.",
+        "simpler": "Trong thị trấn giả định, chợ A và nhà B nằm trong vùng tô màu. Trường C ở ngoài. Trưa có 80 người ở A và 20 ở B. Tối có 5 ở A và 70 ở B. Khi người di chuyển, mức phơi nhiễm thay đổi. Khi khẩn cấp hãy theo hướng dẫn chính thức địa phương. Không dùng hình này để sơ tán."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sóng thần",
+        "definition": "Chuỗi sóng do nước bị dịch chuyển đột ngột.",
+        "example": "Đáy biển dịch chuyển có thể gây sóng thần."
+      },
+      {
+        "word": "mô hình",
+        "definition": "Cách biểu diễn giản lược một quá trình.",
+        "example": "Mô hình cho thấy nước có thể tràn tới đâu."
+      },
+      {
+        "word": "ngập lụt",
+        "definition": "Hiện tượng nước tràn lên đất.",
+        "example": "Bản đồ chỉ vùng có thể ngập lụt."
+      },
+      {
+        "word": "mức phơi nhiễm",
+        "definition": "Sự hiện diện của người hoặc vật ở nơi hiểm họa có thể tới.",
+        "example": "Mức phơi nhiễm đổi khi người di chuyển."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bạn được tới một nơi hai lần để nghiên cứu thay đổi mức phơi nhiễm. Chọn A hoặc B, dùng hai số liệu và nêu một giới hạn bản đồ.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn A vì số người giảm từ 80 xuống 5, chênh 75. B chênh 50 nên A thay đổi nhiều hơn. Bản đồ chỉ cho thấy một kịch bản ngập và không cho biết bao nhiêu người sẽ nghe cảnh báo."
+  },
+  "speak": {
+    "partnerTask": "Bản đồ hiểm họa và số người có mặt trả lời hai câu hỏi khác nhau thế nào? Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Bản đồ hiểm họa và số người có mặt trả lời hai câu hỏi khác nhau thế nào? Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Khảo sát buổi trưa có thể bỏ sót gì?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 10."
+  },
+  "visual": {
+    "alt": "Vùng tô màu men sông vào bờ giả định. A và B nằm trong, C nằm ngoài.",
+    "caption": "Nét gạch đánh dấu một vùng ngập mô phỏng. Không dùng bản đồ lớp học để sơ tán."
+  },
+  "secondVisual": {
+    "alt": "Cột đôi cho thấy A có 80 và 5 người, B có 20 và 70.",
+    "caption": "Mặt trời chỉ buổi trưa, mặt trăng chỉ buổi tối. Số liệu giả định."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · UNESCO IOC"
+    },
+    {
+      "label": "Nguồn 2 · UNESCO IOC"
+    }
+  ],
+  "sensitiveNotes": [
+    "Chỉ dùng thị trấn giả định. Không hỏi trải nghiệm cá nhân hay yêu cầu lập kế hoạch sơ tán thật theo sơ đồ."
+  ],
+  "educatorNotes": [
+    "Chấp nhận B nếu tập trung vào mức phơi nhiễm tăng ban đêm. Không dùng sơ đồ giả định để xác định nơi an toàn hoặc đường sơ tán."
+  ]
+}

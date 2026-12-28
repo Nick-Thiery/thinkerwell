@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-25",
+  "oldId": null,
+  "number": 25,
+  "section": "ecosystems-and-conservation",
+  "title": "Connecting habitats across a busy landscape",
+  "essentialQuestion": "Where could a new wildlife corridor work for animals and people?",
+  "learningGoal": "Compare possible links using wildlife observations and land use.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Where could a new wildlife corridor work for animals and people?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Animals appeared on eight of ten nights by a vegetable field."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Animals appeared on five of ten nights beside a stream."
+            ]
+          },
+          {
+            "caption": "Local access",
+            "details": [
+              "People use the stream path to reach a well."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A bridge with trees",
+        "text": "A driver on the Bukit Timah Expressway in Singapore can pass under a bridge covered in plants. The bridge links Bukit Timah Nature Reserve with Central Catchment Nature Reserve. Animals can move between the two forests above the traffic. The bridge, called Eco-Link@BKE, is closed to public visits. It is one example of a wildlife corridor, a route that connects areas of habitat. A corridor can also be a strip of trees beside a stream or a line of hedges between fields. Different animals need different links. An animal that avoids bright light may need a route with thick cover. Another might follow a stream.",
+        "simpler": "In Singapore a bridge covered in plants crosses a busy road. Animals can walk over the road from one forest reserve to another. People cannot visit the bridge. It is a wildlife corridor. A corridor links places where animals live. A row of trees along a river can also be a corridor. Animals that like shade may need trees along the whole route."
+      },
+      {
+        "heading": "Who uses the land?",
+        "text": "Imagine two forest patches separated by farms. Route A crosses a vegetable field. Route B follows a longer path beside a stream. Cameras on the two proposed routes recorded animals on eight nights at A and five nights at B over the same ten nights. These observations provide clues about movement. The same animal might appear on several nights. Farmers use the field for food and income. People also walk beside the stream to reach a well. A planning team could ask residents about their needs before choosing a route. After planting, the team could monitor both ends of the corridor to see whether animals make the full crossing at different times of year.",
+        "simpler": "Now look at two made-up routes. A crosses a farm. B goes along a stream. People grow food at A. They walk along B to get water. Cameras saw animals on eight nights at A and five nights at B. These observations count nights with sightings. One animal may come back many times. Ask people how they use the land. Later, monitor the routes. Do animals reach the other forest? Cameras at both ends may give clues."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "corridor",
+        "definition": "A route linking areas of habitat.",
+        "example": "The planted bridge forms a corridor."
+      },
+      {
+        "word": "reserve",
+        "definition": "An area set aside for protection.",
+        "example": "Trees in the reserve shelter wildlife."
+      },
+      {
+        "word": "observations",
+        "definition": "Things seen or recorded during a study.",
+        "example": "The camera observations covered ten nights."
+      },
+      {
+        "word": "monitor",
+        "definition": "To check something over time for change.",
+        "example": "A team could monitor animal crossings."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Choose a route to investigate first. Use both maps, describe a cost for local people and suggest one way to test your idea.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would study B. Cameras recorded animals there on five nights, and trees beside the stream could leave the vegetable field in use. The route is longer and planting could block the path to the well. I would walk it with residents and check where animals enter and leave both forests. A survey of footprints could help identify which animals use the route."
+  },
+  "speak": {
+    "partnerTask": "Explain why a camera picture at one end of a corridor gives only part of the story. Take turns explaining the evidence.",
+    "independentTask": "Explain why a camera picture at one end of a corridor gives only part of the story. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which group would you consult before choosing a route, and why?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 25."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Two forests flank a field. A short path A crosses the crops. A longer path B curves beside a stream and passes a well.",
+    "src": "visuals/WG-36-A.svg",
+    "credit": null,
+    "alt": "Two forests flank a field. A short path A crosses the crops. A longer path B curves beside a stream and passes a well.",
+    "caption": "Invented study area. Compare the land that people use along each possible link."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Camera symbols mark A and B on the same routes. Eight of ten circles at A and five at B are filled.",
+    "src": "visuals/WG-36-B.svg",
+    "credit": null,
+    "alt": "Camera symbols mark A and B on the same routes. Eight of ten circles at A and five at B are filled.",
+    "caption": "Each filled circle stands for a night with an animal sighting, even if several animals passed the camera."
+  },
+  "sources": [
+    {
+      "label": "NParks Singapore · Eco-Link@BKE",
+      "url": "https://www.nparks.gov.sg/visit/parks/bukit-timah-nature-reserve/special-features"
+    },
+    {
+      "label": "IUCN · Guidelines for conserving connectivity",
+      "url": "https://portals.iucn.org/library/node/49061"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Accept either route with a plausible trade-off. Counts refer to nights with detections. The invented sites are separate from the Singapore example."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

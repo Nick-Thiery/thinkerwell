@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-49",
+  "oldId": null,
+  "number": 49,
+  "section": "development-and-inequality",
+  "title": "From a rice field to a market stall",
+  "essentialQuestion": "How can one product connect jobs in different economic sectors?",
+  "learningGoal": "Classify work by economic activity and interpret a change in employment shares.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can one product connect jobs in different economic sectors?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "First survey",
+            "details": [
+              "40 in agriculture, 20 in industry and 40 in services."
+            ]
+          },
+          {
+            "caption": "Second survey",
+            "details": [
+              "50 in agriculture, 50 in industry and 100 in services."
+            ]
+          },
+          {
+            "caption": "Totals",
+            "details": [
+              "Employment grows from 100 to 200 workers."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "One harvest, several workplaces",
+        "text": "Trace a bag of rice from a field in the Mekong Delta to a shop in a city. The farmer grows rice. A mill removes the husks and prepares the grain for sale. A transport company carries sacks to the shop, where a retailer sells rice in smaller amounts. Each workplace belongs to an economic sector, a group of activities that share a common purpose. In a widely used grouping, farming belongs to agriculture. Processing the grain in a mill belongs to industry. Transport and retail belong to services. The same product can support work in all three sectors, sometimes many kilometres apart. A city shopper might know the name of the shop without ever seeing the mill or the fields that supply it.",
+        "simpler": "A farmer grows rice in the Mekong Delta. A mill removes the outer cover from the grain. A transport company takes rice to a shop. A retailer sells it. Each group of activities is called a sector. Growing rice belongs to agriculture. Milling it belongs to industry. Moving and selling it belong to services. All three groups help get rice to customers. The workplaces can be a long way apart."
+      },
+      {
+        "heading": "Reading changes in work",
+        "text": "A survey of a fictional town records 100 workers in the first year. Forty work in agriculture, twenty in industry and forty in services. Ten years later the town has 200 workers. Fifty work in agriculture, fifty in industry and a hundred in services. Agriculture now employs ten more people. Yet its share of employment has fallen from 40 percent to 25 percent. Jobs in other sectors grew faster. A chart of shares helps compare two years, but the total number of workers also matters. To judge how living conditions changed, we would need other evidence such as pay, working hours or how steady the jobs were.",
+        "simpler": "An imaginary town has 100 workers. Forty work in agriculture. That is 40 percent. Ten years later the town has 200 workers. Fifty work in agriculture. That is one quarter, or 25 percent. Farming has ten more workers but a smaller share of all jobs. Other work grew faster. To learn more about the jobs, we could ask about pay and hours. A count of workers leaves these details out."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sector",
+        "definition": "A group of related economic activities.",
+        "example": "Transport belongs to the services sector."
+      },
+      {
+        "word": "agriculture",
+        "definition": "Work that includes growing crops and raising animals.",
+        "example": "Growing rice is a form of agriculture."
+      },
+      {
+        "word": "industry",
+        "definition": "A broad group including manufacturing, mining and construction.",
+        "example": "The rice mill belongs to industry."
+      },
+      {
+        "word": "retailer",
+        "definition": "A person or business selling goods to the people who use them.",
+        "example": "The retailer sells rice by the bag."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how agriculture gained workers but lost a share of employment. Use both totals.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Agriculture grew from 40 to 50 workers. The town grew from 100 to 200 workers. Fifty out of 200 is only 25 percent, down from 40 percent. Other sectors added jobs faster than agriculture did. Services alone added sixty jobs. The share of farm work fell because the number of jobs in the whole town doubled."
+  },
+  "speak": {
+    "partnerTask": "Follow a crop through three sectors and name one task at each stage. Take turns explaining the evidence.",
+    "independentTask": "Follow a crop through three sectors and name one task at each stage. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What would you ask before deciding whether jobs had improved?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 49."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A rice plant leads to a mill, then a lorry and a market stall. The final two share a bracket.",
+    "src": "visuals/WG-53-A.svg",
+    "credit": null,
+    "alt": "A rice plant leads to a mill, then a lorry and a market stall. The final two share a bracket.",
+    "caption": "From left to right the groups are agriculture, industry and services. The arrows follow the rice."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "The first bar divides 100 workers into 40, 20 and 40. The second divides 200 into 50, 50 and 100.",
+    "src": "visuals/WG-53-B.svg",
+    "credit": null,
+    "alt": "The first bar divides 100 workers into 40, 20 and 40. The second divides 200 into 50, 50 and 100.",
+    "caption": "Each bar gives the full workforce. Read agriculture, industry and services from left to right in this fictional town."
+  },
+  "sources": [
+    {
+      "label": "ILO · Classification of economic activities",
+      "url": "https://ilostat.ilo.org/methods/concepts-and-definitions/classification-economic-activities/"
+    },
+    {
+      "label": "ILO · Labour force statistics",
+      "url": "https://ilostat.ilo.org/methods/concepts-and-definitions/description-labour-force-statistics/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Classify the activity of each workplace. Use distinct firms in the rice example so a single business need not be classified twice."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

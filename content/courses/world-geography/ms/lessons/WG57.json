@@ -1,0 +1,109 @@
+{
+  "title": "Laluan perdagangan yang saling bergantung",
+  "essentialQuestion": "Apakah kesan penutupan sebuah jambatan?",
+  "learningGoal": "Cari titik lemah bersama dan kira bekalan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Apakah kesan penutupan sebuah jambatan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Jambatan",
+            "details": [
+              "A menghantar 50 dan B 30 tayar sehari."
+            ]
+          },
+          {
+            "caption": "Jalan lain",
+            "details": [
+              "C menghantar 20 sehari."
+            ]
+          },
+          {
+            "caption": "Feri",
+            "details": [
+              "B boleh menghantar 15 sehari semasa jambatan ditutup."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Banyak pembekal",
+        "text": "Dalam rangkaian penghantaran tayar, laluan pembekal A dan B bertemu di persimpangan sebelum melintasi satu jambatan. A membekalkan 50 tayar dan B membekalkan 30 setiap hari. Pembekal C membawa 20 melalui jalan berasingan. Tiga pembekal belum tentu memmempunyaii tiga laluan bebas.",
+        "simpler": "Pembekal A dan B bertemu di persimpangan. Kedua-duanya menggunakan satu jambatan. C menggunakan jalan lain. Rangkaian ini mempunyai titik lemah."
+      },
+      {
+        "heading": "Mencari laluan lain",
+        "text": "Ketika jambatan ditutup hanya 20 tayar daripada C yang tiba melalui jalan. Feri dapat membawa 15 tayar tambahan daripada B sehingga jumlah menjadi 35 setiap hari. Stok simpanan menutup kekurangan untuk masa terhad manakala feri boleh terus membawa tayar selagi beroperasi.",
+        "simpler": "C masih menghantar 20 tayar. Feri menambah 15. Jumlahnya 35. Stok simpanan boleh membantu. Jumlahnya terhad."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pembekal",
+        "definition": "Pihak yang menyediakan barang.",
+        "example": "Pembekal menghantar tayar."
+      },
+      {
+        "word": "rangkaian",
+        "definition": "Kumpulan titik dan laluan yang bersambung.",
+        "example": "Rangkaian merangkumi jambatan."
+      },
+      {
+        "word": "persimpangan",
+        "definition": "Tempat beberapa laluan bertemu.",
+        "example": "Lori bertemu di persimpangan."
+      },
+      {
+        "word": "stok simpanan",
+        "definition": "Barang yang disimpan untuk keperluan nanti.",
+        "example": "Stok simpanan menutup kekurangan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Kira penghantaran semasa jambatan ditutup dengan dan tanpa feri. Mengapa tiga pembekal belum menjamin tiga laluan bebas?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "A dan B kehilangan laluan untuk 80 tayar sehari. Tanpa feri C masih membawa 20. Dengan feri B menambah 15 sehingga jumlah 35. Dua pembekal bergantung pada satu jambatan."
+  },
+  "speak": {
+    "partnerTask": "Bandingkan manfaat stok simpanan dan feri mengikut tempoh penutupan. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Bandingkan manfaat stok simpanan dan feri mengikut tempoh penutupan. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah hubungan yang perlu disemak selepas melihat senarai pembekal?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 54."
+  },
+  "visual": {
+    "alt": "A dan B bertemu di jambatan. C berasingan. Laluan feri putus-putus dari B.",
+    "caption": "Biasanya A, B dan C membawa 50, 30 dan 20 tayar. Feri ialah cadangan."
+  },
+  "secondVisual": {
+    "alt": "Palang menunjukkan 100 semasa biasa, 20 semasa tutup dan 35 dengan feri.",
+    "caption": "Feri menambah 15 pada 20 tayar melalui jalan raya."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WTO"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Ikuti setiap laluan hingga tujuan."
+  ]
+}

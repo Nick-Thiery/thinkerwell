@@ -1,0 +1,109 @@
+{
+  "title": "Chuyển đổi nhân khẩu học",
+  "essentialQuestion": "Khi nào dân số tăng nhanh hơn dù tỉ suất sinh giảm?",
+  "learningGoal": "Dùng chênh lệch giữa tỉ suất sinh và tử để giải thích tăng trưởng tự nhiên.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Khi nào dân số tăng nhanh hơn dù tỉ suất sinh giảm?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "36 ca sinh và 32 ca tử trên 1.000 dân."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "30 ca sinh và 12 ca tử trên 1.000 dân."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "12 ca sinh và 10 ca tử trên 1.000 dân."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "So sánh trên cùng thang đo",
+        "text": "Hai nước có thể có cùng số trẻ ra đời dù dân số nước này gấp đôi nước kia. Tỉ suất sinh tính số trẻ ra đời trong một năm trên 1.000 dân. Tỉ suất tử tính số người qua đời theo cách tương tự. Hai chỉ số dùng toàn bộ dân số cùng nơi và cùng năm. Trong mô hình giả định, ban đầu có 36 ca sinh và 32 ca tử trên 1.000 dân, chênh 4. Sau đó tỉ suất sinh xuống 30 và tỉ suất tử xuống 12. Chênh lệch tăng lên 18. Tỉ suất tử giảm nhiều hơn nên dân số tăng tự nhiên nhanh hơn.",
+        "simpler": "Tỉ suất sinh đếm số trẻ ra đời mỗi năm trên 1.000 dân. Tỉ suất tử đếm số người mất. Ban đầu có 36 ca sinh và 32 ca tử, chênh 4. Sau có 30 ca sinh và 12 ca tử, chênh 18. Cả hai cùng giảm. Số tử giảm nhiều hơn. Dân số tăng nhanh hơn."
+      },
+      {
+        "heading": "Nhiều con đường thay đổi",
+        "text": "Chuyển đổi nhân khẩu học là quá trình lâu dài từ mức sinh và tử cao xuống thấp. Thực phẩm đầy đủ hơn, nước sạch và dịch vụ y tế giúp nhiều người sống lâu hơn. Mức sinh có thể giảm sau đó khi nhiều trẻ sống sót hơn, cơ hội học tập mở rộng và mọi người có thêm lựa chọn về lúc sinh con. Giai đoạn cuối có 12 ca sinh và 10 ca tử trên 1.000 dân. Chênh lệch còn 2. Dân số vẫn tăng tự nhiên nhưng chậm hơn. Thời điểm và tốc độ thay đổi tùy nước. Mô hình gác di cư sang một bên để xét riêng sinh và tử.",
+        "simpler": "Chuyển đổi nhân khẩu học là quá trình từ mức sinh và tử cao xuống thấp. Mỗi nước có thể bắt đầu vào lúc khác. Nước sạch và thức ăn giúp người dân sống lâu. Sau đó cha mẹ có thể sinh ít con hơn. Cuối cùng có 12 ca sinh và 10 ca tử, chênh 2 trên 1.000 dân. Mô hình chưa tính di cư, tức người chuyển đến và đi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tỉ suất sinh",
+        "definition": "Số ca sinh mỗi năm trên 1.000 dân.",
+        "example": "Tỉ suất sinh giảm từ 36 còn 30."
+      },
+      {
+        "word": "tỉ suất tử",
+        "definition": "Số ca tử mỗi năm trên 1.000 dân.",
+        "example": "Ban đầu tỉ suất tử giảm nhanh hơn."
+      },
+      {
+        "word": "chuyển đổi nhân khẩu học",
+        "definition": "Quá trình mức sinh và tử chuyển từ cao xuống thấp.",
+        "example": "Chuyển đổi nhân khẩu học có thể kéo dài nhiều thập kỉ."
+      },
+      {
+        "word": "di cư",
+        "definition": "Chuyển đến nơi khác sinh sống.",
+        "example": "Di cư có thể đổi quy mô dân số."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Có người nói giai đoạn có tỉ suất sinh cao nhất chắc chắn tăng dân số nhanh nhất. Bạn đánh giá thế nào? Dùng hai giai đoạn và nêu một số liệu còn thiếu.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "A có tỉ suất sinh cao nhất nhưng chênh lệch chỉ 4 trên 1.000. B có tỉ suất sinh thấp hơn nhưng chênh 18 nên tăng tự nhiên nhanh hơn. Mình cần số liệu di cư thuần để so tăng dân số chung. Nếu nhiều người đến trong A, kết quả có thể đảo ngược."
+  },
+  "speak": {
+    "partnerTask": "Mô tả khoảng cách giữa hai đường từ A đến C. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Mô tả khoảng cách giữa hai đường từ A đến C. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao hai nước có thể chuyển đổi theo những cách khác nhau?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 30."
+  },
+  "visual": {
+    "alt": "Đường liền chỉ sinh từ 36 xuống 30 rồi 12. Đường đứt chỉ tử từ 32 xuống 12 rồi 10.",
+    "caption": "Trục đứng cho biết tỉ suất hằng năm trên 1.000 dân ở ba thời điểm giả định. Các đường nối những điểm quan sát."
+  },
+  "secondVisual": {
+    "alt": "Ba cột A, B, C lần lượt đạt 4, 18 và 2 trên 1.000 dân.",
+    "caption": "Mỗi cột cho biết tỉ suất sinh trừ tỉ suất tử. Cột cao nhất ứng với mức tăng tự nhiên nhanh nhất."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · Our World in Data"
+    },
+    {
+      "label": "Nguồn 2 · UN DESA"
+    }
+  ],
+  "educatorNotes": [
+    "A, B và C là các thời điểm giả định. Tránh dùng mô hình để ấn định lịch hay xếp hạng xã hội."
+  ]
+}

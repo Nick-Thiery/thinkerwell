@@ -1,0 +1,108 @@
+{
+  "title": "Sinar matahari dan gerakan udara",
+  "essentialQuestion": "Mengapa udara naik di daerah tropis?",
+  "learningGoal": "Hubungkan sudut cahaya dengan peredaran udara.",
+  "evidence": {
+    "question": "Mengapa udara naik di daerah tropis?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Sinar tegak mencakup bidang kecil."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Sinar miring mencakup bidang luas."
+            ]
+          },
+          {
+            "caption": "Peredaran",
+            "details": [
+              "Udara naik dekat khatulistiwa dan turun sekitar 30 derajat utara dan selatan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Energi matahari",
+        "text": "Di dekat khatulistiwa sinar matahari sering jatuh lebih tegak sehingga energi yang sama terkumpul pada permukaan lebih kecil. Udara lembap yang hangat naik lalu mengembang dan mendingin. Kondensasi mengubah uap air menjadi titik air yang membentuk awan.",
+        "simpler": "Sinar dekat khatulistiwa sering lebih tegak. Tanah menghangat. Udara naik dan mendingin. Kondensasi membentuk titik air."
+      },
+      {
+        "heading": "Putaran udara",
+        "text": "Dalam model sel Hadley udara bergerak menjauhi khatulistiwa di ketinggian lalu turun sekitar 30 derajat utara dan selatan. Tekanan bertambah sehingga udara yang turun menghangat dan awan lebih sulit terbentuk. Di dekat permukaan angin pasat bergerak kembali menuju khatulistiwa. Letak sabuk ini berubah menurut musim.",
+        "simpler": "Sel Hadley adalah pola peredaran udara. Udara turun sekitar 30 derajat. Udara menghangat. Angin pasat bertiup kembali ke arah khatulistiwa."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "khatulistiwa",
+        "definition": "Garis lintang nol.",
+        "example": "Udara naik dekat khatulistiwa."
+      },
+      {
+        "word": "kondensasi",
+        "definition": "Perubahan uap menjadi cairan.",
+        "example": "Kondensasi membentuk awan."
+      },
+      {
+        "word": "angin pasat",
+        "definition": "Angin tropis menuju daerah dekat khatulistiwa.",
+        "example": "Kapal memanfaatkan angin pasat."
+      },
+      {
+        "word": "sel Hadley",
+        "definition": "Putaran besar udara tropis.",
+        "example": "Udara naik dalam sel Hadley."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan pembentukan awan pada dua sisi sel Hadley.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Udara lembap yang naik mengembang dan mendingin. Uap mengembun menjadi titik air. Udara turun menghangat saat tekanan naik sehingga awan lebih sulit terbentuk."
+  },
+  "speak": {
+    "partnerTask": "Ikuti putaran udara dan jelaskan perubahan suhu. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti putaran udara dan jelaskan perubahan suhu. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa suhu bisa berbeda pada lintang sama?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 16."
+  },
+  "visual": {
+    "alt": "Sinar tegak di A dan miring di B menerangi bidang lebih luas di B.",
+    "caption": "Bandingkan panjang permukaan yang terkena cahaya."
+  },
+  "secondVisual": {
+    "alt": "Udara naik pada nol derajat dan turun sekitar 30 derajat di kedua sisi.",
+    "caption": "Selatan di kiri dan utara di kanan. Sabuk udara bergeser menurut musim."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Met Office"
+    },
+    {
+      "label": "Sumber 2 · Met Office"
+    }
+  ],
+  "educatorNotes": [
+    "Jelaskan bahwa gambar menunjukkan pola rata-rata."
+  ]
+}

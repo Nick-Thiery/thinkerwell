@@ -1,111 +1,123 @@
 {
   "section": "resources-global-connections",
-  "title": "Section check: Resources and global connections",
-  "intro": "10 questions about Lessons 14–18. Take your time. You can look back at the lessons and try again as often as you like.",
+  "title": "Section check: Industry, trade and globalisation",
+  "intro": "10 questions about Lessons 51–55. Take your time. You can look back at the lessons and try again as often as you like.",
   "questions": [
     {
-      "id": "resources-global-connections-01",
-      "lesson": 14,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What is irrigation?",
-      "options": [
-        {
-          "text": "Taking extra water away from land",
-          "correct": false,
-          "feedback": "Not quite. That is drainage. Irrigation brings water to crops. Look back at Lesson 14."
-        },
-        {
-          "text": "Bringing water to crops",
-          "correct": true,
-          "feedback": "Yes. Irrigation gives crops water when rain is not enough."
-        },
-        {
-          "text": "Moving goods from one ship to another",
-          "correct": false,
-          "feedback": "Not quite. That is transhipment. Irrigation brings water to crops. Look back at Lesson 14."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-02",
-      "lesson": 14,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "Why does growing enough food not explain who can get it?",
-      "options": [
-        {
-          "text": "Farms always grow too little",
-          "correct": false,
-          "feedback": "Not quite. The point is not the size of the harvest alone. Look back at Lesson 14."
-        },
-        {
-          "text": "Food never leaves the farm",
-          "correct": false,
-          "feedback": "Not quite. Food travels through mills, markets and kitchens. Look back at Lesson 14."
-        },
-        {
-          "text": "People also need roads, shops and money",
-          "correct": true,
-          "feedback": "Yes. Getting food also depends on roads, storage and being able to pay."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-03",
-      "lesson": 15,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What is geothermal energy?",
-      "options": [
-        {
-          "text": "Energy from heat inside Earth",
-          "correct": true,
-          "feedback": "Yes. Hot water or steam from underground can help make electricity."
-        },
-        {
-          "text": "Energy from flowing river water",
-          "correct": false,
-          "feedback": "Not quite. Geothermal energy uses heat from inside Earth, not rivers. Look back at Lesson 15."
-        },
-        {
-          "text": "Energy from burning wood",
-          "correct": false,
-          "feedback": "Not quite. Geothermal energy uses heat from inside Earth. Look back at Lesson 15."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-04",
-      "lesson": 15,
-      "skill": "apply",
+      "lesson": 51,
+      "skill": "evidence",
       "stimulus": {
-        "type": "text",
-        "title": "A made-up island",
-        "body": "A small island is very sunny. It puts solar panels on many roofs. At night the panels make no power, but people still need lights."
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Site A — 20 for supplies in, 50 for goods out, 20 for rent.",
+          "Site B — 50 for supplies in, 20 for goods out, 30 for rent.",
+          "Possible extra cost — A bus for workers costs 15 a day at A."
+        ]
       },
-      "question": "What could help the island at night?",
+      "question": "Why are the original transport costs equal at both sites?",
       "options": [
         {
-          "text": "More solar panels on more roofs",
+          "text": "The sites are the same distance from the port.",
           "correct": false,
-          "feedback": "Not quite. Solar panels make no power at night, however many there are. Look back at Lesson 15."
+          "feedback": "Not quite. The two transport charges add to 70 at each site before adding rent. Look back at Lesson 51."
         },
         {
-          "text": "Storage or another power source",
+          "text": "Lower rent cancels the higher freight cost.",
+          "correct": false,
+          "feedback": "Not quite. The two transport charges add to 70 at each site before adding rent. Look back at Lesson 51."
+        },
+        {
+          "text": "The saving on one leg equals the extra cost on the other.",
           "correct": true,
-          "feedback": "Yes. Storage, a grid or other sources can help when solar output is low."
-        },
-        {
-          "text": "Turning off the grid",
-          "correct": false,
-          "feedback": "Not quite. The grid helps match supply and demand. It does not need turning off. Look back at Lesson 15."
+          "feedback": "Yes. The two transport charges add to 70 at each site before adding rent."
         }
-      ]
+      ],
+      "id": "resources-global-connections-v2-01"
     },
     {
-      "id": "resources-global-connections-05",
-      "lesson": 16,
+      "lesson": 51,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A site costs 85 units a day plus 20 for power. Another costs 95 plus 5 for power. Which costs less overall?",
+      "options": [
+        {
+          "text": "The second site by 5 units",
+          "correct": true,
+          "feedback": "Yes. The daily totals are 105 and 100. Comparing power alone misses the other costs."
+        },
+        {
+          "text": "The first site by 10 units",
+          "correct": false,
+          "feedback": "Not quite. The daily totals are 105 and 100. Comparing power alone misses the other costs. Look back at Lesson 51."
+        },
+        {
+          "text": "The second site by 15 units",
+          "correct": false,
+          "feedback": "Not quite. The daily totals are 105 and 100. Comparing power alone misses the other costs. Look back at Lesson 51."
+        }
+      ],
+      "id": "resources-global-connections-v2-02"
+    },
+    {
+      "lesson": 52,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Trade record — Viet Nam imported woven cotton fabric from China in 2023.",
+          "Fictional delivery — A factory receives fabric batch 27.",
+          "Fictional cutting record — Workers use batch 27 for shirt order 84."
+        ]
+      },
+      "question": "Which evidence best connects a particular roll of cloth to a shirt order?",
+      "options": [
+        {
+          "text": "The total weight of cloth imported that year",
+          "correct": false,
+          "feedback": "Not quite. A record linking two identifiers helps trace the material used for that order. Look back at Lesson 52."
+        },
+        {
+          "text": "A cutting record listing both numbers",
+          "correct": true,
+          "feedback": "Yes. A record linking two identifiers helps trace the material used for that order."
+        },
+        {
+          "text": "The factory's address on a map",
+          "correct": false,
+          "feedback": "Not quite. A record linking two identifiers helps trace the material used for that order. Look back at Lesson 52."
+        }
+      ],
+      "id": "resources-global-connections-v2-03"
+    },
+    {
+      "lesson": 52,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "A delivery lists batch 16. A sewing log links batch 61 to order 9. What is missing before we can link the delivery to order 9?",
+      "options": [
+        {
+          "text": "A count of shirts in order 9",
+          "correct": false,
+          "feedback": "Not quite. The numbers 16 and 61 refer to different batches. A matching record is needed. Look back at Lesson 52."
+        },
+        {
+          "text": "The distance from the shop to the factory",
+          "correct": false,
+          "feedback": "Not quite. The numbers 16 and 61 refer to different batches. A matching record is needed. Look back at Lesson 52."
+        },
+        {
+          "text": "A record showing that batch 16 went into order 9",
+          "correct": true,
+          "feedback": "Yes. The numbers 16 and 61 refer to different batches. A matching record is needed."
+        }
+      ],
+      "id": "resources-global-connections-v2-04"
+    },
+    {
+      "id": "resources-global-connections-v2-05",
+      "lesson": 53,
       "skill": "vocabulary",
       "stimulus": null,
       "question": "What is a hinterland?",
@@ -113,12 +125,12 @@
         {
           "text": "The ships that use a port",
           "correct": false,
-          "feedback": "Not quite. A hinterland is land, not ships. Look back at Lesson 16."
+          "feedback": "Not quite. A hinterland is land, not ships. Look back at Lesson 53."
         },
         {
           "text": "The sea route near a port",
           "correct": false,
-          "feedback": "Not quite. A hinterland is the inland area a port connects to. Look back at Lesson 16."
+          "feedback": "Not quite. A hinterland is the inland area a port connects to. Look back at Lesson 53."
         },
         {
           "text": "The inland area a port connects to",
@@ -128,8 +140,8 @@
       ]
     },
     {
-      "id": "resources-global-connections-06",
-      "lesson": 16,
+      "id": "resources-global-connections-v2-06",
+      "lesson": 53,
       "skill": "understand",
       "stimulus": null,
       "question": "Why is a good location not enough to make a busy port?",
@@ -142,123 +154,131 @@
         {
           "text": "Ships do not use the Straits of Malacca",
           "correct": false,
-          "feedback": "Not quite. These straits are an important passage for shipping. Look back at Lesson 16."
+          "feedback": "Not quite. These straits are an important passage for shipping. Look back at Lesson 53."
         },
         {
           "text": "Ports only need a dot on a map",
           "correct": false,
-          "feedback": "Not quite. A port is a set of connections, not just a dot. Look back at Lesson 16."
+          "feedback": "Not quite. A port is a set of connections, not just a dot. Look back at Lesson 53."
         }
       ]
     },
     {
-      "id": "resources-global-connections-07",
-      "lesson": 17,
-      "skill": "evidence",
-      "stimulus": null,
-      "question": "UNESCO says Bali's canals, fields and water temples are parts of one landscape. What does this show?",
-      "options": [
-        {
-          "text": "Each farm works as a separate plot",
-          "correct": false,
-          "feedback": "Not quite. Water moves between connected fields, so the farms are linked. Look back at Lesson 17."
-        },
-        {
-          "text": "Farms, water and temples are linked",
-          "correct": true,
-          "feedback": "Yes. Subak organisations link farming, sharing water and temples."
-        },
-        {
-          "text": "Only nature shaped the landscape",
-          "correct": false,
-          "feedback": "Not quite. People's work and decisions shaped it too. Look back at Lesson 17."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-08",
-      "lesson": 17,
-      "skill": "evidence",
-      "stimulus": null,
-      "question": "In 2025, a UNESCO committee was worried about new building for tourists in Bali. What does this show?",
-      "options": [
-        {
-          "text": "Some new land uses put pressure on subak",
-          "correct": true,
-          "feedback": "Yes. The record describes particular pressures on the landscape."
-        },
-        {
-          "text": "Every visitor harms the rice fields",
-          "correct": false,
-          "feedback": "Not quite. The record does not say every visitor causes the same effects. Look back at Lesson 17."
-        },
-        {
-          "text": "Tourism brings no benefits at all",
-          "correct": false,
-          "feedback": "Not quite. Tourism can support livelihoods. The record is about certain pressures. Look back at Lesson 17."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-09",
-      "lesson": 18,
+      "lesson": 54,
       "skill": "understand",
-      "stimulus": null,
-      "question": "What does Marina Barrage do in Singapore?",
-      "options": [
-        {
-          "text": "It removes every kind of flood risk",
-          "correct": false,
-          "feedback": "Not quite. It helps with flood control, but not every kind of flood risk. Look back at Lesson 18."
-        },
-        {
-          "text": "It only gives people a place to play",
-          "correct": false,
-          "feedback": "Not quite. It also supports water supply and flood control. Look back at Lesson 18."
-        },
-        {
-          "text": "It helps with water and floods",
-          "correct": true,
-          "feedback": "Yes. PUB says it also gives a place for recreation."
-        }
-      ]
-    },
-    {
-      "id": "resources-global-connections-10",
-      "lesson": 18,
-      "skill": "apply",
       "stimulus": {
         "type": "items",
-        "title": "A made-up comparison",
+        "title": "Evidence to compare",
         "items": [
-          "City A stores heavy rain in public squares.",
-          "City B uses a barrage with gates and pumps.",
-          "Both cities face problems with water."
+          "Shared bridge — A sends 50 tyres and B sends 30 each day.",
+          "Separate road — C sends 20 tyres each day.",
+          "Ferry plan — B can send 15 tyres a day by ferry during a closure."
         ]
       },
-      "question": "Which is the best way to compare the two cities?",
+      "question": "Which map best reveals a shared risk in a supply network?",
       "options": [
         {
-          "text": "Decide which city is the winner",
-          "correct": false,
-          "feedback": "Not quite. A good comparison does not need to rank cities. Look back at Lesson 18."
-        },
-        {
-          "text": "Explain what is alike and different",
+          "text": "A road map showing the crossings each lorry uses",
           "correct": true,
-          "feedback": "Yes. A comparison shows shared challenges and different arrangements."
+          "feedback": "Yes. The road map reveals whether several deliveries rely on one crossing."
         },
         {
-          "text": "Copy City A's plan in every city",
+          "text": "A map showing only the location of each workshop",
           "correct": false,
-          "feedback": "Not quite. One plan will not work the same way in every city. Look back at Lesson 18."
+          "feedback": "Not quite. The road map reveals whether several deliveries rely on one crossing. Look back at Lesson 54."
+        },
+        {
+          "text": "A map showing the number of workers in each town",
+          "correct": false,
+          "feedback": "Not quite. The road map reveals whether several deliveries rely on one crossing. Look back at Lesson 54."
         }
-      ]
+      ],
+      "id": "resources-global-connections-v2-07"
+    },
+    {
+      "lesson": 54,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A factory needs 60 parts each day. A closure leaves deliveries of 40 a day. How long can 80 spare parts cover the gap?",
+      "options": [
+        {
+          "text": "Two days",
+          "correct": false,
+          "feedback": "Not quite. The daily gap is 20 parts. A reserve of 80 covers four such gaps. Look back at Lesson 54."
+        },
+        {
+          "text": "Four days",
+          "correct": true,
+          "feedback": "Yes. The daily gap is 20 parts. A reserve of 80 covers four such gaps."
+        },
+        {
+          "text": "Six days",
+          "correct": false,
+          "feedback": "Not quite. The daily gap is 20 parts. A reserve of 80 covers four such gaps. Look back at Lesson 54."
+        }
+      ],
+      "id": "resources-global-connections-v2-08"
+    },
+    {
+      "lesson": 55,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Ready for reuse — 35 bags can go straight to users.",
+          "Repairable — 40 need work and 20 can be fixed this term.",
+          "Badly damaged — 25 cannot carry books in their present state."
+        ]
+      },
+      "question": "Which action keeps the original bag in use with the least change?",
+      "options": [
+        {
+          "text": "Turning the cloth into new fibre",
+          "correct": false,
+          "feedback": "Not quite. A replacement zip lets someone use the same bag again. Look back at Lesson 55."
+        },
+        {
+          "text": "Cutting the cloth into smaller cases",
+          "correct": false,
+          "feedback": "Not quite. A replacement zip lets someone use the same bag again. Look back at Lesson 55."
+        },
+        {
+          "text": "Replacing a broken zip",
+          "correct": true,
+          "feedback": "Yes. A replacement zip lets someone use the same bag again."
+        }
+      ],
+      "id": "resources-global-connections-v2-09"
+    },
+    {
+      "lesson": 55,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A group receives 70 bags. 18 are ready to use, 32 need repair and 20 are badly torn. It fixes half the repairable bags. How many are ready now?",
+      "options": [
+        {
+          "text": "50 bags",
+          "correct": false,
+          "feedback": "Not quite. Half of 32 is 16. Add 16 repaired bags to the 18 already ready. Look back at Lesson 55."
+        },
+        {
+          "text": "34 bags",
+          "correct": true,
+          "feedback": "Yes. Half of 32 is 16. Add 16 repaired bags to the 18 already ready."
+        },
+        {
+          "text": "44 bags",
+          "correct": false,
+          "feedback": "Not quite. Half of 32 is 16. Add 16 repaired bags to the 18 already ready. Look back at Lesson 55."
+        }
+      ],
+      "id": "resources-global-connections-v2-10"
     }
   ],
   "results": {
-    "high": "Well done. You can explain how resources, routes and decisions connect places.",
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
     "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
-    "low": "Thank you for trying. Look back at Lessons 14–18, then try again whenever you like."
+    "low": "Thank you for trying. Look back at Lessons 51–55, then try again whenever you like."
   }
 }

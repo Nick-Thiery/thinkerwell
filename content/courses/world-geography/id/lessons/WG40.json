@@ -1,0 +1,109 @@
+{
+  "title": "Transisi demografi",
+  "essentialQuestion": "Kapan pertumbuhan alami paling cepat?",
+  "learningGoal": "Bandingkan tingkat kelahiran dan kematian.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Kapan pertumbuhan alami paling cepat?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Masa A",
+            "details": [
+              "36 lahir dan 32 meninggal per 1.000."
+            ]
+          },
+          {
+            "caption": "Masa B",
+            "details": [
+              "30 lahir dan 12 meninggal per 1.000."
+            ]
+          },
+          {
+            "caption": "Masa C",
+            "details": [
+              "12 lahir dan 10 meninggal per 1.000."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua garis",
+        "text": "Tingkat kelahiran dan tingkat kematian menunjukkan jumlah kejadian per 1.000 penduduk selama setahun. Dalam model transisi demografi keduanya berawal tinggi. Ketika kesehatan dan persediaan pangan membaik, kematian dapat turun lebih dahulu sehingga jarak antara kedua garis melebar.",
+        "simpler": "Tingkat kelahiran menghitung bayi lahir. Tingkat kematian menghitung orang meninggal. Keduanya per 1.000 orang setahun. Transisi demografi menggambarkan perubahannya."
+      },
+      {
+        "heading": "Membandingkan masa",
+        "text": "Pada masa berikutnya kelahiran bisa ikut turun sehingga pertumbuhan alami melambat. Model ini membantu membandingkan pola tanpa menentukan urutan pasti bagi setiap negara. Migrasi juga dapat mengubah pertumbuhan keseluruhan karena penduduk baru datang dan penduduk lama pergi.",
+        "simpler": "Kelahiran kemudian bisa turun. Selisih mengecil. Pertumbuhan alami melambat. Migrasi juga memengaruhi jumlah penduduk. Setiap negara berbeda."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tingkat kelahiran",
+        "definition": "Jumlah kelahiran per seribu orang setahun.",
+        "example": "Tingkat kelahiran A tinggi."
+      },
+      {
+        "word": "tingkat kematian",
+        "definition": "Jumlah kematian per seribu orang setahun.",
+        "example": "Tingkat kematian menurun."
+      },
+      {
+        "word": "transisi demografi",
+        "definition": "Pola perubahan kelahiran dan kematian dari tinggi ke rendah.",
+        "example": "Transisi demografi adalah model."
+      },
+      {
+        "word": "migrasi",
+        "definition": "Perpindahan tempat tinggal.",
+        "example": "Migrasi bisa menambah penduduk."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apakah kelahiran tertinggi selalu berarti pertumbuhan tercepat? Gunakan dua masa dan satu ukuran yang hilang.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "A memiliki tingkat kelahiran tertinggi tetapi selisihnya hanya 4 per 1.000. B memiliki selisih 18 sehingga tumbuh lebih cepat secara alami. Kita masih perlu migrasi neto untuk menilai pertumbuhan total."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan perubahan jarak kedua garis dari A hingga C. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan perubahan jarak kedua garis dari A hingga C. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa dua negara bisa mengikuti pola berbeda?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 30."
+  },
+  "visual": {
+    "alt": "Garis penuh turun dari 36 ke 30 lalu 12. Garis putus-putus dari 32 ke 12 lalu 10.",
+    "caption": "Skala tahunan per 1.000 orang dalam tiga masa rekaan."
+  },
+  "secondVisual": {
+    "alt": "Batang A, B dan C menunjukkan 4, 18 dan 2 per 1.000.",
+    "caption": "Batang tertinggi menunjukkan pertumbuhan alami tercepat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Our World in Data"
+    },
+    {
+      "label": "Sumber 2 · UN DESA"
+    }
+  ],
+  "educatorNotes": [
+    "Hindari menganggap model sebagai jadwal tetap."
+  ]
+}

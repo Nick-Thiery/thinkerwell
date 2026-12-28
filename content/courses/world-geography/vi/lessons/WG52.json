@@ -1,0 +1,109 @@
+{
+  "title": "Những khác biệt bị che khuất sau số trung bình",
+  "essentialQuestion": "Vì sao tỉ lệ chung cao có thể che khuất khoảng cách giữa các khu phố?",
+  "learningGoal": "Gộp số đếm hai nơi rồi so kết quả của quận với từng khu.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao tỉ lệ chung cao có thể che khuất khoảng cách giữa các khu phố?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Khu A",
+            "details": [
+              "72 trong 80 hộ có vòi."
+            ]
+          },
+          {
+            "caption": "Khu B",
+            "details": [
+              "8 trong 20 hộ có vòi."
+            ]
+          },
+          {
+            "caption": "Quận",
+            "details": [
+              "80 trong 100 hộ có vòi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một quận có hai khu phố",
+        "text": "Trong khảo sát giả định, quận muốn biết bao nhiêu hộ gia đình có vòi nước tại nhà. Nhân viên hỏi từng nhà ở hai khu bên sông. A có 72 trong 80 hộ có vòi nước, B có 8 trong 20. Dùng tỉ lệ phần trăm để so hai nơi khác quy mô. Lấy 72 chia 80 rồi nhân 100 được 90 phần trăm ở A. Làm tương tự được 40 phần trăm ở B. Chênh lệch 50 điểm phần trăm cho thấy bất bình đẳng trong tiếp cận dịch vụ. Hai khu dùng cùng câu hỏi và mỗi hộ chỉ được tính một lần dù ở bờ nào.",
+        "simpler": "Mỗi hộ gia đình được hỏi một lần. A có vòi ở 72 trên 80 nhà. B có 8 trên 20. Tỉ lệ phần trăm là 90 ở A và 40 ở B. Lấy 90 trừ 40 được 50 điểm phần trăm. Chênh lệch này cho thấy bất bình đẳng về tiếp cận nước tại nhà."
+      },
+      {
+        "heading": "Trung bình của ai?",
+        "text": "Lấy trung điểm của 90 và 40 được 65 phần trăm, nhưng cách đó cho hai khu trọng số bằng nhau. Cần đếm các hộ, mà A có số hộ gấp bốn B. Cộng 72 và 8 được 80 hộ có vòi trong tổng 100 hộ, nên tỉ lệ quận là 80 phần trăm. Một màu chung trên bản đồ sẽ che khuất chênh lệch. Bản đồ chi tiết giúp chọn nơi điều tra thêm. Cần hỏi nước chảy thường xuyên không và có an toàn để uống không. Đếm vòi không trả lời được.",
+        "simpler": "Trung bình của 90 và 40 là 65 nhưng A có số nhà gấp bốn B. Cộng 72 và 8 được 80 nhà có vòi trên 100, tức 80 phần trăm. Một màu chung khó cho thấy chênh lệch. Còn cần hỏi vòi có nước thường xuyên và nước có uống được không."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "hộ gia đình",
+        "definition": "Một người hoặc nhóm người chung nhà và nhu cầu sinh hoạt.",
+        "example": "Mỗi nhà khảo sát có một hộ gia đình."
+      },
+      {
+        "word": "tỉ lệ phần trăm",
+        "definition": "Phần được biểu thị trên một trăm.",
+        "example": "Tỉ lệ phần trăm nhà có vòi ở A cao hơn."
+      },
+      {
+        "word": "điểm phần trăm",
+        "definition": "Đơn vị đo chênh lệch giữa hai tỉ lệ phần trăm.",
+        "example": "40 và 90 phần trăm chênh 50 điểm phần trăm."
+      },
+      {
+        "word": "bất bình đẳng",
+        "definition": "Chênh lệch về nguồn lực hoặc cơ hội.",
+        "example": "Khả năng dùng vòi nước khác nhau là một dạng bất bình đẳng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Giải thích vì sao tỉ lệ cả quận là 80 phần trăm thay vì 65. Vì sao cần giữ số từng khu?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Cộng các nhà có vòi được 80 trên 100. Số 65 coi hai khu ngang nhau dù A nhiều nhà hơn. Từng khu cho thấy ở B chưa tới một nửa số nhà có vòi."
+  },
+  "speak": {
+    "partnerTask": "Vì sao một màu cho cả quận có thể khiến người quy hoạch bỏ sót vấn đề? Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Vì sao một màu cho cả quận có thể khiến người quy hoạch bỏ sót vấn đề? Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Đếm vòi chưa trả lời được câu hỏi nào về cấp nước?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 48."
+  },
+  "visual": {
+    "alt": "Lưới biểu thị 80 nhà ở A và 20 ở B. Ô tô màu chỉ 72 nhà có vòi ở A và 8 ở B.",
+    "caption": "Mỗi ô là một nhà khảo sát. Ô trống là nhà chưa có vòi."
+  },
+  "secondVisual": {
+    "alt": "Hình đầu cho cả quận 80 phần trăm. Hình sau chia cùng vùng thành A 90 và B 40 phần trăm.",
+    "caption": "Xem gần thấy chênh lệch. Hình dạng và diện tích không biểu thị số hộ."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · WHO and UNICEF"
+    },
+    {
+      "label": "Nguồn 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Phân biệt chênh lệch điểm phần trăm với phần trăm tăng. Ví dụ đếm vòi, chưa đánh giá chất lượng nước."
+  ]
+}

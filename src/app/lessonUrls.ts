@@ -89,7 +89,11 @@ export function guidesPath(sectionId?: string): string {
   return sectionId ? `/educators/guides?section=${encodeURIComponent(sectionId)}` : '/educators/guides';
 }
 
-/** The course page: /course. */
+/** The Courses menu opens the guide directory with just the existing print links. */
+export function worksheetsPath(): string {
+  return '/educators/guides?print=1';
+}
+
 /** Every course (the header's "Courses"). */
 export function coursesPath(): string {
   return '/courses';

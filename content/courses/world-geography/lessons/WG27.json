@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-14",
+  "oldId": null,
+  "number": 14,
+  "section": "rivers-and-coasts",
+  "title": "A shoreline under pressure",
+  "essentialQuestion": "Why might two neighbouring shores need different forms of protection?",
+  "learningGoal": "Assess the benefits and limits of a seawall and a living shoreline.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why might two neighbouring shores need different forms of protection?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Site A",
+            "details": [
+              "A road lies beside a narrow beach with strong waves."
+            ]
+          },
+          {
+            "caption": "Site B",
+            "details": [
+              "A wide muddy shore lies inside a sheltered bay."
+            ]
+          },
+          {
+            "caption": "Survey",
+            "details": [
+              "Monthly readings use the same post and tide level."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Following the sand",
+        "text": "After a storm, people on an island notice that the beach beside a road has become narrower. Waves can lift sand from the beach and move it offshore. Currents can also carry sand along the coast. A beach loses ground when more sand leaves than arrives. This loss is a form of erosion. Some sand may return in calmer weather, so a single visit after a storm gives limited evidence of a long-term change. A survey team measures the width of the beach from a fixed post at the same tide level every month. The record helps the team see whether the beach recovers between storms.",
+        "simpler": "A storm hits an island. Waves carry sand away from a beach. More sand leaves than comes back. This is erosion. The beach gets narrower. Some sand may return when waves are small. A team checks the width of the beach each month. They start at the same post. They check at the same tide level. One visit could miss a change."
+      },
+      {
+        "heading": "Two sites on one island",
+        "text": "A road sits close to the shore at exposed site A. A seawall could help keep the land beneath the road in place. But a wall can leave less space for the beach to move inland as the sea rises. The wall fixes one edge of the beach. The road may remain while the beach narrows. At sheltered site B, waves are smaller and a wide strip of mud lies between land and sea. A living shoreline uses plants and other natural materials to reduce erosion. Roots can trap sediment and provide habitat for small animals. The plants need suitable ground and enough time to grow. A method that works in a quiet bay may fail on an open coast.",
+        "simpler": "Site A faces large waves. A seawall could protect the road. Less room may be left for the beach to move inland. Site B is a quiet bay. A living shoreline uses plants and other natural materials. Roots can hold mud in place. They also give small animals a habitat. Plants need the right ground and time to grow. Large waves can make this hard. The two shores need different kinds of care."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "erosion",
+        "definition": "The wearing away and removal of material.",
+        "example": "Waves cause erosion along this shore."
+      },
+      {
+        "word": "seawall",
+        "definition": "A wall built along a coast to protect land.",
+        "example": "The seawall runs beside the road."
+      },
+      {
+        "word": "living shoreline",
+        "definition": "A coastal defence that uses plants and other natural materials.",
+        "example": "A living shoreline can help hold mud in place."
+      },
+      {
+        "word": "habitat",
+        "definition": "A place where an organism lives.",
+        "example": "The roots provide a habitat for small fish."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Choose a site and propose one way to protect its shore. Explain a benefit, a drawback and one observation that could change your decision.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would investigate a living shoreline at B. The bay has smaller waves and a wide muddy edge where roots could hold sediment. Plants take time to grow. If storm waves regularly washed young plants away, I would reconsider the design. I would compare beach widths at the same tide level before and after a trial."
+  },
+  "speak": {
+    "partnerTask": "Explain why a road could remain in place while the beach beside it gets narrower. Take turns explaining the evidence.",
+    "independentTask": "Explain why a road could remain in place while the beach beside it gets narrower. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "How could a monthly survey change your view of a beach seen just after a storm?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 14."
+  },
+  "visual": {
+    "type": "map",
+    "description": "At A, waves strike a narrow sandy shore below a wall and a road.",
+    "src": "visuals/WG-27-A.svg",
+    "credit": null,
+    "alt": "At A, waves strike a narrow sandy shore below a wall and a road.",
+    "caption": "A wall may protect the road while leaving little space for a beach to move inland."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "At B, low waves approach a wide muddy bank with plants and spreading roots.",
+    "src": "visuals/WG-27-B.svg",
+    "credit": null,
+    "alt": "At B, low waves approach a wide muddy bank with plants and spreading roots.",
+    "caption": "In this invented sheltered bay, roots help hold sediment along the shore."
+  },
+  "sources": [
+    {
+      "label": "NOAA Fisheries · Understanding living shorelines",
+      "url": "https://www.fisheries.noaa.gov/insight/understanding-living-shorelines"
+    },
+    {
+      "label": "NOAA · Shoreline armoring",
+      "url": "https://oceanservice.noaa.gov/facts/shoreline-armoring.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Treat both sites as invented comparisons. Site surveys and local expertise are necessary for real engineering decisions."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

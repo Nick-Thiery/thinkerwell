@@ -227,6 +227,7 @@
     "technology": "Technology and society"
   },
   "courseChoice": {
+    "printWorksheets": "Print worksheets",
     "label": "Courses",
     "change": "Change course",
     "browse": "Browse courses"
@@ -1060,6 +1061,8 @@
     },
     "placeholder": "This page is coming soon.",
     "guides": {
+      "backToCourses": "Back to courses",
+      "worksheetsIntro": "Choose a language at the top of the page. Open a course and a section, then choose Print beside a lesson. You can print it or save it as a PDF.",
       "title": "Teacher guides and answer keys",
       "intro": "Each lesson's teacher guide has a session plan, the answers and teaching notes, and each lesson prints. Open a course, then a section, to see its lessons.",
       "lessons": "Lessons {range}",

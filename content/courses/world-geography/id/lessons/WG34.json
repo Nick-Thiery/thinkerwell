@@ -1,0 +1,111 @@
+{
+  "title": "Kehidupan di bawah tajuk hutan",
+  "essentialQuestion": "Apa yang berubah ketika pohon tumbang?",
+  "learningGoal": "Hubungkan cahaya dan zat hara.",
+  "evidence": {
+    "question": "Apa yang berubah ketika pohon tumbang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Pohon tertinggi menerima cahaya kuat."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Tajuk bertumpuk menahan cahaya."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Tanaman kecil tumbuh di tempat teduh."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Lapisan hutan",
+        "text": "Tajuk pohon yang saling menutupi menangkap sebagian besar sinar matahari. Beberapa pohon tinggi menjulang di atasnya. Tanaman muda di lapisan bawah menerima cahaya terbatas sampai pohon tumbang dan membuka celah yang memungkinkan lebih banyak cahaya mencapai daun muda.",
+        "simpler": "Tajuk menahan cahaya. Lapisan bawah lebih gelap. Pohon tumbang membuka celah. Cahaya masuk."
+      },
+      {
+        "heading": "Daun menjadi sumber zat hara",
+        "text": "Jamur dan bakteri melakukan penguraian daun mati sehingga zat hara kembali ke tanah dan dapat diserap akar untuk membentuk daun baru. Perputaran cepat ini memungkinkan hutan lebat tumbuh meskipun persediaan hara bebas di tanah sedikit. Sebagian hara terbawa air keluar dari sistem.",
+        "simpler": "Daun tua jatuh. Penguraian melepaskan zat hara. Akar menyerapnya. Daun baru tumbuh. Air membawa sebagian zat pergi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tajuk",
+        "definition": "Kumpulan cabang dan daun bagian atas.",
+        "example": "Tajuk menahan cahaya."
+      },
+      {
+        "word": "lapisan bawah",
+        "definition": "Tumbuhan di bawah tajuk utama.",
+        "example": "Lapisan bawah teduh."
+      },
+      {
+        "word": "zat hara",
+        "definition": "Bahan yang diperlukan untuk tumbuh.",
+        "example": "Akar menyerap zat hara."
+      },
+      {
+        "word": "penguraian",
+        "definition": "Pemecahan bahan mati oleh makhluk hidup.",
+        "example": "Jamur membantu penguraian."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan dua cara pohon tumbang membantu pohon muda di atas dan di bawah tanah.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Celah tajuk memberi lebih banyak cahaya. Jamur dan bakteri menguraikan daun mati sehingga akar pohon muda menyerap zat hara untuk membuat daun baru. Daun itu menangkap lebih banyak cahaya."
+  },
+  "speak": {
+    "partnerTask": "Ikuti zat hara dari daun tua ke daun baru. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti zat hara dari daun tua ke daun baru. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa hutan tinggi dapat tumbuh di tanah miskin hara?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 22."
+  },
+  "visual": {
+    "alt": "A menjulang di atas tajuk B. Tanaman kecil C di bawahnya.",
+    "caption": "Ikuti cahaya melalui celah daun hutan tropis."
+  },
+  "secondVisual": {
+    "alt": "Panah menghubungkan daun, daun gugur, makhluk tanah, akar dan tajuk.",
+    "caption": "Zat hara bisa kembali melalui tanah atau keluar dari siklus."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Smithsonian Tropical Research Institute"
+    },
+    {
+      "label": "Sumber 2 · University at Buffalo"
+    },
+    {
+      "label": "Sumber 3 · National Geographic"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan simpanan zat hara dari laju perputaran."
+  ]
+}

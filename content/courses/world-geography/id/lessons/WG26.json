@@ -1,0 +1,109 @@
+{
+  "title": "Mengikuti kelokan sungai",
+  "essentialQuestion": "Bagaimana sungai bisa bergeser ke samping?",
+  "learningGoal": "Gunakan penampang dan dua pengukuran untuk menjelaskan perubahan tebing.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana sungai bisa bergeser ke samping?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Tepi luar",
+            "details": [
+              "Arus sering lebih cepat dan dalam."
+            ]
+          },
+          {
+            "caption": "Tepi dalam",
+            "details": [
+              "Pasir terkumpul di air dangkal."
+            ]
+          },
+          {
+            "caption": "Pengukuran",
+            "details": [
+              "Jarak tepi air dari patok berubah dari 10 ke 13 meter."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tepi luar",
+        "text": "Meander adalah kelokan sungai yang sering memiliki air dalam dan arus cepat di tepi luar. Arus mengikis kaki tebing sehingga tanah dapat runtuh dan tepi sungai mundur akibat erosi. Lumpur terbawa arus sedangkan butir yang lebih besar dapat berguling di dasar.",
+        "simpler": "Meander adalah kelokan sungai. Tepi luar sering dalam. Arus cepat mengikis tebing. Ini erosi. Tanah dapat runtuh."
+      },
+      {
+        "heading": "Tepi dalam",
+        "text": "Di sisi dalam arus sering melambat sehingga terjadi pengendapan pasir dan kerikil yang membentuk gosong sungai. Alur sungai dapat bergeser ke luar. Jarak dari patok tetap ke tepi air bertambah dari 10 menjadi 13 meter. Air yang surut juga dapat menampakkan lebih banyak pasir sehingga tinggi air perlu dicatat.",
+        "simpler": "Arus di sisi dalam lebih lambat. Terjadi pengendapan pasir. Gosong sungai terbentuk. Jarak bertambah tiga meter. Air mungkin surut. Periksa tinggi air."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "meander",
+        "definition": "Kelokan pada alur sungai.",
+        "example": "Air mengalir melalui meander."
+      },
+      {
+        "word": "erosi",
+        "definition": "Pengikisan dan pemindahan bahan.",
+        "example": "Erosi membuat tebing mundur."
+      },
+      {
+        "word": "pengendapan",
+        "definition": "Turunnya butiran yang terbawa air.",
+        "example": "Arus lambat membantu pengendapan."
+      },
+      {
+        "word": "gosong sungai",
+        "definition": "Tumpukan pasir atau kerikil di sungai.",
+        "example": "Gosong sungai muncul di tepi dalam."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan pergeseran kelokan. Mengapa tinggi air harus dicatat?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Tepi luar terkikis dan pasir mengendap di tepi dalam. Alur bergeser ke luar. Jarak bertambah tiga meter tetapi air surut juga menampakkan pasir. Bandingkan pada tinggi air yang sama."
+  },
+  "speak": {
+    "partnerTask": "Ikuti butir dari tebing di hulu sampai gosong sungai. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ikuti butir dari tebing di hulu sampai gosong sungai. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa satu foto kurang cukup untuk membuktikan perubahan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 12."
+  },
+  "visual": {
+    "alt": "Pasir di A pada tepi dalam. Tebing curam di B pada tepi luar.",
+    "caption": "Panah mengikuti arus di kelokan. A menunjukkan gosong sungai."
+  },
+  "secondVisual": {
+    "alt": "Penampang memperlihatkan air dangkal di A dan air dalam di B.",
+    "caption": "Sisi dalam landai dan sisi luar curam."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Park Service"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Gunakan titik acuan tetap untuk kedua pengukuran."
+  ]
+}

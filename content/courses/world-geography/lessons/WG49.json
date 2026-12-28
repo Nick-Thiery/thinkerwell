@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-45",
+  "oldId": null,
+  "number": 45,
+  "section": "food-and-water",
+  "title": "Sharing a river in the dry season",
+  "essentialQuestion": "How should a town and its farms share a smaller flow of water?",
+  "learningGoal": "Balance water demands against a river's supply and explain a trade-off.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How should a town and its farms share a smaller flow of water?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Daily supply",
+            "details": [
+              "90 units enter the valley."
+            ]
+          },
+          {
+            "caption": "Requests",
+            "details": [
+              "Farms ask for 50 and the town asks for 30."
+            ]
+          },
+          {
+            "caption": "Wetland flow",
+            "details": [
+              "At least 20 units must pass both intakes."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Who depends on the flow?",
+        "text": "An intake is a place where people draw water from a river. Follow a river past a farm intake and a town intake to a wetland. A farmer uses irrigation to water a crop when rain is scarce. The town treats water for homes and schools. Farther downstream, fish need water to reach feeding areas among wetland plants. The timing of the flow matters too. A large release of water after a crop has dried out may come too late for that harvest. People deciding how much water to take need to know what is available in the driest months. The yearly total could hide several weeks when little water flows.",
+        "simpler": "An intake takes water from a river. A farm uses irrigation to water crops. A town treats water for homes and schools. Farther down the river, fish need water to reach plants in a wetland. The time of year matters. A field may dry out before the rains come. A town needs to plan for the dry months. A whole year of rain can hide a very dry month."
+      },
+      {
+        "heading": "A water budget",
+        "text": "In a fictional valley, 90 units of water enter a river section each day. The town requests 30 and farms request 50. A local plan keeps at least 20 flowing into the wetland. The three figures add up to 100, leaving a shortage of 10. One option is to repair leaks so the town can serve its homes with less water from the river. Another is to plant a smaller area of a thirsty crop next season, which could reduce farm income. This simple water budget assumes no water returns before the wetland. In a real valley some water might drain back into the river. Its quality and the time it takes to return would matter.",
+        "simpler": "Imagine a water budget. Each day 90 units of water arrive. The town asks for 30 and the farms want 50. The wetland needs at least 20. Together they need 100. They are short by 10. Fixing leaks could help the town take less water. Farmers could grow less of a crop that needs much water. This may mean less money for them. In this example no water runs back to the river before the wetland."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "intake",
+        "definition": "A point where water enters a pipe or channel.",
+        "example": "The town has an intake by the bridge."
+      },
+      {
+        "word": "irrigation",
+        "definition": "Supplying water to crops.",
+        "example": "The farm needs irrigation in dry months."
+      },
+      {
+        "word": "wetland",
+        "definition": "Land covered or soaked by water for all or part of the year.",
+        "example": "Fish feed in the wetland."
+      },
+      {
+        "word": "water budget",
+        "definition": "An account of water entering, leaving or staying in a place.",
+        "example": "The water budget shows a shortage."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Propose a daily plan for the 90 units. Defend it with figures and explain one cost or uncertainty.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would keep 20 for the wetland, give farms 45 and let the town take 25. That uses 90 units. Both users reduce their requests by five. I would check whether fixing leaks can save five units before assuming homes will have enough. The river below the town would still carry the amount set aside for the wetland."
+  },
+  "speak": {
+    "partnerTask": "Follow the river from the farm to the wetland and explain how one decision affects another place. Take turns explaining the evidence.",
+    "independentTask": "Follow the river from the farm to the wetland and explain how one decision affects another place. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which piece of missing information would most affect your plan?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 45."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A river runs from the hills past fields and a town into a wetland. Arrows show two withdrawals and the remaining flow.",
+    "src": "visuals/WG-49-A.svg",
+    "credit": null,
+    "alt": "A river runs from the hills past fields and a town into a wetland. Arrows show two withdrawals and the remaining flow.",
+    "caption": "Follow the water downstream. The two intakes can change what reaches the wetland."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A supply of 90 units falls short of the combined 50, 30 and 20 units requested by 10.",
+    "src": "visuals/WG-49-B.svg",
+    "credit": null,
+    "alt": "A supply of 90 units falls short of the combined 50, 30 and 20 units requested by 10.",
+    "caption": "The lower bar shows farm demand, town demand and protected river flow in order. The outlined gap is the shortage."
+  },
+  "sources": [
+    {
+      "label": "UN-Water · Water and food",
+      "url": "https://www.unwater.org/water-facts/water-food"
+    },
+    {
+      "label": "UN-Water · Water and ecosystems",
+      "url": "https://www.unwater.org/water-facts/water-and-ecosystems"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "All figures are fictional. Accept any plan that fits the supply, protects the minimum flow and acknowledges consequences."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

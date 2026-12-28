@@ -1,0 +1,108 @@
+{
+  "title": "Hành trình của chiếc áo vải bông",
+  "essentialQuestion": "Hồ sơ thương mại cho biết được bao nhiêu về hành trình chiếc áo?",
+  "learningGoal": "Lần theo nguyên liệu qua biên giới và phân biệt hồ sơ quốc gia với bằng chứng về một sản phẩm.",
+  "evidence": {
+    "question": "Hồ sơ thương mại cho biết được bao nhiêu về hành trình chiếc áo?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Hồ sơ thương mại",
+            "details": [
+              "Việt Nam nhập vải bông dệt thoi từ Trung Quốc năm 2023."
+            ]
+          },
+          {
+            "caption": "Phiếu giao giả định",
+            "details": [
+              "Nhà máy nhận lô vải 27."
+            ]
+          },
+          {
+            "caption": "Sổ cắt giả định",
+            "details": [
+              "Công nhân dùng lô 27 cho đơn áo 84."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tìm hiểu ngoài nhãn áo",
+        "text": "Nhãn có thể cho biết nơi may áo. Muốn lần theo vải, bạn cần thêm manh mối. Nông dân thu hoạch bông. Nhà máy kéo xơ bông thành sợi. Nhà máy dệt biến sợi thành vải, rồi doanh nghiệp khác có thể nhuộm vải. Công nhân xưởng may cắt vải và may các mảnh lại. Chuỗi cung ứng này có thể vượt nhiều biên giới. Doanh nghiệp có thể chọn nhà máy giao đúng loại vải với số lượng lớn đúng hạn. Mất điện ở nơi dệt có thể làm chậm chuyến áo dù mọi máy may vẫn chạy. Người mua cần kiểm tra ngày giao trước khi hẹn với cửa hàng.",
+        "simpler": "Nhãn có thể ghi nơi may. Nông dân trồng bông. Nhà máy kéo bông thành sợi rồi dệt thành vải. Vải được nhuộm, cắt và may. Chuỗi cung ứng có thể qua nhiều nước. Mất điện ở nhà máy dệt có thể khiến áo giao trễ dù máy may vẫn chạy."
+      },
+      {
+        "heading": "Truy một lô hàng cụ thể",
+        "text": "Năm 2023, Việt Nam ghi nhận nhập khẩu một loại vải dệt thoi từ bông của Trung Quốc. Cơ sở dữ liệu thương mại của Ngân hàng Thế giới ghi hơn 19 triệu kilôgam cho nhóm hàng và tuyến này. Số liệu cho thấy liên kết giữa hai nước nhưng chưa xác định được một chiếc áo có dùng loại vải đó hay không. Giả sử nhà máy giữ phiếu giao lô hàng vải số 27. Sổ cắt vải ghi lô 27 cạnh đơn hàng 84. Nếu cửa hàng nhận áo ghi đơn 84, ta bắt đầu nối được áo với lô vải. Cần hồ sơ khâu trước để tìm ra nông trại bông.",
+        "simpler": "Năm 2023 Việt Nam nhập khẩu hơn 19 triệu kilôgam một loại vải bông dệt thoi từ Trung Quốc. Con số không chỉ ra chiếc áo cụ thể. Trong ví dụ, phiếu giao ghi lô hàng 27. Sổ cắt nối lô 27 với đơn áo 84. Nhãn áo ghi 84. Chưa biết bông từ trại nào."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sợi",
+        "definition": "Dây dài được kéo từ xơ.",
+        "example": "Máy dệt sợi thành vải."
+      },
+      {
+        "word": "chuỗi cung ứng",
+        "definition": "Các bước liên kết đưa vật liệu và sản phẩm tới người dùng.",
+        "example": "Chậm trễ có thể lan theo chuỗi cung ứng."
+      },
+      {
+        "word": "nhập khẩu",
+        "definition": "Mua hàng hóa hoặc dịch vụ từ nước khác.",
+        "example": "Việt Nam nhập khẩu vải bông."
+      },
+      {
+        "word": "lô hàng",
+        "definition": "Nhóm hàng được làm hoặc xử lí cùng nhau.",
+        "example": "Phiếu giao ghi mã lô hàng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hồ sơ quốc gia xác nhận được gì và hai hồ sơ xưởng giúp truy đơn 84 thế nào?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Hồ sơ quốc gia cho biết vải bông đi từ Trung Quốc đến Việt Nam. Nó chưa xác định áo của cửa hàng. Phiếu giao chỉ lô 27, sổ cắt nối lô đó với đơn 84. Mình vẫn cần bằng chứng về nguồn lô 27."
+  },
+  "speak": {
+    "partnerTask": "Lần ngược từ cửa hàng về trại bông và nêu một hồ sơ hữu ích ở mỗi khâu. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Lần ngược từ cửa hàng về trại bông và nêu một hồ sơ hữu ích ở mỗi khâu. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Chỉ có nhãn, đoạn nào trong hành trình áo vẫn chưa rõ?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 52."
+  },
+  "visual": {
+    "alt": "Bốn khâu từ bông tới cuộn sợi, vải dệt và áo.",
+    "caption": "Trồng bông, kéo sợi, dệt và may có thể do các doanh nghiệp ở những nơi khác nhau làm."
+  },
+  "secondVisual": {
+    "alt": "Phiếu giao ghi 27 nối với sổ cắt ghi 27 và 84. Nhãn áo ghi 84.",
+    "caption": "Mã chung nối các hồ sơ giả định. Chưa rõ nông trại bông."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · World Bank WITS"
+    },
+    {
+      "label": "Nguồn 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Số liệu 2023 thuộc nhóm hàng 5208, không phải mọi loại vải bông. Tránh suy ra nhà cung cấp cụ thể từ tổng quốc gia."
+  ]
+}

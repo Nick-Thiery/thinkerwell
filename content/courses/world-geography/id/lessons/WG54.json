@@ -1,0 +1,109 @@
+{
+  "title": "Memilih investasi publik",
+  "essentialQuestion": "Proyek mana paling membantu warga?",
+  "learningGoal": "Bandingkan biaya dan manfaat dua pilihan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Proyek mana paling membantu warga?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Anggaran",
+            "details": [
+              "60 satuan untuk satu proyek."
+            ]
+          },
+          {
+            "caption": "A",
+            "details": [
+              "600 warga hemat sepuluh menit tiap perjalanan."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "150 warga mendapat akses tambahan 30 hari setahun."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jalan ke sekolah",
+        "text": "Di Tocantins, Brasil, pembangunan jembatan dan saluran air membantu memperbaiki akses melalui jalan pedesaan. Untuk mengetahui pengaruhnya terhadap kehadiran siswa, bandingkan desa serupa dengan dan tanpa jembatan baru. Perubahan biaya sekolah bisa memengaruhi kedua desa pada waktu yang sama.",
+        "simpler": "Akses ke sekolah bisa terganggu hujan. Jembatan membantu penyeberangan. Bandingkan dua desa. Biaya sekolah juga penting."
+      },
+      {
+        "heading": "Menggunakan anggaran",
+        "text": "Distrik rekaan memiliki anggaran 60 satuan untuk satu investasi. Rencana A menghemat sepuluh menit per perjalanan bagi 600 warga. Rencana B membuka jalan tambahan selama 30 hari setahun bagi 150 warga yang bisa kehilangan satu-satunya jalur. Biaya pemeliharaan dan manfaat bagi kelompok kecil perlu dinilai bersama.",
+        "simpler": "Anggaran cukup untuk satu investasi. A menghemat waktu. B menjaga jalan tetap terbuka. Pemeliharaan juga butuh biaya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "akses",
+        "definition": "Kemudahan mencapai tujuan.",
+        "example": "Hujan membatasi akses."
+      },
+      {
+        "word": "anggaran",
+        "definition": "Rencana penggunaan dana tersedia.",
+        "example": "Anggaran cukup untuk satu proyek."
+      },
+      {
+        "word": "investasi",
+        "definition": "Penggunaan sumber daya untuk manfaat mendatang.",
+        "example": "Jembatan adalah investasi."
+      },
+      {
+        "word": "pemeliharaan",
+        "definition": "Pekerjaan menjaga sarana tetap berfungsi.",
+        "example": "Jalan perlu pemeliharaan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih proyek dengan dua angka. Akui kelebihan pilihan lain dan tentukan hasil yang akan diperiksa.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih B karena 150 warga kehilangan satu-satunya jalan sekitar 30 hari. A membantu empat kali lebih banyak orang tetapi jalannya sudah terbuka. Aku akan menghitung hari tanpa akses setelah pembangunan."
+  },
+  "speak": {
+    "partnerTask": "Mengapa kehadiran bisa berubah saat jalan tetap sama? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa kehadiran bisa berubah saat jalan tetap sama? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Biaya tambahan apa yang dapat menghambat pemeliharaan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 50."
+  },
+  "visual": {
+    "alt": "Jalan menuju sekolah dari permukiman besar. Permukiman kecil di balik sungai. A perbaikan jalan dan B penyeberangan baru.",
+    "caption": "Pilihan ini melayani jalur berbeda di distrik rekaan."
+  },
+  "secondVisual": {
+    "alt": "Enam lambang untuk 600 warga A dan satu setengah untuk 150 warga B. Satu lambang berarti 100 orang.",
+    "caption": "Lambang membandingkan jumlah penerima manfaat tanpa mengukur besar manfaatnya."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Pisahkan hasil pembangunan dari dampak jangka panjang."
+  ]
+}

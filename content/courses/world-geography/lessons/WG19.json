@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-02",
+  "oldId": null,
+  "number": 2,
+  "section": "explaining-places",
+  "title": "Finding a place with coordinates",
+  "essentialQuestion": "How can two numbers point to a single place on Earth?",
+  "learningGoal": "Use latitude and longitude to locate a point and compare its position with another.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can two numbers point to a single place on Earth?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "5° north, 110° east."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "5° north, 115° east."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "10° north, 115° east."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A line around the middle",
+        "text": "Imagine trying to report where a research boat collected a water sample in the South China Sea. There may be no land in sight. The crew can give a pair of numbers called coordinates. First they give the latitude. This is the angle in degrees north or south of the Equator, the imaginary line around the middle of Earth. The Equator has a latitude of zero degrees. Each line of equal latitude runs east and west. A boat travelling east along one of these lines keeps the same latitude, even though its position changes. Every boat anywhere on that circle could report the same first number over the radio. A second number tells us where along that line the boat lies.",
+        "simpler": "A boat takes a water sample far from land. How can the crew say where it is? They can give two numbers. We call them coordinates. The first gives the latitude. It tells how far north or south the boat is in degrees. Start at the Equator. This line around Earth is at zero degrees. A boat moving east along that line stays at zero degrees latitude."
+      },
+      {
+        "heading": "From pole to pole",
+        "text": "Lines of longitude run from pole to pole. The line at zero degrees is the prime meridian, which passes through Greenwich in England. Other longitudes are measured east or west of it. On our practice grid the boat starts at A, at 5 degrees north and 110 degrees east. It sails east to B, then turns north to C. Only the longitude changes on the first leg. Only the latitude changes on the second. The crew records both numbers and their directions at every stop. Swapping north for south would put the first sample on the opposite side of the Equator.",
+        "simpler": "The second number gives the longitude. These lines join the poles. We measure east or west from the line at zero degrees. It passes through Greenwich in England. Our boat starts at A. It is 5 degrees north and 110 degrees east. Going east to B changes its longitude. Going north to C changes its latitude. Keep the directions with both numbers. A point 5 degrees south is across the Equator."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "coordinates",
+        "definition": "A set of numbers that locates a position.",
+        "example": "The crew saved the coordinates of the sample."
+      },
+      {
+        "word": "latitude",
+        "definition": "An angle north or south of the Equator.",
+        "example": "The two boats share a latitude."
+      },
+      {
+        "word": "Equator",
+        "definition": "The imaginary line at zero degrees latitude.",
+        "example": "The ship crossed the Equator going south."
+      },
+      {
+        "word": "longitude",
+        "definition": "An angle east or west of the prime meridian.",
+        "example": "The boat changed longitude as it sailed east."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Write the coordinates of B and C. Explain how they show the direction of the second leg.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "B is at 5° north, 115° east. C is at 10° north, 115° east. The longitude stays the same. The latitude increases north of the Equator, so the boat sailed north. On the grid I can trace this change by moving up one interval without moving across. Giving only the first number would leave many possible positions along that line."
+  },
+  "speak": {
+    "partnerTask": "Describe a trip from C back to A through B using directions and coordinates. Take turns explaining the evidence.",
+    "independentTask": "Describe a trip from C back to A through B using directions and coordinates. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why would one number be too little to locate a boat?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 2."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A globe has a horizontal ring at zero degrees and a curved line joining the poles at zero degrees.",
+    "src": "visuals/WG-19-A.svg",
+    "credit": null,
+    "alt": "A globe has a horizontal ring at zero degrees and a curved line joining the poles at zero degrees.",
+    "caption": "The Equator circles Earth. The prime meridian runs from pole to pole."
+  },
+  "secondVisual": {
+    "type": "map",
+    "description": "A practice grid shows A at 5° north and 110° east, B at 5° north and 115° east, C at 10° north and 115° east.",
+    "src": "visuals/WG-19-B.svg",
+    "credit": null,
+    "alt": "A practice grid shows A at 5° north and 110° east, B at 5° north and 115° east, C at 10° north and 115° east.",
+    "caption": "North is up and east is right. Follow the two legs of this imagined voyage."
+  },
+  "sources": [
+    {
+      "label": "NOAA · Latitude",
+      "url": "https://oceanservice.noaa.gov/facts/latitude.html"
+    },
+    {
+      "label": "NOAA · Longitude",
+      "url": "https://oceanservice.noaa.gov/facts/longitude.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use a finger to follow the lines. Distinguish the direction a line runs from the direction in which the reading increases."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

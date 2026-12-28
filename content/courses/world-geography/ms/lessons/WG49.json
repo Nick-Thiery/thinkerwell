@@ -1,0 +1,109 @@
+{
+  "title": "Berkongsi air sungai",
+  "essentialQuestion": "Bagaimana membahagi air semasa musim kering?",
+  "learningGoal": "Susun rancangan dengan had aliran hilir.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana membahagi air semasa musim kering?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Bekalan",
+            "details": [
+              "90 unit sehari."
+            ]
+          },
+          {
+            "caption": "Permintaan",
+            "details": [
+              "Petani 50 dan bandar 30."
+            ]
+          },
+          {
+            "caption": "Hilir",
+            "details": [
+              "Sekurang-kurangnya 20 melepasi kedua-dua titik."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Mengikuti aliran",
+        "text": "Air dari bukit melalui titik pengambilan untuk pengairan sebelum mencapai bandar dan tanah lembap. Air yang dialihkan ke sawah dapat mengurangkan aliran di hilir jika tidak kembali ke sungai. Tanaman dan haiwan di hilir memerlukan aliran yang cukup walaupun letaknya jauh dari sawah.",
+        "simpler": "Pengairan membawa air ke sawah. Titik pengambilan berada di hulu. Bandar juga mengambil air. Tanah lembap perlu air berbaki."
+      },
+      {
+        "heading": "Mengira keperluan",
+        "text": "Imbangan air membandingkan bekalan dengan pengambilan dan aliran yang perlu berbaki. Daripada 90 unit setiap hari, petani meminta 50 dan bandar meminta 30. Bila tanah lembap memerlukan 20, keperluan mencapai 100 sehingga perlu ada penjimatan 10 unit. Semak kebocoran dan keperluan asas sebelum memilih.",
+        "simpler": "Imbangan air membandingkan bekalan dan keperluan. Ada 90 unit. Diperlukan 100 unit. Kekurangannya 10. Cari cara berjimat."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "titik pengambilan",
+        "definition": "Tempat air dialihkan.",
+        "example": "Bandar mempunyai titik pengambilan."
+      },
+      {
+        "word": "pengairan",
+        "definition": "Penyaluran air untuk tanaman.",
+        "example": "Sawah menggunakan pengairan."
+      },
+      {
+        "word": "tanah lembap",
+        "definition": "Tanah yang sering tepu air.",
+        "example": "Burung hidup di tanah lembap."
+      },
+      {
+        "word": "imbangan air",
+        "definition": "Perbandingan air masuk, keluar dan tersimpan.",
+        "example": "Imbangan air menunjukkan kekurangan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Cadangkan pembahagian 90 unit. Pertahankan dengan angka dan satu ketidakpastian.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memperuntukkan 20 untuk tanah lembap, memberi petani 45 dan bandar 25. Jumlahnya 90. Kedua-duanya mengurangkan lima. Saya perlu menyemak sama ada pembaikan kebocoran dapat menjimatkan lima unit tanpa mengurangkan keperluan rumah."
+  },
+  "speak": {
+    "partnerTask": "Ikuti kesan keputusan petani hingga ke hilir. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Ikuti kesan keputusan petani hingga ke hilir. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah maklumat yang boleh mengubah rancangan kamu?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 45."
+  },
+  "visual": {
+    "alt": "Sungai mengalir melalui sawah dan bandar menuju tanah lembap. Dua anak panah menunjukkan pengambilan.",
+    "caption": "Kedua-dua pengambilan mengubah aliran hilir."
+  },
+  "secondVisual": {
+    "alt": "Bekalan 90 unit kurang 10 unit daripada jumlah 50, 30 dan 20.",
+    "caption": "Palang bawah menunjukkan keperluan pertanian, bandar dan aliran terlindung. Ruang menunjukkan kekurangan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UN-Water"
+    },
+    {
+      "label": "Sumber 2 · UN-Water"
+    }
+  ],
+  "educatorNotes": [
+    "Contoh menganggap air yang diambil tidak kembali."
+  ]
+}

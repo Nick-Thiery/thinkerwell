@@ -1,0 +1,109 @@
+{
+  "title": "Membandingkan kepadatan penduduk",
+  "essentialQuestion": "Mengapa wilayah kecil bisa lebih gelap?",
+  "learningGoal": "Hitung kepadatan dan baca legenda.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa wilayah kecil bisa lebih gelap?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Distrik A",
+            "details": [
+              "600 orang pada 3 kilometer persegi."
+            ]
+          },
+          {
+            "caption": "Distrik B",
+            "details": [
+              "800 orang pada 8 kilometer persegi."
+            ]
+          },
+          {
+            "caption": "Keterangan",
+            "details": [
+              "Gelap mulai dari 150 orang per kilometer persegi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membagi dengan luas",
+        "text": "Distrik A memiliki 600 penduduk pada tiga kilometer persegi sedangkan B memiliki 800 pada delapan kilometer persegi. Hitung kepadatan dengan membagi jumlah penduduk dengan luas. Rata-rata A mencapai 200 orang per kilometer persegi dan B hanya 100 meskipun penduduknya lebih banyak.",
+        "simpler": "Setiap distrik memiliki luas tertentu. Kepadatan adalah rata-rata penduduk per satuan luas. Bagi penduduk dengan luas. A lebih padat."
+      },
+      {
+        "heading": "Warna peta",
+        "text": "Legenda menunjukkan bahwa warna gelap dimulai pada 150 orang per kilometer persegi. A mendapat warna gelap dan B warna terang. Peta tersebut belum menunjukkan letak rumah sehingga perencana bus perlu mencari kelompok rumah dan jalan yang dapat dicapai sebelum menentukan tempat berhenti.",
+        "simpler": "Baca legenda. Warna gelap mulai dari 150. A gelap. B terang. Rumah belum terlihat. Cari jalan menuju rumah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "distrik",
+        "definition": "Wilayah administratif.",
+        "example": "Distrik B lebih luas."
+      },
+      {
+        "word": "kepadatan",
+        "definition": "Jumlah penduduk per satuan luas.",
+        "example": "Kepadatan A tinggi."
+      },
+      {
+        "word": "rata-rata",
+        "definition": "Jumlah dibagi banyaknya satuan.",
+        "example": "Rata-rata menyembunyikan pola."
+      },
+      {
+        "word": "legenda",
+        "definition": "Keterangan simbol peta.",
+        "example": "Legenda menjelaskan warna."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih warna tiap distrik dan jelaskan apa yang masih dibutuhkan perencana bus.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A mendapat 600 dibagi 3 yaitu 200 dan berwarna gelap. B mendapat 800 dibagi 8 yaitu 100 dan berwarna terang. Periksa letak rumah karena desa di B bisa dekat dengan tempat berhenti."
+  },
+  "speak": {
+    "partnerTask": "Mengapa distrik lebih besar memiliki lebih banyak orang tetapi kepadatan lebih rendah? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa distrik lebih besar memiliki lebih banyak orang tetapi kepadatan lebih rendah? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang terlewat bila hanya melihat warna gelap?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 27."
+  },
+  "visual": {
+    "alt": "Tiga petak A memuat 600 orang dan delapan petak B memuat 800.",
+    "caption": "Satu petak satu kilometer persegi. Jumlah penduduk rekaan."
+  },
+  "secondVisual": {
+    "alt": "A gelap dan B terang dengan batas 150 orang per kilometer persegi.",
+    "caption": "Warna menunjukkan rata-rata tanpa letak rumah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · New Mexico Department of Health"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan jumlah penduduk dari kepadatan."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "title": "Đọc biểu đồ khí hậu Singapore",
+  "essentialQuestion": "Bạn sẽ chọn tháng nào để khảo sát ngoài trời?",
+  "learningGoal": "Đọc hai biểu đồ, tính biên độ nhiệt và giải thích giới hạn của số trung bình.",
+  "evidence": {
+    "question": "Bạn sẽ chọn tháng nào để khảo sát ngoài trời?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Tháng 2",
+            "details": [
+              "105,1 milimét và 27,3 độ C."
+            ]
+          },
+          {
+            "caption": "Tháng 5",
+            "details": [
+              "164,3 milimét và 28,6 độ C."
+            ]
+          },
+          {
+            "caption": "Tháng 12",
+            "details": [
+              "331,9 milimét và 26,8 độ C."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một năm qua mười hai cột",
+        "text": "Lớp có thể đến bờ biển Singapore vào tháng 2 hoặc tháng 12. Hãy xem số liệu trạm khí hậu Changi từ 1991 đến 2020. Biểu đồ khí hậu cho biết đặc điểm thường gặp qua nhiều năm. Mỗi cột lượng mưa ứng với một tháng, từ tháng 1 đến tháng 12. Trục đứng đo bằng milimét. Để vẽ cột tháng 2, nhà nghiên cứu lấy tổng lượng mưa từng tháng 2 rồi tính trung bình ba mươi năm. Kết quả là 105,1 milimét. Tháng 12 trung bình 331,9 milimét, gấp hơn ba lần tháng 2.",
+        "simpler": "Lớp chọn tháng 2 hoặc 12 để ra biển. Biểu đồ khí hậu Changi từ 1991 tới 2020 có một cột mỗi tháng. Lượng mưa đo bằng milimét. Trung bình ba mươi tháng 2 là 105,1 milimét. Tháng 12 là 331,9 milimét, cao gấp hơn ba lần."
+      },
+      {
+        "heading": "Đọc thang đo thứ hai",
+        "text": "Biểu đồ đường dùng cùng các tháng nhưng đo nhiệt độ trung bình bằng độ C. Tháng 5 cao nhất với 28,6 độ. Tháng 1 và 12 thấp nhất, đều 26,8 độ. Lấy mức cao nhất trừ mức thấp nhất được biên độ nhiệt năm theo nhiệt độ trung bình tháng, ở đây chỉ 1,8 độ. Nhiệt độ cao nhất một chiều nóng vẫn có thể hơn trung bình tháng vài độ. Changi có biên độ nhỏ nhưng mưa biến động lớn. Hồ sơ khí hậu giúp chọn tháng. Dự báo gần ngày đi cho thông tin tốt hơn về ngày cụ thể.",
+        "simpler": "Đường biểu diễn nhiệt độ trung bình từng tháng. Tháng 5 cao nhất, 28,6 độ C. Tháng 1 và 12 thấp nhất, 26,8 độ. Trừ hai số được biên độ nhiệt 1,8 độ. Một buổi chiều có thể nóng hơn. Lượng mưa thay đổi nhiều hơn. Gần ngày đi hãy xem dự báo."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "khí hậu",
+        "definition": "Đặc điểm thời tiết một nơi trong thời gian dài.",
+        "example": "Changi có khí hậu ấm."
+      },
+      {
+        "word": "lượng mưa",
+        "definition": "Lượng nước mưa trong thời gian nhất định.",
+        "example": "Cột chỉ lượng mưa trung bình tháng."
+      },
+      {
+        "word": "trung bình",
+        "definition": "Tổng các giá trị chia cho số giá trị.",
+        "example": "Mức trung bình dùng ba mươi tổng tháng 2."
+      },
+      {
+        "word": "biên độ",
+        "definition": "Hiệu giữa giá trị cao nhất và thấp nhất.",
+        "example": "Biên độ nhiệt là 1,8 độ."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Chọn tháng 2 hoặc 12 để khảo sát. Dùng cả hai biểu đồ, nêu ưu tiên và một giới hạn của số liệu.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn tháng 2 vì cần tránh mưa lớn. Lượng mưa trung bình 105,1 milimét so với 331,9 tháng 12. Tháng 2 chỉ ấm hơn trung bình 0,5 độ. Một ngày tháng 2 vẫn có thể mưa. Mình sẽ xem dự báo trước khi đi."
+  },
+  "speak": {
+    "partnerTask": "Trình bày các bước tính biên độ nhiệt từ nhiệt độ trung bình tháng. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Trình bày các bước tính biên độ nhiệt từ nhiệt độ trung bình tháng. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao một ngày mưa tháng 2 vẫn phù hợp biểu đồ khí hậu?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 19."
+  },
+  "visual": {
+    "alt": "Mười hai cột mưa Changi cao nhất tháng 12 ở 331,9 milimét và thấp nhất tháng 2 ở 105,1.",
+    "caption": "Lượng mưa trung bình tháng tính bằng milimét ở Changi từ 1991 đến 2020. Các tháng đánh số từ 1 đến 12."
+  },
+  "secondVisual": {
+    "alt": "Nhiệt độ trung bình tháng tăng từ 26,8 độ tháng 1 lên 28,6 tháng 5 rồi về 26,8 tháng 12.",
+    "caption": "Changi, 1991 đến 2020. Thang độ C hẹp giúp thấy thay đổi nhỏ."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · Meteorological Service Singapore"
+    },
+    {
+      "label": "Nguồn 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng số liệu Changi 1991 đến 2020. Cột là trung bình của tổng mưa tháng. Nhiệt độ là trung bình 24 giờ, không phải mức cao nhất trong ngày."
+  ]
+}

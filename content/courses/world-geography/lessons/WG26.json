@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-12",
+  "oldId": null,
+  "number": 12,
+  "section": "rivers-and-coasts",
+  "title": "Following a river bend",
+  "essentialQuestion": "How can a river move sideways while water flows downstream?",
+  "learningGoal": "Use a river cross section and two surveys to explain erosion and deposition on opposite banks.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can a river move sideways while water flows downstream?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Outer bank",
+            "details": [
+              "Water is often faster and deeper."
+            ]
+          },
+          {
+            "caption": "Inner bank",
+            "details": [
+              "Sand collects in shallower water."
+            ]
+          },
+          {
+            "caption": "Survey",
+            "details": [
+              "The water edge on the inner bank moved from 10 to 13 metres from a post."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Two banks on one bend",
+        "text": "Look down on a winding river from a bridge. On one side of a bend a steep bank drops into deep water. Across the channel a gently sloping strip of sand lies just above the water. Both features can develop as the river flows around a bend called a meander. Near the outside of the curve the flow is often faster. Moving water can loosen material at the foot of the bank. Soil above it can then fall into the channel. This erosion moves the outer bank back. The river carries fine mud in the water and may roll larger grains along the bed.",
+        "simpler": "A meander is a bend in a river. You might see deep water beside a steep outer bank. Water often moves faster there. It wears away the foot of the bank. Soil can fall in. This is erosion. The outer bank moves back. The river carries mud. Larger grains may roll along the bottom. The water across the bend can be much shallower."
+      },
+      {
+        "heading": "When sand comes to rest",
+        "text": "Along the inside of the same curve the water is often shallower and slower. Some grains settle to the bed. This is deposition. Layers of sand and gravel can build a low ridge called a point bar. As one bank loses soil and the other gains sand, the channel can shift sideways. In an imagined survey a team draws a line across the bend from a fixed post. The near edge of the water was 10 metres from the post last year. It is now 13 metres away. The team must compare similar water levels because a falling river can also expose more sand.",
+        "simpler": "On the inside of the bend water often slows. Sand settles. This is deposition. The sand and gravel can build a ridge called a point bar. The channel may move sideways. A team measures from a fixed post to the water. The gap grows from 10 metres to 13 metres. Did the bar grow? Low water can also show more sand. The team must check the water level."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "meander",
+        "definition": "A curve in a river channel.",
+        "example": "The path follows a meander."
+      },
+      {
+        "word": "erosion",
+        "definition": "The wearing away and removal of material.",
+        "example": "Erosion cuts into the outer bank."
+      },
+      {
+        "word": "deposition",
+        "definition": "The settling of material carried by water, wind or ice.",
+        "example": "Deposition adds sand along the inner bank."
+      },
+      {
+        "word": "point bar",
+        "definition": "A low gathering of sand or gravel on the inside of a river bend.",
+        "example": "A point bar grows as grains settle."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how a bend could shift sideways. Why should the team record the water level on each visit?",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Water can remove soil on the outer bank while sand settles on the inner bank. The channel then moves towards the outer bank. The gap at the post grew by three metres, but lower water could also reveal more sand. Comparing similar levels makes the evidence stronger."
+  },
+  "speak": {
+    "partnerTask": "Trace a grain from a bank upstream to a point bar. Describe when the grain moves and when it settles. Take turns explaining the evidence.",
+    "independentTask": "Trace a grain from a bank upstream to a point bar. Describe when the grain moves and when it settles. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might one photograph be poor evidence of a change in the channel?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 12."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A curved river has a strip of sand at A on the inside and a steep bank at B on the outside.",
+    "src": "visuals/WG-26-A.svg",
+    "credit": null,
+    "alt": "A curved river has a strip of sand at A on the inside and a steep bank at B on the outside.",
+    "caption": "The arrows follow the current around the bend. A marks the point bar."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A section across the channel shows shallow water over sand at A and deep water beside a steep bank at B.",
+    "src": "visuals/WG-26-B.svg",
+    "credit": null,
+    "alt": "A section across the channel shows shallow water over sand at A and deep water beside a steep bank at B.",
+    "caption": "A side view across the same bend shows why one bank can have a gentle slope and the other a steep edge."
+  },
+  "sources": [
+    {
+      "label": "National Park Service · Meandering stream",
+      "url": "https://www.nps.gov/articles/meandering-stream.htm"
+    },
+    {
+      "label": "USGS · Meanders",
+      "url": "https://www.usgs.gov/educational-resources/find-feature-meander"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The sketches describe a common pattern in a meander. Bank materials and changes in flow can alter local patterns."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

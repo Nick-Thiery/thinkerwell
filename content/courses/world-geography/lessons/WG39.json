@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-29",
+  "oldId": null,
+  "number": 29,
+  "section": "population-movement-cities",
+  "title": "Reading a population pyramid",
+  "essentialQuestion": "What can the width of an age group tell a school planner?",
+  "learningGoal": "Read both sides of a population pyramid and compare age groups.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "What can the width of an age group tell a school planner?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Ages 0 to 4",
+            "details": [
+              "60 males and 50 females."
+            ]
+          },
+          {
+            "caption": "Ages 5 to 9",
+            "details": [
+              "40 males and 40 females."
+            ]
+          },
+          {
+            "caption": "Five years later",
+            "details": [
+              "The current youngest group will be aged 5 to 9."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Start at the base",
+        "text": "A school planner wants to know how many children might need places in a few years. A population pyramid groups the residents of a place by age and usually by sex. The youngest age group sits at the base. Older groups appear above it. Each bar starts at the centre and grows out towards the edge of the chart. Read the scale to see whether the bars show percentages or counts of people. In our fictional town, the bars show counts. The left side gives the number of males and the right side gives the number of females in each age group. For children aged 0 to 4, one bar shows 60 and the other shows 50. Add the two bars to find a total of 110 children. Use the labels to check which ages each bar covers.",
+        "simpler": "A town wants to plan for school places. A population pyramid shows people by age. Look at the base, or bottom. It shows the youngest group. Older groups are higher up. The bars start at the centre. Read the scale. It shows what the length of each bar means. Our bars show numbers of people. The left side shows males. The right side shows females. For ages 0 to 4, add 60 and 50. That gives 110 children."
+      },
+      {
+        "heading": "Following a group through time",
+        "text": "The bars for ages 5 to 9 show 40 on each side, or 80 children altogether. The younger group has 30 more children. In five years the children now aged 0 to 4 will be aged 5 to 9. A group born during the same period is called a cohort. If every child stayed and survived, that cohort would still have 110 members. Families might move in or out before then. Some children may attend schools across the town boundary. The pyramid gives a starting point for planning. A school register could help check how many children actually enrol.",
+        "simpler": "Next look at ages 5 to 9. Add 40 and 40. There are 80 children. The younger group is larger by 30. Children born in the same period form a cohort. In five years the youngest group will be 5 to 9 years old. Some families may move. Others may choose schools outside the town. Check school records before deciding how many seats to add. Ask how many children now travel into town for school."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "population pyramid",
+        "definition": "A chart showing age groups, usually split by sex.",
+        "example": "The population pyramid has a wide base."
+      },
+      {
+        "word": "base",
+        "definition": "The bottom part of a chart or shape.",
+        "example": "The youngest children are at the base."
+      },
+      {
+        "word": "scale",
+        "definition": "The numbers that tell how much a length on a chart represents.",
+        "example": "The scale counts people in tens."
+      },
+      {
+        "word": "cohort",
+        "definition": "A group of people born over the same period.",
+        "example": "This cohort will be five years older next time."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Calculate the difference between the two youngest groups. Explain one reason the school may need a different number of places in five years.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The youngest group has 60 plus 50, or 110 children. The next group has 40 plus 40, or 80 children. That is a difference of 30. In five years the younger children will be aged 5 to 9. Some families may leave town, so the school should check new enrolments before it adds classrooms. I would also check whether children from other towns travel here to attend school."
+  },
+  "speak": {
+    "partnerTask": "Explain to a partner why reading just one side of the chart gives too small a total. Take turns explaining the evidence.",
+    "independentTask": "Explain to a partner why reading just one side of the chart gives too small a total. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could change the size of a cohort after birth?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 29."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Horizontal bars show males on the left and females on the right. The youngest bars reach 60 and 50. The next bars both reach 40.",
+    "src": "visuals/WG-39-A.svg",
+    "credit": null,
+    "alt": "Horizontal bars show males on the left and females on the right. The youngest bars reach 60 and 50. The next bars both reach 40.",
+    "caption": "An invented population pyramid. The scale counts people in tens. The top row groups everyone aged 20 or more together."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "An arrow moves the group of 110 children from ages 0 to 4 to ages 5 to 9 after five years.",
+    "src": "visuals/WG-39-B.svg",
+    "credit": null,
+    "alt": "An arrow moves the group of 110 children from ages 0 to 4 to ages 5 to 9 after five years.",
+    "caption": "This projection keeps the same children in town for five years. Real numbers can change as families move."
+  },
+  "sources": [
+    {
+      "label": "US Census Bureau · Reading population pyramids",
+      "url": "https://www2.census.gov/programs-surveys/sis/activities/geography/hg-1_teacher.pdf"
+    },
+    {
+      "label": "US Census Bureau · Age and sex composition",
+      "url": "https://www.census.gov/dataviz/visualizations/055/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "This fictional chart uses counts and the two categories in the exercise. Keep discussion focused on the chart and avoid asking learners about personal identity."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Jalur dagang yang saling bergantung",
+  "essentialQuestion": "Apa dampak satu jembatan tertutup?",
+  "learningGoal": "Temukan titik lemah bersama dan hitung pasokan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa dampak satu jembatan tertutup?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Jembatan",
+            "details": [
+              "A mengirim 50 dan B 30 ban sehari."
+            ]
+          },
+          {
+            "caption": "Jalan lain",
+            "details": [
+              "C mengirim 20 sehari."
+            ]
+          },
+          {
+            "caption": "Feri",
+            "details": [
+              "B bisa mengirim 15 sehari saat jembatan ditutup."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Banyak pemasok",
+        "text": "Dalam jaringan pengiriman ban, jalur pemasok A dan B bertemu di persimpangan sebelum melintasi satu jembatan. A memasok 50 ban dan B memasok 30 setiap hari. Pemasok C membawa 20 melalui jalan terpisah. Tiga pemasok belum tentu memiliki tiga jalur mandiri.",
+        "simpler": "Pemasok A dan B bertemu di persimpangan. Keduanya memakai satu jembatan. C memakai jalan lain. Jaringan ini punya titik lemah."
+      },
+      {
+        "heading": "Mencari jalur lain",
+        "text": "Ketika jembatan ditutup hanya 20 ban dari C yang tiba melalui jalan. Feri dapat membawa 15 tambahan dari B sehingga jumlah menjadi 35 per hari. Cadangan menutup kekurangan untuk waktu terbatas sedangkan feri dapat terus memasok selama beroperasi.",
+        "simpler": "C masih mengirim 20 ban. Feri menambah 15. Jumlahnya 35. Cadangan bisa membantu. Persediaannya terbatas."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pemasok",
+        "definition": "Pihak yang menyediakan barang.",
+        "example": "Pemasok mengirim ban."
+      },
+      {
+        "word": "jaringan",
+        "definition": "Kumpulan titik dan jalur yang terhubung.",
+        "example": "Jaringan mencakup jembatan."
+      },
+      {
+        "word": "persimpangan",
+        "definition": "Tempat beberapa jalur bertemu.",
+        "example": "Truk bertemu di persimpangan."
+      },
+      {
+        "word": "cadangan",
+        "definition": "Barang yang disimpan untuk kebutuhan nanti.",
+        "example": "Cadangan menutup kekurangan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hitung pengiriman saat jembatan ditutup dengan dan tanpa feri. Mengapa tiga pemasok belum menjamin tiga jalur mandiri?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A dan B kehilangan jalur untuk 80 ban sehari. Tanpa feri C masih membawa 20. Dengan feri B menambah 15 sehingga total 35. Dua pemasok bergantung pada satu jembatan."
+  },
+  "speak": {
+    "partnerTask": "Bandingkan manfaat cadangan dan feri menurut lama penutupan. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Bandingkan manfaat cadangan dan feri menurut lama penutupan. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Hubungan apa yang perlu diperiksa setelah melihat daftar pemasok?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 54."
+  },
+  "visual": {
+    "alt": "A dan B bertemu di jembatan. C terpisah. Jalur feri putus-putus dari B.",
+    "caption": "Biasanya A, B dan C membawa 50, 30 dan 20 ban. Feri adalah usulan."
+  },
+  "secondVisual": {
+    "alt": "Batang menunjukkan 100 saat biasa, 20 saat tutup dan 35 dengan feri.",
+    "caption": "Feri menambah 15 pada 20 ban lewat jalan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WTO"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Ikuti tiap rute hingga tujuan."
+  ]
+}

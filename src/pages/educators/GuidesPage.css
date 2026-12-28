@@ -7,8 +7,17 @@
   max-inline-size: 860px;
 }
 
-.tw-guides-back {
+.tw-guides-back,
+.tw-guides-print-all {
   align-self: flex-start;
+}
+
+.tw-guides-page .tw-guides-back,
+.tw-guides-page .tw-guides-print-all {
+  max-inline-size: 100%;
+  padding-block: var(--space-2);
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .tw-guides-head {
@@ -131,10 +140,6 @@
 
 .tw-guides-course > .tw-fold-body {
   gap: var(--space-3);
-}
-
-.tw-guides-print-all {
-  align-self: flex-start;
 }
 
 .tw-guides-failed {

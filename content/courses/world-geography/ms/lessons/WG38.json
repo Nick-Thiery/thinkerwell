@@ -1,0 +1,109 @@
+{
+  "title": "Mengapa bilangan penduduk berubah?",
+  "essentialQuestion": "Bagaimanakah penduduk bandar bertambah walaupun lebih ramai orang berpindah keluar daripada masuk?",
+  "learningGoal": "Gabungkan kelahiran, kematian dan migrasi untuk menerangkan perubahan penduduk.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimanakah penduduk bandar bertambah walaupun lebih ramai orang berpindah keluar daripada masuk?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kelahiran dan kematian",
+            "details": [
+              "90 kelahiran dan 40 kematian sepanjang tahun."
+            ]
+          },
+          {
+            "caption": "Perpindahan",
+            "details": [
+              "60 orang masuk dan 80 orang keluar."
+            ]
+          },
+          {
+            "caption": "Penduduk awal",
+            "details": [
+              "5,000 orang tinggal dalam sempadan bandar."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Penduduk bandar",
+        "text": "Majlis bandar ingin menganggarkan bilangan pengguna perkhidmatan tempatan tahun depan. Pada awal tahun ini, bandar pelabuhan rekaan itu mempunyai 5,000 penduduk. Sepanjang tahun, terdapat 90 kelahiran dan 40 kematian dalam kalangan penduduknya. Perubahan semula jadi ialah bilangan kelahiran ditolak bilangan kematian. Di sini, kelahiran melebihi kematian sebanyak 50 orang. Jika kematian melebihi kelahiran, penduduk akan berkurang secara semula jadi. Pengiraan ini belum mengambil kira orang yang berpindah masuk atau keluar pada tahun itu.",
+        "simpler": "Pada awal tahun ada 5,000 penduduk di bandar. Sebanyak 90 bayi lahir dan 40 orang meninggal dunia. Tolak 40 daripada 90. Bilangan penduduk bertambah 50 orang. Perubahan semula jadi mengambil kira kelahiran dan kematian. Kita masih perlu mengira orang yang berpindah."
+      },
+      {
+        "heading": "Siapa yang melintasi sempadan?",
+        "text": "Pada tahun yang sama, 60 orang berpindah masuk dan 80 orang berpindah keluar. Migrasi bersih ialah bilangan yang masuk ditolak bilangan yang keluar. Hasilnya negatif 20. Pertambahan semula jadi sebanyak 50 orang melebihi kehilangan 20 orang akibat migrasi. Jumlah penduduk naik sebanyak 30 orang kepada 5,030. Keluarga yang berpindah dari satu jalan ke jalan lain di dalam bandar tidak mengubah jumlah penduduk bandar. Keluarga dari kampung berdekatan yang berpindah melintasi sempadan bandar pula menambah jumlah itu. Gunakan sempadan dan tempoh yang sama untuk keempat-empat kiraan.",
+        "simpler": "Lihat siapa yang melintasi sempadan bandar. Seramai 60 orang masuk dan 80 orang keluar. Migrasi bersih ialah 60 ditolak 80, iaitu negatif 20. Tambahan 50 orang ditolak 20 memberikan pertambahan 30 orang. Kini bandar itu mempunyai 5,030 penduduk. Berpindah rumah dalam bandar tidak mengubah jumlah ini."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "penduduk",
+        "definition": "Orang yang tinggal di sesuatu tempat.",
+        "example": "Bandar itu bermula dengan 5,000 penduduk."
+      },
+      {
+        "word": "perubahan semula jadi",
+        "definition": "Bilangan kelahiran ditolak kematian dalam tempoh tertentu.",
+        "example": "Perubahan semula jadi menambah 50 orang."
+      },
+      {
+        "word": "migrasi bersih",
+        "definition": "Bilangan yang berpindah masuk ditolak bilangan yang berpindah keluar.",
+        "example": "Migrasi bersih bernilai negatif apabila lebih ramai orang keluar."
+      },
+      {
+        "word": "sempadan",
+        "definition": "Garisan yang menandakan had kawasan.",
+        "example": "Keluarga itu berpindah melintasi sempadan bandar."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tunjukkan langkah pengiraan yang menjelaskan pertambahan penduduk bandar walaupun lebih ramai orang berpindah keluar.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Kelahiran melebihi kematian sebanyak 50 orang. Saya menolak 80 orang yang keluar daripada 60 orang yang masuk. Bandar kehilangan 20 orang melalui migrasi. Pertambahan 50 orang melebihi kehilangan 20 orang. Jumlah penduduk bertambah 30 orang daripada 5,000 kepada 5,030 sepanjang tahun itu."
+  },
+  "speak": {
+    "partnerTask": "Bagaimanakah penduduk di sebatang jalan boleh bertambah tanpa mengubah jumlah penduduk bandar? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Bagaimanakah penduduk di sebatang jalan boleh bertambah tanpa mengubah jumlah penduduk bandar? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Rekod apakah yang boleh menguji dakwaan bahawa bandar berkembang kerana orang berpindah masuk?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 28."
+  },
+  "visual": {
+    "alt": "Pasangan bar pertama menunjukkan 90 kelahiran dan 40 kematian. Pasangan kedua menunjukkan 60 orang masuk dan 80 orang keluar.",
+    "caption": "Pasangan pertama menunjukkan perubahan semula jadi dan pasangan kedua menunjukkan perpindahan. Tanda tambah dan tolak menunjukkan cara mengira."
+  },
+  "secondVisual": {
+    "alt": "Dua rumah dan laluan antara rumah berada dalam sempadan bandar. Anak panah menunjukkan 60 orang masuk dan 80 orang keluar.",
+    "caption": "Perpindahan di dalam bandar tidak mengubah bilangan orang yang masuk atau keluar dari bandar itu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US Census Bureau"
+    },
+    {
+      "label": "Sumber 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Gunakan tempoh dan sempadan yang sama. Bezakan bilangan orang daripada kadar bagi setiap seribu orang."
+  ]
+}

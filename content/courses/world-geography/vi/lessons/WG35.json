@@ -1,0 +1,109 @@
+{
+  "title": "Khi rừng bị chia cắt",
+  "essentialQuestion": "Hai vùng có diện tích rừng bằng nhau có thể nuôi sống các loài khác nhau không?",
+  "learningGoal": "Đo diện tích rừng và so sánh cách các mảng rừng nối với nhau.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Hai vùng có diện tích rừng bằng nhau có thể nuôi sống các loài khác nhau không?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Bản đồ A",
+            "details": [
+              "Một khối có mười sáu ô rừng."
+            ]
+          },
+          {
+            "caption": "Bản đồ B",
+            "details": [
+              "Bốn mảng, mỗi mảng có bốn ô rừng."
+            ]
+          },
+          {
+            "caption": "Cách đếm",
+            "details": [
+              "Ô lõi tiếp giáp ô xanh ở cả bốn cạnh."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Đếm các ô xanh",
+        "text": "Ảnh vệ tinh cho biết cây che phủ bao nhiêu đất. Để hiểu thêm, hãy nhìn xem cây mọc ở đâu. Trên đảo Borneo, người ta chuyển một phần rừng sang mục đích khác. Các nhà nghiên cứu tìm hiểu việc này ảnh hưởng thế nào tới sinh cảnh của từng loài. Việc chặt cây để đổi rừng thành đất canh tác là một dạng mất rừng. Sự chia cắt xảy ra khi một sinh cảnh lớn vỡ thành nhiều phần nhỏ. Một con đường chiếm ít diện tích vẫn có thể chia đôi rừng. Một cánh đồng rộng còn đẩy hai phần cách xa hơn. Với động vật sống trên ngọn cây, vượt qua khoảng đất trống có thể rất khó.",
+        "simpler": "Ở Borneo, một số khu rừng thành nông trại. Đó là mất rừng. Động vật mất sinh cảnh, tức nơi chúng sống. Một con đường hẹp cũng gây chia cắt rừng. Con vật chuyền từ cây này sang cây khác có thể dừng bên đường. Chim có thể bay qua."
+      },
+      {
+        "heading": "Bên trong còn bao nhiêu chỗ?",
+        "text": "Hai bản đồ giả định chia đất thành các ô bằng nhau. Mỗi ô xanh là một kilômét vuông rừng. Bản đồ đầu có mười sáu ô xanh liền nhau. Bản đồ sau có bốn mảng tách rời, mỗi mảng bốn ô. Hãy coi một ô là vùng lõi nếu cả bốn cạnh đều tiếp giáp rừng. Bản đồ đầu có bốn ô lõi. Bản đồ sau không có ô nào. Bìa rừng thực tế có thể sáng hơn, nóng hơn hoặc nhiều gió hơn bên trong. Có loài cần bóng râm sâu. Có loài sống được ở bìa rừng. Mảng rừng nhỏ vẫn có thể cung cấp thức ăn hoặc chỗ nghỉ.",
+        "simpler": "Mỗi ô xanh là một kilômét vuông rừng. Cả hai bản đồ có mười sáu ô xanh. Một bên là rừng lớn. Bên kia có bốn rừng nhỏ. Ô nào có ô xanh ở cả bốn cạnh thì thuộc vùng lõi. Rừng lớn có bốn ô như vậy. Các rừng nhỏ không có ô nào. Bìa rừng có thể nhiều nắng và gió hơn. Một số loài cần bóng râm."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sinh cảnh",
+        "definition": "Nơi sinh vật tìm được những gì cần để sống.",
+        "example": "Rừng là sinh cảnh của nhiều loài chim."
+      },
+      {
+        "word": "mất rừng",
+        "definition": "Chuyển rừng thành đất dùng cho việc khác.",
+        "example": "Đổi rừng thành đồng cỏ có thể gây mất rừng."
+      },
+      {
+        "word": "chia cắt",
+        "definition": "Tách một sinh cảnh thành những phần nhỏ rời nhau.",
+        "example": "Đường sá có thể chia cắt rừng."
+      },
+      {
+        "word": "vùng lõi",
+        "definition": "Phần nằm sâu bên trong, xa rìa.",
+        "example": "Vùng lõi của rừng có thể mát và râm."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "So sánh diện tích rừng trên hai bản đồ. Giải thích vì sao một nơi có thể hợp hơn với động vật cần nhiều bóng râm.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Mỗi bản đồ có 16 kilômét vuông rừng. A có bốn ô lõi còn B không có. Khối rừng lớn ở A có thể chắn nắng và gió tốt hơn. Mình cần quan sát thực địa để kiểm tra bóng râm vì bản đồ không cho biết cây cao hay tán dày đến đâu."
+  },
+  "speak": {
+    "partnerTask": "Giải thích vì sao cùng một con đường lại cản trở loài này nhiều hơn loài khác. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích vì sao cùng một con đường lại cản trở loài này nhiều hơn loài khác. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Tổng diện tích rừng có thể che khuất đặc điểm quan trọng nào?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 24."
+  },
+  "visual": {
+    "alt": "Bản đồ A có mười sáu ô xanh tạo thành khối bốn hàng, bốn cột.",
+    "caption": "Mỗi ô xanh là một kilômét vuông rừng. Tìm ô có rừng ở cả bốn cạnh."
+  },
+  "secondVisual": {
+    "alt": "Bản đồ B có bốn mảng xanh cách nhau bởi đất trống. Mỗi mảng gồm hai hàng, hai cột.",
+    "caption": "Hai vùng giả định có cùng diện tích rừng. Hãy đếm lại số ô lõi ở đây."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · Frontiers"
+    },
+    {
+      "label": "Nguồn 2 · WWF"
+    }
+  ],
+  "educatorNotes": [
+    "Chỉ đếm các ô chung cạnh. Lưới minh họa ảnh hưởng của bìa rừng, không đo khoảng cách ảnh hưởng trong một khu rừng cụ thể."
+  ]
+}

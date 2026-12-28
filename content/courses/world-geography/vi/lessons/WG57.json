@@ -1,0 +1,109 @@
+{
+  "title": "Nhiều tuyến hàng chung một điểm yếu",
+  "essentialQuestion": "Ba nhà cung cấp có thể cùng phụ thuộc vào một lối qua sông thế nào?",
+  "learningGoal": "Lần theo mạng lưới và kiểm tra lượng hàng còn đến được khi gián đoạn.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Ba nhà cung cấp có thể cùng phụ thuộc vào một lối qua sông thế nào?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Cầu chung",
+            "details": [
+              "Mỗi ngày A gửi 50 lốp và B gửi 30."
+            ]
+          },
+          {
+            "caption": "Đường riêng",
+            "details": [
+              "C gửi 20 lốp một ngày."
+            ]
+          },
+          {
+            "caption": "Phương án phà",
+            "details": [
+              "Khi cầu đóng, B có thể gửi 15 lốp mỗi ngày qua phà."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tìm mắt xích quan trọng",
+        "text": "Nhà máy xe đạp cần lốp trước khi giao xe. Mua từ nhiều nhà cung cấp có thể giảm ảnh hưởng khi một xưởng gặp vấn đề. Nhà địa lí còn hỏi hàng tới nhà máy bằng cách nào. Mạng lưới gồm những nơi nối với nhau bằng các tuyến. Cảng, nút giao hoặc kho có thể là nơi nhiều tuyến gặp nhau. Nếu nhiều nhà cung cấp dùng một cầu, đóng cầu có thể làm tất cả chậm giao cùng lúc. Các đường thẳng từ xưởng tới nhà máy có thể che mất cây cầu chung. Cần biết tuyến xe tải thực sự đi. Ta cũng có thể dùng cách này với tàu phải qua cùng eo biển hẹp để tới các cảng khác nhau.",
+        "simpler": "Nhà máy mua lốp từ nhiều nhà cung cấp. Một xưởng trục trặc thì xưởng khác vẫn có thể giao. Nhưng hãy nhìn mạng lưới đường đi. Nhiều đường gặp ở nút giao, cảng hoặc kho. Nếu xe đều qua một cầu, đóng cầu làm nhiều chuyến chậm. Cần xem đường đi thật của xe."
+      },
+      {
+        "heading": "Thử tuyến thứ hai",
+        "text": "Trong mạng lưới giả định, mỗi ngày A gửi 50 lốp và B gửi 30 qua cùng cầu. C gửi 20 theo đường khác. Nếu đóng cầu mà không đổi tuyến, chỉ 20 trong 100 lốp tới nơi. Đề xuất cho B đi phà chở 15 lốp một ngày nâng số giao lên 35 khi cầu còn đóng. Cách khác là để lốp dự trữ ở nhà máy. Dự trữ giúp có thêm thời gian nhưng sẽ cạn nếu hàng đến vẫn ít. Chi phí tuyến thay thế phụ thuộc một phần vào tần suất dự kiến sử dụng.",
+        "simpler": "A gửi 50 lốp và B gửi 30 qua cầu. C gửi 20 bằng đường khác. Đóng cầu thì chỉ còn 20 trong 100 lốp tới. Nếu B gửi 15 bằng phà, tổng là 35. Lốp dự trữ có thể bù tạm nhưng rồi sẽ hết nếu hàng đến vẫn ít."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "nhà cung cấp",
+        "definition": "Cá nhân hoặc doanh nghiệp cung cấp hàng hoặc dịch vụ.",
+        "example": "Nhà cung cấp giao lốp xe."
+      },
+      {
+        "word": "mạng lưới",
+        "definition": "Các địa điểm nối với nhau bằng những tuyến.",
+        "example": "Hai đường gặp nhau trong mạng lưới này."
+      },
+      {
+        "word": "nút giao",
+        "definition": "Nơi các tuyến gặp nhau.",
+        "example": "Xe tải rẽ tại nút giao."
+      },
+      {
+        "word": "dự trữ",
+        "definition": "Lượng hàng để dành dùng sau.",
+        "example": "Nhà máy giữ lốp dự trữ."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Khi đóng cầu, tính số lốp giao nếu có phà và nếu không. Vì sao ba nhà cung cấp chưa chắc có ba tuyến độc lập?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "A và B chung cầu nên mất đường cho 80 lốp mỗi ngày. C vẫn gửi 20. Nếu có phà, B gửi thêm 15, tổng là 35. Một điểm qua sông gặp sự cố có thể ảnh hưởng nhiều doanh nghiệp."
+  },
+  "speak": {
+    "partnerTask": "So sánh thời gian mà lốp dự trữ và tuyến phà có thể hỗ trợ nhà máy. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "So sánh thời gian mà lốp dự trữ và tuyến phà có thể hỗ trợ nhà máy. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Nếu chỉ có danh sách nhà cung cấp, bạn sẽ kiểm tra mối nối nào trước?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 54."
+  },
+  "visual": {
+    "alt": "Đường A và B gặp ở một cầu. C tới nhà máy theo đường riêng. Tuyến phà nét đứt đi từ B.",
+    "caption": "Bình thường A, B và C lần lượt giao 50, 30 và 20 lốp. Nét đứt chỉ tuyến thay thế đề xuất."
+  },
+  "secondVisual": {
+    "alt": "Ba cột cho thấy ngày thường có 100 lốp, đóng cầu còn 20 và khi dùng phà lúc đóng cầu được 35.",
+    "caption": "Phà thêm 15 lốp mỗi ngày vào 20 lốp vẫn tới bằng đường bộ."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · WTO"
+    },
+    {
+      "label": "Nguồn 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Giả định chỉ đổi tuyến qua phà đề xuất. Câu hỏi xét số lốp giao tới, không phải số xe lắp được."
+  ]
+}

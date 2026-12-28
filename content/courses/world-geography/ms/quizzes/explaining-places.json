@@ -1,6 +1,6 @@
 {
-  "title": "Semakan bahagian: Menerangkan tempat",
-  "intro": "6 soalan tentang Pelajaran 1–3. Tidak perlu tergesa-gesa. Kamu boleh melihat semula pelajaran dan cuba lagi seberapa kerap yang kamu mahu.",
+  "title": "Semakan bahagian: Peta dan kemahiran geografi",
+  "intro": "10 soalan tentang Pelajaran 1–5. Tidak perlu tergesa-gesa. Kamu boleh melihat semula pelajaran dan cuba lagi seberapa kerap yang kamu mahu.",
   "questions": [
     {
       "question": "Apakah fungsi petunjuk pada peta?",
@@ -41,11 +41,87 @@
       ]
     },
     {
+      "question": "Satu titik terletak pada 4° selatan, 112° timur. Yang manakah latitudnya?",
+      "options": [
+        {
+          "text": "4° selatan",
+          "feedback": "Betul. Latitud diukur ke utara atau selatan dari Garisan Khatulistiwa."
+        },
+        {
+          "text": "112° timur",
+          "feedback": "Belum tepat. Latitud diukur ke utara atau selatan dari Garisan Khatulistiwa. Lihat semula Pelajaran 2."
+        },
+        {
+          "text": "4° timur",
+          "feedback": "Belum tepat. Latitud diukur ke utara atau selatan dari Garisan Khatulistiwa. Lihat semula Pelajaran 2."
+        }
+      ]
+    },
+    {
+      "question": "Kapal bergerak dari 6° selatan, 108° timur ke 2° selatan, 108° timur. Ke arah manakah kapal itu bergerak?",
+      "options": [
+        {
+          "text": "Selatan",
+          "feedback": "Belum tepat. Kedua-dua titik berada di selatan Garisan Khatulistiwa. Nilai yang lebih kecil di sini menunjukkan kedudukan lebih ke utara. Lihat semula Pelajaran 2."
+        },
+        {
+          "text": "Utara",
+          "feedback": "Betul. Kedua-dua titik berada di selatan Garisan Khatulistiwa. Nilai yang lebih kecil di sini menunjukkan kedudukan lebih ke utara."
+        },
+        {
+          "text": "Timur",
+          "feedback": "Belum tepat. Kedua-dua titik berada di selatan Garisan Khatulistiwa. Nilai yang lebih kecil di sini menunjukkan kedudukan lebih ke utara. Lihat semula Pelajaran 2."
+        }
+      ]
+    },
+    {
+      "stimulus": {
+        "title": "Bukti untuk dibandingkan",
+        "items": [
+          "Skala lurus — Satu bahagian mewakili 250 meter.",
+          "Garis lurus — Dari A ke B ada lima bahagian.",
+          "Berjalan kaki — Empat bahagian diikuti tiga bahagian."
+        ]
+      },
+      "question": "Satu laluan sepanjang enam bahagian skala. Setiap bahagian mewakili 200 meter. Berapakah panjangnya?",
+      "options": [
+        {
+          "text": "0.3 kilometer",
+          "feedback": "Belum tepat. Enam kali 200 ialah 1,200 meter. Bahagi dengan 1,000 untuk menukarnya kepada kilometer. Lihat semula Pelajaran 3."
+        },
+        {
+          "text": "12 kilometer",
+          "feedback": "Belum tepat. Enam kali 200 ialah 1,200 meter. Bahagi dengan 1,000 untuk menukarnya kepada kilometer. Lihat semula Pelajaran 3."
+        },
+        {
+          "text": "1.2 kilometer",
+          "feedback": "Betul. Enam kali 200 ialah 1,200 meter. Bahagi dengan 1,000 untuk menukarnya kepada kilometer."
+        }
+      ]
+    },
+    {
+      "question": "Lebar peta dan skala digandakan. Panjang jambatan asal ialah tiga bahagian skala. Berapakah panjangnya sekarang?",
+      "options": [
+        {
+          "text": "Tiga bahagian",
+          "feedback": "Betul. Jambatan dan skala dibesarkan mengikut nisbah yang sama."
+        },
+        {
+          "text": "Enam bahagian",
+          "feedback": "Belum tepat. Jambatan dan skala dibesarkan mengikut nisbah yang sama. Lihat semula Pelajaran 3."
+        },
+        {
+          "text": "Satu setengah bahagian",
+          "feedback": "Belum tepat. Jambatan dan skala dibesarkan mengikut nisbah yang sama. Lihat semula Pelajaran 3."
+        }
+      ]
+    },
+    {
       "question": "Apakah rantau?",
       "options": [
         {
           "text": "Mana-mana negara yang ada kerajaan sendiri",
-          "feedback": "Belum tepat. Negara ialah kawasan politik. Rantau dikumpulkan mengikut ciri yang dipilih orang. Lihat semula Pelajaran 2."
+          "feedback": "Belum tepat. Negara ialah kawasan politik. Rantau dikumpulkan mengikut ciri yang dipilih orang. Lihat semula Pelajaran 4."
         },
         {
           "text": "Kawasan yang dikumpulkan mengikut ciri yang dipilih",
@@ -53,7 +129,7 @@
         },
         {
           "text": "Sekumpulan negara yang menandatangani perjanjian",
-          "feedback": "Belum tepat. Itu menerangkan sebuah pertubuhan, seperti ASEAN. Rantau dikumpulkan mengikut ciri yang dipilih. Lihat semula Pelajaran 2."
+          "feedback": "Belum tepat. Itu menerangkan sebuah pertubuhan, seperti ASEAN. Rantau dikumpulkan mengikut ciri yang dipilih. Lihat semula Pelajaran 4."
         }
       ]
     },
@@ -62,11 +138,11 @@
       "options": [
         {
           "text": "Kerajaan manakah yang menjaga pekan ini?",
-          "feedback": "Belum tepat. Peta sempadan menunjukkan kerajaan yang bertanggungjawab. Peta lembangan menunjukkan ke mana air mengalir. Lihat semula Pelajaran 2."
+          "feedback": "Belum tepat. Peta sempadan menunjukkan kerajaan yang bertanggungjawab. Peta lembangan menunjukkan ke mana air mengalir. Lihat semula Pelajaran 4."
         },
         {
           "text": "Di manakah sempadan negara-negara bertemu?",
-          "feedback": "Belum tepat. Itu soalan untuk peta politik yang ada sempadan. Lihat semula Pelajaran 2."
+          "feedback": "Belum tepat. Itu soalan untuk peta politik yang ada sempadan. Lihat semula Pelajaran 4."
         },
         {
           "text": "Tanah manakah yang mengalirkan air ke sungai ini?",
@@ -83,11 +159,11 @@
         },
         {
           "text": "Mengambil semula tanah daripada negara jiran",
-          "feedback": "Belum tepat. Penambakan ialah membuat tanah daripada air, bukan mengambil tanah orang lain. Lihat semula Pelajaran 3."
+          "feedback": "Belum tepat. Penambakan ialah membuat tanah daripada air, bukan mengambil tanah orang lain. Lihat semula Pelajaran 5."
         },
         {
           "text": "Menanam pokok di tanah yang kosong",
-          "feedback": "Belum tepat. Menanam pokok bukan penambakan. Penambakan membuat tanah di tempat yang dahulunya air. Lihat semula Pelajaran 3."
+          "feedback": "Belum tepat. Menanam pokok bukan penambakan. Penambakan membuat tanah di tempat yang dahulunya air. Lihat semula Pelajaran 5."
         }
       ]
     },
@@ -96,7 +172,7 @@
       "options": [
         {
           "text": "Sebab setiap bahagian pantai berubah",
-          "feedback": "Belum tepat. Untuk tahu sebabnya, kamu perlukan rekod lain, seperti rekod projek. Lihat semula Pelajaran 3."
+          "feedback": "Belum tepat. Untuk tahu sebabnya, kamu perlukan rekod lain, seperti rekod projek. Lihat semula Pelajaran 5."
         },
         {
           "text": "Bahawa garis pantai kelihatan berbeza",
@@ -104,14 +180,14 @@
         },
         {
           "text": "Perasaan setiap orang yang tinggal berdekatan",
-          "feedback": "Belum tepat. Imej satelit tidak boleh menunjukkan perasaan. Bukti jenis lain diperlukan. Lihat semula Pelajaran 3."
+          "feedback": "Belum tepat. Imej satelit tidak boleh menunjukkan perasaan. Bukti jenis lain diperlukan. Lihat semula Pelajaran 5."
         }
       ]
     }
   ],
   "results": {
-    "high": "Syabas. Kamu tahu cara peta, rantau dan imej membantu menerangkan tempat.",
+    "high": "Syabas. Cuba terangkan satu jawapan dengan bukti daripada rajah.",
     "middle": "Bagus. Kamu ingat banyak idea utama. Lihat semula mana-mana pelajaran yang ingin kamu semak.",
-    "low": "Terima kasih kerana mencuba. Lihat semula Pelajaran 1–3, kemudian cuba lagi bila-bila masa kamu mahu."
+    "low": "Terima kasih kerana mencuba. Lihat semula Pelajaran 1–5, kemudian cuba lagi bila-bila masa kamu mahu."
   }
 }

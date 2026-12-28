@@ -1,0 +1,140 @@
+{
+  "id": "wg-field-39",
+  "oldId": null,
+  "number": 39,
+  "section": "urban-life",
+  "title": "Improving services with residents",
+  "essentialQuestion": "How could a neighbourhood choose which service to improve first?",
+  "learningGoal": "Use a neighbourhood map and resident reports to weigh two improvements.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How could a neighbourhood choose which service to improve first?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Neighbourhood",
+            "details": [
+              "40 homes in the survey."
+            ]
+          },
+          {
+            "caption": "Water",
+            "details": [
+              "24 homes rely on a shared tap."
+            ]
+          },
+          {
+            "caption": "Travel",
+            "details": [
+              "16 homes report a blocked path in heavy rain."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What a city map can miss",
+        "text": "A water main passes a row of homes, yet people may have to walk to a shared tap. A pipe drawn on a city map tells us where the network runs. We need to know which homes have a working connection and when the water flows. In an informal settlement, residents may have limited access to public services or lack recognised rights to occupy their homes. Security of tenure means being protected against being forced out without proper safeguards. A family may hesitate to invest in a new connection if its right to stay is uncertain. A shortage of affordable housing close to jobs can limit where people can live.",
+        "simpler": "A water pipe runs near some homes. It may have no connection to them. People may walk to a shared tap. They may have to wait their turn. In an informal settlement, people may lack services. Some may have little protection from losing their homes. Protection against unfair removal is part of security of tenure. A family may need a place near work. Homes there may cost too much."
+      },
+      {
+        "heading": "Planning improvements together",
+        "text": "In Thailand, the Baan Mankong programme has supported communities in planning improvements to housing and infrastructure. Residents can help decide which problems need attention and how to spend available funds. Consider a separate fictional neighbourhood of 40 homes. A survey finds that 24 homes use a shared tap. Residents of 16 homes report that heavy rain cuts off their path to the bus stop. A new water connection could shorten daily walks. Better drainage could keep the path open during storms. Some homes may face both problems. A single household could appear in each of the two survey totals. Before choosing a project, planners could ask residents how often each problem occurs and what each solution would cost.",
+        "simpler": "In Thailand, communities have helped plan improvements to homes and services. Now imagine a different place with 40 homes. People from 24 homes use a shared tap. People from 16 homes lose their bus path in heavy rain. Better drainage could help water flow away. Some homes may face both problems. Ask residents which problem happens more often. Listen to how these problems affect their day. Check how much each plan would cost."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "connection",
+        "definition": "A link from a building to a service such as a water supply.",
+        "example": "A pipe passes the house but it has no connection."
+      },
+      {
+        "word": "informal settlement",
+        "definition": "A neighbourhood where people may lack secure rights to stay or basic services.",
+        "example": "Residents of an informal settlement planned new water pipes."
+      },
+      {
+        "word": "security of tenure",
+        "definition": "Protection from losing a home or land without proper safeguards.",
+        "example": "Security of tenure can help people plan home repairs."
+      },
+      {
+        "word": "drainage",
+        "definition": "A system that carries away excess water.",
+        "example": "Better drainage could keep a path open."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Which improvement would you investigate first? Use both figures, explain one benefit and say what residents could tell you that the numbers leave out.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would investigate drainage first. People in 16 homes report losing their route to the bus stop. The shared tap serves more homes, but we do not know how long the walk takes. I would ask residents how often the path floods and whether there is another route. Frequent closures could make it hard to reach school or work."
+  },
+  "speak": {
+    "partnerTask": "Explain why a pipe on a map cannot prove that water reaches each home. Take turns explaining the evidence.",
+    "independentTask": "Explain why a pipe on a map cannot prove that water reaches each home. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could a resident add to a planner's map of services?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 39."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Ten blocks of four homes sit beside a water main. A shared tap serves six of the blocks.",
+    "src": "visuals/WG-46-A.svg",
+    "credit": null,
+    "alt": "Ten blocks of four homes sit beside a water main. A shared tap serves six of the blocks.",
+    "caption": "In this invented area, 24 homes use a shared tap. A nearby water main does not show which homes receive water."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "The same map highlights four blocks whose path to a bus stop floods. Two also use the shared tap.",
+    "src": "visuals/WG-46-B.svg",
+    "credit": null,
+    "alt": "The same map highlights four blocks whose path to a bus stop floods. Two also use the shared tap.",
+    "caption": "Sixteen homes report trouble reaching the stop in heavy rain. The shaded blocks illustrate one possible overlap with the water survey."
+  },
+  "sources": [
+    {
+      "label": "UN-Habitat · Informal settlements",
+      "url": "https://unhabitat.org/knowledge/housing-platform/spotlight/definition-of-informal-settlements"
+    },
+    {
+      "label": "ODI · Community-led housing in Thailand",
+      "url": "https://odi.org/en/publications/community-driven-development-in-the-slums-thailands-experience/"
+    }
+  ],
+  "sensitiveNotes": [
+    "Use the invented neighbourhood. Do not ask learners to describe their housing, bills or legal documents."
+  ],
+  "educatorNotes": [
+    "Accept a reasoned case for either option. The two counts can overlap. Never infer the legal position of a household from the look of a building."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

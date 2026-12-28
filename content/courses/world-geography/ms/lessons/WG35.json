@@ -1,0 +1,109 @@
+{
+  "title": "Apabila hutan terpisah",
+  "essentialQuestion": "Bolehkah dua kawasan yang sama luas hutannya menyokong hidupan yang berlainan?",
+  "learningGoal": "Bandingkan keluasan dan kedudukan petak hutan pada dua peta.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bolehkah dua kawasan yang sama luas hutannya menyokong hidupan yang berlainan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Peta A",
+            "details": [
+              "Satu blok mengandungi 16 petak hutan."
+            ]
+          },
+          {
+            "caption": "Peta B",
+            "details": [
+              "Empat blok dengan empat petak setiap satu."
+            ]
+          },
+          {
+            "caption": "Cara mengira",
+            "details": [
+              "Keempat-empat sisi mestilah bersebelahan dengan hutan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Keluasan dan bentuk",
+        "text": "Imej satelit boleh menunjukkan keluasan hutan dan tempat pokok tumbuh. Di Borneo, sebahagian hutan telah ditukar kepada kegunaan lain. Penyelidik mengkaji kesannya terhadap habitat haiwan. Penebangan hutan untuk membuka ladang mengurangkan kawasan hutan. Pemecahan habitat pula berlaku apabila kawasan yang dahulunya bersambung terpisah menjadi petak kecil. Sebatang jalan yang sempit pun boleh membelah hutan. Haiwan yang bergerak dari pokok ke pokok mungkin sukar merentasi ruang terbuka walaupun burung boleh terbang melintasinya.",
+        "simpler": "Hutan menjadi habitat haiwan. Penebangan hutan untuk membuka ladang mengurangkan kawasan hutan. Jalan yang sempit juga boleh menyebabkan pemecahan habitat. Sesetengah haiwan sukar melintasi jalan."
+      },
+      {
+        "heading": "Mengira petak di bahagian dalam",
+        "text": "Setiap petak hijau pada dua peta rekaan mewakili satu kilometer persegi hutan. Petak di bahagian dalam bersentuhan dengan hutan pada keempat-empat sisinya. Di A, 16 petak membentuk satu blok empat kali empat. Empat petak berada di bahagian dalam. Di B, empat blok yang masing-masing berukuran dua kali dua tiada petak sebegitu. Tepi hutan boleh menerima lebih banyak cahaya dan angin. Sesetengah spesies memerlukan tempat yang sangat teduh. Spesies lain boleh hidup di pinggir hutan. Petak kecil juga boleh menjadi tempat berehat atau mencari makanan.",
+        "simpler": "Setiap petak hijau ialah satu kilometer persegi hutan. Petak di bahagian dalam mempunyai jiran hijau pada keempat-empat sisinya. A ada empat petak begitu. B tiada. Tepi hutan lebih terang dan berangin. Sesetengah haiwan memerlukan tempat teduh."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "habitat",
+        "definition": "Tempat hidupan mendapat keperluan untuk hidup.",
+        "example": "Hutan menyediakan habitat burung."
+      },
+      {
+        "word": "penebangan hutan",
+        "definition": "Perbuatan menebang pokok hutan, misalnya untuk membuka ladang.",
+        "example": "Penebangan hutan boleh mengurangkan kawasan berhutan."
+      },
+      {
+        "word": "pemecahan habitat",
+        "definition": "Pemisahan kawasan hidupan menjadi petak kecil yang terasing.",
+        "example": "Jalan boleh menyebabkan pemecahan habitat."
+      },
+      {
+        "word": "bahagian dalam",
+        "definition": "Kawasan yang jauh dari pinggir.",
+        "example": "Bahagian dalam hutan lebih teduh."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan keluasan hutan dan kesesuaian habitat bagi haiwan yang memerlukan tempat teduh.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Kedua-dua peta menunjukkan 16 kilometer persegi hutan. A mempunyai empat petak di bahagian dalam, manakala B tiada. Blok besar di A mungkin lebih terlindung daripada cahaya dan angin. Saya masih perlu memeriksa ketinggian pokok dan ketebalan kanopi di kedua-dua kawasan."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah sesetengah haiwan lebih sukar melintasi jalan berbanding dengan haiwan lain? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah sesetengah haiwan lebih sukar melintasi jalan berbanding dengan haiwan lain? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang tersembunyi jika kamu hanya tahu jumlah keluasan hutan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 24."
+  },
+  "visual": {
+    "alt": "A mempunyai satu blok hijau empat kali empat.",
+    "caption": "Setiap petak mewakili satu kilometer persegi. Cari petak yang dikelilingi hutan pada keempat-empat sisi."
+  },
+  "secondVisual": {
+    "alt": "B mempunyai empat blok dua kali dua yang terpisah.",
+    "caption": "Kedua-dua kawasan rekaan mempunyai keluasan hutan yang sama. Kira semula petak di bahagian dalam."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Frontiers"
+    },
+    {
+      "label": "Sumber 2 · WWF"
+    }
+  ],
+  "educatorNotes": [
+    "Kira petak yang berkongsi sisi sahaja. Petak yang bersentuhan pada bucu tidak dikira."
+  ]
+}

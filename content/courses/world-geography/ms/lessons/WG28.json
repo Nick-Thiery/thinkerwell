@@ -1,0 +1,109 @@
+{
+  "title": "Membaca peta kontur lembah",
+  "essentialQuestion": "Di manakah lokasi yang sesuai untuk membina perpustakaan?",
+  "learningGoal": "Bandingkan ketinggian dan kawasan banjir pada dua peta.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Di manakah lokasi yang sesuai untuk membina perpustakaan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "10 hingga 15 meter dari aras laut."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "20 hingga 25 meter dari aras laut."
+            ]
+          },
+          {
+            "caption": "Model banjir",
+            "details": [
+              "Air sampai ke satu tapak."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membaca garisan",
+        "text": "Garisan kontur menghubungkan titik yang sama ketinggian dari aras laut. Pada peta lembah ini, beza ketinggian antara dua garisan bersebelahan ialah lima meter. Tapak A terletak antara 10 dengan 15 meter manakala tapak B antara 20 dengan 25 meter. Kita hanya tahu julat ketinggian setiap tapak kerana kedua-duanya terletak di antara garisan.",
+        "simpler": "Kontur menghubungkan titik dengan ketinggian yang sama. Selang antara garisan ialah lima meter. A lebih rendah. B lebih tinggi."
+      },
+      {
+        "heading": "Jalan ke bangunan",
+        "text": "Garisan yang rapat menunjukkan cerun yang curam kerana ketinggian berubah dengan banyak dalam jarak pendek. Dataran banjir di sebelah sungai boleh ditenggelami air apabila sungai melimpah. Peta kedua menunjukkan satu contoh banjir yang meliputi A tetapi tidak sampai ke B. Semak juga sama ada jalan menuju ke B masih boleh dilalui dan mudah digunakan oleh pengguna kerusi roda.",
+        "simpler": "Kontur yang rapat menandakan cerun curam. Dataran banjir berhampiran sungai boleh ditenggelami air. Air sampai ke A. B masih kering. Periksa jalan ke sana juga."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ketinggian",
+        "definition": "Tinggi sesuatu tempat dari aras laut.",
+        "example": "Ketinggian B melebihi 20 meter."
+      },
+      {
+        "word": "kontur",
+        "definition": "Garisan yang menghubungkan titik yang sama tinggi.",
+        "example": "Kontur tidak bersilang pada peta ini."
+      },
+      {
+        "word": "cerun",
+        "definition": "Permukaan tanah yang condong.",
+        "example": "Cerun itu curam."
+      },
+      {
+        "word": "dataran banjir",
+        "definition": "Tanah rendah di tepi sungai yang boleh ditenggelami air.",
+        "example": "Air meliputi dataran banjir."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tapak manakah yang akan kamu kaji dahulu? Gunakan kedua-dua peta dan nyatakan satu semakan tambahan.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih B kerana ketinggiannya melebihi 20 meter dan tapak itu berada di luar kawasan banjir dalam model. Saya akan memeriksa jalan ke tapak bersama pengguna kerusi roda. Jalan yang curam atau ditenggelami air boleh mengubah pilihan saya."
+  },
+  "speak": {
+    "partnerTask": "Terangkan cara mengenal pasti cerun yang paling curam. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan cara mengenal pasti cerun yang paling curam. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang perlu diketahui sebelum menggunakan peta banjir?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 15."
+  },
+  "visual": {
+    "alt": "Sungai di kiri. A antara 10 dengan 15 meter dan B antara 20 dengan 25 meter.",
+    "caption": "Garisan perang mengikut ketinggian yang sama. Selang kontur ialah 5 meter."
+  },
+  "secondVisual": {
+    "alt": "Warna biru dari sungai meliputi A tetapi tidak sampai ke B.",
+    "caption": "Bandingkan model banjir di lembah rekaan ini dengan peta pertama."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Semak jarak antara garisan dan selang ketinggian."
+  ]
+}

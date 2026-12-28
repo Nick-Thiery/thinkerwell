@@ -1,0 +1,108 @@
+{
+  "title": "Graf iklim Singapura",
+  "essentialQuestion": "Bulan manakah yang sesuai untuk kerja lapangan?",
+  "learningGoal": "Baca dua graf dan terangkan batasan nilai purata.",
+  "evidence": {
+    "question": "Bulan manakah yang sesuai untuk kerja lapangan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Februari",
+            "details": [
+              "105.1 milimeter dan 27.3 °C."
+            ]
+          },
+          {
+            "caption": "Mei",
+            "details": [
+              "164.3 milimeter dan 28.6 °C."
+            ]
+          },
+          {
+            "caption": "Disember",
+            "details": [
+              "331.9 milimeter dan 26.8 °C."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jumlah hujan",
+        "text": "Iklim menggambarkan corak cuaca dalam jangka panjang. Setiap palang pada graf Changi menunjukkan purata jumlah hujan bagi satu bulan dari tahun 1991 hingga 2020. Untuk bulan Februari, kita mengambil jumlah hujan setiap Februari selama tiga puluh tahun dan mencari puratanya. Februari paling kering dengan 105.1 milimeter manakala Disember paling basah dengan 331.9 milimeter. Cuaca pada hari tertentu masih boleh berbeza daripada corak itu.",
+        "simpler": "Iklim merangkumi tempoh bertahun-tahun. Palang menunjukkan purata jumlah hujan. Februari paling kering. Disember paling basah. Hujan masih boleh turun pada bulan Februari."
+      },
+      {
+        "heading": "Perubahan suhu",
+        "text": "Graf garisan menunjukkan purata suhu bulanan dengan skala yang dikecilkan julatnya supaya perubahan kecil mudah dilihat. Suhu meningkat daripada 26.8 darjah Celsius pada bulan Januari kepada 28.6 pada bulan Mei, kemudian turun semula kepada 26.8 pada bulan Disember. Julat suhu ialah beza antara nilai tertinggi dengan nilai terendah. Dalam contoh ini julatnya hanya 1.8 darjah Celsius.",
+        "simpler": "Garisan menunjukkan suhu purata. Mei paling panas. Tolak nilai terendah daripada nilai tertinggi. Julat suhu hanya 1.8 darjah Celsius."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "iklim",
+        "definition": "Corak cuaca dalam jangka panjang.",
+        "example": "Changi mempunyai iklim yang panas."
+      },
+      {
+        "word": "jumlah hujan",
+        "definition": "Banyaknya hujan yang turun dalam tempoh tertentu.",
+        "example": "Jumlah hujan diukur dalam milimeter."
+      },
+      {
+        "word": "purata",
+        "definition": "Jumlah semua nilai dibahagi dengan bilangan nilai.",
+        "example": "Hitung purata bulanan."
+      },
+      {
+        "word": "julat",
+        "definition": "Beza antara nilai terbesar dengan nilai terkecil.",
+        "example": "Julat suhu di sini kecil."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih Februari atau Disember untuk kerja lapangan. Gunakan kedua-dua graf, nyatakan keutamaan kamu dan jelaskan satu batasan data.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih Februari kerana mahu mengelakkan hujan lebat. Purata jumlah hujan ialah 105.1 milimeter berbanding dengan 331.9 milimeter pada bulan Disember. Suhu Februari hanya 0.5 darjah lebih tinggi. Saya masih perlu menyemak ramalan cuaca harian."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan langkah untuk menghitung julat suhu purata bulanan. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan langkah untuk menghitung julat suhu purata bulanan. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapakah satu hari hujan pada bulan Februari masih selaras dengan graf ini?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 19."
+  },
+  "visual": {
+    "alt": "Dua belas palang di Changi menunjukkan jumlah tertinggi pada bulan Disember sebanyak 331.9 milimeter dan terendah pada bulan Februari sebanyak 105.1 milimeter.",
+    "caption": "Purata jumlah hujan bulanan bagi 1991 hingga 2020. Bulan 1 ialah Januari dan bulan 12 ialah Disember."
+  },
+  "secondVisual": {
+    "alt": "Suhu naik daripada 26.8 darjah pada bulan Januari kepada 28.6 pada bulan Mei lalu kembali kepada 26.8 pada bulan Disember.",
+    "caption": "Changi, 1991 hingga 2020. Skala Celsius yang sempit membantu kita melihat perubahan kecil."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Meteorological Service Singapore"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Semak skala setiap paksi. Graf garisan menunjukkan purata suhu sepanjang 24 jam."
+  ]
+}

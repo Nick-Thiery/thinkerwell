@@ -1,0 +1,108 @@
+{
+  "title": "Perjalanan kemeja kapas",
+  "essentialQuestion": "Bagaimana menjejaki asal barang?",
+  "learningGoal": "Hubungkan rekod perdagangan dan pengeluaran.",
+  "evidence": {
+    "question": "Bagaimana menjejaki asal barang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Perdagangan",
+            "details": [
+              "Vietnam mengimport kain tenun kapas dari China pada 2023."
+            ]
+          },
+          {
+            "caption": "Penghantaran rekaan",
+            "details": [
+              "Kumpulan 27 diterima."
+            ]
+          },
+          {
+            "caption": "Pemotongan rekaan",
+            "details": [
+              "Kain 27 untuk pesanan 84."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dari kapas ke kain",
+        "text": "Kapas dipintal menjadi benang kemudian ditenun menjadi kain sebelum dipotong dan dijahit. Setiap tahap rantaian bekalan dapat berlaku di lokasi berbeza. Rekod import menunjukkan bahawa Vietnam menerima kain tenun kapas dari China pada 2023 tetapi tidak menunjukkan asal setiap kemeja di kedai.",
+        "simpler": "Kapas menjadi benang. Benang menjadi kain. Penjahit membuat kemeja. Tahap ini membentuk rantaian bekalan. Import bermakna barang masuk dari luar negara."
+      },
+      {
+        "heading": "Menyemak nombor",
+        "text": "Dalam contoh rekaan kilang menerima kumpulan kain dengan kod 27. Rekod pemotongan menunjukkan penggunaan kain kumpulan 27 untuk pesanan 84. Nombor yang sepadan menghubungkan dua rekod tetapi masih diperlukan bukti daripada pembekal untuk mengetahui asal gentian kapas.",
+        "simpler": "Kumpulan kain berkod 27 tiba. Pekerja memotongnya untuk pesanan 84. Nombor sepadan. Asal kapas belum diketahui."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "benang",
+        "definition": "Gentian panjang hasil pemintalan.",
+        "example": "Benang ditenun."
+      },
+      {
+        "word": "rantaian bekalan",
+        "definition": "Tahap penyediaan barang hingga pembeli.",
+        "example": "Kedai sebahagian daripada rantaian bekalan."
+      },
+      {
+        "word": "import",
+        "definition": "Barang atau perkhidmatan dari luar negara.",
+        "example": "Kain termasuk import."
+      },
+      {
+        "word": "kumpulan",
+        "definition": "Sejumlah barang dengan satu kod pengesanan.",
+        "example": "Kumpulan 27 mengandungi kain."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apakah yang dibuktikan rekod negara dan bagaimana menjejaki pesanan 84?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Rekod negara menunjukkan perdagangan kain dari China ke Vietnam. Rekod penerimaan menunjukkan kumpulan 27 dan pemotongan mengaitkannya dengan pesanan 84. Asal kumpulan 27 masih perlu disemak."
+  },
+  "speak": {
+    "partnerTask": "Jejaki kemeja dari kedai ke kebun dan sebutkan bukti setiap tahap. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jejaki kemeja dari kedai ke kebun dan sebutkan bukti setiap tahap. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang belum diketahui daripada label sahaja?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 52."
+  },
+  "visual": {
+    "alt": "Kapas menuju gulungan benang, kain tenun dan kemeja.",
+    "caption": "Penanaman, pemintalan, penenunan dan penjahitan boleh berasingan."
+  },
+  "secondVisual": {
+    "alt": "Penghantaran 27 bersambung dengan pemotongan 27 dan 84 kemudian label 84.",
+    "caption": "Nombor menghubungkan rekod rekaan. Kebun kapas belum diketahui."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank WITS"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan rekod negara dengan contoh kilang rekaan."
+  ]
+}

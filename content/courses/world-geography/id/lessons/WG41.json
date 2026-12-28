@@ -1,0 +1,115 @@
+{
+  "title": "Peta perpindahan paksa",
+  "essentialQuestion": "Apa yang tidak terlihat dari satu jalur?",
+  "learningGoal": "Bandingkan rute tanpa mengungkap identitas.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa yang tidak terlihat dari satu jalur?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Jalur panjang dalam negeri."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Jalur pendek melintasi perbatasan."
+            ]
+          },
+          {
+            "caption": "Peta sekolah",
+            "details": [
+              "Permintaan dikelompokkan tanpa lokasi rumah."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Melintasi batas",
+        "text": "Dalam dua negara rekaan, konflik menyebabkan perpindahan paksa. Orang yang terpaksa meninggalkan rumah tetapi tetap dalam negaranya mengalami pengungsian internal. Pengungsi lintas negara meninggalkan negaranya dan membutuhkan perlindungan dari bahaya seperti penganiayaan atau konflik. Melintasi perbatasan saja tidak menjelaskan alasan seseorang berpindah.",
+        "simpler": "Konflik dapat menyebabkan perpindahan paksa. Pengungsian internal terjadi di dalam negeri. Pengungsi lintas negara mencari perlindungan di luar negeri. Peta saja tidak menjelaskan alasannya."
+      },
+      {
+        "heading": "Menjaga informasi",
+        "text": "Sekolah dapat merencanakan tempat belajar dengan menghitung permintaan per distrik tanpa menandai rumah anak. Untuk menjaga privasi, gabungkan kelompok kecil yang mungkin masih dapat dikenali tanpa nama. Libatkan warga dalam memilih informasi yang akan dibagikan. Peta ini juga tidak menunjukkan semua keterampilan yang mereka bawa.",
+        "simpler": "Hitung permintaan tiap distrik. Jangan tandai rumah. Gabungkan kelompok kecil. Jaga privasi keluarga."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "perpindahan paksa",
+        "definition": "Keadaan ketika orang harus meninggalkan rumah.",
+        "example": "Konflik memicu perpindahan paksa."
+      },
+      {
+        "word": "pengungsian internal",
+        "definition": "Perpindahan terpaksa dalam negeri.",
+        "example": "Jalur A menggambarkan pengungsian internal."
+      },
+      {
+        "word": "pengungsi lintas negara",
+        "definition": "Orang yang lari dari negaranya dan perlu perlindungan.",
+        "example": "Peta tidak menentukan status pengungsi lintas negara."
+      },
+      {
+        "word": "privasi",
+        "definition": "Kendali atas informasi pribadi.",
+        "example": "Sekolah menjaga privasi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Gunakan peta rekaan untuk membedakan jalur dan melindungi privasi saat menyajikan kebutuhan sekolah.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A lebih jauh tetapi tetap dalam negeri. B lebih pendek dan melintasi perbatasan. Aku akan mengelompokkan permintaan menurut distrik besar, menggabungkan kelompok kecil dan menghapus alamat rumah."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan apa yang tampak dan tidak tampak pada panah rekaan. Kamu boleh melewati diskusi ini. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan apa yang tampak dan tidak tampak pada panah rekaan. Kamu boleh melewati diskusi ini. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Informasi apa yang bisa dihilangkan dari peta sekolah?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 32."
+  },
+  "visual": {
+    "alt": "A tetap di kiri garis putus-putus. B lebih pendek tetapi melintasinya.",
+    "caption": "Negara dan rute rekaan membedakan jarak dari lintas batas."
+  },
+  "secondVisual": {
+    "alt": "Tiga distrik rekaan memiliki 40, 70 dan 50 permintaan tanpa tanda rumah.",
+    "caption": "Pengelompokan membantu menjaga privasi."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNHCR"
+    },
+    {
+      "label": "Sumber 2 · UNHCR"
+    },
+    {
+      "label": "Sumber 3 · UNHCR"
+    }
+  ],
+  "sensitiveNotes": [
+    "Topik ini bisa sensitif. Jangan meminta kisah pribadi. Izinkan siswa melewati diskusi."
+  ],
+  "educatorNotes": [
+    "Gunakan contoh rekaan tanpa menebak status hukum."
+  ]
+}

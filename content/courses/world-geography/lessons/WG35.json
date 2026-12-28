@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-24",
+  "oldId": null,
+  "number": 24,
+  "section": "ecosystems-and-conservation",
+  "title": "What changes when a forest breaks up?",
+  "essentialQuestion": "Can two landscapes with the same forest area support different wildlife?",
+  "learningGoal": "Measure forest area and compare how patches connect.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Can two landscapes with the same forest area support different wildlife?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Map A",
+            "details": [
+              "One block contains sixteen forest squares."
+            ]
+          },
+          {
+            "caption": "Map B",
+            "details": [
+              "Four patches each contain four forest squares."
+            ]
+          },
+          {
+            "caption": "Counting rule",
+            "details": [
+              "An interior square has green neighbours on all four sides."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Counting the green squares",
+        "text": "A satellite image taken from space can show how much land trees cover. To see another part of the story, look at where those trees grow. The island of Borneo has lost areas of forest to other land uses. Researchers have studied how these changes affect the habitat available to different animals. Deforestation happens when people clear a forest and convert the land to another use, such as farming. Fragmentation happens when a larger habitat breaks into smaller pieces. A road can divide a forest while taking up little of its area. A wide field may separate the pieces even more. For an animal that spends its life in the treetops, crossing open ground can be difficult.",
+        "simpler": "On Borneo some forests have become farms. This is deforestation. Animals lose habitat, the space they need to live. A narrow road can split a forest. This is fragmentation. A small animal that moves from tree to tree may stop at the road. A bird may fly across it. The same change can affect animals in different ways."
+      },
+      {
+        "heading": "How much space lies inside?",
+        "text": "The two classroom maps show invented landscapes divided into equal squares. Each green square covers one square kilometre of forest. On the first map, sixteen green squares form a single block. On the second, four separate patches each hold four green squares. Count a square as interior forest if it has forest on all four sides. The first map has four interior squares. The second has none. The edge of a real forest can be brighter, hotter or windier than the sheltered interior. Some species need deep shade. Others can use the edges. Even a small patch can provide food or a resting place.",
+        "simpler": "Look at the two made-up maps. Each green square is one square kilometre of forest. Both maps have sixteen green squares. The first has one large forest. The second has four small ones. Look for a green square with green neighbours on all four sides. These are interior squares. The large forest has four. The small ones have none. The edge of a forest can get more light and wind. Some animals need shade. Others can live near an edge. A small patch can still give them food."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "habitat",
+        "definition": "The place where a living thing finds what it needs to survive.",
+        "example": "A forest can provide habitat for birds."
+      },
+      {
+        "word": "deforestation",
+        "definition": "Clearing a forest to use the land for another purpose.",
+        "example": "Turning forest into pasture is one form of deforestation."
+      },
+      {
+        "word": "fragmentation",
+        "definition": "The division of a habitat into smaller separate parts.",
+        "example": "A road can cause fragmentation."
+      },
+      {
+        "word": "interior",
+        "definition": "The part of a place away from its edge.",
+        "example": "The forest interior can stay cool and shady."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Compare the forest area on the two maps. Explain why an animal that needs deep shade could find more suitable habitat on one map.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Each map has 16 square kilometres of forest. Map A has four interior squares, while B has none. The large block on A may offer more shelter from sunlight and wind. I would still need field observations to check the shade in each forest. The map does not show the height of the trees or how thick their crowns are."
+  },
+  "speak": {
+    "partnerTask": "Explain why a road could be a greater barrier to one animal than another. Take turns explaining the evidence.",
+    "independentTask": "Explain why a road could be a greater barrier to one animal than another. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What important feature can a total for forest area hide?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 24."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Map A has sixteen green squares in a single block four squares across and four down.",
+    "src": "visuals/WG-35-A.svg",
+    "credit": null,
+    "alt": "Map A has sixteen green squares in a single block four squares across and four down.",
+    "caption": "Each green square represents one square kilometre of forest. Look for squares surrounded on four sides."
+  },
+  "secondVisual": {
+    "type": "map",
+    "description": "Map B has four green blocks separated by open land. Each block is two squares across and two down.",
+    "src": "visuals/WG-35-B.svg",
+    "credit": null,
+    "alt": "Map B has four green blocks separated by open land. Each block is two squares across and two down.",
+    "caption": "Both invented landscapes have the same forest area. Count the interior squares again here."
+  },
+  "sources": [
+    {
+      "label": "Frontiers · Forest loss and habitat on Borneo",
+      "url": "https://www.frontiersin.org/journals/forests-and-global-change/articles/10.3389/ffgc.2020.00053/full"
+    },
+    {
+      "label": "WWF · The environmental status of Borneo",
+      "url": "https://wwfint.awsassets.panda.org/downloads/full_report_hob_2016_rev_12_190917__lowres_.pdf"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Count neighbours sharing a side only. The grid is a model of edge effects, not an estimate of how far they extend in any particular forest."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

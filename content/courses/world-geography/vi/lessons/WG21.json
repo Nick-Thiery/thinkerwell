@@ -1,0 +1,109 @@
+{
+  "title": "Bên trong Trái Đất chuyển động",
+  "essentialQuestion": "Vì sao đá rắn có thể đổi vị trí theo thời gian?",
+  "learningGoal": "Phân biệt các lớp Trái Đất và dùng tốc độ để mô tả chuyển động của mảng.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao đá rắn có thể đổi vị trí theo thời gian?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Năm 0",
+            "details": [
+              "Đặt hai mốc trên hai mảng khác nhau."
+            ]
+          },
+          {
+            "caption": "Năm 5",
+            "details": [
+              "Khoảng cách tăng 15 xentimét."
+            ]
+          },
+          {
+            "caption": "Năm 10",
+            "details": [
+              "Khoảng cách tăng 30 xentimét."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Hai cách nhìn mặt cắt Trái Đất",
+        "text": "Nếu cắt qua Trái Đất, ta sẽ thấy lớp đá ngoài rất mỏng gọi là vỏ Trái Đất. Dưới làng trên đảo Java và dưới đáy Ấn Độ Dương đều có lớp vỏ. Vỏ dưới đại dương thường mỏng hơn vỏ dưới lục địa. Bên dưới vỏ là lớp phủ dày, phần lớn gồm đá rắn. Sâu hơn có lõi kim loại với phần ngoài lỏng bao quanh phần trong rắn. Cách chia này cho biết thành phần vật chất. Để hiểu bề mặt chuyển động thế nào, còn phải tìm hiểu cách các vật liệu biến dạng.",
+        "simpler": "Vỏ Trái Đất là lớp đá mỏng dưới đất liền và biển. Vỏ thường mỏng hơn dưới đại dương. Bên dưới là lớp phủ dày, chủ yếu bằng đá rắn. Sâu bên trong là lõi kim loại. Lõi ngoài lỏng, lõi trong rắn."
+      },
+      {
+        "heading": "Từng bước nhỏ trong thời gian dài",
+        "text": "Lớp vỏ và phần trên cùng cứng của lớp phủ chuyển động cùng nhau. Chúng tạo thành một lớp cứng vỡ thành từng mảnh gọi là mảng kiến tạo. Một mảng có thể mang cả đất liền và đáy biển. Đá nóng hơn bên dưới có thể biến dạng chậm dưới áp lực dù vẫn rắn. Nhà khoa học dùng vệ tinh theo dõi các điểm trên những mảng khác nhau. Nếu hai mốc xa nhau thêm ba xentimét mỗi năm, sau mười năm khoảng cách tăng ba mươi xentimét. Giữ tốc độ ấy một triệu năm sẽ tăng ba mươi kilômét. Có thể dùng thước để thấy thay đổi hằng năm nhưng cần bản đồ cho hành trình dài. Tốc độ thực tế có thể đổi.",
+        "simpler": "Vỏ và phần cứng trên cùng của lớp phủ đi cùng nhau. Một mảnh lớn của lớp cứng đó là mảng kiến tạo. Đá nóng bên dưới có thể uốn và chảy chậm dù còn rắn. Nếu hai mốc trên hai mảng xa nhau thêm ba xentimét mỗi năm thì mười năm tăng ba mươi xentimét. Thay đổi nhỏ tích lại qua thời gian."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "vỏ Trái Đất",
+        "definition": "Lớp đá mỏng ngoài cùng.",
+        "example": "Dưới biển có vỏ Trái Đất."
+      },
+      {
+        "word": "lớp phủ",
+        "definition": "Lớp đá dày giữa vỏ và lõi.",
+        "example": "Phần trên cùng của lớp phủ đi cùng vỏ."
+      },
+      {
+        "word": "lõi",
+        "definition": "Phần kim loại ở tâm Trái Đất.",
+        "example": "Lõi ngoài ở thể lỏng."
+      },
+      {
+        "word": "mảng kiến tạo",
+        "definition": "Một mảnh chuyển động của lớp cứng ngoài Trái Đất.",
+        "example": "Một mảng kiến tạo có thể mang lục địa."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Các lớp nào chuyển động cùng nhau trong một mảng? Dùng hai quan sát giải thích cách thay đổi nhỏ tích lại.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Mảng gồm vỏ và phần cứng trên cùng của lớp phủ. Khoảng cách tăng 15 xentimét sau năm năm và 30 sau mười năm. Cả hai phù hợp với tốc độ ba xentimét mỗi năm. Mình chưa biết tốc độ này có tiếp tục không."
+  },
+  "speak": {
+    "partnerTask": "Giải thích cách dùng hai mốc để kiểm tra hai mảng có tách nhau không. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích cách dùng hai mốc để kiểm tra hai mảng có tách nhau không. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Ghi chép mười năm cho bạn biết thêm gì so với một lần đo?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 6."
+  },
+  "visual": {
+    "alt": "Mặt cắt cho thấy viền ngoài mỏng, lớp đá dày và tâm kim loại hai phần.",
+    "caption": "A là vỏ, B là lớp phủ, C là lõi ngoài lỏng và D là lõi trong rắn. Vỏ được vẽ dày hơn cho dễ nhìn."
+  },
+  "secondVisual": {
+    "alt": "Hai mốc trên hai mảng tách xa nhau. Dấu ngoặc ôm vỏ và phần trên của lớp phủ.",
+    "caption": "Ngoặc đánh dấu một mảng. Đá biến dạng chậm bên dưới phần lớn ở thể rắn."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · USGS"
+    },
+    {
+      "label": "Nguồn 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Phân biệt lõi ngoài với lớp phủ. Cho học sinh nhân tốc độ mỗi năm với mười trước khi xét thời gian dài hơn."
+  ]
+}

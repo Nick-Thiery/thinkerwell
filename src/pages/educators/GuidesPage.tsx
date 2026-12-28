@@ -12,12 +12,12 @@
  * (src/content/outline.ts), so the whole list is there offline and without
  * downloading a course. A section opens with `?section=`, and a course's
  * heading is at `#<course id>` (the old `#teacher-guides` links on a course's
- * page come here: src/pages/course/CourseOverview.tsx). Nothing here saves or
- * changes anything.
+ * page come here: src/pages/course/CourseOverview.tsx). The Courses menu
+ * opens the same list with ?print=1, showing just the learner print links.
  */
 import { useEffect, useState, type ReactNode } from 'react';
 import { useLocation, useSearchParams } from 'react-router';
-import { answerKeyPath, educatorsPath, lessonPrintPath, teacherGuidePath } from '../../app/lessonUrls';
+import { answerKeyPath, coursesPath, educatorsPath, lessonPrintPath, teacherGuidePath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
 import { Button, Icon, type IconName } from '../../components/ds';
 import { courseSummaries } from '../../content/catalog';
@@ -95,9 +95,10 @@ function GuideCourseFold({ course, startsOpen, children }: { course: GuideCourse
 export function GuidesPage() {
   const { t, tx, contentLang, contentLocale } = useI18n();
   const content = useContent();
-  const title = t('pages.guides.title');
-  usePageTitle(title);
   const [searchParams] = useSearchParams();
+  const printOnly = searchParams.get('print') === '1';
+  const title = t(printOnly ? 'courseChoice.printWorksheets' : 'pages.guides.title');
+  usePageTitle(title);
   const open = searchParams.get('section');
   const { hash } = useLocation();
   const { outlines, failed } = useCourseOutlines();
@@ -186,14 +187,14 @@ export function GuidesPage() {
 
   return (
     <div className="tw-guides-page">
-      <Button variant="ghost" icon="ArrowLeft" href={educatorsPath()} className="tw-guides-back">
-        {t('pages.teacherTools.back')}
+      <Button variant="ghost" icon="ArrowLeft" href={printOnly ? coursesPath() : educatorsPath()} className="tw-guides-back">
+        {t(printOnly ? 'pages.guides.backToCourses' : 'pages.teacherTools.back')}
       </Button>
       <header className="tw-guides-head">
         <h1 className="h1" tabIndex={-1}>
           {title}
         </h1>
-        <p className="body-lg">{t('pages.guides.intro')}</p>
+        <p className="body-lg">{t(printOnly ? 'pages.guides.worksheetsIntro' : 'pages.guides.intro')}</p>
       </header>
       {courses.map((course) => (
         <GuideCourseFold key={course.id} course={course} startsOpen={course.id === target || course.sections.some((section) => section.id === open)}>
@@ -224,22 +225,29 @@ export function GuidesPage() {
                   <li key={lesson.id} className="tw-guides-lesson">
                     <span className="tw-guides-lesson-title">{tx('pages.guides.lesson', { number: lesson.number, title: lesson.title })}</span>
                     <span className="tw-guides-actions">
+                      {!printOnly && (
+                        <Button
+                          variant="secondary"
+                          icon="GraduationCap"
+                          href={teacherGuidePath(lesson.id)}
+                          aria-label={t('pages.guides.teacherGuideLabel', { number: lesson.number, title: lesson.titleText })}
+                        >
+                          {t('pages.educators.teacherGuide')}
+                        </Button>
+                      )}
                       <Button
-                        variant="secondary"
-                        icon="GraduationCap"
-                        href={teacherGuidePath(lesson.id)}
-                        aria-label={t('pages.guides.teacherGuideLabel', { number: lesson.number, title: lesson.titleText })}
+                        variant={printOnly ? 'secondary' : 'ghost'}
+                        icon="Printer"
+                        href={lessonPrintPath(lesson.id)}
+                        aria-label={t('pages.guides.printLabel', { number: lesson.number, title: lesson.titleText })}
                       >
-                        {t('pages.educators.teacherGuide')}
-                      </Button>
-                      <Button variant="ghost" icon="Printer" href={lessonPrintPath(lesson.id)} aria-label={t('pages.guides.printLabel', { number: lesson.number, title: lesson.titleText })}>
                         {t('pages.guides.print')}
                       </Button>
                     </span>
                   </li>
                 ))}
               </ul>
-              {section.checkQuestions !== null ? (
+              {!printOnly && section.checkQuestions !== null ? (
                 <div className="tw-edu-check tw-guides-check">
                   <span className="tw-edu-check-icon">
                     <Icon name="ClipboardCheck" size={22} />

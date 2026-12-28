@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-06",
+  "oldId": null,
+  "number": 6,
+  "section": "plates-and-hazards",
+  "title": "Inside a moving Earth",
+  "essentialQuestion": "How can solid rock change position over time?",
+  "learningGoal": "Distinguish the layers of Earth and use a rate to describe plate movement.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can solid rock change position over time?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Year 0",
+            "details": [
+              "Two markers are set on separate plates."
+            ]
+          },
+          {
+            "caption": "Year 5",
+            "details": [
+              "The gap has grown by 15 centimetres."
+            ]
+          },
+          {
+            "caption": "Year 10",
+            "details": [
+              "The gap has grown by 30 centimetres."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Two ways to cut a globe",
+        "text": "A slice through Earth would show a very thin outer skin of rock called the crust. The land beneath a village in Java and the floor of the Indian Ocean both have crust. The crust beneath an ocean basin is generally thinner than the crust beneath a continent. Below the crust is a thick layer of mostly solid rock called the mantle. Farther in lies a metal core, with a liquid outer part around a solid centre. This division into crust, mantle and core tells us about the materials inside Earth. To understand how the surface moves, geographers also need to know how those materials behave.",
+        "simpler": "Earth has a thin skin of rock. We call it the crust. There is crust under land and under the sea. It is usually thinner under the ocean. Beneath the crust lies a thick layer called the mantle. Most of its rock is solid. Deep inside Earth is a metal core. The outside of the core is liquid. Its centre is solid."
+      },
+      {
+        "heading": "Small steps across a long time",
+        "text": "The crust and the stiff top of the mantle move together. They form a shell broken into pieces. Each piece is a tectonic plate. One plate can carry both land and ocean floor. The hotter rock just below this shell can slowly change shape under pressure, even where it stays solid. Scientists use measurements from satellites to track positions on different plates. Suppose two markers move apart by three centimetres each year. After ten years the distance between them has grown by thirty centimetres. Over a million years at that same rate, the change would reach thirty kilometres. A ruler can show the yearly change, but we would need a map to show the longer journey. Real rates can change over time.",
+        "simpler": "The crust moves with the stiff top of the mantle. Together they make a shell. A large piece of this shell is a tectonic plate. Hot rock deeper down can slowly bend and flow. It can stay solid as it moves. We can track two marks on different plates. Say the marks move apart by three centimetres each year. In ten years they move apart by thirty centimetres. Many small changes add up over time."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "crust",
+        "definition": "The thin outer layer of rock on Earth.",
+        "example": "There is crust below the sea."
+      },
+      {
+        "word": "mantle",
+        "definition": "The thick rocky layer between the crust and the core.",
+        "example": "The uppermost mantle moves with the crust."
+      },
+      {
+        "word": "core",
+        "definition": "The metal centre of Earth.",
+        "example": "The outer core is liquid."
+      },
+      {
+        "word": "tectonic plate",
+        "definition": "A moving piece of Earth's stiff outer shell.",
+        "example": "A tectonic plate may carry a continent."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Which layers move together in a plate? Use both observations to explain how small annual changes add up.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A plate includes the crust and the stiff top of the mantle. The gap has grown by 15 centimetres after five years and 30 after ten. Both periods fit a rate of three centimetres per year. This does not tell us whether that rate will continue. A third measurement would help us check whether the plates are still moving apart at the same pace."
+  },
+  "speak": {
+    "partnerTask": "Explain how you would use two marks to check whether plates were moving apart. Take turns explaining the evidence.",
+    "independentTask": "Explain how you would use two marks to check whether plates were moving apart. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could a ten-year record tell you that a single measurement could not?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 6."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A cut through Earth shows a thin outer rim, a thick band of rock and a metal centre in two parts.",
+    "src": "visuals/WG-21-A.svg",
+    "credit": null,
+    "alt": "A cut through Earth shows a thin outer rim, a thick band of rock and a metal centre in two parts.",
+    "caption": "A is the crust, B the mantle, C the liquid outer core and D the solid inner core. The crust is enlarged for clarity."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Two markers on separate plates move apart. A bracket spans the crust and the top part of the mantle.",
+    "src": "visuals/WG-21-B.svg",
+    "credit": null,
+    "alt": "Two markers on separate plates move apart. A bracket spans the crust and the top part of the mantle.",
+    "caption": "The bracket marks one plate. The slowly bending rock underneath is mostly solid."
+  },
+  "sources": [
+    {
+      "label": "USGS · Plate tectonics in a nutshell",
+      "url": "https://volcanoes.usgs.gov/about/edu/dynamicplanet/nutshell.php"
+    },
+    {
+      "label": "USGS · Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Keep the outer core separate from the mantle. Students can multiply an annual rate by ten before trying a longer interval."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

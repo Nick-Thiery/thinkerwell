@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-11",
+  "oldId": null,
+  "number": 11,
+  "section": "rivers-and-coasts",
+  "title": "How a rock becomes river sediment",
+  "essentialQuestion": "What evidence distinguishes weathering from erosion?",
+  "learningGoal": "Use changes in the size, composition and position of rock to identify two processes.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "What evidence distinguishes weathering from erosion?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "A root grows in a crack."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "A loose chip lies beside the crack."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Flowing water carries the marked chip downstream."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Changes in place",
+        "text": "A crack opens across a limestone ledge above a stream. Over several years a small tree takes root there. As its roots grow thicker, they press against the sides of the crack. A chip breaks free and stays on the ledge. The limestone has broken into smaller pieces without changing what it is made of. This is physical weathering. Rock can also change through chemical weathering. Rainwater picks up carbon dioxide from the air and soil, forming a weak acid. As water seeps into limestone it can dissolve some of the minerals. Tiny openings can widen into underground passages over a very long time.",
+        "simpler": "A small tree grows in a crack in limestone. Its roots grow thicker. They push against the rock. A chip breaks off. It is still limestone. This is physical weathering. Water can change rock in another way. Rainwater takes in a gas from air and soil. It becomes a weak acid. It can dissolve some of the rock. This is chemical weathering."
+      },
+      {
+        "heading": "A change of position",
+        "text": "After heavy rain, water runs across the ledge. It washes the loose chip into the channel below. This removal of material is erosion. The stream may carry the chip along with other pieces of rock and sand. These loose particles are called sediment. A student who finds the chip downstream can describe its new position. To show where it came from, the student needs evidence linking it to the ledge. In a classroom model, a painted mark on one small stone makes it possible to follow that stone as water moves it. In a real stream many stones can look alike.",
+        "simpler": "Rain washes the loose chip off the ledge. This removal is erosion. The stream carries the chip with sand and other loose bits of rock. These pieces are called sediment. A student sees a chip downstream. Where did it come from? Many stones look alike. In a model the student can mark one stone. The mark helps show whether that stone moves when water flows over it."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "limestone",
+        "definition": "A rock made mainly of a mineral called calcite.",
+        "example": "Water can make holes in limestone."
+      },
+      {
+        "word": "weathering",
+        "definition": "The breakdown or chemical change of rock in place.",
+        "example": "A widening crack can show weathering."
+      },
+      {
+        "word": "erosion",
+        "definition": "The wearing away and removal of material by moving water, ice or wind.",
+        "example": "Water caused erosion on the bank."
+      },
+      {
+        "word": "sediment",
+        "definition": "Loose particles such as sand or bits of rock.",
+        "example": "The stream carried sediment."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain what changes from A to B and from B to C. Which change shows erosion?",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The root pushes the rock apart. At B the new chip stays on the ledge, showing physical weathering. By C water has removed the chip and carried it away. That movement shows erosion. I would look for a matching gap in the rock and follow the marked chip to check that the same piece moved."
+  },
+  "speak": {
+    "partnerTask": "Explain how a painted dot on a stone helps test whether water has moved it. Take turns explaining the evidence.",
+    "independentTask": "Explain how a painted dot on a stone helps test whether water has moved it. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "How might two stones with similar shapes lead to a mistaken conclusion?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 11."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A root fills a small crack at A. At B a thicker root pushes a chip away from the ledge.",
+    "src": "visuals/WG-25-A.svg",
+    "credit": null,
+    "alt": "A root fills a small crack at A. At B a thicker root pushes a chip away from the ledge.",
+    "caption": "The chip has broken off but still rests beside the tree."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A dot marks a stone on the bank. An arrow follows it into the stream and farther downstream.",
+    "src": "visuals/WG-25-B.svg",
+    "credit": null,
+    "alt": "A dot marks a stone on the bank. An arrow follows it into the stream and farther downstream.",
+    "caption": "The mark helps track the same piece of rock through stage C."
+  },
+  "sources": [
+    {
+      "label": "National Park Service · Weathering",
+      "url": "https://www.nps.gov/subjects/erosion/weathering.htm"
+    },
+    {
+      "label": "USGS · Dissolution and sinkholes",
+      "url": "https://www.usgs.gov/media/images/dissolution-sinkholes-form-subsurface-rock-dissolves-water"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Separate the two processes even where they take place close together. Dissolved minerals travel in water but are distinct from suspended particles."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

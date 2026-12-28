@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-50",
+  "oldId": null,
+  "number": 50,
+  "section": "development-and-inequality",
+  "title": "Choosing a public investment",
+  "essentialQuestion": "Should a district improve a busy road or connect an isolated village?",
+  "learningGoal": "Use reach, cost and seasonal access to defend a spending decision.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Should a district improve a busy road or connect an isolated village?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Budget",
+            "details": [
+              "60 units, enough to build one project."
+            ]
+          },
+          {
+            "caption": "Plan A",
+            "details": [
+              "600 residents could save ten minutes per trip."
+            ]
+          },
+          {
+            "caption": "Plan B",
+            "details": [
+              "150 residents could keep a road link for 30 extra days a year."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What does a road change?",
+        "text": "A journey to school can look short on a map until rain covers a river crossing. In the Brazilian state of Tocantins, a road project included bridges and channels that let water pass under roads. Researchers studied whether better access also changed daily life for rural households. A bridge is easy to count. The effect on school attendance takes more work to measure. Families may gain a reliable route but still face high fares. A change in school fees could also affect attendance during the same period. Comparing similar places with and without a new crossing can help separate these effects. For instance, a rise in attendance across both places might point to a change that reached families on both sides of the river.",
+        "simpler": "A river can cover a road when it rains. In Tocantins in Brazil a project built bridges and paths for water under roads. Researchers asked how better roads changed people's lives. A bridge can improve access to school. Some may still find the fare too high. School fees might change too. Researchers can compare similar places where one got a bridge and the other did not."
+      },
+      {
+        "heading": "Two proposals for one budget",
+        "text": "Imagine a district in Southeast Asia with 60 budget units for one investment. Plan A would repair a road for 600 residents, each saving about ten minutes on a typical trip. Plan B would build a bridge for 150 residents who lose their road link for about 30 days each year. Each project costs 60 units to build. Plan A reaches four times as many people. Plan B removes a barrier when the smaller village has no other road. Before deciding, the council could ask who uses each route, how often they travel and what maintenance would cost. The best choice depends on which need the council gives priority.",
+        "simpler": "Imagine a district has a budget for one investment. A road repair would save 600 people about ten minutes per trip. A bridge could help 150 people keep their road link for 30 days each year when water cuts it off. Both plans cost the same to build. One helps more people. The other keeps a village connected. The council needs to plan for maintenance too. Repairs cost money. They could ask local builders for estimates."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "access",
+        "definition": "The ability to reach a place or service.",
+        "example": "A bridge can improve access to school."
+      },
+      {
+        "word": "budget",
+        "definition": "A plan for the money available to spend.",
+        "example": "The budget covers one project."
+      },
+      {
+        "word": "investment",
+        "definition": "Spending now to gain benefits over time.",
+        "example": "A road repair can be a public investment."
+      },
+      {
+        "word": "maintenance",
+        "definition": "Work that keeps something in good condition.",
+        "example": "The bridge needs regular maintenance."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Which plan should receive the money? Defend your choice with two figures, acknowledge the other plan's strength and give one result to check later.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would choose B because 150 people lose their only road for about 30 days each year. A helps four times as many people but saves time on a road already open. I would record how many days the village still loses access after construction. I would compare that record with a similar village where the road had stayed the same."
+  },
+  "speak": {
+    "partnerTask": "Explain how school attendance could change even if a road stayed exactly the same. Take turns explaining the evidence.",
+    "independentTask": "Explain how school attendance could change even if a road stayed exactly the same. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which extra cost could make your preferred plan harder to maintain?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 50."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A road links a large settlement to a school. A small settlement lies beyond a river. A marks the road repair and B the new crossing.",
+    "src": "visuals/WG-54-A.svg",
+    "credit": null,
+    "alt": "A road links a large settlement to a school. A small settlement lies beyond a river. A marks the road repair and B the new crossing.",
+    "caption": "The two proposed investments serve different routes in this imaginary district."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Six symbols represent 600 residents for A. One and a half represent 150 for B. Each full symbol stands for 100 people.",
+    "src": "visuals/WG-54-B.svg",
+    "credit": null,
+    "alt": "Six symbols represent 600 residents for A. One and a half represent 150 for B. Each full symbol stands for 100 people.",
+    "caption": "The symbols compare the number of people reached. They cannot tell us how much each person gains."
+  },
+  "sources": [
+    {
+      "label": "World Bank · Evaluating roads in Tocantins",
+      "url": "https://blogs.worldbank.org/en/transport/do-better-roads-really-improve-lives"
+    },
+    {
+      "label": "World Bank · Rural connections in Assam",
+      "url": "https://www.worldbank.org/en/news/press-release/2024/03/01/new-world-bank-program-to-strengthen-connectivity-for-1-8-million-people-in-rural-areas-of-india-s-assam-state"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Separate the documented Brazilian project from the fictional council. Accept either priority and look for a measurable outcome."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}
