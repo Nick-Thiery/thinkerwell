@@ -1,13 +1,13 @@
 import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin';
-import { useMemo, type ReactNode } from 'react';
+import { type ReactNode } from 'react';
 import { Link } from 'react-router';
-import words from 'virtual:thinkerwell/messages/aboutPage';
 import { creditsPath } from '../app/lessonUrls';
 import { useFullPageTitle } from '../app/usePageTitle';
 import { Icon, Mascot, STAGE_ICON } from '../components/ds';
 import { commonStages, type StageId } from '../content/stages';
 import { useCatalog } from '../content/useCatalog';
-import { useI18n, withWords } from '../i18n';
+import { useI18n } from '../i18n';
+import { useAboutWords } from './about/words';
 import type { I18nContextValue } from '../i18n/I18nProvider';
 import './AboutPage.css';
 import { PartnerOrganisations } from './about/PartnerOrganisations';
@@ -160,6 +160,7 @@ const TEAM = [
   { id: 'justin', photo: 'founder-justin-park.jpg', linkedin: 'https://www.linkedin.com/in/justin-park-a567b03a5/' },
   { id: 'nick', photo: 'nick-thiery.jpg', linkedin: 'https://www.linkedin.com/in/nicholasthiery/' },
   { id: 'thomas', photo: 'thomas-uhlmann.webp', linkedin: 'https://www.linkedin.com/in/thomas-uhlmann-47abb7415/' },
+  { id: 'nirvan', photo: 'nirvan-anand.webp', linkedin: 'https://www.linkedin.com/in/nirvan-anand-597133407/' },
 ] as const;
 
 /**
@@ -186,11 +187,11 @@ function LinkedInLogo() {
 
 /** "LinkedIn", under a team member's name; opens their profile in a new tab. */
 function LinkedInLink({ href, name }: { href: string; name: string }) {
-  const { t } = useI18n();
+  const { t } = useAboutWords();
   return (
-    <a href={href} target="_blank" rel="noreferrer" className="tw-about-linkedin" aria-label={t('pages.about.linkedinLabel', { name })}>
+    <a href={href} target="_blank" rel="noreferrer" className="tw-about-linkedin" aria-label={t('aboutPage.linkedinLabel', { name })}>
       <LinkedInLogo />
-      <span translate="no">{t('pages.about.linkedin')}</span>
+      <span translate="no">{t('aboutPage.linkedin')}</span>
     </a>
   );
 }
@@ -219,9 +220,7 @@ function LinkedInLink({ href, name }: { href: string; name: string }) {
  * sources, the videos, the fonts, the pictures and the software in full.
  */
 export function AboutPage() {
-  // "How our lessons work" and the video's heading load with this page, not with the app (src/i18n/lazyGroups.ts).
-  const parent = useI18n();
-  const { t } = useMemo(() => withWords(parent, words), [parent]);
+  const { t } = useAboutWords();
   useFullPageTitle(t('seo.about.title'));
 
   return (
@@ -230,9 +229,9 @@ export function AboutPage() {
         <Mascot src={MASCOT_SRC} size={150} alt={t('app.mascotAlt')} />
         <div className="tw-about-hero-text">
           <h1 className="h1" tabIndex={-1}>
-            {t('pages.about.title')}
+            {t('aboutPage.title')}
           </h1>
-          <p className="body-lg">{t('pages.about.tagline')}</p>
+          <p className="body-lg">{t('aboutPage.tagline')}</p>
         </div>
       </header>
 
@@ -243,9 +242,9 @@ export function AboutPage() {
       <div className="tw-about-cards">
         <section aria-labelledby="about-mission" className="tw-about-card tw-about-mission">
           <h2 id="about-mission" className="h2">
-            {t('pages.about.missionTitle')}
+            {t('aboutPage.missionTitle')}
           </h2>
-          <p className="body-lg">{t('pages.about.missionBody')}</p>
+          <p className="body-lg">{t('aboutPage.missionBody')}</p>
         </section>
         <LessonSteps t={t} />
         <section aria-labelledby="about-video" className="tw-about-card tw-about-video">
@@ -256,46 +255,42 @@ export function AboutPage() {
         </section>
         <section aria-labelledby="about-goals" className="tw-about-card tw-about-goals">
           <h2 id="about-goals" className="h2">
-            {t('pages.about.goalsTitle')}
+            {t('aboutPage.goalsTitle')}
           </h2>
           <div className="tw-about-goal-list">
             {GOALS.map((goal) => (
               <div className="tw-about-goal" key={goal.src}>
-                <img src={goal.src} alt={t(`pages.about.${goal.altKey}`)} width={72} height={72} />
+                <img src={goal.src} alt={t(`aboutPage.${goal.altKey}`)} width={72} height={72} />
                 <div>
-                  <strong>{t(`pages.about.${goal.titleKey}`)}</strong>
-                  <span>{t(`pages.about.${goal.bodyKey}`)}</span>
+                  <strong>{t(`aboutPage.${goal.titleKey}`)}</strong>
+                  <span>{t(`aboutPage.${goal.bodyKey}`)}</span>
                 </div>
               </div>
             ))}
           </div>
-          <p className="small tw-about-status">{t('pages.about.goalsNote')}</p>
+          <p className="small tw-about-status">{t('aboutPage.goalsNote')}</p>
         </section>
       </div>
 
       <section aria-labelledby="about-team" className="tw-about-team">
         <h2 id="about-team" className="h2">
-          {t('pages.about.teamTitle')}
+          {t('aboutPage.teamTitle')}
         </h2>
         <div className="tw-about-team-grid">
           {TEAM.map(({ id, photo, linkedin }) => {
-            const name = t(`pages.about.${id}Name`);
+            const name = t(`aboutPage.${id}Name`);
             const headingId = `about-${id}`;
             return (
               <article key={id} aria-labelledby={headingId} className="tw-about-person">
-                <img
-                  src={`/images/${photo}`}
-                  alt={t(`pages.about.${id}Alt`)}
-                  className="tw-about-photo"
-                  width={104}
-                  height={104}
-                />
-                <span className="eyebrow">{t(`pages.about.${id}Role`)}</span>
+                <span className="tw-about-photo">
+                  <img src={`/images/${photo}`} alt={t(`aboutPage.${id}Alt`)} width={104} height={104} />
+                </span>
+                <span className="eyebrow">{t(`aboutPage.${id}Role`)}</span>
                 <h3 id={headingId} className="h2">
                   {name}
                 </h3>
                 <LinkedInLink href={linkedin} name={name} />
-                <p>{t(`pages.about.${id}Bio`)}</p>
+                <p>{t(`aboutPage.${id}Bio`)}</p>
               </article>
             );
           })}
@@ -306,12 +301,12 @@ export function AboutPage() {
 
       <section aria-labelledby="about-credits" className="tw-about-card tw-about-credits">
         <h2 id="about-credits" className="h2">
-          {t('pages.about.creditsLinkTitle')}
+          {t('aboutPage.creditsLinkTitle')}
         </h2>
-        <p>{t('pages.about.creditsLinkBody')}</p>
+        <p>{t('aboutPage.creditsLinkBody')}</p>
         <p>
           <Link to={creditsPath()} className="tw-about-credits-link">
-            {t('pages.about.creditsLinkCta')}
+            {t('aboutPage.creditsLinkCta')}
             <Icon name="ArrowRight" size={20} />
           </Link>
         </p>

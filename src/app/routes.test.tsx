@@ -58,7 +58,7 @@ describe('top-level routes', () => {
     ['/course', t('pages.course.title'), t('seo.course.title')],
     ['/journal', t('pages.journal.title'), `${t('pages.journal.title')} | Thinkerwell`],
     ['/educators', t('pages.educators.title'), t('seo.educators.title')],
-    ['/about', t('pages.about.title'), t('seo.about.title')],
+    ['/about', t('aboutPage.title'), t('seo.about.title')],
   ];
 
   // Home and the course map read IndexedDB before they have anything to
@@ -379,7 +379,7 @@ describe('focus after navigation', () => {
     const user = userEvent.setup();
     const router = await renderAt('/');
     await user.click(screen.getByRole('link', { name: t('nav.about') }));
-    await waitFor(() => expect(heading()).toHaveTextContent(t('pages.about.title')));
+    await waitFor(() => expect(heading()).toHaveTextContent(t('aboutPage.title')));
     (document.activeElement as HTMLElement | null)?.blur();
 
     await act(() => router.navigate(-1));

@@ -3310,139 +3310,156 @@
     "source": "The work couldn't be loaded, so nothing changed on this device. Try again.",
     "back": "Loading the work didn't succeed, so nothing changed on this device. Try again."
   },
-  "pages.about.title": {
+  "aboutPage.title": {
     "source": "About Thinkerwell",
     "back": "About Thinkerwell"
   },
-  "pages.about.tagline": {
+  "aboutPage.tagline": {
     "source": "Free social studies learning for youth across Southeast Asia, especially those facing barriers to education.",
     "back": "Free social studies learning for youth across Southeast Asia, especially those who face barriers in accessing education"
   },
-  "pages.about.missionTitle": {
+  "aboutPage.missionTitle": {
     "source": "Our mission",
     "back": "Our mission"
   },
-  "pages.about.missionBody": {
+  "aboutPage.missionBody": {
     "source": "Thinkerwell began with a love of social studies and a question: how can more youth have the chance to explore the world they live in? We built a free digital platform to make digital learning tools and social studies education accessible to youth facing barriers to education. Our goal is to help learners ask questions, grow their critical thinking skills, explore diverse perspectives, and share their own ideas.",
     "back": "Thinkerwell started from a love of social studies and one question: how can more youth get the chance to explore the world they live in? We built a free digital platform so that youth facing barriers in accessing education can access digital learning tools and social studies education. Our goal is to help learners ask questions, develop critical thinking skills, explore diverse perspectives and share their own ideas.",
     "flag": true,
     "note": "The team's approved mission statement: translated closely, every part kept. \"critical thinking skills\" as ทักษะการคิดอย่างมีวิจารณญาณ. A native speaker should check it is close and natural."
   },
-  "pages.about.goalsTitle": {
+  "aboutPage.goalsTitle": {
     "source": "How Thinkerwell connects to the UN goals",
     "back": "How Thinkerwell connects to the United Nations goals"
   },
-  "pages.about.goal4Title": {
+  "aboutPage.goal4Title": {
     "source": "Goal 4: Quality Education",
     "back": "Goal 4: Quality education",
     "flag": true,
     "note": "UN SDG names: 4 การศึกษาที่มีคุณภาพ, 10 ลดความเหลื่อมล้ำ, 16 สันติภาพ ความยุติธรรม และสถาบันที่เข้มแข็ง, 17 ความร่วมมือเพื่อการพัฒนาที่ยั่งยืน (also the *Alt strings and credits.goals*). Check against UN Thailand's official Thai names."
   },
-  "pages.about.goal4Body": {
+  "aboutPage.goal4Body": {
     "source": "Free learning materials",
     "back": "Free learning materials"
   },
-  "pages.about.goal4Alt": {
+  "aboutPage.goal4Alt": {
     "source": "Sustainable Development Goal 4: Quality Education",
     "back": "Sustainable Development Goal 4: Quality education"
   },
-  "pages.about.goal10Title": {
+  "aboutPage.goal10Title": {
     "source": "Goal 10: Reduced Inequalities",
     "back": "Goal 10: Reduce inequality"
   },
-  "pages.about.goal10Body": {
+  "aboutPage.goal10Body": {
     "source": "Designed for learners facing barriers to education",
     "back": "Designed for learners who face barriers in accessing education"
   },
-  "pages.about.goal10Alt": {
+  "aboutPage.goal10Alt": {
     "source": "Sustainable Development Goal 10: Reduced Inequalities",
     "back": "Sustainable Development Goal 10: Reduce inequality"
   },
-  "pages.about.goal16Title": {
+  "aboutPage.goal16Title": {
     "source": "Goal 16: Peace, Justice and Strong Institutions",
     "back": "Goal 16: Peace, justice and strong institutions"
   },
-  "pages.about.goal16Body": {
+  "aboutPage.goal16Body": {
     "source": "Civic and media literacy",
     "back": "Civic and media literacy"
   },
-  "pages.about.goal16Alt": {
+  "aboutPage.goal16Alt": {
     "source": "Sustainable Development Goal 16: Peace, Justice and Strong Institutions",
     "back": "Sustainable Development Goal 16: Peace, justice and strong institutions"
   },
-  "pages.about.goal17Title": {
+  "aboutPage.goal17Title": {
     "source": "Goal 17: Partnerships for the Goals",
     "back": "Goal 17: Partnerships for sustainable development"
   },
-  "pages.about.goal17Body": {
+  "aboutPage.goal17Body": {
     "source": "Looking for educators and community groups to work with",
     "back": "Looking for educators and community groups to work with"
   },
-  "pages.about.goal17Alt": {
+  "aboutPage.goal17Alt": {
     "source": "Sustainable Development Goal 17: Partnerships for the Goals",
     "back": "Sustainable Development Goal 17: Partnerships for sustainable development"
   },
-  "pages.about.goalsNote": {
+  "aboutPage.goalsNote": {
     "source": "The goal icons are from the United Nations. Thinkerwell is not endorsed by the United Nations.",
     "back": "The goal icons come from the United Nations. The United Nations does not endorse or support Thinkerwell.",
     "flag": true,
     "note": "\"not endorsed by the UN\" as สหประชาชาติไม่ได้รับรองหรือสนับสนุน Thinkerwell. The meaning must stay exact (no endorsement). Same in credits.goalsBody."
   },
-  "pages.about.teamTitle": {
+  "aboutPage.teamTitle": {
     "source": "Who makes Thinkerwell",
     "back": "Who makes Thinkerwell"
   },
-  "pages.about.justinRole": {
+  "aboutPage.justinRole": {
     "source": "Founder and director",
     "back": "Founder and director"
   },
-  "pages.about.justinName": {
+  "aboutPage.justinName": {
     "source": "Justin Park",
     "back": "Justin Park"
   },
-  "pages.about.justinBio": {
-    "source": "Justin is a student in Singapore and Thinkerwell's founder and director. His interest in history and social studies led him to start a free course for youth who face barriers to education.",
-    "back": "Justin is a student in Singapore and Thinkerwell's founder and director. His interest in history and social studies led him to start building a free course for youth who face barriers in accessing education."
+  "aboutPage.justinBio": {
+    "source": "Justin is a student in Singapore and Thinkerwell's founder and director. His interest in sociology and the broader humanities led him to start a free social studies course for youth facing barriers to education. He also holds leadership roles in several social studies clubs and academic societies at his school.",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
   },
-  "pages.about.justinAlt": {
+  "aboutPage.nirvanRole": {
+    "source": "Deputy chief technology officer (Deputy CTO)",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
+  },
+  "aboutPage.nirvanName": {
+    "source": "Nirvan Anand"
+  },
+  "aboutPage.nirvanBio": {
+    "source": "Nirvan, a student in Singapore and Thinkerwell's youngest team member, works with Nick on AI for education and social good. He developed an AI-assisted coding curriculum for underserved youth in Singapore and has served as an officer with Code for All.",
+    "flag": true,
+    "note": "About team profile, 28 December 2026. AI translation awaiting review."
+  },
+  "aboutPage.nirvanAlt": {
+    "source": "Nirvan Anand"
+  },
+  "aboutPage.justinAlt": {
     "source": "Justin Park",
     "back": "Justin Park"
   },
-  "pages.about.nickRole": {
+  "aboutPage.nickRole": {
     "source": "Chief technology officer (CTO)",
     "back": "Chief technology officer (CTO)",
     "flag": true,
     "note": "Chief technology officer as ประธานเจ้าหน้าที่ฝ่ายเทคโนโลยี (CTO). Check it is the usual Thai title and not too grand for a student team."
   },
-  "pages.about.nickName": {
+  "aboutPage.nickName": {
     "source": "Nick Thiery",
     "back": "Nick Thiery"
   },
-  "pages.about.nickBio": {
+  "aboutPage.nickBio": {
     "source": "Nick is a student in Singapore and Thinkerwell's chief technology officer. He builds the website and works on tools that help more people learn in their own language.",
     "back": "Nick is a student in Singapore and Thinkerwell's chief technology officer. He builds the website and develops tools that help more people learn in their own language."
   },
-  "pages.about.nickAlt": {
+  "aboutPage.nickAlt": {
     "source": "Nick Thiery",
     "back": "Nick Thiery"
   },
-  "pages.about.linkedin": {
+  "aboutPage.linkedin": {
     "source": "LinkedIn",
     "back": "LinkedIn"
   },
-  "pages.about.linkedinLabel": {
+  "aboutPage.linkedinLabel": {
     "source": "{name} on LinkedIn (opens in a new tab)",
     "back": "{name} on LinkedIn (opens in a new tab)"
   },
-  "pages.about.creditsLinkTitle": {
+  "aboutPage.creditsLinkTitle": {
     "source": "Credits and sources",
     "back": "Credits and sources"
   },
-  "pages.about.creditsLinkBody": {
+  "aboutPage.creditsLinkBody": {
     "source": "The sources behind every lesson, and the videos, fonts, pictures and software Thinkerwell uses.",
     "back": "The sources behind every lesson, including the videos, fonts, pictures and software Thinkerwell uses"
   },
-  "pages.about.creditsLinkCta": {
+  "aboutPage.creditsLinkCta": {
     "source": "See the credits",
     "back": "See the credits"
   },

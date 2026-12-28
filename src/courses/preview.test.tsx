@@ -105,7 +105,8 @@ describe('the courses every device shows', () => {
 
   it('shows World Geography as a focused course, with its learning-path note and its twelve section checks', async () => {
     renderAt('/course/world-geography');
-    await screen.findByRole('heading', { level: 1, name: 'World Geography: People and Places' });
+    // The first visit to a lazy course compiles its readings and translations in Vitest: 60 lessons take longer.
+    await screen.findByRole('heading', { level: 1, name: 'World Geography: People and Places' }, { timeout: 12_000 });
     expect(screen.getByText('Focused course')).toBeInTheDocument();
     expect(screen.queryByText('Start here')).not.toBeInTheDocument();
     expect(screen.getByText(/^This focused course develops geographical ideas introduced in Exploring Our World/)).toBeInTheDocument();

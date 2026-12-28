@@ -5,7 +5,7 @@
  * once it has agreed to be named with its logo.
  *
  * The words (name, location, description, logo's alt text) are in en.json
- * under `pages.about.partners.<key>`; the badge and the date line are
+ * under `aboutPage.partners.<key>`; the badge and the date line are
  * optional. Keep `startsOn` as the planned start until sessions begin, then
  * change the wording to what is true (never "working together since" before
  * it is).
@@ -13,13 +13,13 @@
  * Logos are the organisation's own files, kept whole in
  * docs/design-system/assets/ and made small by scripts/optimise_images.py.
  */
-/** Each partner's words in en.json (pages.about.partners.<key>); add a key with its words. */
+/** Each partner's words in en.json (aboutPage.partners.<key>); add a key with its words. */
 export type PartnerKey = 'ftd';
 
 export type PartnerRelationship = 'pilot';
 
 export type Partner = {
-  /** Its words: pages.about.partners.<key>.name, .location, .description, .logoAlt. */
+  /** Its words: aboutPage.partners.<key>.name, .location, .description, .logoAlt. */
   key: PartnerKey;
   logo: { src: string; width: number; height: number };
   website: string;
