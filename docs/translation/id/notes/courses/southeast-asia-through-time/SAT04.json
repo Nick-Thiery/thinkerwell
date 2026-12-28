@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "How can trade turn into forced control?",
-    "back": "How can trade change into control by force?",
-    "flag": true,
-    "note": "\"Forced control\" → \"penguasaan secara paksa\". Sensitive lesson: a native reviewer and the partner organisation should read all of it first."
+    "source": "The Dutch monopoly in the Banda Islands",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "How did a company's wish to control the nutmeg trade change life on the Banda Islands, and whose voices are missing from its records?",
@@ -38,6 +36,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "In 1621 the Dutch East India Company used force to secure control of the nutmeg trade. Its own paintings offer one view of the islands.",
     "flag": true
   },
   "evidence.question": {
@@ -259,6 +261,14 @@
     "back": "monopoly",
     "flag": true
   },
+  "read.glossary.2.forms": {
+    "source": [
+      "monopolies"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
+  },
   "read.glossary.2.definition": {
     "source": "When one group controls selling or buying, and shuts others out.",
     "back": "When one group controls selling or buying, and pushes other parties out.",
@@ -274,6 +284,14 @@
     "back": "point of view",
     "flag": true,
     "note": "\"Perspective\" → \"sudut pandang\", as in Lesson 3. No \"forms\": the word itself appears in both texts."
+  },
+  "read.glossary.3.forms": {
+    "source": [
+      "perspectives"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   },
   "read.glossary.3.definition": {
     "source": "How the maker of a source sees and shows events.",
@@ -366,8 +384,7 @@
     "flag": true
   },
   "write.prompt": {
-    "source": "Explain how trade on Banda changed when the VOC wanted a monopoly. Then say what the painting shows and what it cannot tell us.",
-    "back": "Explain how trade on Banda changed when the VOC wanted a monopoly. Then say what the painting shows and what it cannot tell us.",
+    "source": "Whose interests stand out in the painting of Banda? Explain how the monopoly changed trade and identify a voice you would add.",
     "flag": true
   },
   "write.sentenceStarters.0": {
@@ -456,8 +473,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 4. You explained how a monopoly turned trade into forced control, and whose voices a company source leaves out.",
-    "back": "You have finished Lesson 4. You explained how a monopoly changed trade into control by force, and whose voices are not in a source owned by a company.",
+    "source": "You finished Lesson 24.",
     "flag": true
   },
   "visual.alt": {
@@ -528,21 +544,5 @@
     "source": "Source caveats: the Dutch National Archives says its collection holds no sources with Bandanese voices, so every archive source on Banda tells the story from a colonial view. Its page shows Coen's 6 May 1621 report on the decision to starve out Banda Besar; the lesson describes it only in general terms and never quotes it. The Rijksmuseum says the painting was commissioned by the VOC's Amsterdam chamber from the Vingboons workshop before 30 April 1663, probably for the directors' meeting room, and was based on company maps: Neira never had five nutmeg gardens, and the hills behind are imagined. Before the VOC, the Westfries Museum says Dutch traders at first paid port fees and bought spice like other visitors, which helps show the change from trade to force.",
     "back": "Note about sources: the Dutch National Archives says its collection contains no sources with Bandanese voices, so every archive source about Banda tells the story from a colonial point of view. Its page shows Coen's report of 6 May 1621 about the decision to starve Banda Besar until it surrendered; this lesson describes it only in general terms and never quotes it. The Rijksmuseum says the painting was commissioned by the VOC's Amsterdam office from the Vingboons workshop before 30 April 1663, probably for the directors' meeting room, and was made from company maps: Neira never had five nutmeg gardens, and the hills behind it were only imagined. Before the VOC, the Westfries Museum says Dutch traders at first paid port fees and bought spice like other visitors, and this helps show the change from trade to violence.",
     "flag": true
-  },
-  "read.glossary.2.forms": {
-    "source": [
-      "monopolies"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
-  },
-  "read.glossary.3.forms": {
-    "source": [
-      "perspectives"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   }
 }

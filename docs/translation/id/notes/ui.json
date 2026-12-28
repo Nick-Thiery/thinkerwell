@@ -5990,14 +5990,12 @@
     "note": "Southeast Asia Through Time preview (November 2026): drafted by AI, not yet reviewed by a native speaker. The course name stays in English while its lessons are English."
   },
   "southeastAsia.switch.onBody": {
-    "source": "This device now shows Southeast Asia Through Time, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
-    "flag": true,
-    "note": "Southeast Asia Through Time preview (November 2026): drafted by AI, not yet reviewed by a native speaker. The course name stays in English while its lessons are English."
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
   },
   "southeastAsia.switch.reviewNote": {
-    "source": "It hasn’t been reviewed yet. A historian still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet.",
-    "flag": true,
-    "note": "Southeast Asia Through Time preview (November 2026): drafted by AI, not yet reviewed by a native speaker. The course name stays in English while its lessons are English."
+    "source": "Each lesson includes sources you can explore.",
+    "flag": true
   },
   "pilotDay.endReview": {
     "source": "When a session doesn't end with a section check, ask aloud: the big question, one piece of evidence, what they still want to find out. Then fill in the session record ({educators}, then {feedback}).",
@@ -7066,5 +7064,13 @@
   "pages.guides.worksheetsIntro": {
     "source": "Choose a language at the top of the page. Open a course and a section, then choose Print beside a lesson. You can print it or save it as a PDF.",
     "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
+  },
+  "pages.home.dashboard.courseDescriptions.southeastAsia": {
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
+  },
+  "southeastAsia.pathNote": {
+    "source": "Start with the rivers and seas of Southeast Asia or choose an era. Each section ends with ten questions on the five lessons you have studied.",
+    "flag": true
   }
 }

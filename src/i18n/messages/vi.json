@@ -336,7 +336,7 @@
         "courseDescriptions": {
           "ourWorld": "Khám phá nền tảng của lịch sử, địa lí, văn hóa và đời sống công dân qua những bài học dễ tiếp cận.",
           "digitalWorld": "Tìm hiểu AI đến từ đâu, ai tạo ra nó, nó thay đổi cuộc sống hằng ngày ra sao và ai quyết định cách dùng nó.",
-          "southeastAsia": "Tìm hiểu quá khứ của Đông Nam Á qua những đồ vật, bản đồ, bức ảnh và lá thư có thật.",
+          "southeastAsia": "Tìm hiểu lịch sử Đông Nam Á từ các khu định cư đầu tiên đến thế kỉ XXI.",
           "artArchitecture": "Khám phá cách các cộng đồng thể hiện niềm tin, bản sắc và quyền lực qua nghệ thuật và công trình.",
           "worldGeography": "Hiểu sâu hơn cách các nơi vận hành qua sông ngòi, khí hậu, thành phố, tài nguyên và các mối liên kết toàn cầu. Khám phá những trường hợp ở Đông Nam Á cùng các so sánh trên khắp thế giới.",
           "worldHistory": "Tìm hiểu sự hình thành các thành phố, sự lan truyền của các tư tưởng và những cuộc đấu tranh giành độc lập qua sử liệu từ khắp thế giới.",
@@ -1934,9 +1934,10 @@
   },
   "southeastAsia": {
     "switch": {
-      "onBody": "Thiết bị này hiện đang hiển thị Southeast Asia Through Time, một khóa học nháp về lịch sử Đông Nam Á qua đồ vật, bản đồ, ảnh và thư thật. Không ai khác thấy nó, và không có gì về nó được gửi đi đâu cả. Chế độ này vẫn bật cho đến khi bạn tắt.",
-      "reviewNote": "Khóa học chưa được xem xét. Một nhà sử học vẫn cần kiểm tra các dữ kiện của nó, và một tổ chức đối tác vẫn cần kiểm tra các chủ đề nhạy cảm. Chưa nên dùng với người học."
-    }
+      "onBody": "Tìm hiểu lịch sử Đông Nam Á từ các khu định cư đầu tiên đến thế kỉ XXI.",
+      "reviewNote": "Mỗi bài đều dẫn nguồn để em tìm hiểu thêm."
+    },
+    "pathNote": "Bắt đầu với sông và biển ở Đông Nam Á hoặc chọn một thời kì. Cuối mỗi phần có mười câu hỏi về năm bài đã học."
   },
   "artArchitecture": {
     "switch": {

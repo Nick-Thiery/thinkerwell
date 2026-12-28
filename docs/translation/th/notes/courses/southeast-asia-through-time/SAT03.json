@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "Why did Melaka become a crossroads?",
-    "flag": true,
-    "note": "'crossroads' = ทางแยกของผู้คน (a meeting point of people); ทางแยก alone sounds like a road junction. Check it reads naturally.",
-    "back": "Why did Melaka become a crossroads of people?"
+    "source": "Melaka and the spice routes",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "How can a place on a sea passage bring people together, and what can a later map show or hide?",
@@ -32,6 +30,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "In the fifteenth century Melaka grew into a trading centre between the Indian Ocean and the South China Sea. A later map records how one mapmaker saw the strait.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which source was made closest in time to the 1400s? Which ones were made much later?",
@@ -302,8 +304,8 @@
     "back": "... are hard to find because ..."
   },
   "write.prompt": {
-    "source": "In two or three sentences, explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
-    "back": "Write 2 or 3 sentences explaining one reason Melaka's location helped trade, then say one thing the 1604 map cannot show."
+    "source": "Explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "Melaka's location helped trade because ...",
@@ -402,8 +404,8 @@
     "back": "One thing I will ask the next time I see an old map is ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 3. You explained how a sea passage helped Melaka's trade, and why a map from 1604 is later evidence.",
-    "back": "You finished Lesson 3. You can explain how sea routes helped Melaka's trade, and why a map from 1604 is later evidence."
+    "source": "You finished Lesson 16.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A modern map of the narrow Strait of Malacca between the Malay Peninsula and Sumatra, with Melaka marked on the peninsula's coast and arrows showing the ways to East Asia and West Asia. Below, a timeline shows the Malay sultanate in the 1400s, then Portuguese rule from 1511, Dutch from 1641 and British from 1824, with the 1604 map in the Portuguese period.",

@@ -1,0 +1,107 @@
+{
+  "title": "Sekolah gratis dan bahan cetak di Hanoi",
+  "essentialQuestion": "Apa yang bisa kita pelajari tentang tujuan sekolah dari pilihan buku dan pembicara?",
+  "learningGoal": "Gunakan bukti dari sekolah di Hanoi untuk menilai peran pendidikan dalam gerakan nasional.",
+  "evidence": {
+    "question": "Apa yang bisa kita pelajari tentang tujuan sekolah dari pilihan buku dan pembicara?",
+    "cards": [
+      {
+        "title": "Perkembangan utama",
+        "sources": [
+          {
+            "caption": "Lagu",
+            "details": [
+              "Mengajak orang belajar aksara."
+            ]
+          },
+          {
+            "caption": "Buku",
+            "details": [
+              "Menjelaskan geografi Vietnam."
+            ]
+          },
+          {
+            "caption": "Ceramah",
+            "details": [
+              "Pengkritik monarki berbicara di sekolah."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Pembaca baru",
+        "text": "Pada Maret 1907 sekelompok cendekiawan Vietnam membuka sekolah gratis di Hanoi yang dikuasai Prancis. Namanya Dong Kinh Nghia Thuc. Sekolah ini ingin orang belajar membaca dan peduli pada masa depan negara. Guru menganjurkan penggunaan aksara quoc ngu. Aksara ini memakai huruf Latin untuk menulis bahasa Vietnam. Misionaris Eropa dan guru Vietnam mengerjakannya bersama berabad-abad sebelumnya. Sekolah memakai aksara ini dalam buku bacaan dan lagu. Para pendiri berharap perempuan dan anak-anak bisa belajar membaca dalam beberapa bulan. Satu lagu mengajak orang mempelajarinya agar bisa menulis kata yang mereka ucapkan.",
+        "simpler": "Pada Maret 1907 sekolah gratis dibuka di Hanoi. Prancis memerintah kota ini. Nama sekolah itu Dong Kinh Nghia Thuc. Guru ingin lebih banyak orang bisa membaca. Mereka mengajarkan aksara quoc ngu. Huruf Latin dipakai untuk menulis bahasa Vietnam. Aksara ini sudah berusia ratusan tahun. Sekolah ingin perempuan dan anak-anak ikut belajar. Sebuah lagu mengajak orang belajar menulis apa yang mereka ucapkan."
+      },
+      {
+        "heading": "Pilihan suara",
+        "text": "Sekolah juga mengadakan ceramah umum dan mencetak buku tentang geografi Vietnam. Pilihan penulis memberi petunjuk tentang tujuan yang lebih luas. Siswa membaca karya Phan Boi Chau yang ingin mengakhiri kekuasaan Prancis. Mereka juga bisa mendengar ceramah Phan Chau Trinh. Kedua tokoh itu pernah bertemu di Jepang dan berbeda pendapat tentang masa depan monarki. Yang satu berharap pangeran bisa menggalang dukungan bagi kemerdekaan. Yang lain ingin mengakhiri monarki. Keduanya mendapat pendengar di sekolah. Pejabat Prancis mencurigai hubungan sekolah dengan Phan Boi Chau. Mereka menutup sekolah pada Desember 1907, sembilan bulan setelah dibuka.",
+        "simpler": "Sekolah mengadakan ceramah dan mencetak buku. Satu buku membahas tanah Vietnam. Siswa membaca karya Phan Boi Chau. Ia ingin mengakhiri kekuasaan Prancis. Phan Chau Trinh memberi ceramah. Mereka berbeda pendapat. Yang satu ingin bantuan pangeran untuk merdeka. Yang lain ingin mengakhiri monarki. Prancis khawatir soal hubungan dengan tokoh pertama. Sekolah ditutup pada Desember 1907."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "aksara",
+        "definition": "Kumpulan tanda atau huruf untuk menulis.",
+        "example": "Sekolah mengajarkan aksara quoc ngu."
+      },
+      {
+        "word": "huruf",
+        "definition": "Tanda tertulis untuk bunyi dalam abjad.",
+        "example": "Aksara ini memakai huruf Latin."
+      },
+      {
+        "word": "ceramah",
+        "definition": "Pembicaraan untuk mengajarkan suatu topik.",
+        "example": "Siswa mendengar ceramah di sekolah."
+      },
+      {
+        "word": "monarki",
+        "definition": "Pemerintahan oleh raja atau ratu.",
+        "example": "Phan Chau Trinh menentang monarki."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apa yang mungkin ingin diubah oleh sekolah? Gunakan dua bukti dan sebutkan satu keterbatasannya.",
+    "sentenceStarters": [
+      "Satu hal yang aku perhatikan adalah ...",
+      "Tafsiran lain yang mungkin adalah ..."
+    ],
+    "example": "Menurutku sekolah ingin orang lebih peduli pada negaranya. Sekolah mencetak buku tentang tanah Vietnam dan mengundang pembicara yang mempertanyakan monarki. Ini memberi tahu kita apa yang disediakan guru. Kita tidak bisa mengetahui keyakinan setiap siswa."
+  },
+  "speak": {
+    "partnerTask": "Bandingkan pelajaran dari lagu sekolah dan ceramah umum. Bandingkan penjelasanmu dengan seorang teman.",
+    "independentTask": "Bandingkan pelajaran dari lagu sekolah dan ceramah umum. Kamu bisa berbicara, menggunakan bahasa isyarat, atau menulis."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang bisa ditambahkan surat dari mantan siswa pada bukti ini?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 36."
+  },
+  "visual": {
+    "alt": "Perkembangan utama · Lagu — Mengajak orang belajar aksara. · Buku — Menjelaskan geografi Vietnam. · Ceramah — Pengkritik monarki berbicara di sekolah.",
+    "caption": "Apa yang bisa kita pelajari tentang tujuan sekolah dari pilihan buku dan pembicara?"
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Vietnam National Museum of History"
+    },
+    {
+      "label": "Sumber 2 · Library of Congress"
+    },
+    {
+      "label": "Sumber 3 · Texas Tech University, Vietnam Center and Archive"
+    }
+  ],
+  "educatorNotes": [
+    "Terima argumen tentang kemampuan membaca, minat terhadap negara atau perdebatan politik. Tanyakan bukti pendukungnya. Kedua tokoh berbeda pendapat tentang monarki."
+  ]
+}

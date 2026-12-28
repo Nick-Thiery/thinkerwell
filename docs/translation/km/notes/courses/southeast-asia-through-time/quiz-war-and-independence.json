@@ -1,9 +1,11 @@
 {
   "title": {
-    "source": "Section check: War, independence and rebuilding"
+    "source": "War and independence — section check",
+    "flag": true
   },
   "intro": {
-    "source": "6 questions about Lessons 7–9. Take your time. You can look back at the lessons and try again as often as you like."
+    "source": "Explore ten questions about Lessons 41–45. You can return to the sources and try again.",
+    "flag": true
   },
   "questions.0.question": {
     "source": "What happened in Singapore on 15 February 1942?"
@@ -12,13 +14,13 @@
     "source": "The occupation came to an end."
   },
   "questions.0.options.0.feedback": {
-    "source": "Not quite. The occupation ended in 1945. On 15 February 1942, it began. Look back at Lesson 7."
+    "source": "Not quite. The occupation ended in 1945. On 15 February 1942, it began. Look back at Lesson 41."
   },
   "questions.0.options.1.text": {
     "source": "Japanese lessons stopped in schools."
   },
   "questions.0.options.1.feedback": {
-    "source": "Not quite. In 1942, Japanese lessons became compulsory in schools. Look back at Lesson 7."
+    "source": "Not quite. In 1942, Japanese lessons became compulsory in schools. Look back at Lesson 41."
   },
   "questions.0.options.2.text": {
     "flag": true,
@@ -41,113 +43,236 @@
     "source": "A 2025 photo of the Former Ford Factory"
   },
   "questions.1.options.1.feedback": {
-    "source": "Not quite. The photo shows the building in 2025. It cannot show what people ate in 1943. Look back at Lesson 7."
+    "source": "Not quite. The photo shows the building in 2025. It cannot show what people ate in 1943. Look back at Lesson 41."
   },
   "questions.1.options.2.text": {
     "source": "The rule about Japanese lessons"
   },
   "questions.1.options.2.feedback": {
-    "source": "Not quite. That rule tells us about school lessons, not meals. Look back at Lesson 7."
+    "source": "Not quite. That rule tells us about school lessons, not meals. Look back at Lesson 41."
   },
   "questions.2.question": {
+    "source": "Which event followed the US landing on Leyte?",
+    "flag": true
+  },
+  "questions.2.options.0.text": {
+    "source": "The Burma National Army rose against Japan.",
+    "flag": true
+  },
+  "questions.2.options.0.feedback": {
+    "source": "Yes. MacArthur landed in October 1944. The revolt came in March 1945.",
+    "flag": true
+  },
+  "questions.2.options.1.text": {
+    "source": "Japan took the port of Rangoon.",
+    "flag": true
+  },
+  "questions.2.options.1.feedback": {
+    "source": "Not quite. MacArthur landed in October 1944. The revolt came in March 1945. Look back at Lesson 42.",
+    "flag": true
+  },
+  "questions.2.options.2.text": {
+    "source": "Japanese forces took much of the Philippines.",
+    "flag": true
+  },
+  "questions.2.options.2.feedback": {
+    "source": "Not quite. MacArthur landed in October 1944. The revolt came in March 1945. Look back at Lesson 42.",
+    "flag": true
+  },
+  "questions.3.question": {
+    "source": "How did radio sets aid the guerrillas?",
+    "flag": true
+  },
+  "questions.3.options.0.text": {
+    "source": "Radio sets could carry supplies from ships to the islands.",
+    "flag": true
+  },
+  "questions.3.options.0.feedback": {
+    "source": "Not quite. The network let groups on the islands share news of enemy movements with US staff. Look back at Lesson 42.",
+    "flag": true
+  },
+  "questions.3.options.1.text": {
+    "source": "Reports could cross the sea without a messenger making each trip.",
+    "flag": true
+  },
+  "questions.3.options.1.feedback": {
+    "source": "Yes. The network let groups on the islands share news of enemy movements with US staff.",
+    "flag": true
+  },
+  "questions.3.options.2.text": {
+    "source": "Radio sets could bring troops into ports held by Japan.",
+    "flag": true
+  },
+  "questions.3.options.2.feedback": {
+    "source": "Not quite. The network let groups on the islands share news of enemy movements with US staff. Look back at Lesson 42.",
+    "flag": true
+  },
+  "questions.4.question": {
+    "source": "What happened on 17 August 1945?",
+    "flag": true
+  },
+  "questions.4.options.0.text": {
+    "source": "The Dutch transferred sovereignty.",
+    "flag": true
+  },
+  "questions.4.options.0.feedback": {
+    "source": "Not quite. Sukarno and Hatta made the proclamation soon after Japan surrendered. Look back at Lesson 43.",
+    "flag": true
+  },
+  "questions.4.options.1.text": {
+    "source": "Indonesian leaders proclaimed independence.",
+    "flag": true
+  },
+  "questions.4.options.1.feedback": {
+    "source": "Yes. Sukarno and Hatta made the proclamation soon after Japan surrendered.",
+    "flag": true
+  },
+  "questions.4.options.2.text": {
+    "source": "UN observers checked a ceasefire.",
+    "flag": true
+  },
+  "questions.4.options.2.feedback": {
+    "source": "Not quite. Sukarno and Hatta made the proclamation soon after Japan surrendered. Look back at Lesson 43.",
+    "flag": true
+  },
+  "questions.5.question": {
+    "source": "Why were observers sent to areas where the armies faced each other?",
+    "flag": true
+  },
+  "questions.5.options.0.text": {
+    "source": "To check whether both sides had stopped fighting.",
+    "flag": true
+  },
+  "questions.5.options.0.feedback": {
+    "source": "Yes. A promise to stop fighting needed to be checked against events on the ground.",
+    "flag": true
+  },
+  "questions.5.options.1.text": {
+    "source": "To draw the borders of western New Guinea.",
+    "flag": true
+  },
+  "questions.5.options.1.feedback": {
+    "source": "Not quite. A promise to stop fighting needed to be checked against events on the ground. Look back at Lesson 43.",
+    "flag": true
+  },
+  "questions.5.options.2.text": {
+    "source": "To choose the leaders of the new republic.",
+    "flag": true
+  },
+  "questions.5.options.2.feedback": {
+    "source": "Not quite. A promise to stop fighting needed to be checked against events on the ground. Look back at Lesson 43.",
+    "flag": true
+  },
+  "questions.6.question": {
     "flag": true,
     "note": "Sensitive key line: 1945 proclamation, \"free\" rendered មានសេរីភាព.",
     "source": "On 17 August 1945, two leaders said in public that Indonesia was free. What is this kind of statement called?"
   },
-  "questions.2.options.0.text": {
+  "questions.6.options.0.text": {
     "source": "A proclamation"
   },
-  "questions.2.options.0.feedback": {
+  "questions.6.options.0.feedback": {
     "source": "Yes. A proclamation is a statement made to all. In Indonesia, people mark 17 August as the day they became free."
   },
-  "questions.2.options.1.text": {
+  "questions.6.options.1.text": {
     "source": "A transfer of sovereignty"
   },
-  "questions.2.options.1.feedback": {
-    "source": "Not quite. The Netherlands handed over power later, in 1949. That came after the proclamation. Look back at Lesson 8."
+  "questions.6.options.1.feedback": {
+    "source": "Not quite. The Netherlands handed over power later, in 1949. That came after the proclamation. Look back at Lesson 44."
   },
-  "questions.2.options.2.text": {
+  "questions.6.options.2.text": {
     "source": "A federation"
   },
-  "questions.2.options.2.feedback": {
-    "source": "Not quite. A federation is a group of states joined under one main government. Look back at Lesson 8."
+  "questions.6.options.2.feedback": {
+    "source": "Not quite. A federation is a group of states joined under one main government. Look back at Lesson 44."
   },
-  "questions.3.question": {
+  "questions.7.question": {
     "source": "A student says that Malaysia became free on 31 August 1957. What needs to change?"
   },
-  "questions.3.options.0.text": {
+  "questions.7.options.0.text": {
     "source": "Change the date to 17 August 1945"
   },
-  "questions.3.options.0.feedback": {
-    "source": "Not quite. 17 August 1945 is the date of Indonesia's proclamation. Look back at Lesson 8."
+  "questions.7.options.0.feedback": {
+    "source": "Not quite. 17 August 1945 is the date of Indonesia's proclamation. Look back at Lesson 44."
   },
-  "questions.3.options.1.text": {
+  "questions.7.options.1.text": {
     "source": "Change Malaysia to the Federation of Malaya"
   },
-  "questions.3.options.1.feedback": {
+  "questions.7.options.1.feedback": {
     "source": "Yes. It was the Federation of Malaya that became free in 1957. Malaysia was formed later, in 1963."
   },
-  "questions.3.options.2.text": {
+  "questions.7.options.2.text": {
     "source": "Change the year to 1956"
   },
-  "questions.3.options.2.feedback": {
-    "source": "Not quite. In 1956, leaders signed an agreement in London. It set the day of independence in 1957. Look back at Lesson 8."
+  "questions.7.options.2.feedback": {
+    "source": "Not quite. In 1956, leaders signed an agreement in London. It set the day of independence in 1957. Look back at Lesson 44."
   },
-  "questions.4.question": {
-    "source": "In March 2000, a UN report said many schools in Timor-Leste had been repaired. What does this date tell you?"
+  "questions.8.question": {
+    "source": "Which event came first?",
+    "flag": true
   },
-  "questions.4.options.0.text": {
-    "source": "Repairs waited until independence in 2002"
+  "questions.8.options.0.text": {
+    "source": "The war grew into a full conflict in Vietnam.",
+    "flag": true
   },
-  "questions.4.options.0.feedback": {
-    "source": "Not quite. The report is from 2000. That is before independence was restored in 2002. Look back at Lesson 9."
+  "questions.8.options.0.feedback": {
+    "source": "Yes. Large-scale war began in 1946. Both the fall of the base and the talks came in 1954.",
+    "flag": true
   },
-  "questions.4.options.1.text": {
-    "source": "Repairs began during the transition"
+  "questions.8.options.1.text": {
+    "source": "The French base at Dien Bien Phu fell.",
+    "flag": true
   },
-  "questions.4.options.1.feedback": {
-    "source": "Yes. Work on schools began before 2002, while a UN team ran the country with East Timorese leaders."
+  "questions.8.options.1.feedback": {
+    "source": "Not quite. Large-scale war began in 1946. Both the fall of the base and the talks came in 1954. Look back at Lesson 45.",
+    "flag": true
   },
-  "questions.4.options.2.text": {
-    "source": "No school was repaired before 2024"
+  "questions.8.options.2.text": {
+    "source": "The Geneva talks produced a plan for two zones.",
+    "flag": true
   },
-  "questions.4.options.2.feedback": {
-    "source": "Not quite. 2024 is the date of the school photo. Repairs began much earlier. Look back at Lesson 9."
+  "questions.8.options.2.feedback": {
+    "source": "Not quite. Large-scale war began in 1946. Both the fall of the base and the talks came in 1954. Look back at Lesson 45.",
+    "flag": true
   },
-  "questions.5.stimulus.title": {
-    "source": "A made-up school in a made-up town"
+  "questions.9.question": {
+    "source": "Why did the line between the two zones last beyond 1956?",
+    "flag": true
   },
-  "questions.5.stimulus.body": {
-    "source": "This is a made-up example. The made-up town of Lorvan has a new school building with a strong roof. But there are very few books. Most teachers have had no training. Many children do not understand the language used in class."
+  "questions.9.options.0.text": {
+    "source": "The French army won back its base near Laos.",
+    "flag": true
   },
-  "questions.5.question": {
-    "source": "What would help the children in Lorvan learn the most?"
+  "questions.9.options.0.feedback": {
+    "source": "Not quite. The southern government refused to hold the vote proposed at Geneva. Look back at Lesson 45.",
+    "flag": true
   },
-  "questions.5.options.0.text": {
-    "source": "New paint on the school walls"
+  "questions.9.options.1.text": {
+    "source": "The talks made the line a permanent national border.",
+    "flag": true
   },
-  "questions.5.options.0.feedback": {
-    "source": "Not quite. The building is already fixed. A school needs more than walls. Look back at Lesson 9."
+  "questions.9.options.1.feedback": {
+    "source": "Not quite. The southern government refused to hold the vote proposed at Geneva. Look back at Lesson 45.",
+    "flag": true
   },
-  "questions.5.options.1.text": {
-    "source": "A big party to open the school"
+  "questions.9.options.2.text": {
+    "source": "The planned vote for one government did not take place.",
+    "flag": true
   },
-  "questions.5.options.1.feedback": {
-    "source": "Not quite. A party lasts one day. Learning needs teachers, books and a language children know. Look back at Lesson 9."
-  },
-  "questions.5.options.2.text": {
-    "source": "Teachers, books and a known language"
-  },
-  "questions.5.options.2.feedback": {
-    "source": "Yes. In Timor-Leste, too, buildings were fixed first. Teachers, books and language are also needed for learning."
+  "questions.9.options.2.feedback": {
+    "source": "Yes. The southern government refused to hold the vote proposed at Geneva.",
+    "flag": true
   },
   "results.high": {
-    "source": "Well done. You kept the dates in order, and you saw what each source can show."
+    "source": "You connected the evidence to the main ideas in this section.",
+    "flag": true
   },
   "results.middle": {
-    "source": "Good work. You got many questions right. Look back at the lessons for the ones you missed, and try again if you like."
+    "source": "You have several of the main ideas. Revisit any sources you want to check.",
+    "flag": true
   },
   "results.low": {
-    "source": "Thank you for trying. Look back at Lessons 7–9, then try again. You can take as long as you need."
+    "source": "Choose one lesson to read again, then return whenever you like.",
+    "flag": true
   }
 }

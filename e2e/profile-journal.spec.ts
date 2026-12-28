@@ -7,7 +7,7 @@ import { dumpEverything } from './lessonHelpers';
 // lesson, and /journal lists a learner's writing and reflections from every
 // course, kept apart per learner. Three disposable learners:
 //   Ada  (English)     Our World and Digital World
-//   Bao  (Indonesian)  Southeast Asia Through Time and Art, Architecture and Society, and the same
+//   Bao  (Indonesian)  Southeast Asian History and Art, Architecture and Society, and the same
 //                      Digital World lesson as Ada, with another answer; no Our World at all
 //   Cleo (Malay)       just created: nothing
 

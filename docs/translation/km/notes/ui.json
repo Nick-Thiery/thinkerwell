@@ -813,7 +813,8 @@
     "source": "Explore where AI came from, who builds it, how it changes daily life and who decides how it is used."
   },
   "pages.home.dashboard.courseDescriptions.southeastAsia": {
-    "source": "Investigate Southeast Asia's past through real objects, maps, photographs and letters."
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
   },
   "pages.home.dashboard.courseDescriptions.artArchitecture": {
     "source": "Discover how communities express beliefs, identities and power through art and buildings."
@@ -4538,10 +4539,12 @@
     "source": "Changes: {changes}"
   },
   "southeastAsia.switch.onBody": {
-    "source": "This device now shows Southeast Asia Through Time, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off."
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
   },
   "southeastAsia.switch.reviewNote": {
-    "source": "It hasn’t been reviewed yet. A historian still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet."
+    "source": "Each lesson includes sources you can explore.",
+    "flag": true
   },
   "artArchitecture.switch.onBody": {
     "source": "This device now shows Art, Architecture and Society, a draft course about what art and buildings teach us about the societies that make, use and keep them, through real objects, paintings, homes and streets. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off."
@@ -6226,5 +6229,9 @@
   "pages.guides.worksheetsIntro": {
     "source": "Choose a language at the top of the page. Open a course and a section, then choose Print beside a lesson. You can print it or save it as a PDF.",
     "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
+  },
+  "southeastAsia.pathNote": {
+    "source": "Start with the rivers and seas of Southeast Asia or choose an era. Each section ends with ten questions on the five lessons you have studied.",
+    "flag": true
   }
 }

@@ -1,10 +1,10 @@
 # Thinkerwell: product notes
 
-Last updated 25 December 2026.
+Last updated 27 December 2026.
 
 ## What it is
 
-Thinkerwell offers 248 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (60), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
+Thinkerwell offers 296 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asian History (60), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (60), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.
@@ -186,7 +186,14 @@ Details and the reasons are in `docs/notes/local-language-videos.md`. A lesson's
 - **Educator feedback:** "Session record and feedback" (`/educators/feedback-sheet`) is a paper sheet for each group: which courses and lessons were used and for how many sessions, which checks were done, and short questions on ease of use, switching courses, content, engagement, practical problems and navigation. It is posted back by the educator through the contact form or kept; the site collects nothing from it.
 - **Consent and information sheet:** removed from the site on 11 November 2026, with the study they described (below, "Pilot measurement").
 
-### Southeast Asia Through Time (1 November 2026)
+### Southeast Asian History (27 December 2026)
+
+The [60-lesson survey](../content/courses/southeast-asia-through-time/README.md) expands the existing course in place. The course URL, all twelve original lesson IDs and all four original section routes remain valid. Lesson numbers and section membership change. The course has twelve sections with ten review questions apiece. See the [review record](content/southeast-asia-through-time/survey-review.md) for checks and remaining human review.
+
+### Southeast Asian History (28 December 2026; Southeast Asia Through Time until then)
+
+**Expanded by Justin from 12 lessons to 60**, in 12 sections of five, each with a ten-question check, in all six languages. The address, the first 12 lessons and their saved work are unchanged. The four original checks have new questions, with new question ids, so answers from before stay out of the new ones. What follows is the course as it was first built.
+
 
 **Decision (Justin), superseded on 9 November 2026 by the whole-platform pilot (below):** on 1 November the pilot was to be three courses, Our World, Southeast Asia Through Time and Digital World. Southeast Asia Through Time was built from Justin's brief of 28 October 2026 and is now open on every device (`/course/southeast-asia-through-time`): 12 case studies in four sections of three (Evidence and early connections: Ban Chiang, Butuan, Melaka; Trade, power and everyday lives: Banda, rubber, Kartini; War, independence and rebuilding: Singapore 1942, Indonesia and Malaya, Timor-Leste's schools; People, memory and shared histories: Hội An, Borobudur, a shared-history exhibit). Each lesson has two pictures: an original Thinkerwell diagram, and a real photo or map from Wikimedia Commons with its caption, a "Look closely" question and its full credit (CC BY and CC BY-SA). **English videos are allowed** (Nick, 1 November 2026, against the brief's "no Watch without an approved video"): like Digital World's, chosen from the brief's candidates or found, not yet watched by a person, and marked so in the teacher notes. Indonesian and Malay get no video unless one in that language is approved, as for Our World. A lesson with no video at all (`watch: null`) has four steps. Still to do: the four section checks (the brief's section 4; preview courses can't show checks yet), the Indonesian and Malay lessons and diagram labels, credits on `/credits`, and a historian's and Justin's review before learners use it. The other preview course's parts moved into a shared kit (`src/courses/kit/`) so the two sit side by side.
 

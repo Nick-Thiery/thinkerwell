@@ -338,7 +338,7 @@
         "courseDescriptions": {
           "ourWorld": "Explore the foundations of history, geography, culture and civic life through accessible lessons.",
           "digitalWorld": "Explore where AI came from, who builds it, how it changes daily life and who decides how it is used.",
-          "southeastAsia": "Investigate Southeast Asia's past through real objects, maps, photographs and letters.",
+          "southeastAsia": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
           "artArchitecture": "Discover how communities express beliefs, identities and power through art and buildings.",
           "worldGeography": "Build a deeper understanding of how places work through rivers, climate, cities, resources and global connections. Explore Southeast Asian case studies alongside comparisons around the world.",
           "worldHistory": "Follow the rise of cities, the movement of ideas and the struggles for independence through evidence from around the world.",
@@ -1960,9 +1960,10 @@
   },
   "southeastAsia": {
     "switch": {
-      "onBody": "This device now shows Southeast Asia Through Time, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
-      "reviewNote": "It hasn’t been reviewed yet. A historian still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet."
-    }
+      "onBody": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+      "reviewNote": "Each lesson includes sources you can explore."
+    },
+    "pathNote": "Start with the rivers and seas of Southeast Asia or choose an era. Each section ends with ten questions on the five lessons you have studied."
   },
   "artArchitecture": {
     "switch": {

@@ -55,8 +55,8 @@ describe('the courses every device shows', () => {
     const choice = await screen.findByRole('navigation', { name: 'Courses' }, { timeout: 12_000 });
     await user.click(within(choice).getByRole('button', { name: 'Change course', expanded: false }));
     expect(within(choice).getAllByRole('link')).toHaveLength(7);
-    expect(screen.getByRole('link', { name: 'Southeast Asia Through Time' })).toHaveAttribute('aria-current', 'page');
-    expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Southeast Asian History' })).toHaveAttribute('aria-current', 'page');
+    expect(screen.getByRole('heading', { level: 1, name: 'Southeast Asian History' })).toBeInTheDocument();
   });
 
   it('lets guests browse courses without marking a course as current on Home', async () => {

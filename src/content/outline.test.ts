@@ -12,7 +12,7 @@ describe('the courses’ outline', () => {
     const outlines = await loadCourseOutlines();
     expect(Object.keys(outlines)).toEqual(['digital-world', 'southeast-asia-through-time', 'art-architecture-society', 'world-geography', 'world-history', 'east-asian-history']);
     for (const [id, outline] of Object.entries(outlines)) {
-      expect(outline.sections).toHaveLength(id === 'east-asian-history' ? 11 : id === 'world-history' || id === 'world-geography' ? 12 : 4);
+      expect(outline.sections).toHaveLength(id === 'east-asian-history' ? 11 : id === 'world-history' || id === 'world-geography' || id === 'southeast-asia-through-time' ? 12 : 4);
       expect(outline.lessons.map((lesson) => lesson.id)).toEqual(courseSummaries[id]!.lessonIds);
       expect(outline.sections.flatMap((section) => section.lessons)).toEqual(outline.lessons.map((lesson) => lesson.number));
     }
@@ -40,6 +40,10 @@ describe('the courses’ outline', () => {
       expect(lesson.pictures.map((picture) => picture.slot), lesson.id).toEqual(['visual', 'secondVisual']);
       for (const picture of lesson.pictures) if (picture.credit) expect(picture.credit.licence).toBeTruthy();
     }
+
+    const regional = credits['southeast-asia-through-time']!;
+    expect(regional).toHaveLength(60);
+    expect(regional.flatMap(({ pictures }) => pictures).filter((p) => p.credit?.licence)).toHaveLength(36);
 
     const history = credits['world-history']!;
     expect(history).toHaveLength(60);
@@ -72,10 +76,10 @@ describe('the credits records', () => {
 });
 
 describe('the platform’s size', () => {
-  it('is 248 lessons in 7 courses, so the visitor home says “Over 240”', () => {
+  it('is 296 lessons in 7 courses, so the visitor home says “Over 290”', () => {
     expect(openCourseIds()).toHaveLength(7);
     const totals = platformTotals(24);
-    expect(totals).toEqual({ lessons: 248, courses: 7 });
-    expect(roundedDownToTen(totals.lessons)).toBe(240);
+    expect(totals).toEqual({ lessons: 296, courses: 7 });
+    expect(roundedDownToTen(totals.lessons)).toBe(290);
   });
 });

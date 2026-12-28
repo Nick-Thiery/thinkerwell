@@ -1,9 +1,9 @@
 {
   "id": "sat-07-singapore-occupation",
   "oldId": null,
-  "number": 7,
+  "number": 41,
   "section": "war-and-independence",
-  "title": "How did war change daily life in Singapore?",
+  "title": "Singapore under Japanese occupation",
   "essentialQuestion": "What can different sources tell us about daily life in a time of war, and what can they not tell us?",
   "learningGoal": "Describe two ways the Japanese occupation changed daily life in Singapore, using a source for each, and say what a modern photo cannot show.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "After the British surrender in 1942, the Japanese occupation changed school routines and access to food. Different records preserve different parts of that experience.",
     "fictional": false,
     "label": null,
     "question": "Which source tells you about school? Which tells you about food? Which shows the place today?",
@@ -203,7 +204,7 @@
     ]
   },
   "write": {
-    "prompt": "Write two notes. Give one fact about school or food, and say where it comes from. Then say one thing the 2025 photo cannot show.",
+    "prompt": "Which change to daily life would you feature in an exhibition on occupied Singapore? Support your choice with a source and explain what the modern photo leaves out.",
     "sentenceStarters": [
       "One change in school was ...",
       "One change in food was ...",
@@ -220,7 +221,7 @@
       "I named the source of my fact.",
       "I said one thing the photo cannot show."
     ],
-    "example": "One change in school was that Japanese lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate tapioca or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. It only shows the building today."
+    "example": "I would show how meals changed for families. In her 2019 article, Lee Geok Boi used oral histories to explain how rice rations shrank. Many people ate tapioca or sweet potatoes instead. These memories could help visitors picture a wartime meal. The 2025 photo shows the Former Ford Factory but cannot tell us what a family ate during the occupation."
   },
   "speak": {
     "partnerTask": "With a partner, describe two different changes in daily life, one about school and one about food, and name the source for each. Then ask: whose experience is still missing?",
@@ -254,7 +255,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 7. You used sources to describe changes in school and food, and you said what a modern photo cannot show."
+    "completionMessage": "You finished Lesson 41."
   },
   "visual": {
     "type": "timeline",
@@ -262,7 +263,8 @@
     "alt": "A timeline from 1942 to 1945. It starts with the British surrender on 15 February 1942 and ends when the occupation ends in 1945. One note shows school changes: compulsory Japanese lessons and school gardens. Another shows the ration system: ration cards, and tapioca and sweet potato instead of rice. A key says different people had different experiences.",
     "src": "visuals/SAT07.svg",
     "caption": "A Thinkerwell timeline of daily life in Singapore from 1942 to 1945. It shows some changes. It does not show what every person lived through.",
-    "lookClosely": "Which changes would affect a child's day?"
+    "lookClosely": "Which changes would affect a child's day?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",
@@ -302,6 +304,10 @@
     {
       "label": "BiblioAsia (National Library Board): Tapioca Tales (the Watch video's page, 2022)",
       "url": "https://biblioasia.nlb.gov.sg/videos/tapioca-tales"
+    },
+    {
+      "label": "National Library Singapore · Voices That Remain",
+      "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-13-issue-1-apr-jun-2017-voices-that-remain/"
     }
   ],
   "sensitiveNotes": [

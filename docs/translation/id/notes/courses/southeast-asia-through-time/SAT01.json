@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "What can a pot tell us about an early community?",
-    "back": "What can a pot tell about a community of long ago?",
-    "flag": true,
-    "note": "\"Pot\" → \"periuk\" (a clay pot) throughout this lesson; \"tembikar\" for pottery in general. \"Bejana\" (vessel) is an alternative if \"periuk\" reads as a cooking pot only."
+    "source": "Ban Chiang and the evidence of pottery",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can objects tell us about people who left no writing, and what can they not tell us?",
@@ -38,6 +36,10 @@
   "warmUp.options.3": {
     "source": "What was found next to it",
     "back": "What was found next to it",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "People lived on the same ground for many generations at Ban Chiang. The layers beneath the village help archaeologists put finds in order.",
     "flag": true
   },
   "evidence.question": {
@@ -239,6 +241,14 @@
     "back": "artefact",
     "flag": true
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "artefacts"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
+  },
   "read.glossary.0.definition": {
     "source": "An object that people made or used, often long ago.",
     "back": "An object that people made or used, often in the past.",
@@ -253,6 +263,14 @@
     "source": "excavation",
     "back": "excavation",
     "flag": true
+  },
+  "read.glossary.1.forms": {
+    "source": [
+      "excavations"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   },
   "read.glossary.1.definition": {
     "source": "Careful digging at a site, while writing down everything that is found.",
@@ -284,6 +302,14 @@
     "back": "inference",
     "flag": true,
     "note": "\"Inference\" → \"dugaan\", as in Our World's Lesson 2 (KEY_TERMS)."
+  },
+  "read.glossary.3.forms": {
+    "source": [
+      "inferences"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   },
   "read.glossary.3.definition": {
     "source": "An idea that explains what you see, which more evidence can test.",
@@ -376,10 +402,8 @@
     "flag": true
   },
   "write.prompt": {
-    "source": "Look at the pot in the photo. Write one thing you see, one inference with the word \"might\", and one question that needs another source.",
-    "back": "Look at the pot in the photo. Write one thing you see, one inference with the word \"might\" (mungkin), and one question that needs another source.",
-    "flag": true,
-    "note": "The English asks for the word \"might\"; the Indonesian asks for \"mungkin\", the word learners will write."
+    "source": "What do you think this pot might have been used for? Point to a feature in the photo, explain your idea with “might” and ask a question that needs another source.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "I can see that the pot ...",
@@ -504,8 +528,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 1. You told an observation from an inference, and explained why a find's context matters.",
-    "back": "You have finished Lesson 1. You told an observation from an inference, and explained why the context of a find matters.",
+    "source": "You finished Lesson 2.",
     "flag": true
   },
   "visual.alt": {
@@ -549,8 +572,7 @@
     "flag": true
   },
   "sources.2.label": {
-    "source": "Penn Museum: Ban Chiang Project",
-    "back": "Penn Museum: Ban Chiang Project (Ban Chiang Project)",
+    "source": "Institute for Southeast Asian Archaeology · Ban Chiang Project background",
     "flag": true
   },
   "sources.3.label": {
@@ -573,29 +595,5 @@
     "back": "Misunderstanding to correct: a museum display photo is not a photo of the object in the place it was found, and neither \"all pots were used for burial\" nor \"this pot belonged to a farmer\" can be concluded from that photo. Note about sources: avoid \"first ever\" dates; UNESCO says the site's dating has been adjusted as radiometric dating improved, and the 1995 Penn article (which the Penn Museum marks as a historical reference) gives older date ranges, so this lesson only says \"more than 2,000 years ago\". The photo is only an example; nothing says which excavation trench this pot came from.",
     "flag": true,
     "note": "\"Misconception to address\" → \"Salah paham yang perlu diluruskan\", and \"Evidence move\" (educatorNotes.0) → \"Langkah membaca bukti\", the wording Lessons 7–12 use (TERMS.md)."
-  },
-  "read.glossary.0.forms": {
-    "source": [
-      "artefacts"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
-  },
-  "read.glossary.1.forms": {
-    "source": [
-      "excavations"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
-  },
-  "read.glossary.3.forms": {
-    "source": [
-      "inferences"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   }
 }

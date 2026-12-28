@@ -1,9 +1,9 @@
 {
   "id": "sat-01-ban-chiang-pot",
   "oldId": null,
-  "number": 1,
+  "number": 2,
   "section": "evidence-and-connections",
-  "title": "What can a pot tell us about an early community?",
+  "title": "Ban Chiang and the evidence of pottery",
   "essentialQuestion": "What can objects tell us about people who left no writing, and what can they not tell us?",
   "learningGoal": "Tell an observation from an inference about a pot from Ban Chiang, and explain why the place where a find lay matters.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "People lived on the same ground for many generations at Ban Chiang. The layers beneath the village help archaeologists put finds in order.",
     "fictional": false,
     "label": null,
     "question": "Which details are about the pot itself, and which are about where things were found?",
@@ -189,7 +190,7 @@
     ]
   },
   "write": {
-    "prompt": "Look at the pot in the photo. Write one thing you see, one inference with the word \"might\", and one question that needs another source.",
+    "prompt": "What do you think this pot might have been used for? Point to a feature in the photo, explain your idea with “might” and ask a question that needs another source.",
     "sentenceStarters": [
       "I can see that the pot ...",
       "Another thing I notice is ...",
@@ -241,7 +242,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 1. You told an observation from an inference, and explained why a find's context matters."
+    "completionMessage": "You finished Lesson 2."
   },
   "visual": {
     "type": "diagram",
@@ -249,7 +250,8 @@
     "alt": "A simple drawing of layers of earth with a pot in the middle layer. Labels show what was found (the pot), what was measured (its depth and position) and what is only inferred (an idea about its use, with a question mark).",
     "src": "visuals/SAT01.svg",
     "caption": "A simple diagram made for this lesson. It is not a real trench at Ban Chiang. It shows a find, a measurement and an idea to test.",
-    "lookClosely": "Which labels describe what was found, and which describe an idea to test?"
+    "lookClosely": "Which labels describe what was found, and which describe an idea to test?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",
@@ -279,8 +281,8 @@
       "url": "https://www.penn.museum/sites/expedition/illuminating-the-past-art-and-artists-of-the-ban-chiang-project/"
     },
     {
-      "label": "Penn Museum: Ban Chiang Project",
-      "url": "https://www.penn.museum/research/project.php?pid=10/"
+      "label": "Institute for Southeast Asian Archaeology · Ban Chiang Project background",
+      "url": "https://iseaarchaeology.org/ban-chiang-project/background/"
     },
     {
       "label": "UNESCO World Heritage Centre: Ban Chiang Archaeological Site (UNESCO/NHK) video record",

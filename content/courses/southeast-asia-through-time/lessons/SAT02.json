@@ -1,9 +1,9 @@
 {
   "id": "sat-02-butuan-boats",
   "oldId": null,
-  "number": 2,
-  "section": "evidence-and-connections",
-  "title": "How do boat planks reveal connections across the sea?",
+  "number": 6,
+  "section": "sea-routes-and-states",
+  "title": "Building boats at Butuan",
   "essentialQuestion": "How can different clues show that people were linked across the sea, and what can they not prove?",
   "learningGoal": "Combine two kinds of evidence from Butuan to make a careful claim about links across the sea, and say what the evidence cannot show.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "River settlements could reach distant ports by sea. Surviving planks show how boatbuilders joined wood to make a hull.",
     "fictional": false,
     "label": null,
     "question": "Which source is about the boats, and which is about other objects? Do they have the same dates?",
@@ -220,7 +221,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 2. You used two different clues to make a careful claim, and said what the evidence cannot show."
+    "completionMessage": "You finished Lesson 6."
   },
   "visual": {
     "type": "map",
@@ -228,7 +229,8 @@
     "alt": "A modern map of the Philippines and nearby seas. A boat symbol marks Butuan on Mindanao. Dashed lines from Butuan toward China, mainland Southeast Asia and Sumatra are labelled possible connections, not a documented voyage. Separate tags give the boats' dates and the later dates of the imported wares.",
     "src": "visuals/SAT02.svg",
     "caption": "A modern map made for this lesson. The dashed lines show possible links, not the route of any real boat.",
-    "lookClosely": "Why is the connection drawn with a dashed line?"
+    "lookClosely": "Why is the connection drawn with a dashed line?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",

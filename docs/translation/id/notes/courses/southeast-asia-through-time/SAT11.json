@@ -1,8 +1,7 @@
 {
   "title": {
-    "flag": true,
-    "back": "Who keeps a place's story?",
-    "source": "Who preserves a place's story?"
+    "source": "Conserving Borobudur",
+    "flag": true
   },
   "essentialQuestion": {
     "flag": true,
@@ -38,6 +37,10 @@
     "flag": true,
     "back": "Not sure yet",
     "source": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "The temple studied in Lesson 8 needed major repairs in the twentieth century. Photographs document the work at a particular moment.",
+    "flag": true
   },
   "evidence.question": {
     "flag": true,
@@ -219,9 +222,8 @@
     "source": "A photograph from 1976"
   },
   "read.sections.2.text": {
-    "flag": true,
-    "back": "The second picture is a photo taken in 1976 by Gerard Bolla for UNESCO. That photo records one moment of modern conservation work. Look at what is in the photo, then ask what is outside it. A photo cannot tell us what the first builders planned, or why each repair was chosen. That photo cannot tell us what Borobudur means to every visitor and worshipper. People can add to that record. In 2019, an exhibition of photos by Suparno opened near Borobudur. He worked at the Borobudur office and was trained to photograph the repair work. His memories can answer questions that one photo leaves unanswered.",
-    "source": "The second picture is a photo taken in 1976 by Gerard Bolla for UNESCO. It records a moment of modern conservation work. Look at what is in the photo, then ask what is outside it. A photo cannot tell us what the first builders planned, or why each repair was chosen. It cannot tell us what Borobudur means to every visitor and worshipper. People can add to the record. In 2019, a show of photos by Suparno opened near Borobudur. He worked at the Borobudur office and was trained to photograph the repairs. His memories can answer questions one photo leaves open."
+    "source": "The second picture is a photo taken in 1976 by Gerard Bolla for UNESCO. It records a moment of modern conservation work. Look at what is in the photo, then ask what is outside it. A photo cannot tell us what the first builders planned, or why each repair was chosen. It cannot tell us what Borobudur means to every visitor and worshipper. People can add to the record. In 2019, a show of photos by Suparno opened near Borobudur. He worked at the Borobudur office and took photographs of the repairs. His memories can answer questions one photo leaves open.",
+    "flag": true
   },
   "read.sections.2.simpler": {
     "flag": true,
@@ -525,9 +527,8 @@
     "source": "One record I would keep about a place I know, or a place from the lesson, is ..."
   },
   "reflect.completionMessage": {
-    "flag": true,
-    "back": "You finished Lesson 11. You kept an ancient temple apart from its conservation in modern times, and wrote a dated caption for a real photo.",
-    "source": "You finished Lesson 11. You kept an ancient monument and its modern conservation apart, and wrote a dated caption for a real photo."
+    "source": "You finished Lesson 59.",
+    "flag": true
   },
   "visual.alt": {
     "flag": true,
@@ -570,15 +571,12 @@
     "source": "UNESCO Memory of the World: Borobudur Conservation Archives, nomination form (Indonesia)"
   },
   "sources.2.label": {
-    "flag": true,
-    "back": "The Jakarta Post: Three Indonesian archives recognized as UNESCO Memory of the World (December 2017)",
-    "source": "The Jakarta Post: Three Indonesian archives recognized as UNESCO Memory of the World (December 2017)"
+    "source": "UNESCO · Borobudur Conservation Archives",
+    "flag": true
   },
   "sources.3.label": {
-    "flag": true,
-    "note": "Kept as is: the article's own English title, with nothing else in the label to translate.",
-    "back": "The Jakarta Post: Borobudur photo exhibition puts spotlight on 67-year-old conservationist (April 2019)",
-    "source": "The Jakarta Post: Borobudur photo exhibition puts spotlight on 67-year-old conservationist (April 2019)"
+    "source": "UNESCO · World Heritage Day at Borobudur, 2019",
+    "flag": true
   },
   "sources.4.label": {
     "flag": true,
@@ -597,8 +595,7 @@
     "source": "Aim: learners keep the ancient monument (built 700s–800s), the 1973–1983 restoration and the 2017 Memory of the World recognition apart, and write an accurate, dated caption with two limits. Evidence move: put the three dates in three boxes on the board before learners look at the 1976 photo. A sound answer gives who (Gerard Bolla for UNESCO), when (1976) and what (modern conservation work), then two questions the photo cannot answer."
   },
   "educatorNotes.1": {
-    "flag": true,
-    "back": "Misunderstanding to straighten out: that a conservation photo is evidence about the building of the temple in ancient times. Notes on the sources: the archive's numbers (71,851 photo sheets, 6,043 as-built drawing sheets, 425 project documents) come from Indonesia's nomination form on UNESCO's site; the 2017 date comes from news about that recognition, because UNESCO's own archive page could not be opened. UNESCO's listing says the temple was rebuilt in two stages in the 1900s, the second from 1973 to 1983; this lesson only covers the second stage. The back of the 1976 photo print (Commons file \"PHOTO0000003469 0000\") carries UNESCO's own typed caption from that time, which is also a source: that caption calls the work \"in progress\" (going on) and dates UNESCO's agreement with Indonesia to 12 October 1972. Suparno's 2019 exhibition (Borobudur Conservation Office together with UNESCO Jakarta) was reported by The Jakarta Post.",
-    "source": "Misconception to address: that a conservation photo is evidence of the ancient construction. Source caveats: the archive's numbers (71,851 photo sheets, 6,043 as-built drawing sheets, 425 project documents) come from Indonesia's nomination form on UNESCO's site; the 2017 date comes from news reports of the recognition, as UNESCO's own archive page could not be opened. UNESCO's listing says the temple was rebuilt in two phases in the 1900s, the second from 1973 to 1983; the lesson covers only the second. The back of the 1976 print (Commons file \"PHOTO0000003469 0000\") carries UNESCO's own typed caption from that time, a source in itself: it calls the work \"in progress\" and dates UNESCO's agreement with Indonesia to 12 October 1972. Suparno's 2019 exhibition (Borobudur Conservation Office with UNESCO Jakarta) is reported by The Jakarta Post."
+    "source": "Distinguish ancient construction from modern repairs. Indonesia’s nomination form inventories the archive. UNESCO’s register records recognition in 2017. The lesson focuses on the 1973–1983 project. Compare Bolla’s 1976 photograph with UNESCO’s account of Suparno’s 2019 exhibition.",
+    "flag": true
   }
 }

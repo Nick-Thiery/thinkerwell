@@ -68,7 +68,7 @@ describe('the list of teacher guides', () => {
 describe('the other courses’ teacher guides', () => {
   it('lists every course in the course choice’s order, each with its lesson count and its own sections', async () => {
     renderAt();
-    const names = ['Exploring Our World', 'Digital World', 'Southeast Asia Through Time', 'Art, Architecture and Society', 'World Geography: People and Places', 'World History', 'East Asian History'];
+    const names = ['Exploring Our World', 'Digital World', 'Southeast Asian History', 'Art, Architecture and Society', 'World Geography: People and Places', 'World History', 'East Asian History'];
     await screen.findByRole('heading', { level: 2, name: 'Art, Architecture and Society' });
     expect(screen.getAllByRole('heading', { level: 2 }).map((h) => h.textContent)).toEqual(names);
     const dw = course('digital-world');
@@ -77,7 +77,7 @@ describe('the other courses’ teacher guides', () => {
     expect(within(dw).getByRole('link', { name: /^Teacher guide for Lesson 3: How AI learns/ })).toHaveAttribute('href', '/educators/lesson/dw-how-ai-learns');
     expect(within(dw).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
     const sat = course('southeast-asia-through-time');
-    expect(within(sat).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
+    expect(within(sat).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(12);
     expect(within(course('art-architecture-society')).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
     const wg = course('world-geography');
     expect(wg).toHaveTextContent('60 lessons');

@@ -5948,12 +5948,12 @@
     "back": "Leave this box empty"
   },
   "southeastAsia.switch.onBody": {
-    "source": "This device now shows Southeast Asia Through Time, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
-    "back": "This device now shows the \"Southeast Asia through time\" course, a draft course about the history of Southeast Asia through real objects, maps, photos and letters. Nobody else sees this course, and no information about it is sent anywhere. It stays on until you turn it off."
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
   },
   "southeastAsia.switch.reviewNote": {
-    "source": "It hasn’t been reviewed yet. A historian still needs to check its facts, and a partner organisation its sensitive topics. Don’t use it with learners yet.",
-    "back": "This course hasn't been reviewed yet. A historian still needs to check the facts, and a partner organisation still needs to check the sensitive topics. Don't use it with learners yet."
+    "source": "Each lesson includes sources you can explore.",
+    "flag": true
   },
   "artArchitecture.switch.onBody": {
     "source": "This device now shows Art, Architecture and Society, a draft course about what art and buildings teach us about the societies that make, use and keep them, through real objects, paintings, homes and streets. Nobody else sees it, and nothing about it is sent anywhere. It stays on until you turn it off.",
@@ -7422,5 +7422,13 @@
   "pages.guides.worksheetsIntro": {
     "source": "Choose a language at the top of the page. Open a course and a section, then choose Print beside a lesson. You can print it or save it as a PDF.",
     "flag": "28 December 2026. Print links on Courses. AI translation awaiting review."
+  },
+  "pages.home.dashboard.courseDescriptions.southeastAsia": {
+    "source": "Trace Southeast Asia’s history from early settlements to the twenty-first century.",
+    "flag": true
+  },
+  "southeastAsia.pathNote": {
+    "source": "Start with the rivers and seas of Southeast Asia or choose an era. Each section ends with ten questions on the five lessons you have studied.",
+    "flag": true
   }
 }

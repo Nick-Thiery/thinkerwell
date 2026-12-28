@@ -1,9 +1,9 @@
 {
   "id": "sat-03-melaka-crossroads",
   "oldId": null,
-  "number": 3,
-  "section": "evidence-and-connections",
-  "title": "Why did Melaka become a crossroads?",
+  "number": 16,
+  "section": "ports-faiths-and-merchants",
+  "title": "Melaka and the spice routes",
   "essentialQuestion": "How can a place on a sea passage bring people together, and what can a later map show or hide?",
   "learningGoal": "Explain one way Melaka's location helped trade, and say what a map from 1604 can and cannot show about the earlier Malay sultanate.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "In the fifteenth century Melaka grew into a trading centre between the Indian Ocean and the South China Sea. A later map records how one mapmaker saw the strait.",
     "fictional": false,
     "label": null,
     "question": "Which source was made closest in time to the 1400s? Which ones were made much later?",
@@ -181,7 +182,7 @@
     ]
   },
   "write": {
-    "prompt": "In two or three sentences, explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
+    "prompt": "Explain one reason Melaka's location helped trade. Then name one thing the 1604 map cannot show.",
     "sentenceStarters": [
       "Melaka's location helped trade because ...",
       "Ships could ...",
@@ -233,7 +234,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 3. You explained how a sea passage helped Melaka's trade, and why a map from 1604 is later evidence."
+    "completionMessage": "You finished Lesson 16."
   },
   "visual": {
     "type": "map",
@@ -241,7 +242,8 @@
     "alt": "A modern map of the narrow Strait of Malacca between the Malay Peninsula and Sumatra, with Melaka marked on the peninsula's coast and arrows showing the ways to East Asia and West Asia. Below, a timeline shows the Malay sultanate in the 1400s, then Portuguese rule from 1511, Dutch from 1641 and British from 1824, with the 1604 map in the Portuguese period.",
     "src": "visuals/SAT03.svg",
     "caption": "A modern map made for this lesson, not a map from the 1400s. The timeline shows that the 1604 map belongs to the Portuguese period.",
-    "lookClosely": "How could the strait help connect travellers from far away?"
+    "lookClosely": "How could the strait help connect travellers from far away?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",

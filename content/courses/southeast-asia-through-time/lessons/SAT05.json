@@ -1,9 +1,9 @@
 {
   "id": "sat-05-rubber-and-work",
   "oldId": null,
-  "number": 5,
-  "section": "trade-and-power",
-  "title": "Who made the rubber boom possible?",
+  "number": 35,
+  "section": "colonial-economies",
+  "title": "Rubber estates and labour in Malaya",
   "essentialQuestion": "Who gained from rubber in British Malaya and Singapore, who did the work, and what can an old picture not tell us?",
   "learningGoal": "Explain who gained and who worked in the rubber boom, using two sources, and say what a 1914 picture of rubber tapping cannot show.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "As demand for tyres grew, landowners planted more rubber trees in Malaya. Estate workers tapped the trees and collected the latex.",
     "fictional": false,
     "label": null,
     "question": "Which source tells you about owners and investors? Which tells you about workers? What does the picture show?",
@@ -229,7 +230,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 5. You used sources to show who gained from rubber and who did the work."
+    "completionMessage": "You finished Lesson 35."
   },
   "visual": {
     "type": "diagram",
@@ -237,7 +238,8 @@
     "alt": "A chain of four steps from a rubber tree to a buyer: a worker taps the tree, a worker makes the latex into sheets, a worker carries the sheets to a ship, and a buyer far away uses the rubber for tyres and wires. Above the chain, owners and investors are linked to profit. A callout asks: Who earned? Who worked?",
     "src": "visuals/SAT05.svg",
     "caption": "A simple Thinkerwell diagram of how rubber got from a tree to a buyer. Real farms and companies worked in many ways.",
-    "lookClosely": "Which steps would a photo of a rubber estate leave out?"
+    "lookClosely": "Which steps would a photo of a rubber estate leave out?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",

@@ -1,7 +1,7 @@
 {
   "title": {
-    "source": "What can a pot tell us about an early community?",
-    "back": "What can one pot tell us about an early community?"
+    "source": "Ban Chiang and the evidence of pottery",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can objects tell us about people who left no writing, and what can they not tell us?",
@@ -30,6 +30,10 @@
   "warmUp.options.3": {
     "source": "What was found next to it",
     "back": "What was next to the pot"
+  },
+  "evidence.context": {
+    "source": "People lived on the same ground for many generations at Ban Chiang. The layers beneath the village help archaeologists put finds in order.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which details are about the pot itself, and which are about where things were found?",
@@ -319,10 +323,8 @@
     "back": "I would like to know ... because ..."
   },
   "write.prompt": {
-    "source": "Look at the pot in the photo. Write one thing you see, one inference with the word \"might\", and one question that needs another source.",
-    "flag": true,
-    "note": "The English asks for 'the word \"might\"'; the Thai asks for the word “อาจ”, its usual equivalent. The self-check and teachers' note say the same.",
-    "back": "Look at the pot in the photo. Write one thing you see, one inference that uses the word \"might\", and one question that needs another source to answer."
+    "source": "What do you think this pot might have been used for? Point to a feature in the photo, explain your idea with “might” and ask a question that needs another source.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "I can see that the pot ...",
@@ -423,8 +425,8 @@
     "back": "One thing a museum label should tell me about the pot is ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 1. You told an observation from an inference, and explained why a find's context matters.",
-    "back": "You finished Lesson 1. You can separate observations from inferences, and explain why the context of finds matters."
+    "source": "You finished Lesson 2.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A simple drawing of layers of earth with a pot in the middle layer. Labels show what was found (the pot), what was measured (its depth and position) and what is only inferred (an idea about its use, with a question mark).",
@@ -461,8 +463,8 @@
     "back": "Penn Museum, Expedition magazine (1995): Illuminating the Past: Art and Artists of the Ban Chiang Project (Lighting the past: art and artists of the Ban Chiang project)"
   },
   "sources.2.label": {
-    "source": "Penn Museum: Ban Chiang Project",
-    "back": "Penn Museum: Ban Chiang Project (Ban Chiang project)"
+    "source": "Institute for Southeast Asian Archaeology · Ban Chiang Project background",
+    "flag": true
   },
   "sources.3.label": {
     "source": "UNESCO World Heritage Centre: Ban Chiang Archaeological Site (UNESCO/NHK) video record",

@@ -58,8 +58,8 @@ describe('LearnerDashboard: offline badge', () => {
   it('counts the lessons that work offline once the site is on the device', async () => {
     const disconnect = await connect(true);
     renderDashboard();
-    // Here nothing else is kept on the device, so only Our World's 24 of all 248 are ready.
-    expect(await screen.findByText('24 of 248 lessons ready offline')).toBeInTheDocument();
+    // Here nothing else is kept on the device, so only Our World's 24 of all 296 are ready.
+    expect(await screen.findByText('24 of 296 lessons ready offline')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Save all courses for offline use' })).toHaveAttribute('href', '/settings#course-files');
     expect(screen.getByText(/Save all courses in Settings first\. Videos need internet/)).toBeInTheDocument();
     expect(screen.getByText('Saved on this device')).toBeInTheDocument();
@@ -136,7 +136,7 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     renderWith(new Map([[ourWorld[0]!.id, done(ourWorld[0]!.id, '2026-09-02T00:00:00.000Z')]]));
     const subjects = [
       ['Social studies foundations', [['/course', '1 of 24 lessons']]],
-      ['History', [['/course/southeast-asia-through-time', '12 lessons'], ['/course/world-history', '60 lessons'], ['/course/east-asian-history', '55 lessons']]],
+      ['History', [['/course/southeast-asia-through-time', '60 lessons'], ['/course/world-history', '60 lessons'], ['/course/east-asian-history', '55 lessons']]],
       ['Geography', [['/course/world-geography', '60 lessons']]],
       ['Arts and culture', [['/course/art-architecture-society', '20 lessons']]],
       ['Technology and society', [['/course/digital-world', '17 lessons']]],
@@ -187,10 +187,10 @@ describe('LearnerDashboard: progress, next step and courses', () => {
     expect(screen.getByText('17 of 17 lessons')).toBeInTheDocument();
   });
 
-  it('says "Keep exploring" once all 248 lessons are finished', () => {
+  it('says "Keep exploring" once all 296 lessons are finished', () => {
     const every = [...ourWorld.map((l) => l.id), ...Object.values(courseSummaries).flatMap((c) => [...c.lessonIds])];
     renderWith(new Map(every.map((id) => [id, done(id, '2026-09-02T00:00:00.000Z')])));
-    expect(screen.getByText('248 of 248 lessons completed')).toBeInTheDocument();
+    expect(screen.getByText('296 of 296 lessons completed')).toBeInTheDocument();
     expect(screen.getByText('Keep exploring')).toBeInTheDocument();
     expect(screen.queryByText('Resume here')).not.toBeInTheDocument();
   });

@@ -1,9 +1,7 @@
 {
   "title": {
-    "source": "Who made the rubber boom possible?",
-    "back": "Who made the rubber boom (the heyday of rubber) possible?",
-    "flag": true,
-    "note": "\"Rubber boom\" → \"masa jaya karet\" (rubber's heyday). \"Ledakan karet\" or \"booming karet\" are used by Indonesian historians but are less clear to learners."
+    "source": "Rubber estates and labour in Malaya",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "Who gained from rubber in British Malaya and Singapore, who did the work, and what can an old picture not tell us?",
@@ -38,6 +36,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet",
+    "flag": true
+  },
+  "evidence.context": {
+    "source": "As demand for tyres grew, landowners planted more rubber trees in Malaya. Estate workers tapped the trees and collected the latex.",
     "flag": true
   },
   "evidence.question": {
@@ -258,6 +260,14 @@
     "flag": true,
     "note": "\"Estate\" → \"perkebunan\" (plantation), the only natural Indonesian word; no forms needed."
   },
+  "read.glossary.1.forms": {
+    "source": [
+      "estates"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
+  },
   "read.glossary.1.definition": {
     "source": "A very large farm where one crop is grown to sell.",
     "back": "A very large garden where one kind of plant is grown to sell.",
@@ -272,6 +282,14 @@
     "source": "investor",
     "back": "investor",
     "flag": true
+  },
+  "read.glossary.2.forms": {
+    "source": [
+      "investors"
+    ],
+    "back": "",
+    "flag": true,
+    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   },
   "read.glossary.2.definition": {
     "source": "Someone who puts money into a business, hoping to get more back.",
@@ -483,8 +501,7 @@
     "flag": true
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 5. You used sources to show who gained from rubber and who did the work.",
-    "back": "You have finished Lesson 5. You used sources to show who profited from rubber and who did the work.",
+    "source": "You finished Lesson 35.",
     "flag": true
   },
   "visual.alt": {
@@ -552,21 +569,5 @@
     "source": "Source caveats: both National Library articles are modern histories, not workers' records. The 12,000 acres belonged to one group of London companies, not to all rubber land. The 1914 book was made by a hotel for its guests. The National Heritage Board's record for a similar postcard says indenture tied workers to a three-year contract; the National Library article says five years at first, cut to three in 1872, so the lesson says “several years”.",
     "back": "Note about sources: both National Library articles are histories from today, not workers' records. The 12,000 acres belonged to one group of London companies, not all rubber land. The 1914 book was made by a hotel for its guests. The National Heritage Board's record for a similar postcard says the bound contract tied workers to a three-year contract; the National Library article says five years at first, cut to three years in 1872, so this lesson says “several years”.",
     "flag": true
-  },
-  "read.glossary.1.forms": {
-    "source": [
-      "estates"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
-  },
-  "read.glossary.2.forms": {
-    "source": [
-      "investors"
-    ],
-    "back": "",
-    "flag": true,
-    "note": "No forms in Indonesian: the glossary word itself appears in the reading."
   }
 }

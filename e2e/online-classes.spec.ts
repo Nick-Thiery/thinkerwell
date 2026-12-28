@@ -236,7 +236,7 @@ test('an organisation prints a month\'s impact snapshot: counts only, on one pag
   await expect(sheet.getByText('14', { exact: true })).toBeVisible();
   await expect(sheet.getByText('8 of 11', { exact: true })).toBeVisible();
   await expect(sheet.getByText("Not counted yet: 3 learners whose next week isn't over.")).toBeVisible();
-  await expect(sheet.getByRole('row', { name: /Southeast Asia Through Time 5 7/ })).toBeVisible();
+  await expect(sheet.getByRole('row', { name: /Southeast Asian History 5 7/ })).toBeVisible();
   await expect(sheet.getByRole('row', { name: /Bahasa Indonesia 9/ })).toBeVisible();
   // No names: not the learners' (the stand-in's class has Mohammed Abdirahman and Amira), not anyone's.
   await expect(sheet).not.toContainText(/Mohammed|Amira/);

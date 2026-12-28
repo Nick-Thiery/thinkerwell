@@ -38,6 +38,7 @@
     "suggestions:fit": "node --experimental-strip-types --no-warnings tools/suggestions/fit.ts",
     "audio:export": "node --experimental-strip-types --no-warnings tools/audio/export.ts",
     "audio:generate": "node --experimental-strip-types --no-warnings tools/audio/export.ts .audio-cache/export.json && sh scripts/audio/python.sh scripts/audio/generate.py .audio-cache/export.json",
+    "audio:update": "node --experimental-strip-types --no-warnings tools/audio/export.ts .audio-cache/export.json && sh scripts/audio/python.sh scripts/audio/update_changed.py .audio-cache/export.json",
     "size": "node tools/report-sizes.mjs",
     "perf": "node tools/measure-slow.mjs",
     "slow-internet": "node tools/slow-internet.mjs"

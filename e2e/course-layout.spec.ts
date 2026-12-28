@@ -5,7 +5,7 @@ import { uiText } from './uiText';
 
 // Justin's course layout and resource organisation brief (10 November 2026): the
 // course overviews (seven including East Asian History) share Exploring Our World's layout, the Teacher guides and Credits
-// pages list all 248 lessons by course, and the learner Home shows one progress over
+// pages list all 296 lessons by course, and the learner Home shows one progress over
 // every course. Runs at all three sizes.
 
 test.describe.configure({ timeout: 60_000 });
@@ -13,7 +13,7 @@ test.describe.configure({ timeout: 60_000 });
 const COURSES = [
   { id: 'our-world', path: '/course', title: 'Exploring Our World', section: 'geography', lessons: 24 },
   { id: 'digital-world', path: '/course/digital-world', title: 'Digital World', section: 'who-builds-ai', lessons: 17 },
-  { id: 'southeast-asia-through-time', path: '/course/southeast-asia-through-time', title: 'Southeast Asia Through Time', section: 'trade-and-power', lessons: 12 },
+  { id: 'southeast-asia-through-time', path: '/course/southeast-asia-through-time', title: 'Southeast Asian History', section: 'trade-and-power', lessons: 60 },
   { id: 'art-architecture-society', path: '/course/art-architecture-society', title: 'Art, Architecture and Society', section: 'buildings-belief-places', lessons: 20 },
   { id: 'world-geography', path: '/course/world-geography', title: 'World Geography: People and Places', section: 'land-water-climate', lessons: 60 },
   { id: 'world-history', path: '/course/world-history', title: 'World History', section: 'empires-and-frontiers', lessons: 60 },
@@ -69,7 +69,7 @@ test.describe('course switcher at 320px', { tag: '@own-size' }, () => {
     await expect(links.first()).toBeFocused();
 
     const history = nav.getByRole('list', { name: 'History' });
-    await expect(history.getByRole('link')).toHaveText(['Southeast Asia Through Time', 'World History', 'East Asian History']);
+    await expect(history.getByRole('link')).toHaveText(['Southeast Asian History', 'World History', 'East Asian History']);
     await expect(history.getByRole('link', { name: 'World History' })).toHaveAttribute('aria-current', 'page');
     expect(await horizontalOverflow(page)).toBeLessThanOrEqual(0);
     const axe = await new AxeBuilder({ page }).include('main').analyze();
@@ -89,21 +89,21 @@ test.describe('course switcher at 320px', { tag: '@own-size' }, () => {
     await expect(change).toHaveAttribute('aria-expanded', 'false');
 
     await change.click();
-    await history.getByRole('link', { name: 'Southeast Asia Through Time' }).click();
+    await history.getByRole('link', { name: 'Southeast Asian History' }).click();
     await expect(page).toHaveURL(/\/course\/southeast-asia-through-time$/);
-    await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asia Through Time' })).toBeVisible();
+    await expect(page.getByRole('heading', { level: 1, name: 'Southeast Asian History' })).toBeVisible();
     await expect(change).toHaveAttribute('aria-expanded', 'false');
   });
 });
 
 test.describe('Teacher guides and Credits list every course', () => {
-  test('/educators/guides has a teacher guide and a print link for each of the 248 lessons, and answer keys only where checks exist', async ({ page }) => {
+  test('/educators/guides has a teacher guide and a print link for each of the 296 lessons, and answer keys only where checks exist', async ({ page }) => {
     await page.goto('/educators/guides');
     await expect(page.getByRole('heading', { level: 2, name: 'Art, Architecture and Society' })).toBeVisible();
     await expect(page.getByRole('heading', { level: 2 })).toHaveText(COURSES.map((course) => course.title));
-    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(248);
-    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(248);
-    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(51);
+    await expect(page.locator('a[href^="/educators/lesson/"]')).toHaveCount(296);
+    await expect(page.locator('a[href^="/lesson/"][href$="/print"]')).toHaveCount(296);
+    await expect(page.locator('a[href^="/educators/section/"][href$="/answers"]')).toHaveCount(59);
     for (const course of COURSES.slice(1)) {
       await expect(page.locator(`a[href="/course/${course.id}/print"]`)).toHaveCount(1);
     }

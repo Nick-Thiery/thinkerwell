@@ -15,7 +15,7 @@ import { worldHistory, worldHistoryIn } from '../world-history/content';
 
 describe.each([
   ['Digital World', digitalWorld, digitalWorldIn],
-  ['Southeast Asia Through Time', southeastAsia, southeastAsiaIn],
+  ['Southeast Asian History', southeastAsia, southeastAsiaIn],
   ['Art, Architecture and Society', artArchitecture, artArchitectureIn],
 ] as const)('%s in other languages', (_name, english, inLanguage) => {
   it.each(['id', 'ms', 'vi'])('is translated into %s, lesson by lesson, with the same ids, numbers and sections', (code) => {
@@ -42,8 +42,8 @@ describe.each([
   });
 });
 
-describe('Southeast Asia Through Time in Indonesian and Malay', () => {
-  it.each(['id', 'ms'])('has its section checks in %s, with the same answers', (code) => {
+describe('Southeast Asian History in five languages', () => {
+  it.each(['id', 'ms', 'th', 'vi', 'km'])('has its section checks in %s, with the same answers', (code) => {
     const translated = southeastAsiaIn(code);
     for (const section of southeastAsia.getSections()) {
       const quiz = translated?.getQuiz?.(section.id);
@@ -54,9 +54,9 @@ describe('Southeast Asia Through Time in Indonesian and Malay', () => {
     }
   });
 
-  it.each(['id', 'ms'])('uses its own diagrams in %s and the English photos', (code) => {
+  it.each(['id', 'ms', 'th', 'vi', 'km'])('uses its own diagrams in %s and the English photos', (code) => {
     const translated = southeastAsiaIn(code);
-    const lesson = translated?.getLessonByNumber(1);
+    const lesson = translated?.getLessonByNumber(2);
     const diagram = lesson?.visual?.src ?? '';
     expect(translated?.getVisualUrl(diagram)).not.toBe(southeastAsia.getVisualUrl(diagram));
     const photo = lesson?.secondVisual?.src ?? '';

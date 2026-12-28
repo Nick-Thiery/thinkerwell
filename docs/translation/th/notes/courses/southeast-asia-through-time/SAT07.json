@@ -1,7 +1,7 @@
 {
   "title": {
-    "source": "How did war change daily life in Singapore?",
-    "back": "How did war change everyday life in Singapore?"
+    "source": "Singapore under Japanese occupation",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can different sources tell us about daily life in a time of war, and what can they not tell us?",
@@ -30,6 +30,10 @@
   "warmUp.options.3": {
     "source": "Not sure yet",
     "back": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "After the British surrender in 1942, the Japanese occupation changed school routines and access to food. Different records preserve different parts of that experience.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which source tells you about school? Which tells you about food? Which shows the place today?",
@@ -354,8 +358,8 @@
     "back": "Example: I would need... because..."
   },
   "write.prompt": {
-    "source": "Write two notes. Give one fact about school or food, and say where it comes from. Then say one thing the 2025 photo cannot show.",
-    "back": "Write two notes. First, give one fact about schools or food and say which source it comes from. Second, say one thing the 2025 photo cannot show."
+    "source": "Which change to daily life would you feature in an exhibition on occupied Singapore? Support your choice with a source and explain what the modern photo leaves out.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "One change in school was ...",
@@ -398,8 +402,8 @@
     "back": "I said one thing the photo cannot show."
   },
   "write.example": {
-    "source": "One change in school was that Japanese lessons became compulsory in 1942. I know this from the school history centre. One change in food was that many people ate tapioca or sweet potatoes. Rice was hard to get. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. It only shows the building today.",
-    "back": "One change in schools was that Japanese became a compulsory subject in 1942. I know this from the history centre about schools. One change in food was that many people ate tapioca or sweet potatoes, because rice was hard to find. I know this from Lee Geok Boi's article. She used oral history. The 2025 photo cannot show what one family ate in 1942. It only shows the building today."
+    "source": "I would show how meals changed for families. In her 2019 article, Lee Geok Boi used oral histories to explain how rice rations shrank. Many people ate tapioca or sweet potatoes instead. These memories could help visitors picture a wartime meal. The 2025 photo shows the Former Ford Factory but cannot tell us what a family ate during the occupation.",
+    "flag": true
   },
   "speak.partnerTask": {
     "source": "With a partner, describe two different changes in daily life, one about school and one about food, and name the source for each. Then ask: whose experience is still missing?",
@@ -452,8 +456,8 @@
     "back": "One question I still want answered about schools in 1942 is..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 7. You used sources to describe changes in school and food, and you said what a modern photo cannot show.",
-    "back": "You finished Lesson 7. You used sources to explain changes in schools and food, and can say what a modern photo cannot show."
+    "source": "You finished Lesson 41.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A timeline from 1942 to 1945. It starts with the British surrender on 15 February 1942 and ends when the occupation ends in 1945. One note shows school changes: compulsory Japanese lessons and school gardens. Another shows the ration system: ration cards, and tapioca and sweet potato instead of rice. A key says different people had different experiences.",
@@ -498,6 +502,10 @@
   "sources.4.label": {
     "source": "BiblioAsia (National Library Board): Tapioca Tales (the Watch video's page, 2022)",
     "back": "[English title] (BiblioAsia, National Library Board Singapore: Tapioca Tales, the page of the video in the Watch step, 2022)"
+  },
+  "sources.5.label": {
+    "source": "National Library Singapore · Voices That Remain",
+    "flag": true
   },
   "sensitiveNotes.0": {
     "flag": true,

@@ -1,6 +1,7 @@
 {
   "title": {
-    "source": "How did a trading port bring people together?"
+    "source": "Hội An and its trading communities",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can a town's river, streets and buildings tell us about the people who met there, and what can they not tell us?"
@@ -22,6 +23,10 @@
   },
   "warmUp.options.3": {
     "source": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "Between the fifteenth and nineteenth centuries, merchants sailed up the river to Hội An. Buildings along its streets still bear traces of those links.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which source tells you about the old port? Which one shows the town today?"
@@ -120,6 +125,12 @@
   "read.glossary.0.word": {
     "source": "port"
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "ports"
+    ],
+    "flag": true
+  },
   "read.glossary.0.definition": {
     "source": "A place where boats load or unload people and goods."
   },
@@ -128,6 +139,12 @@
   },
   "read.glossary.1.word": {
     "source": "quay"
+  },
+  "read.glossary.1.forms": {
+    "source": [
+      "quays"
+    ],
+    "flag": true
   },
   "read.glossary.1.definition": {
     "source": "A landing place beside water where boats load and unload."
@@ -148,6 +165,12 @@
     "flag": true,
     "note": "\"Inference\" uses the term list's ការសន្និដ្ឋានពីតម្រុយ, which is long in running text.",
     "source": "inference"
+  },
+  "read.glossary.3.forms": {
+    "source": [
+      "inferences"
+    ],
+    "flag": true
   },
   "read.glossary.3.definition": {
     "source": "An idea you build from evidence and can test with more evidence."
@@ -279,7 +302,8 @@
     "source": "One kind of work a river port needs on land is ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 10. You explained how a river port could connect people, and what a modern photo cannot show."
+    "source": "You finished Lesson 19.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A simple modern map of Hội An near where the Thu Bồn River meets the sea. Buildings face a street for customers and open to the river for loading at a quay. Dashed arrows show illustrative routes to Southeast Asia, East Asia and later Europe. A timeline below shows 1400s–1800s trading port, 1999 World Heritage listing and 2018 photo."

@@ -1,5 +1,5 @@
 {
-  "title": "Apakah yang boleh diberitahu oleh sebuah tembikar tentang komuniti awal?",
+  "title": "Ban Chiang dan bukti daripada tembikar",
   "essentialQuestion": "Apakah yang boleh diberitahu oleh objek tentang orang yang tidak meninggalkan tulisan, dan apakah yang tidak dapat diberitahunya?",
   "learningGoal": "Bezakan pemerhatian dengan inferens tentang sebuah tembikar dari Ban Chiang, dan terangkan mengapa tempat sesuatu jumpaan terletak itu penting.",
   "warmUp": {
@@ -12,6 +12,7 @@
     ]
   },
   "evidence": {
+    "context": "Banyak generasi tinggal di tempat yang sama di Ban Chiang. Lapisan tanah di bawah kampung itu membantu ahli arkeologi menyusun penemuan mengikut urutan masa.",
     "question": "Butiran manakah tentang tembikar itu sendiri, dan butiran manakah tentang tempat benda-benda itu dijumpai?",
     "cards": [
       {
@@ -156,7 +157,7 @@
     ]
   },
   "write": {
-    "prompt": "Lihat tembikar dalam foto itu. Tulis satu perkara yang kamu lihat, satu inferens dengan perkataan \"mungkin\", dan satu soalan yang memerlukan sumber lain.",
+    "prompt": "Pada pendapat kamu, apakah kegunaan tembikar ini? Tunjukkan satu ciri dalam foto, jelaskan idea kamu dengan perkataan “mungkin” dan kemukakan soalan yang memerlukan sumber lain.",
     "sentenceStarters": [
       "Saya dapat melihat bahawa tembikar itu ...",
       "Satu lagi perkara yang saya perasan ialah ...",
@@ -201,7 +202,7 @@
         "text": "Satu perkara yang patut diberitahu oleh label muzium kepada saya tentang sebuah tembikar ialah ..."
       }
     ],
-    "completionMessage": "Kamu telah menamatkan Pelajaran 1. Kamu telah membezakan pemerhatian dengan inferens, dan menerangkan mengapa konteks sesuatu jumpaan itu penting."
+    "completionMessage": "Kamu telah menamatkan Pelajaran 2."
   },
   "visual": {
     "alt": "Lukisan ringkas lapisan tanah dengan sebuah tembikar di lapisan tengah. Label menunjukkan apa yang dijumpai (tembikar itu), apa yang diukur (kedalaman dan kedudukannya) dan apa yang hanya inferens (idea tentang kegunaannya, dengan tanda soal).",
@@ -221,7 +222,7 @@
       "label": "Penn Museum, majalah Expedition (1995): Illuminating the Past: Art and Artists of the Ban Chiang Project"
     },
     {
-      "label": "Penn Museum: Ban Chiang Project (Projek Ban Chiang)"
+      "label": "Institute for Southeast Asian Archaeology · Latar belakang Projek Ban Chiang"
     },
     {
       "label": "Pusat Warisan Dunia UNESCO: rekod video Ban Chiang Archaeological Site (UNESCO/NHK)"

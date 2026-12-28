@@ -1,88 +1,252 @@
 {
   "section": "trade-and-power",
-  "title": "Section check: Trade, power and everyday lives",
-  "intro": "6 questions about Lessons 4–6. Take your time. You can look back at the lessons and try again as often as you like.",
+  "title": "Trade and power — section check",
+  "intro": "Explore ten questions about Lessons 21–25. You can return to the sources and try again.",
   "questions": [
     {
-      "id": "trade-and-power-01",
-      "lesson": 4,
+      "id": "trade-and-power-v2-01",
+      "lesson": 21,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What was a galleon in the Manila trade?",
+      "options": [
+        {
+          "text": "A large sailing ship",
+          "correct": true,
+          "feedback": "Yes. The ship carried goods between Manila and Acapulco."
+        },
+        {
+          "text": "A store for silver",
+          "correct": false,
+          "feedback": "Not quite. The ship carried goods between Manila and Acapulco. Look back at Lesson 21."
+        },
+        {
+          "text": "A fine clay dish",
+          "correct": false,
+          "feedback": "Not quite. The ship carried goods between Manila and Acapulco. Look back at Lesson 21."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-02",
+      "lesson": 21,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "What do the designs on Mexican pots suggest?",
+      "options": [
+        {
+          "text": "Potters in China made all the pots in Mexico.",
+          "correct": false,
+          "feedback": "Not quite. Local potters used patterns they had seen on Chinese dishes. Look back at Lesson 21."
+        },
+        {
+          "text": "Trade helped ideas travel between workshops.",
+          "correct": true,
+          "feedback": "Yes. Local potters used patterns they had seen on Chinese dishes."
+        },
+        {
+          "text": "Most dishes passed through Mexico to Spain.",
+          "correct": false,
+          "feedback": "Not quite. Local potters used patterns they had seen on Chinese dishes. Look back at Lesson 21."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-03",
+      "lesson": 22,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What did the Toungoo dynasty consist of?",
+      "options": [
+        {
+          "text": "An alliance of ports",
+          "correct": false,
+          "feedback": "Not quite. Members of the same family ruled in succession. Look back at Lesson 22."
+        },
+        {
+          "text": "An army of merchants",
+          "correct": false,
+          "feedback": "Not quite. Members of the same family ruled in succession. Look back at Lesson 22."
+        },
+        {
+          "text": "A family of rulers",
+          "correct": true,
+          "feedback": "Yes. Members of the same family ruled in succession."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-04",
+      "lesson": 22,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Why did the change of ruler in Pegu matter to Siam?",
+      "options": [
+        {
+          "text": "The new king needed the local court’s support.",
+          "correct": true,
+          "feedback": "Yes. The court in Siam could choose to end its ties with the new ruler."
+        },
+        {
+          "text": "Siam had lost its local king during the revolt.",
+          "correct": false,
+          "feedback": "Not quite. The court in Siam could choose to end its ties with the new ruler. Look back at Lesson 22."
+        },
+        {
+          "text": "The two capitals had moved to one river valley.",
+          "correct": false,
+          "feedback": "Not quite. The court in Siam could choose to end its ties with the new ruler. Look back at Lesson 22."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-05",
+      "lesson": 23,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Which action shows the VOC exercising a power often held by states?",
+      "options": [
+        {
+          "text": "Signing a treaty with a ruler",
+          "correct": true,
+          "feedback": "Yes. The Dutch government allowed the company to negotiate formal agreements."
+        },
+        {
+          "text": "Buying pepper from a trader",
+          "correct": false,
+          "feedback": "Not quite. The Dutch government allowed the company to negotiate formal agreements. Look back at Lesson 23."
+        },
+        {
+          "text": "Sending cloth to another port",
+          "correct": false,
+          "feedback": "Not quite. The Dutch government allowed the company to negotiate formal agreements. Look back at Lesson 23."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-06",
+      "lesson": 23,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Why did the VOC build Batavia on Java?",
+      "options": [
+        {
+          "text": "To move all its spice farms to a single port",
+          "correct": false,
+          "feedback": "Not quite. Batavia housed the company’s Asian headquarters and a fort. Look back at Lesson 23."
+        },
+        {
+          "text": "To give other Dutch firms a place to trade",
+          "correct": false,
+          "feedback": "Not quite. Batavia housed the company’s Asian headquarters and a fort. Look back at Lesson 23."
+        },
+        {
+          "text": "To run its Asian trade from a guarded base",
+          "correct": true,
+          "feedback": "Yes. Batavia housed the company’s Asian headquarters and a fort."
+        }
+      ]
+    },
+    {
+      "id": "trade-and-power-v2-07",
+      "lesson": 24,
       "skill": "vocabulary",
       "stimulus": null,
       "question": "Which sentence describes a monopoly?",
       "options": [
-        { "text": "Many buyers try to buy the same spice.", "correct": false, "feedback": "Not quite. When many buyers can compete, no one has a monopoly. Look back at Lesson 4." },
-        { "text": "One buyer shuts all the others out.", "correct": true, "feedback": "Yes. The VOC wanted to be the only buyer of Banda's nutmeg, so no one else could compete." },
-        { "text": "Traders swap goods without money.", "correct": false, "feedback": "Not quite. Swapping goods is a kind of trade. A monopoly is when one group shuts other buyers or sellers out. Look back at Lesson 4." }
+        {
+          "text": "Many buyers try to buy the same spice.",
+          "correct": false,
+          "feedback": "Not quite. When many buyers can compete, no one has a monopoly. Look back at Lesson 24."
+        },
+        {
+          "text": "One buyer shuts all the others out.",
+          "correct": true,
+          "feedback": "Yes. The VOC wanted to be the only buyer of Banda's nutmeg, so no one else could compete."
+        },
+        {
+          "text": "Traders swap goods without money.",
+          "correct": false,
+          "feedback": "Not quite. Swapping goods is a kind of trade. A monopoly is when one group shuts other buyers or sellers out. Look back at Lesson 24."
+        }
       ]
     },
     {
-      "id": "trade-and-power-02",
-      "lesson": 4,
+      "id": "trade-and-power-v2-08",
+      "lesson": 24,
       "skill": "evidence",
       "stimulus": null,
       "question": "The painting of Banda Neira cannot tell the whole story. Why not?",
       "options": [
-        { "text": "It was made for the VOC, much later", "correct": true, "feedback": "Yes. The VOC paid for it more than 40 years after 1621. It shows the company's view, not what Bandanese people lived through." },
-        { "text": "It was painted before nutmeg grew there", "correct": false, "feedback": "Not quite. Nutmeg grew on Banda for hundreds of years before the painting. It shows rows of nutmeg trees. Look back at Lesson 4." },
-        { "text": "A painting can never be used as evidence", "correct": false, "feedback": "Not quite. The painting is useful evidence. It shows how the company chose to show Banda. It just cannot tell the whole story. Look back at Lesson 4." }
+        {
+          "text": "It was made for the VOC, much later",
+          "correct": true,
+          "feedback": "Yes. The VOC paid for it more than 40 years after 1621. It shows the company's view, not what Bandanese people lived through."
+        },
+        {
+          "text": "It was painted before nutmeg grew there",
+          "correct": false,
+          "feedback": "Not quite. Nutmeg grew on Banda for hundreds of years before the painting. It shows rows of nutmeg trees. Look back at Lesson 24."
+        },
+        {
+          "text": "A painting can never be used as evidence",
+          "correct": false,
+          "feedback": "Not quite. The painting is useful evidence. It shows how the company chose to show Banda. It just cannot tell the whole story. Look back at Lesson 24."
+        }
       ]
     },
     {
-      "id": "trade-and-power-03",
-      "lesson": 5,
+      "id": "trade-and-power-v2-09",
+      "lesson": 25,
       "skill": "understand",
       "stimulus": null,
-      "question": "Rubber went from a tree to a buyer far away. Which work did workers do on the way?",
+      "question": "Which kingdom lay downstream from Vientiane?",
       "options": [
-        { "text": "Buying shares in a rubber company", "correct": false, "feedback": "Not quite. An investor bought shares, hoping to get more money back. Look back at Lesson 5." },
-        { "text": "Choosing photos for a souvenir book", "correct": false, "feedback": "Not quite. The book's makers chose the photos. Workers tapped trees and collected and carried the rubber. Look back at Lesson 5." },
-        { "text": "Tapping trees and collecting latex", "correct": true, "feedback": "Yes. Workers tapped each tree and collected the latex. Others made it into sheets and took it to ships." }
+        {
+          "text": "Luang Prabang",
+          "correct": false,
+          "feedback": "Not quite. Champasak lay furthest south of the three new kingdoms. Look back at Lesson 25."
+        },
+        {
+          "text": "Lan Xang",
+          "correct": false,
+          "feedback": "Not quite. Champasak lay furthest south of the three new kingdoms. Look back at Lesson 25."
+        },
+        {
+          "text": "Champasak",
+          "correct": true,
+          "feedback": "Yes. Champasak lay furthest south of the three new kingdoms."
+        }
       ]
     },
     {
-      "id": "trade-and-power-04",
-      "lesson": 5,
-      "skill": "apply",
-      "stimulus": {
-        "type": "text",
-        "title": "A made-up postcard from a made-up tea estate",
-        "body": "This is a made-up example. A postcard from 1925 shows a tea estate on the made-up hill of Tavin. Rows of tea bushes cover the hill. Two workers pick leaves into baskets. A shop sold the postcard to visitors."
-      },
-      "question": "Which source could tell you what these workers were paid?",
-      "options": [
-        { "text": "A bigger copy of the same postcard", "correct": false, "feedback": "Not quite. A bigger copy shows the same scene. A picture cannot show pay. Look back at Lesson 5." },
-        { "text": "A pay record from the estate", "correct": true, "feedback": "Yes. Pay is written in records, or told by the workers. A postcard shows only what its makers chose." },
-        { "text": "The number of baskets in the picture", "correct": false, "feedback": "Not quite. The baskets show the work, not the pay. Look back at Lesson 5." }
-      ]
-    },
-    {
-      "id": "trade-and-power-05",
-      "lesson": 6,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "In 1903, Kartini and her sister were offered a scholarship. What happened next?",
-      "options": [
-        { "text": "The sisters did not use the money.", "correct": true, "feedback": "Yes. A decision shows what officials agreed to. It does not show what happened next. The sisters did not use the money." },
-        { "text": "Kartini used it to study in Batavia.", "correct": false, "feedback": "Not quite. The money was offered for study in Batavia. But the sisters did not use it. Look back at Lesson 6." },
-        { "text": "Kartini used it to open her school.", "correct": false, "feedback": "Not quite. The school was a hope in her 1901 letter. The scholarship was a different thing, and it was not used. Look back at Lesson 6." }
-      ]
-    },
-    {
-      "id": "trade-and-power-06",
-      "lesson": 6,
+      "id": "trade-and-power-v2-10",
+      "lesson": 25,
       "skill": "evidence",
       "stimulus": null,
-      "question": "You read Kartini's 1901 letter in an English book from 1921. Which question is good to ask about it?",
+      "question": "What does the attack in 1771 show about the division of Lan Xang?",
       "options": [
-        { "text": "Why did Kartini write it in English?", "correct": false, "feedback": "Not quite. Kartini wrote mostly in Dutch. The English words are a translation. Look back at Lesson 6." },
-        { "text": "Is this the 1903 government decision?", "correct": false, "feedback": "Not quite. The letter is from 1901, and it tells us a hope. The decision is a different source. Look back at Lesson 6." },
-        { "text": "Who chose and translated the letters?", "correct": true, "feedback": "Yes. An editor chose which letters to print, and the book has only some of them. A translator made choices too." }
+        {
+          "text": "One king still gave orders to all three courts.",
+          "correct": false,
+          "feedback": "Not quite. The king of Luang Prabang chose to attack a former part of the same kingdom. Look back at Lesson 25."
+        },
+        {
+          "text": "The new courts could act against each other.",
+          "correct": true,
+          "feedback": "Yes. The king of Luang Prabang chose to attack a former part of the same kingdom."
+        },
+        {
+          "text": "Siam had already taken control of Vientiane.",
+          "correct": false,
+          "feedback": "Not quite. The king of Luang Prabang chose to attack a former part of the same kingdom. Look back at Lesson 25."
+        }
       ]
     }
   ],
   "results": {
-    "high": "Well done. You asked who made each source, and whose story it leaves out.",
-    "middle": "Good work. You got many questions right. Look back at the lessons for the ones you missed, and try again if you like.",
-    "low": "Thank you for trying. Look back at Lessons 4–6, then try again. You can take as long as you need."
+    "high": "You connected the evidence to the main ideas in this section.",
+    "middle": "You have several of the main ideas. Revisit any sources you want to check.",
+    "low": "Choose one lesson to read again, then return whenever you like."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "title": "Những lá thư có thể thách thức các giới hạn của việc học như thế nào?",
+  "title": "Kartini và việc học của nữ sinh ở Java",
   "essentialQuestion": "Những lá thư của Kartini cho ta biết gì về hy vọng cho việc học của các cô gái ở Java thời thuộc địa, và một hồ sơ chính thức có thể bổ sung điều gì?",
   "learningGoal": "Dùng một lá thư và một hồ sơ chính thức để giải thích hy vọng của Kartini về việc học của các cô gái, và phân biệt rõ một hy vọng, một quyết định và một kết quả.",
   "warmUp": {
@@ -12,6 +12,7 @@
     ]
   },
   "evidence": {
+    "context": "Khoảng năm 1900, Kartini viết thư để vận động cho việc học của các bé gái. Một quyết định năm 1903 cho thấy bà có thể làm gì trong thực tế.",
     "question": "Nguồn nào ghi lại một hy vọng, nguồn nào ghi lại một quyết định, và nguồn nào chỉ cho thấy một khuôn mặt?",
     "cards": [
       {
@@ -87,7 +88,7 @@
     "sections": [
       {
         "heading": "Một người viết thư ở Java thời thuộc địa",
-        "text": "Raden Ajeng Kartini sinh năm 1879 ở Jepara, trên đảo Java. Vào thời đó, Hà Lan cai trị Java như một thuộc địa. Cha bà là một thủ lĩnh địa phương, và bà đi học cho đến khoảng 12 tuổi. Đó là nhiều việc học hơn hầu hết các cô gái ở Java có. Rồi, như các cô gái khác trong các gia đình quý tộc, bà phải ở nhà cho đến khi kết hôn. Bà vẫn tiếp tục đọc, và bà viết nhiều lá thư, phần lớn bằng tiếng Hà Lan, gửi bạn bè. Bà viết về việc vì sao các cô gái nên được học và tự chọn con đường của mình. Một lá thư cho thấy hy vọng của một người. Nó không thể nói thay cho mọi cô gái ở Java. Ngày nay những lá thư của bà được giữ trong các kho lưu trữ ở Hà Lan và Indonesia.",
+        "text": "Raden Ajeng Kartini sinh năm 1879 ở Jepara, trên đảo Java. Vào thời đó, Hà Lan cai trị Java như một thuộc địa. Cha bà là một thủ lĩnh địa phương, và bà đi học cho đến khoảng 12 tuổi. Đó là nhiều việc học hơn hầu hết các cô gái ở Java có. Theo lệ, con gái gia đình quý tộc phải ở nhà cho đến khi kết hôn. Sau bốn năm, Kartini được phép ra ngoài trở lại. Bà vẫn tiếp tục đọc, và bà viết nhiều lá thư, phần lớn bằng tiếng Hà Lan, gửi bạn bè. Bà viết về việc vì sao các cô gái nên được học và tự chọn con đường của mình. Một lá thư cho thấy hy vọng của một người. Nó không thể nói thay cho mọi cô gái ở Java. Ngày nay những lá thư của bà được giữ trong các kho lưu trữ ở Hà Lan và Indonesia.",
         "simpler": "Kartini sinh năm 1879 trên đảo Java. Khi đó Hà Lan cai trị Java. Cha bà là một thủ lĩnh địa phương. Bà đi học cho đến khoảng 12 tuổi. Rồi bà phải ở nhà. Bà viết nhiều lá thư gửi bạn bè. Bà viết rằng các cô gái nên được học. Một lá thư cho thấy điều một người đã hy vọng. Nó không nói thay cho mọi cô gái. Ngày nay những lá thư của bà được giữ trong một kho lưu trữ."
       },
       {
@@ -165,7 +166,7 @@
     ]
   },
   "write": {
-    "prompt": "Đưa ra một nhận định về hy vọng của Kartini cho việc học của các cô gái. Dùng lá thư năm 1901 của bà và quyết định năm 1903, và nói một hạn chế của các nguồn này.",
+    "prompt": "Theo em, điều gì quan trọng nhất với Kartini về việc học của nữ sinh? Nêu cách em hiểu thư năm 1901, so sánh với quyết định năm 1903 và chỉ ra một hạn chế của bằng chứng.",
     "sentenceStarters": [
       "Kartini hy vọng ...",
       "Trong lá thư năm 1901, bà viết về ...",
@@ -210,7 +211,7 @@
         "text": "Một hy vọng, một quyết định và điều thật sự đã xảy ra khác nhau vì ..."
       }
     ],
-    "completionMessage": "Bạn đã hoàn thành Bài 6. Bạn đã phân biệt rõ một hy vọng, một quyết định chính thức và một kết quả, dùng các lá thư và hồ sơ của Kartini."
+    "completionMessage": "Bạn đã hoàn thành Bài 37."
   },
   "visual": {
     "alt": "Một đường thời gian với ba tấm thẻ. 1901: một lá thư, được đánh dấu là một hy vọng. 7 tháng 7 năm 1903: một quyết định của chính quyền, được đánh dấu là một hồ sơ chính thức. 1903: số tiền không được dùng, được đánh dấu là điều đã xảy ra.",

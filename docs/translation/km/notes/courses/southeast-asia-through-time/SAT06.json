@@ -1,6 +1,7 @@
 {
   "title": {
-    "source": "How can letters challenge limits on learning?"
+    "source": "Kartini and girls’ education in Java",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "What can Kartini's letters tell us about hopes for girls' schooling in colonial Java, and what can an official record add?"
@@ -22,6 +23,10 @@
   },
   "warmUp.options.3": {
     "source": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "At the turn of the twentieth century, Kartini used letters to argue for girls’ education. A decision in 1903 shows what she could put into practice.",
+    "flag": true
   },
   "evidence.question": {
     "source": "Which source records a hope, which records a decision, and which only shows a face?"
@@ -127,7 +132,8 @@
     "source": "A letter writer in colonial Java"
   },
   "read.sections.0.text": {
-    "source": "Raden Ajeng Kartini was born in 1879 in Jepara, on the island of Java. At that time, the Netherlands ruled Java as a colony. Her father was a local leader, and she went to school until she was about 12. That was more schooling than most girls in Java had. Then, like other girls from noble families, she had to stay at home until she married. She kept reading, and she wrote many letters, mostly in Dutch, to friends. She wrote about why girls should be able to learn and choose their own path. A letter shows one person's hopes. It cannot speak for every girl in Java. Today her letters are kept in archives in the Netherlands and Indonesia."
+    "source": "Raden Ajeng Kartini was born in 1879 in Jepara, on the island of Java. At that time, the Netherlands ruled Java as a colony. Her father was a local leader, and she went to school until she was about 12. That was more schooling than most girls in Java had. Girls from noble families were expected to stay at home until marriage. After four years Kartini was allowed out again. She kept reading, and she wrote many letters, mostly in Dutch, to friends. She wrote about why girls should be able to learn and choose their own path. A letter shows one person's hopes. It cannot speak for every girl in Java. Today her letters are kept in archives in the Netherlands and Indonesia.",
+    "flag": true
   },
   "read.sections.0.simpler": {
     "source": "Kartini was born in 1879 on the island of Java. The Netherlands ruled Java then. Her father was a local leader. She went to school until she was about 12. Then she had to stay at home. She wrote many letters to friends. She wrote that girls should be able to learn. A letter shows what one person hoped. It does not speak for every girl. Today her letters are kept in an archive."
@@ -153,6 +159,12 @@
   "read.glossary.0.word": {
     "source": "letter"
   },
+  "read.glossary.0.forms": {
+    "source": [
+      "letters"
+    ],
+    "flag": true
+  },
   "read.glossary.0.definition": {
     "source": "A written message from one person to another."
   },
@@ -161,6 +173,12 @@
   },
   "read.glossary.1.word": {
     "source": "archive"
+  },
+  "read.glossary.1.forms": {
+    "source": [
+      "archives"
+    ],
+    "flag": true
   },
   "read.glossary.1.definition": {
     "source": "A place that keeps old records safe so people can study them."
@@ -235,7 +253,8 @@
     "source": "An editor might leave letters out because ... This could change what readers think about ..."
   },
   "write.prompt": {
-    "source": "Make one claim about Kartini's hope for girls' schooling. Use her 1901 letter and the 1903 decision, and say one limit of these sources."
+    "source": "What mattered most to Kartini about schooling for girls? Give your interpretation of her 1901 letter, compare it with the 1903 decision and name one limit of the evidence.",
+    "flag": true
   },
   "write.sentenceStarters.0": {
     "source": "Kartini hoped ..."
@@ -310,7 +329,8 @@
     "source": "A hope, a decision and what really happened are different because ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 6. You kept a hope, an official decision and an outcome apart, using Kartini's letters and records."
+    "source": "You finished Lesson 37.",
+    "flag": true
   },
   "visual.alt": {
     "source": "A timeline with three cards. 1901: a letter, marked as a hope. 7 July 1903: a government decision, marked as an official record. 1903: the money is not used, marked as what happened."

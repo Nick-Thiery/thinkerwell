@@ -142,19 +142,16 @@ describe('Digital World’s files', () => {
 
 const SAT = 'content/courses/southeast-asia-through-time';
 
-describe('Southeast Asia Through Time’s files', () => {
+describe('Southeast Asian History’s files', () => {
   const satCourse = read(SAT, 'course.json');
   const satLessons = readLessons(`${SAT}/lessons`);
 
-  it('pass the build’s checks: 12 lessons in 4 sections of 3, every id starting "sat-"', () => {
+  it('pass the build’s checks: 60 lessons in 12 sections of 5, every id starting "sat-"', () => {
     const loaded = loadCourse('southeast-asia-through-time', satCourse, satLessons, { pictures: new Set(), picturesRequired: false });
-    expect(loaded.lessons.map((lesson) => lesson.number)).toEqual(Array.from({ length: 12 }, (_, i) => i + 1));
-    expect(loaded.sections.map((section) => section.lessons)).toEqual([
-      [1, 2, 3],
-      [4, 5, 6],
-      [7, 8, 9],
-      [10, 11, 12],
-    ]);
+    expect(loaded.lessons.map((lesson) => lesson.number)).toEqual(Array.from({ length: 60 }, (_, i) => i + 1));
+    expect(loaded.sections.map((section) => section.lessons)).toEqual(
+      Array.from({ length: 12 }, (_, i) => Array.from({ length: 5 }, (_, j) => i * 5 + j + 1)),
+    );
     expect(loaded.lessons.every((lesson) => lesson.id.startsWith('sat-') && lesson.oldId === null)).toBe(true);
   });
 
@@ -162,21 +159,36 @@ describe('Southeast Asia Through Time’s files', () => {
     const loaded = loadCourse('southeast-asia-through-time', satCourse, satLessons, { pictures: new Set(), picturesRequired: false });
     const quizzes = loadQuizzes(readLessons(`${SAT}/quizzes`), loaded.lessons, 'southeast-asia-through-time');
     expect(quizzes.map((quiz) => quiz.section).sort()).toEqual([...SOUTHEAST_ASIA_SECTION_IDS].sort());
-    for (const quiz of quizzes) expect(quiz.questions, quiz.section).toHaveLength(6);
+    for (const quiz of quizzes) expect(quiz.questions, quiz.section).toHaveLength(10);
     // Our World's section ids aren't this course's.
     expect(() => loadQuizzes({ 'content/courses/x/quizzes/history.json': { ...quizzes[0], section: 'history' } }, loaded.lessons, 'southeast-asia-through-time')).toThrow(
       /section/,
     );
   });
 
-  it('give every lesson two pictures that exist: a diagram and a credited real picture (or a second diagram)', () => {
+  it('keeps all twelve original lesson links and balances diagrams and historical images', () => {
     const files = new Set(readdirSync(path.join(ROOT, SAT, 'visuals')).map((name) => `visuals/${name}`));
-    for (const raw of Object.values(satLessons)) {
-      const lesson = raw as { number: number; visual: { src: string }; secondVisual: { src: string; type: string; credit: unknown } };
-      expect(files.has(lesson.visual.src), `lesson ${lesson.number}: ${lesson.visual.src}`).toBe(true);
-      expect(files.has(lesson.secondVisual.src), `lesson ${lesson.number}: ${lesson.secondVisual.src}`).toBe(true);
-      if (lesson.secondVisual.type === 'photo') expect(lesson.secondVisual.credit, `lesson ${lesson.number}`).not.toBeNull();
-    }
+    const loaded = loadCourse('southeast-asia-through-time', satCourse, satLessons, { pictures: files, picturesRequired: true });
+    const originals = [
+      'sat-01-ban-chiang-pot',
+      'sat-02-butuan-boats',
+      'sat-03-melaka-crossroads',
+      'sat-04-banda-nutmeg',
+      'sat-05-rubber-and-work',
+      'sat-06-kartini-letters',
+      'sat-07-singapore-occupation',
+      'sat-08-independence-paths',
+      'sat-09-timor-leste-schools',
+      'sat-10-hoi-an-trading-port',
+      'sat-11-borobudur-conservation',
+      'sat-12-shared-history-exhibit',
+    ];
+    expect(loaded.lessons.filter((l) => l.secondVisual).map((l) => l.id).sort()).toEqual(originals.sort());
+    const pictures = loaded.lessons.flatMap((lesson) => [lesson.visual, lesson.secondVisual]);
+    expect(pictures.filter((p) => p?.src?.endsWith('.svg'))).toHaveLength(36);
+    const photos = pictures.filter((p) => p?.src?.endsWith('.jpg'));
+    expect(photos).toHaveLength(36);
+    for (const picture of photos) expect(picture).toHaveProperty('credit.sourceUrl');
   });
 });
 

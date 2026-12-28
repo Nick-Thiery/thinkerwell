@@ -1,9 +1,9 @@
 {
   "id": "sat-12-shared-history-exhibit",
   "oldId": null,
-  "number": 12,
+  "number": 60,
   "section": "memory-and-shared-histories",
-  "title": "How can we tell a shared history fairly?",
+  "title": "A history exhibition across borders",
   "essentialQuestion": "How can a small exhibition connect sources from different places without claiming more than the evidence shows?",
   "learningGoal": "Plan a small exhibit panel that credits two sources, makes one connection they support, and names one limit and one missing perspective.",
   "estimatedMinutes": [
@@ -20,6 +20,7 @@
     ]
   },
   "evidence": {
+    "context": "A museum panel brings different periods together. The dates of the objects and the dates of their photographs can be centuries apart.",
     "fictional": false,
     "label": null,
     "question": "Pick two cards from different places. What can each one show, and what can it not show?",
@@ -29,7 +30,7 @@
         "title": "Six sources from this course",
         "sources": [
           {
-            "caption": "Card A: Butuan, the Philippines. Old boat planks, photographed in 2015 (Lesson 2)",
+            "caption": "Card A: Butuan, the Philippines. Old boat planks, photographed in 2015 (Lesson 6)",
             "details": [
               "A photographer called Lee took this photo of planks from an old Butuan boat on display at the Balangay Shrine Museum in Butuan.",
               "It shows: surviving planks of a boat, kept and shown today.",
@@ -38,7 +39,7 @@
             ]
           },
           {
-            "caption": "Card B: Melaka, Malaysia. A map made in 1604 (Lesson 3)",
+            "caption": "Card B: Melaka, Malaysia. A map made in 1604 (Lesson 16)",
             "details": [
               "Manuel Godinho de Erédia drew this map of the city of Melaka and the land around it in 1604, when Portugal ruled the port.",
               "It shows: what this mapmaker chose to draw of the port in his own time.",
@@ -47,16 +48,16 @@
             ]
           },
           {
-            "caption": "Card C: Banda, Indonesia. A Dutch painting made about 1662–1663 (Lesson 4)",
+            "caption": "Card C: Banda, Indonesia. A Dutch painting made about 1662–1663 (Lesson 24)",
             "details": [
-              "A painting of the island of Banda Neira with the buildings of the Dutch East India Company, the VOC, and a Dutch ship. It is credited to Johannes Vingboons and kept by the Rijksmuseum in Amsterdam.",
+              "A painting of the island of Banda Neira with the buildings of the Dutch East India Company, the VOC, and a Dutch ship. It is credited to the workshop of Johannes Vingboons and kept by the Rijksmuseum in Amsterdam.",
               "It shows: ships and buildings, as a Dutch artist pictured them about 40 years after 1621.",
               "It cannot show: what the people of Banda went through in 1621, told in their own words.",
-              "Credit: Johannes Vingboons, about 1662–1663, Rijksmuseum, public domain."
+              "Credit: Workshop of Johannes Vingboons, about 1662–1663, Rijksmuseum, public domain."
             ]
           },
           {
-            "caption": "Card D: Timor-Leste. A school, photographed in 2024 (Lesson 9)",
+            "caption": "Card D: Timor-Leste. A school, photographed in 2024 (Lesson 56)",
             "details": [
               "A photographer called Ponsyano took this photo of a school building in Timor-Leste on 21 November 2024.",
               "It shows: one school building today.",
@@ -65,7 +66,7 @@
             ]
           },
           {
-            "caption": "Card E: Hội An, Viet Nam. A covered bridge, photographed in 2018 (Lesson 10)",
+            "caption": "Card E: Hội An, Viet Nam. A covered bridge, photographed in 2018 (Lesson 19)",
             "details": [
               "A photographer called Christophe95 took this photo of the covered bridge in Hội An on 27 July 2018.",
               "It shows: a place from the old trading port that survives today.",
@@ -74,7 +75,7 @@
             ]
           },
           {
-            "caption": "Card F: Borobudur, Indonesia. Conservation work, photographed in 1976 (Lesson 11)",
+            "caption": "Card F: Borobudur, Indonesia. Conservation work, photographed in 1976 (Lesson 59)",
             "details": [
               "Gerard Bolla took this black-and-white photo of the restoration of Borobudur for UNESCO in 1976.",
               "It shows: a moment of modern repair work, with scaffolding on the monument.",
@@ -229,7 +230,7 @@
         "required": false
       }
     ],
-    "completionMessage": "You finished Lesson 12. You planned a fair exhibit panel with credited sources, a careful connection and an honest limit."
+    "completionMessage": "You finished Lesson 60."
   },
   "visual": {
     "type": "diagram",
@@ -237,7 +238,8 @@
     "alt": "A template for a three-panel exhibit. Panels 1 and 2 each have an empty picture box with lines for place, date, maker or collection, and source. Panel 3 asks what is uncertain and whose view is missing.",
     "src": "visuals/SAT12.svg",
     "caption": "A Thinkerwell template for a small exhibit. The empty boxes are for the two sources you choose.",
-    "lookClosely": "Which panel tells a visitor that our story is incomplete?"
+    "lookClosely": "Which panel tells a visitor that our story is incomplete?",
+    "credit": null
   },
   "secondVisual": {
     "type": "photo",
@@ -269,6 +271,10 @@
     {
       "label": "Wikimedia Commons: National museum phnom penh cambodia (Dtfman, 2011)",
       "url": "https://commons.wikimedia.org/wiki/File:National_museum_phnom_penh_cambodia_02032011093.jpg"
+    },
+    {
+      "label": "UNESCO · Teaching shared histories in Southeast Asia",
+      "url": "https://www.unesco.org/en/articles/teaching-shared-histories-mutual-understanding-and-peace-south-east-asia"
     }
   ],
   "sensitiveNotes": [
@@ -282,10 +288,10 @@
     "Written on 1 November 2026 from Justin's course brief (28 October 2026), sections 3 and 3A.",
     "Put the brief's six-card source bank (Butuan, Melaka, Banda, Timor-Leste, Hội An, Borobudur) into the evidence as one sources card, in my own words, with what each shows, what it cannot show and a short credit. The Write task asks learners to choose two cards and plan one panel, with one supported connection, one limit and one missing perspective.",
     "Reworded the planning boxes to the four parts of the panel (sources and credits, connection, limit, missing perspective), because the usual four boxes do not fit a capstone plan.",
-    "Commons files checked through the Commons API on 1 November 2026. Museum photo: Dtfman, 2 March 2011, own work, CC0, as the brief says. It shows the museum's garden courtyard and red buildings (and a few old cannons on stands), not the street front, so the caption and Read say \"buildings and garden\" rather than \"exterior\". Card files: Lee (Butuan planks, 18 May 2015, CC BY 2.0, Balangay Shrine Museum), Manuel Godinho de Herédia (Melaka map, 1604, CC0), Ponsyano (School Timor, 21 November 2024, CC0) and Christophe95 (Hội An bridge, 27 July 2018, CC BY-SA 4.0) match the brief. The Banda painting's Commons page names Johannes Vingboons (the brief says \"workshop of\"), dates it 1662–1663 and marks it public domain; Card C says \"credited to Johannes Vingboons\". For Borobudur, use the photo side of the print, file \"PHOTO0000003469 0001\" (see Lesson 11).",
+    "Commons files checked through the Commons API on 1 November 2026. Museum photo: Dtfman, 2 March 2011, own work, CC0, as the brief says. It shows the museum's garden courtyard and red buildings (and a few old cannons on stands), not the street front, so the caption and Read say \"buildings and garden\" rather than \"exterior\". Card files: Lee (Butuan planks, 18 May 2015, CC BY 2.0, Balangay Shrine Museum), Manuel Godinho de Herédia (Melaka map, 1604, CC0), Ponsyano (School Timor, 21 November 2024, CC0) and Christophe95 (Hội An bridge, 27 July 2018, CC BY-SA 4.0) match the brief. The Banda painting's Commons page names Johannes Vingboons (the brief says \"workshop of\"), dates it 1662–1663 and marks it public domain; Card C says \"credited to Johannes Vingboons\". For Borobudur, use the photo side of the print, file \"PHOTO0000003469 0001\" (see Lesson 59).",
     "Card C says the painting shows the VOC's buildings and a Dutch ship (its Commons description), not that the VOC commissioned it: I could not confirm the commission.",
     "Sources I could not open: UNESCO's Shared Histories article (www.unesco.org, a bot check) and its 2026 article on shared heritage and museums; sharedhistories.asia now redirects to a parked page. Used UNESCO's own Shared Histories teaching unit on UNESDOC (2019) instead.",
     "No Watch step, as the brief says: no closely matched English video, and the capstone doesn't need one.",
-    "Fixed on 21 November 2026: the map's maker is spelled Erédia in the evidence and the example answer, as in Lesson 3; the credit line keeps the Commons file page's spelling, Herédia."
+    "Fixed on 21 November 2026: the map's maker is spelled Erédia in the evidence and the example answer, as in Lesson 16; the credit line keeps the Commons file page's spelling, Herédia."
   ]
 }

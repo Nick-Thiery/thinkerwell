@@ -105,7 +105,9 @@ export function observationsFrom(
   }
   for (const record of quizzes) {
     const questions = content.sectionChecks.get(record.sectionId);
-    if (!questions) continue;
+    // A revised section may reuse positional IDs for different questions.
+    // Keep the original result, but do not score it against a different length of check.
+    if (!questions || record.latest.total !== questions.length) continue;
     questions.forEach((q, index) => {
       const chosen = record.latest.answers[q.id];
       if (chosen === undefined) return;

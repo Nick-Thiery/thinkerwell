@@ -32,7 +32,7 @@ describe('the session record and feedback sheet', () => {
     expect(rows.map((row) => within(row).getByRole('rowheader').textContent)).toEqual([
       'Exploring Our World',
       'Digital World',
-      'Southeast Asia Through Time',
+      'Southeast Asian History',
       'Art, Architecture and Society',
       'World Geography: People and Places',
       'World History',

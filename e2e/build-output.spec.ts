@@ -258,7 +258,7 @@ test('the production build has no source maps and no dev-only pages', { tag: '@o
   await expect(page.locator('h1')).toHaveText("This page isn't here");
 });
 
-// Digital World, Southeast Asia Through Time and Art, Architecture and Society are preview courses
+// Digital World, Southeast Asian History and Art, Architecture and Society are preview courses
 // (docs/notes/digital-world-preview.md): their lessons, activities, pictures,
 // words and styles, and the kit they share, are built into assets/preview/,
 // which the service worker never precaches, and load only on a device that
@@ -270,8 +270,8 @@ const DIGITAL_WORLD = [
   'tw-dw-',
   'tw-pc-',
 ];
-// Southeast Asia Through Time, the second preview course: the same rule.
-const SOUTHEAST_ASIA = ['Southeast Asia Through Time is new. A historian', 'SAT01-photo'];
+// Southeast Asian History, the second preview course: the same rule.
+const SOUTHEAST_ASIA = ['Start with the rivers and seas of Southeast Asia', 'SAT01-photo'];
 // Art, Architecture and Society, the third: the same rule.
 const ART_ARCHITECTURE = ['Art, Architecture and Society is new. An art historian', 'AAS-01-A'];
 // World Geography: People and Places, the fourth: the same rule.

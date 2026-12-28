@@ -1,43 +1,179 @@
 {
   "schemaVersion": 2,
   "course": {
-    "title": "Southeast Asia Through Time",
-    "description": "Investigate how people in Southeast Asia lived, connected across seas, faced changing power, built new nations, and preserve their histories. Explore real objects, archives, places, photographs, and different points of view.",
-    "totalLessons": 12,
-    "estimatedHours": 8
+    "title": "Southeast Asian History",
+    "description": "Trace Southeast Asia’s history from early settlements to the twenty-first century. Follow the rise of kingdoms, the growth of trade, colonial rule, war and independence. Use maps, objects and written records to explain why societies changed and what endured.",
+    "totalLessons": 60,
+    "estimatedHours": 30
   },
   "sections": [
     {
       "id": "evidence-and-connections",
       "number": 1,
       "title": "Evidence and early connections",
-      "question": "What do objects and places tell us about early lives and trade by sea?",
-      "description": "Study a pot from Ban Chiang, old boat planks from Butuan and maps of Melaka, and learn to tell what a source shows from what we guess.",
-      "lessons": [1, 2, 3]
+      "question": "How did people settle and trade across the region?",
+      "description": "Rivers, early farming, migration and the first trading centres.",
+      "lessons": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "sea-routes-and-states",
+      "number": 2,
+      "title": "Sea routes and early states",
+      "question": "How did rulers gain power on coasts and rivers?",
+      "description": "Boats, ports and religious centres from Butuan to Angkor.",
+      "lessons": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "mainland-and-island-kingdoms",
+      "number": 3,
+      "title": "Mainland and island kingdoms",
+      "question": "What gave a ruler authority beyond the capital?",
+      "description": "Temples, armies and royal courts from Bagan to Majapahit.",
+      "lessons": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "ports-faiths-and-merchants",
+      "number": 4,
+      "title": "Ports, merchants and religion",
+      "question": "How did ports link people of different faiths and languages?",
+      "description": "Melaka, the spread of Islam, Brunei, Hội An and the arrival of Portuguese fleets.",
+      "lessons": [
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
     },
     {
       "id": "trade-and-power",
-      "number": 2,
-      "title": "Trade, power and everyday lives",
-      "question": "Who gained, who worked, and who challenged unfair rules?",
-      "description": "Follow nutmeg from Banda, rubber from Malaya and letters from Kartini, and ask whose story each source tells.",
-      "lessons": [4, 5, 6]
+      "number": 5,
+      "title": "Trade and power",
+      "question": "How did rulers and trading companies compete for control?",
+      "description": "Manila’s silver trade, rival courts, the Dutch East India Company and the division of Lan Xang.",
+      "lessons": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ]
+    },
+    {
+      "id": "conquest-and-reform",
+      "number": 6,
+      "title": "Conquest and reform",
+      "question": "How did conquest change borders and the work people did?",
+      "description": "New dynasties in Siam and Vietnam, British expansion and Dutch rule in Java.",
+      "lessons": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "colonial-economies",
+      "number": 7,
+      "title": "Colonial rule and local responses",
+      "question": "Why did states respond differently to foreign pressure?",
+      "description": "French Indochina, reforms in Siam, revolution in the Philippines and the growth of mining and rubber production in Malaya.",
+      "lessons": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "national-movements",
+      "number": 8,
+      "title": "Education, nationalism and invasion",
+      "question": "How did movements for change gain support?",
+      "description": "Schools, letters, youth groups, rural protest and the Japanese advance.",
+      "lessons": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
     },
     {
       "id": "war-and-independence",
-      "number": 3,
-      "title": "War, independence and rebuilding",
-      "question": "How did war and independence change different communities?",
-      "description": "See how war changed daily life in Singapore, compare how Indonesia and Malaya became independent, and look at how Timor-Leste rebuilt its schools.",
-      "lessons": [7, 8, 9]
+      "number": 9,
+      "title": "War and independence",
+      "question": "Why did independence take different paths after the Second World War?",
+      "description": "Occupation, resistance, the Indonesian Revolution, Malayan independence and the First Indochina War.",
+      "lessons": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "regional-conflicts",
+      "number": 10,
+      "title": "New states and regional conflicts",
+      "question": "How did conflict and cooperation shape the region?",
+      "description": "Malaysia and Singapore, the creation of ASEAN and war in Vietnam, Laos and Cambodia.",
+      "lessons": [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    },
+    {
+      "id": "politics-and-recovery",
+      "number": 11,
+      "title": "Government and economic change",
+      "question": "How did changes in government and trade affect daily life?",
+      "description": "Military rule, elections, peace agreements, manufacturing and the financial crisis of 1997.",
+      "lessons": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
     },
     {
       "id": "memory-and-shared-histories",
-      "number": 4,
-      "title": "People, memory and shared histories",
-      "question": "How do people choose which stories to keep and share?",
-      "description": "Visit the port of Hội An and the temple of Borobudur, then plan a small exhibition that tells a shared history fairly.",
-      "lessons": [10, 11, 12]
+      "number": 12,
+      "title": "Rebuilding and remembering",
+      "question": "How do societies rebuild and decide what to preserve?",
+      "description": "Schools in Timor-Leste, elections in Indonesia, the 2004 tsunami, conservation and a final exhibition.",
+      "lessons": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ]
     }
   ],
   "practiceOptions": [

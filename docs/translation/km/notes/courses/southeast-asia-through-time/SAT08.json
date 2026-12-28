@@ -1,6 +1,7 @@
 {
   "title": {
-    "source": "Why did independence follow different paths?"
+    "source": "Independence in Indonesia and Malaya",
+    "flag": true
   },
   "essentialQuestion": {
     "source": "How can dated records help us compare two paths to independence without ranking them?"
@@ -21,6 +22,10 @@
   },
   "warmUp.options.2": {
     "source": "Not sure yet"
+  },
+  "evidence.context": {
+    "source": "A declaration states a claim to independence. A transfer of power records a change in who governs. The two events can fall years apart.",
+    "flag": true
   },
   "evidence.question": {
     "source": "What does each source record? Who made it, and when?"
@@ -194,6 +199,12 @@
   "read.glossary.2.word": {
     "source": "colony"
   },
+  "read.glossary.2.forms": {
+    "source": [
+      "colonies"
+    ],
+    "flag": true
+  },
   "read.glossary.2.definition": {
     "source": "A place ruled by a country far away."
   },
@@ -203,6 +214,12 @@
   "read.glossary.3.word": {
     "source": "agreement"
   },
+  "read.glossary.3.forms": {
+    "source": [
+      "agreements"
+    ],
+    "flag": true
+  },
   "read.glossary.3.definition": {
     "source": "A decision that two or more groups make together and sign."
   },
@@ -211,6 +228,12 @@
   },
   "read.glossary.4.word": {
     "source": "federation"
+  },
+  "read.glossary.4.forms": {
+    "source": [
+      "federations"
+    ],
+    "flag": true
   },
   "read.glossary.4.definition": {
     "source": "A group of states joined under one main government."
@@ -342,7 +365,8 @@
     "source": "One thing I learned about comparing two histories is ..."
   },
   "reflect.completionMessage": {
-    "source": "You finished Lesson 8. You compared two paths to independence using dated records, without ranking them."
+    "source": "You finished Lesson 44.",
+    "flag": true
   },
   "visual.alt": {
     "source": "Two timelines side by side. Indonesia: proclamation on 17 August 1945, then struggle and talks, then transfer of sovereignty on 27 December 1949. Federation of Malaya: agreement signed on 8 February 1956, independence on 31 August 1957, Malaysia formed on 16 September 1963, with the Malayan Emergency shown from 1948 to 1960."

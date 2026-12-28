@@ -163,6 +163,12 @@ describe('skills from saved work', () => {
     return { learnerId: 'learner-1', sectionId: 'history', best: attempt, latest: attempt, attempts: 1 };
   }
 
+  it('leaves old attempts out of suggestions when a section check changes length', () => {
+    const previous = quiz({ h1: 0, h2: 1 });
+    previous.latest.total = 2;
+    expect(observationsFrom([], [previous], content)).toEqual([]);
+  });
+
   it('reads quick checks (right first time) and the latest section check, and skips untagged and removed questions', () => {
     const progress = [lesson('l1', 1, [right, second, right]), lesson('gone', 2, [wrong])];
     const found = observationsFrom(progress, [quiz({ h1: 0, h2: 1, gone: 0 })], content);

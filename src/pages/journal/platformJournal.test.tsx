@@ -14,7 +14,7 @@ import { JournalPage } from '../JournalPage';
 // writing and reflections from every course, and switching learners never
 // shows one learner's words under another. Three disposable learners:
 //   A  Our World and Digital World (one lesson shared with B), one lesson unfinished
-//   B  Southeast Asia Through Time and Art, Architecture and Society, no Our World at all
+//   B  Southeast Asian History and Art, Architecture and Society, no Our World at all
 //   C  nothing
 
 const OUR_WORLD = getLesson('towns-near-rivers') as Lesson;
@@ -87,7 +87,7 @@ describe('the journal across every course', () => {
     for (const id of [OUR_WORLD.id, DW[0]!, SAT[0]!, AAS[0]!]) expect(await screen.findByText(`Words in ${id}`)).toBeInTheDocument();
     for (const [courseId, name] of [
       ['digital-world', 'Digital World'],
-      ['southeast-asia-through-time', 'Southeast Asia Through Time'],
+      ['southeast-asia-through-time', 'Southeast Asian History'],
       ['art-architecture-society', 'Art, Architecture and Society'],
     ] as const) {
       expect(screen.getByText(name, { selector: '.tw-journal-course *, .tw-journal-course' })).toBeInTheDocument();
