@@ -1,0 +1,112 @@
+{
+  "title": "Một trận động đất, nhiều tác động",
+  "essentialQuestion": "Vì sao hai thị trấn thấy rung khác nhau trong cùng trận động đất?",
+  "learningGoal": "Dùng độ lớn, cường độ và thông tin về công trình để so sánh tác động.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao hai thị trấn thấy rung khác nhau trong cùng trận động đất?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Cách nguồn 20 kilômét, đá chắc, rung vừa."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Cách nguồn 20 kilômét, trầm tích mềm, rung mạnh hơn."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Cách nguồn 45 kilômét, đá chắc, rung yếu hơn."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một sự kiện, nhiều máy đo",
+        "text": "Đứt gãy là chỗ nứt trong đá mà hai bên đã dịch chuyển. Khi đá bất ngờ trượt dọc đứt gãy, sóng năng lượng lan qua Trái Đất. Máy đo ở nhiều trạm có thể ghi cùng một trận động đất. Nhà khoa học dùng các bản ghi để ước tính độ lớn, tức quy mô trận động đất tại nguồn. Có thêm số liệu thì ước tính có thể thay đổi. Trạm ở xa thường ghi rung yếu hơn trạm gần. Điều này không tạo ra độ lớn thứ hai. Để mô tả mức rung và tác động tại một nơi cụ thể, người ta dùng cường độ.",
+        "simpler": "Hai bên vết nứt trong đá đã dịch chuyển gọi là đứt gãy. Khi đá trượt bất ngờ, sóng lan đi. Nhiều trạm cùng ghi một trận động đất. Độ lớn cho biết quy mô tại nguồn. Ước tính có thể đổi khi có thêm dữ liệu. Cường độ cho biết mức rung và tác động ở từng nơi."
+      },
+      {
+        "heading": "So sánh ba thị trấn",
+        "text": "Trên đảo giả định, A và B cách nguồn bằng nhau. A nằm trên đá chắc. B nằm trên lớp trầm tích mềm dày do sông để lại. Nền mềm có thể làm tăng một số kiểu rung. Ở đây B rung mạnh hơn A. C ở xa hơn trên đá chắc và rung yếu nhất. Cần đối chiếu cách giải thích này với quan sát ở nơi khác. Muốn giải thích thiệt hại, còn phải xem công trình. Hai nhà cùng phố có thể phản ứng khác nhau do thiết kế, vật liệu và tình trạng. Chỉ bản đồ nhà bị hỏng chưa cho biết mức rung ở mỗi nơi.",
+        "simpler": "A và B cách nguồn bằng nhau. A trên đá chắc. B trên trầm tích mềm do sông để lại. Đất mềm có thể làm rung mạnh hơn. B rung mạnh hơn A. C ở xa hơn trên đá chắc và rung yếu nhất. Muốn hiểu thiệt hại, cần xem nhà được xây thế nào và bằng gì."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "đứt gãy",
+        "definition": "Vết nứt trong đá có hai bên dịch chuyển.",
+        "example": "Đứt gãy chạy qua thung lũng."
+      },
+      {
+        "word": "độ lớn",
+        "definition": "Số đo quy mô động đất tại nguồn.",
+        "example": "Nhiều trạm giúp ước tính độ lớn."
+      },
+      {
+        "word": "cường độ",
+        "definition": "Mức rung và tác động tại một địa điểm.",
+        "example": "Hai thị trấn có thể ghi cường độ khác nhau."
+      },
+      {
+        "word": "trầm tích",
+        "definition": "Vật liệu rời như cát hoặc bùn có thể lắng thành lớp.",
+        "example": "Sông để lại trầm tích trong thung lũng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "So sánh A và B. Vì sao chỉ khoảng cách chưa giải thích được khác biệt? Cần thêm gì để nghiên cứu thiệt hại?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Cả hai đều cách nguồn 20 kilômét nhưng B rung mạnh hơn. Trầm tích mềm dưới B có thể làm rung mạnh thêm. Mình còn cần biết nhà ở hai nơi có thiết kế và vật liệu tương tự nhau không."
+  },
+  "speak": {
+    "partnerTask": "Giải thích vì sao một trận động đất có nhiều mức cường độ trên bản đồ. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích vì sao một trận động đất có nhiều mức cường độ trên bản đồ. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn chọn hai thị trấn nào để xét khoảng cách khi nền đất tương tự?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 8."
+  },
+  "visual": {
+    "alt": "Sóng lan từ một điểm bên dưới ba thị trấn. A và B cách đều nguồn, C xa hơn.",
+    "caption": "Ngôi sao đánh dấu nguồn. Mặt cắt giản lược chỉ khoảng cách trong một trận động đất."
+  },
+  "secondVisual": {
+    "alt": "Ba đường ghi dao động lớn nhất ở B, nhỏ hơn ở A và nhỏ nhất ở C.",
+    "caption": "Các bản ghi giả định dùng cùng thang đo để so chuyển động nền đất tại ba nơi."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · USGS"
+    },
+    {
+      "label": "Nguồn 2 · USGS"
+    }
+  ],
+  "sensitiveNotes": [
+    "Chỉ dùng ví dụ đã cho. Không yêu cầu học sinh kể trải nghiệm thiên tai."
+  ],
+  "educatorNotes": [
+    "Số liệu giả định. Nền đất là một cách giải thích có thể có. Bài này không dự báo thiệt hại từng nhà."
+  ]
+}

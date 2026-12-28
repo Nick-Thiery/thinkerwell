@@ -1,0 +1,142 @@
+{
+  "id": "wg-field-37",
+  "oldId": null,
+  "number": 37,
+  "section": "urban-life",
+  "title": "City land use and the cost of space",
+  "essentialQuestion": "Why might a bakery and a warehouse choose different streets?",
+  "learningGoal": "Compare rent, space and access for two possible business locations.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why might a bakery and a warehouse choose different streets?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Site A",
+            "details": [
+              "30 units per square metre each month near the station."
+            ]
+          },
+          {
+            "caption": "Site B",
+            "details": [
+              "12 units per square metre each month beside a truck road."
+            ]
+          },
+          {
+            "caption": "Small shop",
+            "details": [
+              "20 square metres of space needed."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What is a busy corner worth?",
+        "text": "When a train arrives, people walking from the station to their homes pass the shops along the way. A bakery at the station exit might sell many small items to these customers. This passing trade can make a small space valuable. The business pays rent to use the space. If several businesses want the same corner, the owner may be able to charge more. Farther from the station, a warehouse might find a larger site beside a road that trucks can use. The warehouse needs space for goods and room to turn vehicles. Passing shoppers may matter very little to its business. These different needs help explain patterns of land use in cities.",
+        "simpler": "People walk home from a station. They pass a bakery. Some stop to buy bread. This is passing trade. A shop may pay more to be near these customers. Rent is the money paid to use a space. A warehouse stores goods. It needs more space and a road for trucks. A site away from the station may suit it better."
+      },
+      {
+        "heading": "Comparing two sites",
+        "text": "In our fictional city, site A by the station costs 30 units per square metre each month. Site B beside a truck road costs 12. A shop needing 20 square metres would pay 600 units at A or 240 at B. It would have to earn an extra 360 after other costs to cover the difference. Price alone cannot explain the final choice. Planning rules can restrict the activities allowed on a particular site. In Singapore, for example, zoning in the Master Plan guides what a piece of land may be used for. Some sites allow shops and homes in the same development. A family might live several floors above a bakery on the street below.",
+        "simpler": "Look at two made-up sites. A costs 30 units per square metre each month. B costs 12. A small shop needs 20 square metres. Multiply each price by 20. It pays 600 at A or 240 at B. These are the prices for a whole month. A costs 360 more. Can the shop earn that much extra? It must also check local rules. A shop may need permission to open. In Singapore, zoning guides how people can use land. Some places allow shops and homes together."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "passing trade",
+        "definition": "Business from customers who happen to go past a shop.",
+        "example": "The station brought passing trade."
+      },
+      {
+        "word": "rent",
+        "definition": "Payment for using land or a building for a period.",
+        "example": "The shop pays rent each month."
+      },
+      {
+        "word": "warehouse",
+        "definition": "A building for storing goods.",
+        "example": "Trucks collect goods from a warehouse."
+      },
+      {
+        "word": "zoning",
+        "definition": "Rules about how land in different areas may be used.",
+        "example": "Zoning can allow housing above shops."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Calculate the difference in monthly rent for the small shop. Explain why the bakery might still choose A while a warehouse prefers B.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A costs 20 times 30, or 600 units a month. B costs 20 times 12, or 240. The difference is 360. A bakery could cover this difference if enough people stop to buy bread after leaving the station. A warehouse might need far more space and would benefit from the lower rent and truck access at B. Its trucks could make deliveries without going through a crowd of shoppers."
+  },
+  "speak": {
+    "partnerTask": "Describe one way a new station might affect what businesses want to rent nearby. Take turns explaining the evidence.",
+    "independentTask": "Describe one way a new station might affect what businesses want to rent nearby. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which land uses could share a building, and what would you need to check?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 37."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Site A stands by a station and a walking route. Site B sits beside a road used by trucks.",
+    "src": "visuals/WG-45-A.svg",
+    "credit": null,
+    "alt": "Site A stands by a station and a walking route. Site B sits beside a road used by trucks.",
+    "caption": "This invented neighbourhood shows two different kinds of access. A business may value one more than the other."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Rent bars for the same 20 square metre shop reach 600 at A and 240 at B. The gap is 360.",
+    "src": "visuals/WG-45-B.svg",
+    "credit": null,
+    "alt": "Rent bars for the same 20 square metre shop reach 600 at A and 240 at B. The gap is 360.",
+    "caption": "The chart compares monthly rent in invented units for equal amounts of space."
+  },
+  "sources": [
+    {
+      "label": "University of Washington · Competition for urban land",
+      "url": "https://faculty.washington.edu/jwh/urbanlocation.pdf"
+    },
+    {
+      "label": "Singapore Urban Redevelopment Authority · Master Plan",
+      "url": "https://www.ura.gov.sg/land-planning/master-plan/"
+    },
+    {
+      "label": "Singapore Urban Redevelopment Authority · Mixed commercial and residential uses",
+      "url": "https://www.ura.gov.sg/guidelines/development-control/development-control-handbooks/non-residential/commercial/comm-resi/"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The prices are hypothetical. They illustrate competing needs rather than a rule that rent always falls with distance."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Bahasa di jalan",
+  "essentialQuestion": "Siapa yang membaca papan tanda?",
+  "learningGoal": "Bedakan bukti bahasa di jalan dan di rumah.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Siapa yang membaca papan tanda?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Toko",
+            "details": [
+              "Enam dari sepuluh dwibahasa."
+            ]
+          },
+          {
+            "caption": "Papan umum",
+            "details": [
+              "Dua dari sepuluh dwibahasa."
+            ]
+          },
+          {
+            "caption": "Lokasi",
+            "details": [
+              "Satu kawasan pasar."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jejak budaya",
+        "text": "Nama jalan dan papan toko membentuk lanskap budaya. Papan dwibahasa memakai dua bahasa. Di Singapura pada 1990-an beberapa papan memakai lambang khas seperti teratai di Serangoon dan pagoda di Kreta Ayer Road. Desain seragam menggantikannya kemudian sehingga tanggal foto penting.",
+        "simpler": "Papan jalan membentuk lanskap budaya. Papan dwibahasa memakai dua bahasa. Lambang bisa berubah. Periksa tanggal foto."
+      },
+      {
+        "heading": "Memilih contoh",
+        "text": "Pemilik toko dapat memilih bahasa sesuai pembaca yang ingin dijangkau. Dalam sampel dekat satu pasar, enam dari sepuluh papan toko dan dua dari sepuluh papan umum memakai dua bahasa. Jumlah papan tidak dapat menentukan bahasa utama yang dipakai keluarga di rumah.",
+        "simpler": "Pembaca papan bisa berupa pengunjung. Sampel hanya mencakup satu pasar. Enam papan toko memakai dua bahasa. Papan tidak menghitung penutur."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "lanskap budaya",
+        "definition": "Jejak kegiatan manusia yang tampak di suatu tempat.",
+        "example": "Nama jalan membentuk lanskap budaya."
+      },
+      {
+        "word": "dwibahasa",
+        "definition": "Menggunakan dua bahasa.",
+        "example": "Papan itu dwibahasa."
+      },
+      {
+        "word": "pembaca",
+        "definition": "Orang yang dituju tulisan.",
+        "example": "Pengunjung menjadi pembaca."
+      },
+      {
+        "word": "sampel",
+        "definition": "Pilihan kecil untuk diamati.",
+        "example": "Sampel berasal dari pasar."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan kedua kelompok, berikan satu alasan dan jelaskan batas kesimpulan tentang bahasa di rumah.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Enam papan toko dibanding dua papan umum memakai dua bahasa. Toko mungkin ingin menarik pengunjung. Survei hanya menghitung papan dekat pasar. Survei sukarela tentang bahasa di rumah lebih sesuai untuk menilai penutur."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan pengaruh pembaca terhadap kata dan gambar. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan pengaruh pembaca terhadap kata dan gambar. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang bisa berubah di dekat sekolah?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 34."
+  },
+  "visual": {
+    "alt": "Papan teratai dan pagoda memiliki dua baris bahasa.",
+    "caption": "Sketsa mengikuti motif Singapura. Baris mewakili dua bahasa."
+  },
+  "secondVisual": {
+    "alt": "Enam dari sepuluh papan toko dan dua dari sepuluh papan umum memiliki dua garis.",
+    "caption": "Pada survei rekaan dua garis berarti dua bahasa dan satu garis satu bahasa."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Heritage Board"
+    },
+    {
+      "label": "Sumber 2 · Gorter"
+    }
+  ],
+  "educatorNotes": [
+    "Hindari menyimpulkan identitas dari satu tanda."
+  ]
+}

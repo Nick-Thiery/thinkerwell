@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-48",
+  "oldId": null,
+  "number": 48,
+  "section": "development-and-inequality",
+  "title": "Averages and the places they hide",
+  "essentialQuestion": "Why can a high district figure hide a gap between neighbourhoods?",
+  "learningGoal": "Combine counts from two places and compare the district result with each local rate.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why can a high district figure hide a gap between neighbourhoods?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Neighbourhood A",
+            "details": [
+              "72 of 80 households have taps."
+            ]
+          },
+          {
+            "caption": "Neighbourhood B",
+            "details": [
+              "8 of 20 households have taps."
+            ]
+          },
+          {
+            "caption": "District",
+            "details": [
+              "80 of 100 households have taps."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A district with two neighbourhoods",
+        "text": "Suppose a district wants to know how many households have a water tap at home. The council visits each home in two neighbourhoods beside a river. In A, 72 of the 80 households have a tap. In B, 8 of the 20 households have one. Expressing both results as a percentage makes it easier to compare places of different sizes. Divide 72 by 80 and multiply by 100 to get 90 percent in A. The same steps give 40 percent in B. The gap of 50 percentage points is a sign of inequality in access to a service. This survey is a fictional example. The council uses the same question in both areas and counts each household once, whichever side of the river it occupies.",
+        "simpler": "A district has two neighbourhoods. In A, 72 out of 80 homes have a tap. In B, 8 out of 20 have one. To compare them, work out how many homes would have taps in each group of 100 at the same rate. A reaches 90 percent. B reaches 40 percent. The difference is 50 percentage points. These numbers come from a made-up survey. This shows inequality in access. The survey counts each household once."
+      },
+      {
+        "heading": "Whose average matters?",
+        "text": "A quick calculation might put the district halfway between 90 and 40, at 65 percent. That gives each neighbourhood the same weight. The question concerns households, and A has four times as many as B. Count all the homes with taps first. Adding 72 and 8 gives 80. Across both neighbourhoods there are 100 homes, so the district rate is 80 percent. A district map shaded with that single result would make the gap hard to see. A closer map could help planners decide where to investigate. They should also ask how often water flows and whether it is safe to drink. Counting taps cannot settle those questions.",
+        "simpler": "Halfway between 90 and 40 is 65. But A has many more homes. Count all the taps first. There are 72 plus 8, or 80 homes with taps. There are 100 homes in total. The district rate is 80 percent. A map of the whole district could hide the low rate in B. The council should also find out whether the taps work and whether the water is safe."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "household",
+        "definition": "One person or a group living together and sharing basic needs.",
+        "example": "One household lives in each home in the survey."
+      },
+      {
+        "word": "percentage",
+        "definition": "A share expressed out of one hundred.",
+        "example": "The percentage with taps is higher in A."
+      },
+      {
+        "word": "percentage points",
+        "definition": "Units used to express the difference between two percentages.",
+        "example": "The gap between 40 and 90 percent is 50 percentage points."
+      },
+      {
+        "word": "inequality",
+        "definition": "A difference in the resources or opportunities people have.",
+        "example": "Uneven tap access is one form of inequality."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain why the district rate is 80 percent rather than 65 percent. Give one reason to keep the local figures.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Adding the households with taps gives 80 out of 100. The simple average of 65 gives A and B equal weight, though A has more homes. The local figures show that fewer than half the homes in B have a tap. That difference matters when deciding where to extend the network. A single district figure hides the gap."
+  },
+  "speak": {
+    "partnerTask": "Explain why a map showing one district colour might lead a planner to miss a problem. Take turns explaining the evidence.",
+    "independentTask": "Explain why a map showing one district colour might lead a planner to miss a problem. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which question about water supply remains unanswered after counting the taps?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 48."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A grid represents 80 homes in A and 20 in B. Filled cells mark 72 homes with taps in A and 8 in B.",
+    "src": "visuals/WG-52-A.svg",
+    "credit": null,
+    "alt": "A grid represents 80 homes in A and 20 in B. Filled cells mark 72 homes with taps in A and 8 in B.",
+    "caption": "Each square represents one surveyed home. Empty squares show homes without taps."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "One district diagram shows 80 percent. A second divides the same area into A with 90 percent and B with 40 percent.",
+    "src": "visuals/WG-52-B.svg",
+    "credit": null,
+    "alt": "One district diagram shows 80 percent. A second divides the same area into A with 90 percent and B with 40 percent.",
+    "caption": "A closer view reveals the difference. Shape and area in this sketch do not measure household counts."
+  },
+  "sources": [
+    {
+      "label": "WHO and UNICEF · Drinking water and inequality",
+      "url": "https://data.unicef.org/resources/jmp-report-2025/"
+    },
+    {
+      "label": "WHO · Drinking water",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Distinguish a difference in percentage points from a percentage increase. The example measures taps and makes no claim about water quality."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

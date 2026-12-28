@@ -1,0 +1,112 @@
+{
+  "title": "Membaca peta bahaya tsunami",
+  "essentialQuestion": "Mengapakah bilangan orang yang terdedah kepada bahaya boleh berubah?",
+  "learningGoal": "Bandingkan model banjir dengan bilangan orang di setiap tempat.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah bilangan orang yang terdedah kepada bahaya boleh berubah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A, pasar",
+            "details": [
+              "80 orang pada tengah hari dan 5 pada waktu malam."
+            ]
+          },
+          {
+            "caption": "B, rumah",
+            "details": [
+              "20 orang pada tengah hari dan 70 pada waktu malam."
+            ]
+          },
+          {
+            "caption": "C, sekolah",
+            "details": [
+              "Di luar kawasan berlorek dalam contoh ini."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Air dari laut",
+        "text": "Gempa bumi yang mengangkat atau menurunkan dasar laut secara tiba-tiba boleh mengalihkan sejumlah besar air dan menghasilkan satu siri ombak yang dipanggil tsunami. Air boleh meliputi tanah rendah di pesisir dan mengalir ke pedalaman mengikut sungai. Saintis membina model untuk menganggarkan kawasan yang mungkin dilanda banjir dalam satu keadaan tertentu. Kejadian lain mungkin menghasilkan sempadan banjir yang berbeza.",
+        "simpler": "Dasar laut bergerak. Air beralih. Ombak tsunami boleh terbentuk. Model menunjukkan kawasan yang mungkin dilanda banjir di darat. Setiap kejadian berbeza."
+      },
+      {
+        "heading": "Masa dan tempat",
+        "text": "Di bandar rekaan ini, pasar A dan kawasan perumahan B terletak di dalam kawasan berlorek, manakala sekolah C terletak di luarnya. Pendedahan bergantung pada siapa yang berada di situ ketika bahaya berlaku. Pada tengah hari ada 80 orang di A dan 20 di B. Pada waktu malam bilangannya menjadi 5 dan 70. Perancang juga perlu mengetahui siapa yang menerima amaran. Ikut arahan rasmi pihak berkuasa tempatan semasa kecemasan sebenar.",
+        "simpler": "Pasar dan rumah berada dalam kawasan bahaya. Sekolah di luar kawasan itu. Pendedahan berubah mengikut masa. Pasar lebih ramai pada tengah hari. Lebih ramai orang di rumah pada waktu malam. Ikut arahan rasmi pihak berkuasa tempatan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tsunami",
+        "definition": "Siri ombak akibat peralihan air secara tiba-tiba.",
+        "example": "Gempa bumi boleh mencetuskan tsunami."
+      },
+      {
+        "word": "model",
+        "definition": "Gambaran ringkas tentang suatu proses.",
+        "example": "Model menganggarkan sejauh mana air boleh sampai."
+      },
+      {
+        "word": "banjir",
+        "definition": "Air yang meliputi tanah yang biasanya kering.",
+        "example": "Kawasan banjir ditandakan dengan lorekan."
+      },
+      {
+        "word": "pendedahan",
+        "definition": "Kehadiran orang atau benda di kawasan bahaya.",
+        "example": "Pendedahan berubah apabila pasar ditutup."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih A atau B untuk dua lawatan bagi mengkaji pendedahan. Gunakan dua angka dan jelaskan satu batasan peta.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih A kerana bilangan orang berkurang daripada 80 kepada 5, iaitu perbezaan sebanyak 75 orang. Di B perbezaannya ialah 50 orang. Peta hanya menunjukkan satu kemungkinan dan tidak menjelaskan siapa yang mendengar amaran."
+  },
+  "speak": {
+    "partnerTask": "Bezakan maklumat daripada peta bahaya dengan catatan bilangan orang. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Bezakan maklumat daripada peta bahaya dengan catatan bilangan orang. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang mungkin terlepas jika tinjauan hanya dibuat pada tengah hari?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 10."
+  },
+  "visual": {
+    "alt": "Lorekan mengikut sungai ke pedalaman. A dan B di dalamnya, C di luar.",
+    "caption": "Peta rekaan ini menunjukkan satu model banjir. Jangan gunakannya untuk pemindahan."
+  },
+  "secondVisual": {
+    "alt": "Pasangan palang menunjukkan 80 dan 5 di A, 20 dan 70 di B.",
+    "caption": "Matahari menandakan tengah hari dan bulan menandakan malam. Angka ini rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNESCO IOC"
+    },
+    {
+      "label": "Sumber 2 · UNESCO IOC"
+    }
+  ],
+  "sensitiveNotes": [
+    "Peta rekaan ini bukan panduan pemindahan. Jangan minta murid menceritakan pengalaman bencana."
+  ],
+  "educatorNotes": [
+    "Bandingkan perubahan bilangan orang dengan jumlah pada satu masa."
+  ]
+}

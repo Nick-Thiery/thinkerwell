@@ -1,0 +1,112 @@
+{
+  "title": "Tiền và sự chăm sóc từ xa",
+  "essentialQuestion": "Vì sao cùng gửi một khoản tiền mà gia đình có thể nhận hai số tiền khác nhau?",
+  "learningGoal": "Theo dõi tiền gửi về và so sánh chi phí hai cách chuyển.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao cùng gửi một khoản tiền mà gia đình có thể nhận hai số tiền khác nhau?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "100 trừ 4 còn 96, mỗi đơn vị đổi được 2."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Đổi cả 100, mỗi đơn vị được 1,8."
+            ]
+          },
+          {
+            "caption": "Nhận tiền",
+            "details": [
+              "Gia đình có thể phải trả tiền đi lại."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Liên hệ hai chiều",
+        "text": "Người làm việc ở thành phố có thể dành một phần lương làm tiền gửi về cho một hộ gia đình ở nông thôn. Khoản tiền này có thể di chuyển trong nước hoặc qua biên giới. Gia đình có thể mua thức ăn, trả tiền đi học hoặc sửa thuyền đánh cá. Việc sửa thuyền còn tạo việc cho thợ ở làng. Bản đồ dòng tiền chỉ thể hiện một phần mối quan hệ. Người thân ở làng có thể trông trẻ hoặc giúp quyết định việc mùa vụ. Tin tức và lời khuyên có thể đi hai chiều qua điện thoại hoặc những lần thăm nhau.",
+        "simpler": "Một người làm việc ở thành phố dành tiền gửi về quê. Tiền có thể qua biên giới. Hộ gia đình nhận tiền có thể mua thức ăn hoặc thuê người sửa thuyền. Người thân hai nơi có thể gọi điện hỏi thăm và cùng lên kế hoạch."
+      },
+      {
+        "heading": "Nhận được bao nhiêu?",
+        "text": "So sánh hai dịch vụ giả định với 100 đơn vị tiền, tính cả phí. A thu 4 đơn vị rồi đổi mỗi đơn vị trong 96 đơn vị còn lại thành 2 đơn vị tiền nơi nhận. Gia đình nhận 192. B không thu phí nhưng có tỉ giá khác. Mỗi đơn vị đổi được 1,8 nên 100 đơn vị thành 180. Tỉ giá cho biết một đơn vị tiền này đổi được bao nhiêu đơn vị tiền khác. Nơi có phí thấp hơn vẫn có thể chuyển tới ít tiền hơn. Đi nhận tiền có thể tốn thời gian và tiền xe buýt, làm giảm số tiền còn để chi tiêu.",
+        "simpler": "Bạn có 100 đơn vị tiền. Phí là tiền trả cho dịch vụ. A thu 4. Mỗi đơn vị trong 96 còn lại đổi được 2. Gia đình nhận 192. B không thu phí. Tỉ giá là 1 đổi 1,8 nên gia đình nhận 180. Hãy so số tiền đến nơi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tiền gửi về",
+        "definition": "Tiền một người chuyển cho gia đình, thường từ thu nhập.",
+        "example": "Tiền gửi về giúp trả tiền đi học."
+      },
+      {
+        "word": "hộ gia đình",
+        "definition": "Một người hoặc nhóm người chung nhà và sinh hoạt.",
+        "example": "Hộ gia đình trả tiền cho thợ."
+      },
+      {
+        "word": "phí",
+        "definition": "Khoản phải trả khi dùng dịch vụ.",
+        "example": "Phí được trừ vào số tiền gửi."
+      },
+      {
+        "word": "tỉ giá",
+        "definition": "Số đơn vị tiền này đổi được từ một đơn vị tiền khác.",
+        "example": "Tỉ giá ảnh hưởng số tiền nhận."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "So sánh số tiền nhận qua A và B. Bản đồ chỉ có dòng tiền bỏ sót điều gì trong đời sống gia đình?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "A cho 96 nhân 2 bằng 192. B cho 100 nhân 1,8 bằng 180. Tỉ giá cao hơn ở A bù được cả phí. Bản đồ còn thiếu việc chăm sóc và góp ý. Người ở xa có thể giúp tính mùa vụ, người ở nhà có thể chăm trẻ."
+  },
+  "speak": {
+    "partnerTask": "Nêu một cách tiền gửi về ảnh hưởng đến người lao động trong làng. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Nêu một cách tiền gửi về ảnh hưởng đến người lao động trong làng. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Cần biết thêm gì để so sánh công bằng hai dịch vụ?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 33."
+  },
+  "visual": {
+    "alt": "Mũi tên liền kèm đồng tiền đi từ thành phố về làng. Hai mũi tên đứt chỉ hai chiều.",
+    "caption": "Tiền có thể về làng còn tin tức và lời khuyên đi cả hai chiều."
+  },
+  "secondVisual": {
+    "alt": "Cùng từ 100, A trừ 4 rồi nhân đôi thành 192. B nhân 1,8 thành 180.",
+    "caption": "So sánh bằng cùng đồng tiền nơi nhận. Tỉ giá và phí là giả định."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · World Bank"
+    },
+    {
+      "label": "Nguồn 2 · IFAD"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gia đình có thể sống xa nhau vì nhiều lí do. Chỉ thảo luận ví dụ giả định."
+  ],
+  "educatorNotes": [
+    "Mọi mức giá và đơn vị tiền đều giả định. Giữ tổng chi như nhau và tránh dùng dữ liệu tài chính cá nhân."
+  ]
+}

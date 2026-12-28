@@ -1,0 +1,109 @@
+{
+  "title": "Dari kebun ke kilang",
+  "essentialQuestion": "Bagaimana kebun kecil dan besar memasok pasar yang sama?",
+  "learningGoal": "Bandingkan sistem pertanian dan pengangkutan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana kebun kecil dan besar memasok pasar yang sama?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kebun kecil",
+            "details": [
+              "Empat kebun masing-masing dua ton."
+            ]
+          },
+          {
+            "caption": "Truk bersama",
+            "details": [
+              "Satu perjalanan delapan ton."
+            ]
+          },
+          {
+            "caption": "Kebun besar",
+            "details": [
+              "Satu kebun mengisi truk."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua skala usaha",
+        "text": "Perkebunan besar mengelola lahan luas sedangkan pekebun kecil mengusahakan lahan lebih sempit. Keduanya dapat menanam kelapa sawit untuk dijual sehingga sama-sama bersifat komersial. Ukuran lahan saja tidak memberi tahu kita berapa banyak biaya produksi atau keuntungan setiap petani.",
+        "simpler": "Perkebunan besar menanam sawit. Pekebun kecil juga menanamnya. Keduanya menjual buah. Itu kegiatan komersial."
+      },
+      {
+        "heading": "Berbagi kendaraan",
+        "text": "Kilang mengolah buah sawit menjadi minyak. Empat kebun yang menghasilkan masing-masing dua ton dapat berbagi truk berkapasitas delapan ton. Menunggu buah dari kebun terakhir mengurangi biaya perjalanan per ton tetapi buah yang rusak bisa menurun mutunya selama menunggu. Perjalanan juga dipengaruhi kondisi jalan.",
+        "simpler": "Kilang membuat minyak. Truk memuat delapan ton. Empat pekebun berbagi biaya. Menunggu terlalu lama bisa merusak buah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "perkebunan",
+        "definition": "Kebun luas untuk tanaman tertentu.",
+        "example": "Perkebunan menghasilkan sawit."
+      },
+      {
+        "word": "pekebun kecil",
+        "definition": "Petani yang mengelola kebun kecil.",
+        "example": "Pekebun kecil berbagi truk."
+      },
+      {
+        "word": "komersial",
+        "definition": "Bertujuan menjual hasil.",
+        "example": "Pertanian komersial memasok pasar."
+      },
+      {
+        "word": "kilang",
+        "definition": "Tempat pengolahan bahan.",
+        "example": "Kilang menghasilkan minyak."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bagaimana dua jenis kebun melayani satu pasar? Jelaskan dilema berbagi truk.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Keduanya memasok buah ke kilang yang sama. Empat pekebun dapat berbagi biaya satu truk penuh. Jika satu terlambat, mutu buah yang rusak bisa turun selama menunggu."
+  },
+  "speak": {
+    "partnerTask": "Mengapa kilang terdekat bisa lebih lama dicapai? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa kilang terdekat bisa lebih lama dicapai? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang diperlukan untuk membandingkan pendapatan kebun?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 44."
+  },
+  "visual": {
+    "alt": "Empat kebun di kiri dan satu kebun besar di kanan menuju kilang sama.",
+    "caption": "Batas kebun tidak menunjukkan pendapatan."
+  },
+  "secondVisual": {
+    "alt": "Empat muatan dua ton memenuhi truk delapan ton.",
+    "caption": "Setiap kebun kecil mengisi seperempat truk."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · IIED"
+    },
+    {
+      "label": "Sumber 2 · FAO"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan luas usaha dari tujuan penjualan."
+  ]
+}

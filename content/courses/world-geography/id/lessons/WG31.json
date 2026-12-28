@@ -1,0 +1,108 @@
+{
+  "title": "Grafik iklim Singapura",
+  "essentialQuestion": "Bulan mana yang sesuai untuk kunjungan lapangan?",
+  "learningGoal": "Baca dua grafik dan jelaskan batas rata-rata.",
+  "evidence": {
+    "question": "Bulan mana yang sesuai untuk kunjungan lapangan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Februari",
+            "details": [
+              "105,1 milimeter dan 27,3 °C."
+            ]
+          },
+          {
+            "caption": "Mei",
+            "details": [
+              "164,3 milimeter dan 28,6 °C."
+            ]
+          },
+          {
+            "caption": "Desember",
+            "details": [
+              "331,9 milimeter dan 26,8 °C."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Curah hujan",
+        "text": "Iklim menggambarkan pola cuaca dalam jangka panjang. Batang pada grafik Changi menunjukkan rata-rata curah hujan tiap bulan selama 1991 hingga 2020. Februari paling kering dengan 105,1 milimeter sedangkan Desember paling basah dengan 331,9 milimeter. Hari tertentu masih dapat menyimpang dari pola itu.",
+        "simpler": "Iklim merangkum banyak tahun. Batang menunjukkan curah hujan. Februari paling kering. Desember paling basah. Februari tetap bisa hujan."
+      },
+      {
+        "heading": "Perubahan suhu",
+        "text": "Garis menunjukkan rata-rata suhu bulanan dengan skala yang sengaja dipersempit agar perubahan kecil terlihat. Suhu naik dari 26,8 derajat Celsius pada Januari menjadi 28,6 pada Mei lalu kembali ke 26,8 pada Desember. Rentang suhu adalah selisih nilai tertinggi dan terendah, yaitu 1,8 derajat.",
+        "simpler": "Garis menunjukkan suhu rata-rata. Mei paling hangat. Kurangi nilai terendah dari nilai tertinggi. Rentang suhu hanya 1,8 derajat."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "iklim",
+        "definition": "Pola cuaca jangka panjang.",
+        "example": "Iklim Changi hangat."
+      },
+      {
+        "word": "curah hujan",
+        "definition": "Jumlah hujan dalam waktu tertentu.",
+        "example": "Curah hujan diukur dalam milimeter."
+      },
+      {
+        "word": "rata-rata",
+        "definition": "Jumlah nilai dibagi banyaknya nilai.",
+        "example": "Hitung rata-rata bulanan."
+      },
+      {
+        "word": "rentang",
+        "definition": "Selisih nilai terbesar dan terkecil.",
+        "example": "Rentang suhu kecil."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih Februari atau Desember untuk kunjungan. Gunakan kedua grafik, prioritas dan satu batas data.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih Februari karena ingin menghindari hujan lebat. Curah hujan rata-rata 105,1 milimeter dibanding 331,9 pada Desember. Februari hanya 0,5 derajat lebih hangat. Aku tetap perlu memeriksa prakiraan harian."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan langkah menghitung rentang suhu bulanan. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan langkah menghitung rentang suhu bulanan. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa satu hari hujan pada Februari sesuai dengan grafik?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 19."
+  },
+  "visual": {
+    "alt": "Dua belas batang Changi memuncak pada Desember 331,9 milimeter dan terendah Februari 105,1.",
+    "caption": "Rata-rata curah hujan 1991–2020. Bulan 1 Januari hingga 12 Desember."
+  },
+  "secondVisual": {
+    "alt": "Suhu naik dari 26,8 pada Januari ke 28,6 pada Mei lalu 26,8 pada Desember.",
+    "caption": "Changi 1991–2020. Skala Celsius sempit memperjelas perubahan kecil."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Meteorological Service Singapore"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Periksa skala tiap sumbu."
+  ]
+}

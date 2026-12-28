@@ -1,0 +1,112 @@
+{
+  "title": "Kiriman uang dan perhatian",
+  "essentialQuestion": "Apa yang menghubungkan keluarga berjauhan?",
+  "learningGoal": "Bandingkan hasil dua layanan pengiriman.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa yang menghubungkan keluarga berjauhan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Layanan A",
+            "details": [
+              "100 dikurangi 4 menjadi 96 dengan nilai 2."
+            ]
+          },
+          {
+            "caption": "Layanan B",
+            "details": [
+              "100 ditukar dengan nilai 1,8."
+            ]
+          },
+          {
+            "caption": "Pengambilan",
+            "details": [
+              "Keluarga mungkin membayar transportasi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Hubungan dua arah",
+        "text": "Pekerja kota dapat mengirim sebagian penghasilan kepada rumah tangga di desa. Kiriman uang ini dapat dipakai untuk membeli barang dari pedagang setempat. Sementara itu keluarga bisa bertukar kabar dan saran tentang panen, membagi tugas pengasuhan dan menjaga hubungan melintasi jarak.",
+        "simpler": "Kiriman uang sampai ke desa. Rumah tangga membeli barang. Pedagang ikut mendapat penghasilan. Kabar bergerak dua arah."
+      },
+      {
+        "heading": "Jumlah yang diterima",
+        "text": "Biaya layanan mengurangi jumlah yang ditukar, sedangkan nilai tukar menentukan berapa satuan mata uang tujuan untuk setiap satuan awal. Layanan A memotong 4 dari 100 lalu mengalikan sisanya dengan 2. B menukar semua 100 dengan nilai 1,8. Perjalanan mengambil uang juga bisa menambah pengeluaran.",
+        "simpler": "Kurangi biaya dahulu. Lalu kalikan dengan nilai tukar. A menukar 96. B menukar 100. Bandingkan uang yang diterima."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kiriman uang",
+        "definition": "Dana yang dikirim kepada orang lain.",
+        "example": "Kiriman uang membantu keluarga."
+      },
+      {
+        "word": "rumah tangga",
+        "definition": "Orang yang tinggal dan mengatur kebutuhan bersama.",
+        "example": "Rumah tangga membeli pangan."
+      },
+      {
+        "word": "biaya",
+        "definition": "Bayaran untuk suatu layanan.",
+        "example": "Biaya A empat satuan."
+      },
+      {
+        "word": "nilai tukar",
+        "definition": "Harga mata uang dalam mata uang lain.",
+        "example": "Nilai tukar A lebih tinggi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan hasil A dan B. Apa yang luput dari peta aliran uang?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A menghasilkan 96 kali 2 yaitu 192. B menghasilkan 100 kali 1,8 yaitu 180. Nilai tukar A menutup biaya. Peta uang tidak menunjukkan bantuan mengasuh anak dan saran panen."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan dampak satu kiriman bagi pekerja desa. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan dampak satu kiriman bagi pekerja desa. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa lagi yang perlu diketahui agar perbandingan adil?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 33."
+  },
+  "visual": {
+    "alt": "Panah koin dari kota ke desa. Dua panah putus-putus berlawanan arah.",
+    "caption": "Uang menuju desa dan kabar mengalir dua arah."
+  },
+  "secondVisual": {
+    "alt": "A memotong 4 dari 100 lalu menggandakan sisanya menjadi 192. B mengalikan 100 dengan 1,8 menjadi 180.",
+    "caption": "Bandingkan dalam mata uang penerima yang sama. Angka rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · IFAD"
+    }
+  ],
+  "sensitiveNotes": [
+    "Hindari meminta data keuangan keluarga."
+  ],
+  "educatorNotes": [
+    "Gunakan angka rekaan dalam satu mata uang penerima."
+  ]
+}

@@ -49,8 +49,8 @@ READING_LIMITS = {
     "art-architecture-society": {"text": (450, 780), "grade": (6.0, 8.5, 9.5), "simpler": (250, 480), "simpler_grade": (4.0, 4.8)},
     "world-history": {"text": (200, 360), "grade": (5.0, 8.5, 9.0), "simpler": (115, 230), "simpler_grade": (4.5, 5.8)},
     "east-asian-history": {"text": (200, 360), "grade": (5.0, 8.5, 9.0), "simpler": (115, 230), "simpler_grade": (4.5, 5.8)},
-    # World Geography: Justin's handoff readings (5 December 2026), for ages 11 to 15.
-    "world-geography": {"text": (260, 480), "grade": (6.5, 9.0, 10.0), "simpler": (140, 300), "simpler_grade": (4.5, 5.5)},
+    # Shorter map investigations alongside the original, longer regional case studies.
+    "world-geography": {"text": (200, 360), "grade": (6.5, 9.0, 10.0), "simpler": (115, 240), "simpler_grade": (4.5, 5.5)},
 }
 
 

@@ -1,0 +1,112 @@
+{
+  "title": "Satu gempa, pelbagai kesan",
+  "essentialQuestion": "Mengapakah gegaran berbeza antara bandar?",
+  "learningGoal": "Bandingkan magnitud, keamatan dan bukti daripada bangunan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah gegaran berbeza antara bandar?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "20 kilometer, batuan keras, gegaran sederhana."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "20 kilometer, sedimen lembut, gegaran lebih kuat."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "45 kilometer, batuan keras, gegaran lebih lemah."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Saiz gempa bumi",
+        "text": "Apabila batuan tergelincir secara tiba-tiba di sepanjang sesar, gelombang merebak dan dicatat oleh alat di pelbagai bandar. Para saintis menggunakan catatan itu untuk menganggarkan magnitud gempa bumi di puncanya. Data tambahan boleh memperbaik anggaran tersebut. Keamatan pula menggambarkan kekuatan gegaran dan kesannya di tempat tertentu. Satu gempa bumi boleh menghasilkan keamatan yang berlainan di tempat berlainan.",
+        "simpler": "Batuan bergerak di sepanjang sesar. Gelombang merebak. Magnitud menunjukkan saiz gempa bumi. Keamatan menunjukkan gegaran dan kesan setempat. Nilainya boleh berbeza antara bandar."
+      },
+      {
+        "heading": "Tanah dan bangunan",
+        "text": "Bandar A dan B sama jauh dari punca gempa, tetapi B terletak di atas lapisan sedimen lembut yang ditinggalkan oleh sungai. Tanah ini boleh menguatkan gegaran berbanding dengan batuan keras di A. Bandar C lebih jauh dan terletak di atas batuan keras. Reka bentuk dan bahan binaan turut mempengaruhi tahap kerosakan bangunan di jalan yang sama.",
+        "simpler": "A terletak di atas batuan keras. B terletak di atas sedimen lembut. Gegaran di B lebih kuat. C paling jauh. Gegarannya paling lemah. Reka bentuk bangunan juga penting."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sesar",
+        "definition": "Rekahan tempat batuan di kedua-dua belahnya bergerak.",
+        "example": "Gelombang merebak dari sesar."
+      },
+      {
+        "word": "magnitud",
+        "definition": "Ukuran saiz gempa bumi di puncanya.",
+        "example": "Catatan membantu menganggarkan magnitud."
+      },
+      {
+        "word": "keamatan",
+        "definition": "Tahap gegaran dan kesannya di sesuatu tempat.",
+        "example": "Keamatan di B tinggi."
+      },
+      {
+        "word": "sedimen",
+        "definition": "Bahan seperti pasir atau lumpur yang dibawa dan dimendapkan.",
+        "example": "Sungai meninggalkan sedimen."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan A dan B. Mengapakah jarak sahaja tidak cukup untuk menjelaskan perbezaannya? Apakah bukti lain yang diperlukan?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Kedua-duanya berjarak 20 kilometer dari punca gempa. Sedimen lembut di B boleh menguatkan gegaran. Untuk menilai kerosakan, saya juga perlu membandingkan bahan dan reka bentuk bangunan."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan sebab satu gempa boleh menghasilkan beberapa tahap keamatan. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan sebab satu gempa boleh menghasilkan beberapa tahap keamatan. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Dua bandar manakah yang mempunyai jenis tanah serupa tetapi jarak berbeza dari punca gempa?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 8."
+  },
+  "visual": {
+    "alt": "Gelombang merebak dari satu titik. A dan B sama jauh. C lebih jauh.",
+    "caption": "Bintang menandakan punca gempa pada keratan rentas ringkas ini."
+  },
+  "secondVisual": {
+    "alt": "Ayunan paling besar di B, sederhana di A dan paling kecil di C.",
+    "caption": "Catatan rekaan ini menggunakan skala yang sama untuk membandingkan pergerakan tanah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gunakan bandar rekaan sahaja. Jangan minta murid menceritakan pengalaman peribadi."
+  ],
+  "educatorNotes": [
+    "Bezakan saiz gempa bumi dengan kesan setempat."
+  ]
+}

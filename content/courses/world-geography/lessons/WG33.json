@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-21",
+  "oldId": null,
+  "number": 21,
+  "section": "ecosystems-and-conservation",
+  "title": "Tracing energy through a forest",
+  "essentialQuestion": "How could fewer leaves affect animals that do not eat plants?",
+  "learningGoal": "Follow arrows in a food web and explain how a change might spread.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How could fewer leaves affect animals that do not eat plants?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Leaves feed caterpillars and grasshoppers."
+            ]
+          },
+          {
+            "caption": "B and C",
+            "details": [
+              "Both insects are food for a bird."
+            ]
+          },
+          {
+            "caption": "D and E",
+            "details": [
+              "The bird eats both kinds of insect. The lizard eats grasshoppers."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A forest across many regions",
+        "text": "Rainforests in Borneo and the Amazon have different kinds of plants and animals. They also share features such as warm conditions, plentiful rain and layers of trees. A biome is a large type of environment recognised by its climate and common forms of life. Inside a tropical rainforest, a tall tree can receive strong light at the top while its lower branches shade the ground. Green leaves use light to turn water and carbon dioxide into sugars. A tree is a producer because it makes its own food. Some of the energy stored in a leaf passes to a caterpillar when the caterpillar feeds.",
+        "simpler": "Borneo and the Amazon both have tropical rainforest. They are warm and wet. The plants and animals can differ. A biome is a broad type of environment. It has a typical climate and forms of life. In a forest, tall trees shade the ground. Leaves use light to make sugars. A tree makes its own food. It is a producer. A caterpillar eats a leaf and gains energy."
+      },
+      {
+        "heading": "More than one route",
+        "text": "An animal that gets energy by eating other organisms is a consumer. In our example a caterpillar and a grasshopper both eat leaves. A bird may eat either insect. A lizard also feeds on grasshoppers. The linked feeding routes make a food web. An arrow points from the food towards the animal that eats it. If a dry spell reduces new leaf growth, fewer insects may find enough food. Birds could lose two sources of energy at once. Some may switch to other foods, such as fruit or insects from a different part of the forest. To see what actually happens, researchers would need repeated counts of leaves, insects and birds. A diagram of feeding relationships cannot show how much each animal eats.",
+        "simpler": "An animal that eats other living things is a consumer. A grasshopper eats leaves too. A bird eats both insects. A lizard eats grasshoppers. These links make a food web. Each arrow goes from food to eater. If fewer leaves grow, insects may have less food. Birds may find fewer insects. Some birds may eat other foods. The picture leaves out many types of food. We need counts to see what changes."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "biome",
+        "definition": "A broad type of environment with a characteristic climate and forms of life.",
+        "example": "Tropical rainforest is a biome."
+      },
+      {
+        "word": "producer",
+        "definition": "A living thing that makes its own food.",
+        "example": "The tree is a producer."
+      },
+      {
+        "word": "consumer",
+        "definition": "A living thing that feeds on other organisms.",
+        "example": "The lizard is a consumer."
+      },
+      {
+        "word": "food web",
+        "definition": "A network of feeding relationships.",
+        "example": "The food web shows two paths to the bird."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Trace two routes from a leaf to the bird. Explain a possible effect of fewer leaves and one reason the result is uncertain.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Energy can travel from leaves to caterpillars to the bird. It can also pass through grasshoppers. Fewer leaves could mean fewer insects for the bird. The bird might find other food outside this small web, so its numbers might not fall. I would check what the bird ate over several days before and after the change."
+  },
+  "speak": {
+    "partnerTask": "Explain to a partner which way an arrow points when a lizard eats a grasshopper. Take turns explaining the evidence.",
+    "independentTask": "Explain to a partner which way an arrow points when a lizard eats a grasshopper. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which missing feeding link could change your prediction for the bird?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 21."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A forest has tall treetops exposed to sunlight, smaller trees and a shaded floor.",
+    "src": "visuals/WG-33-A.svg",
+    "credit": null,
+    "alt": "A forest has tall treetops exposed to sunlight, smaller trees and a shaded floor.",
+    "caption": "Light available to plants can vary between layers of the same rainforest."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Arrows lead from leaves A to a caterpillar B and a grasshopper C. Both feed bird D. C also feeds lizard E.",
+    "src": "visuals/WG-33-B.svg",
+    "credit": null,
+    "alt": "Arrows lead from leaves A to a caterpillar B and a grasshopper C. Both feed bird D. C also feeds lizard E.",
+    "caption": "Follow the arrows from a source of food to its consumer. This small web leaves out other foods."
+  },
+  "sources": [
+    {
+      "label": "NASA · Rainforest biome",
+      "url": "https://science.nasa.gov/kids/earth/mission-biomes/biorainforest/"
+    },
+    {
+      "label": "NOAA · Aquatic food webs",
+      "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The web is a teaching example. Arrows show the transfer of food energy. Actual species and diets differ among forests."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

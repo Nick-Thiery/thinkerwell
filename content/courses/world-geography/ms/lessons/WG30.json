@@ -1,0 +1,109 @@
+{
+  "title": "Hujan di kawasan pergunungan",
+  "essentialQuestion": "Mengapakah satu cerun menerima lebih banyak hujan?",
+  "learningGoal": "Gunakan arah angin dan bacaan dua tolok hujan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah satu cerun menerima lebih banyak hujan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Angin",
+            "details": [
+              "Dari barat ke timur."
+            ]
+          },
+          {
+            "caption": "Barat",
+            "details": [
+              "180 milimeter."
+            ]
+          },
+          {
+            "caption": "Timur",
+            "details": [
+              "60 milimeter."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Udara naik",
+        "text": "Bentuk muka bumi merangkumi rupa dan ketinggian permukaan daratan. Di pulau rekaan ini angin dari barat membawa udara lembap yang terpaksa naik di cerun yang menghadap angin. Udara mengembang dan menjadi sejuk lalu wap air memeluwap. Sebahagian air turun sebagai hujan. Dalam tempoh sebulan, tolok di sebelah barat mencatatkan 180 milimeter hujan.",
+        "simpler": "Bentuk muka bumi mempengaruhi pergerakan udara. Udara naik di cerun yang menghadap angin. Udara menjadi sejuk. Hujan turun di sebelah barat."
+      },
+      {
+        "heading": "Udara turun",
+        "text": "Di cerun yang terlindung daripada angin, udara yang turun menjadi panas dan awan lebih sukar terbentuk. Kawasan yang lebih kering ini dipanggil kawasan lindungan hujan. Tolok di timur mencatatkan 60 milimeter hujan, iaitu satu pertiga daripada jumlah di barat. Arah angin boleh berubah mengikut musim. Oleh itu, data sebulan sahaja belum tentu mewakili keadaan sepanjang tahun.",
+        "simpler": "Udara turun di cerun yang terlindung daripada angin. Udara menjadi panas. Awan lebih jarang terbentuk. Tempat ini boleh menjadi kawasan lindungan hujan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "bentuk muka bumi",
+        "definition": "Rupa dan perbezaan ketinggian permukaan Bumi.",
+        "example": "Bentuk muka bumi mempengaruhi angin."
+      },
+      {
+        "word": "menghadap angin",
+        "definition": "Berhadapan dengan arah datangnya angin.",
+        "example": "Cerun yang menghadap angin menerima lebih banyak hujan."
+      },
+      {
+        "word": "terlindung daripada angin",
+        "definition": "Berada di sisi yang membelakangi arah datangnya angin.",
+        "example": "Udara turun di cerun yang terlindung daripada angin."
+      },
+      {
+        "word": "kawasan lindungan hujan",
+        "definition": "Kawasan yang lebih kering kerana gunung menghalang udara lembap.",
+        "example": "Lembah itu berada dalam kawasan lindungan hujan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Gunakan kedua-dua bacaan untuk menjelaskan kesan pergunungan terhadap hujan.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Barat menerima 180 milimeter hujan dan timur 60 milimeter. Bezanya 120 milimeter. Udara naik dan menjadi sejuk di barat lalu hujan turun. Udara turun dan menjadi panas di timur lalu membentuk kawasan lindungan hujan."
+  },
+  "speak": {
+    "partnerTask": "Ikuti perjalanan udara jika angin bertiup dari timur. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Ikuti perjalanan udara jika angin bertiup dari timur. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapakah data sebulan sahaja tidak cukup untuk mewakili keadaan di pulau ini?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 18."
+  },
+  "visual": {
+    "alt": "Anak panah naik di cerun hijau yang berawan dan turun di cerun kering di sebelah kanan.",
+    "caption": "Udara naik di cerun yang menghadap angin. Sebelah lagi boleh menjadi kawasan lindungan hujan."
+  },
+  "secondVisual": {
+    "alt": "A di barat mencatatkan 180 milimeter dan B di timur 60 milimeter.",
+    "caption": "Skala kedua-dua tolok sama. Dalam contoh ini, jumlah hujan di A tiga kali ganda jumlah di B."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Weather Service"
+    },
+    {
+      "label": "Sumber 2 · NASA"
+    }
+  ],
+  "educatorNotes": [
+    "Semak arah datangnya angin dahulu. Bacaan ini ialah data rekaan."
+  ]
+}

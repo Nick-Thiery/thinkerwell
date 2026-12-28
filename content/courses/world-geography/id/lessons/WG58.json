@@ -1,0 +1,109 @@
+{
+  "title": "Kehidupan kedua tas sekolah",
+  "essentialQuestion": "Bagaimana mengurangi barang terbuang?",
+  "learningGoal": "Bedakan perbaikan dari pengolahan bahan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana mengurangi barang terbuang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Siap",
+            "details": [
+              "35 tas langsung digunakan."
+            ]
+          },
+          {
+            "caption": "Dapat diperbaiki",
+            "details": [
+              "40 perlu perbaikan dan 20 dapat ditangani sekarang."
+            ]
+          },
+          {
+            "caption": "Rusak berat",
+            "details": [
+              "25 belum dapat membawa buku."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Memakai kembali",
+        "text": "Penggunaan kembali mempertahankan fungsi tas sekolah ketika berpindah ke pemakai lain. Perbaikan ritsleting dapat memulihkan fungsi tas tanpa mengubah kain menjadi bahan baru. Dari 100 tas yang terkumpul, 35 siap digunakan dan 40 masih dapat diperbaiki. Sisanya rusak berat.",
+        "simpler": "Penggunaan kembali memberi tas pemakai baru. Perbaikan mengganti bagian rusak. Ada 35 tas siap pakai. Sebanyak 40 perlu diperbaiki."
+      },
+      {
+        "heading": "Memulihkan bahan",
+        "text": "Daur ulang mengolah bahan dari barang yang tidak lagi dapat dipakai. Dalam ekonomi sirkular orang berusaha menjaga manfaat barang dan bahan selama mungkin. Bila bengkel mampu memperbaiki 20 tas sekarang, sebanyak 55 tas siap digunakan dan 20 masih menunggu. Periksa juga apakah ada yang membutuhkannya.",
+        "simpler": "Daur ulang memulihkan bahan. Ekonomi sirkular menjaga manfaat barang. Bengkel memperbaiki 20 tas. Kini 55 siap dipakai. Periksa kebutuhan pengguna."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "perbaikan",
+        "definition": "Tindakan memulihkan fungsi barang.",
+        "example": "Perbaikan menolong pemilik tas."
+      },
+      {
+        "word": "penggunaan kembali",
+        "definition": "Pemakaian barang untuk fungsi yang sama.",
+        "example": "Penggunaan kembali memperpanjang umur tas."
+      },
+      {
+        "word": "daur ulang",
+        "definition": "Pengolahan bahan bekas menjadi bahan baru.",
+        "example": "Kain dapat melalui daur ulang."
+      },
+      {
+        "word": "ekonomi sirkular",
+        "definition": "Sistem yang menjaga barang dan bahan tetap berguna.",
+        "example": "Perbaikan mendukung ekonomi sirkular."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih tambahan dana untuk perbaikan atau pengolahan bahan. Gunakan angka dan pertanyaan lanjutan.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih perbaikan karena 20 tas masih menunggu. Bila semua mendapat pengguna, 75 dari 100 dapat dipakai kembali. Bengkel bahan dapat menangani 25 yang rusak berat. Berapa orang membutuhkan tas?"
+  },
+  "speak": {
+    "partnerTask": "Jelaskan dua jalur bagi tas rusak. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan dua jalur bagi tas rusak. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa jumlah tas terkumpul belum mengukur keberhasilan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 55."
+  },
+  "visual": {
+    "alt": "Jalur atas memperbaiki ritsleting lalu memakai tas. Jalur bawah memisahkan kain dan perlengkapan.",
+    "caption": "Jalur pertama mempertahankan tas dan jalur kedua memulihkan bahan."
+  },
+  "secondVisual": {
+    "alt": "Dari 100 tas ada 35 siap, 40 perlu perbaikan dan 25 rusak berat. Kelompok 40 dibagi dua kelompok 20.",
+    "caption": "Setelah 20 perbaikan ada 55 siap dan 20 masih menunggu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US EPA"
+    },
+    {
+      "label": "Sumber 2 · US EPA"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan tas yang siap dari tas yang benar-benar digunakan."
+  ]
+}

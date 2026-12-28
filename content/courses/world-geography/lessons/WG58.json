@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-55",
+  "oldId": null,
+  "number": 55,
+  "section": "resources-global-connections",
+  "title": "A second life for a school bag",
+  "essentialQuestion": "Where do materials go after a bag breaks?",
+  "learningGoal": "Compare repair, reuse and recycling with evidence from a collection of old bags.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Where do materials go after a bag breaks?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Ready for reuse",
+            "details": [
+              "35 bags can go straight to users."
+            ]
+          },
+          {
+            "caption": "Repairable",
+            "details": [
+              "40 need work and 20 can be fixed this term."
+            ]
+          },
+          {
+            "caption": "Badly damaged",
+            "details": [
+              "25 cannot carry books in their present state."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Following a broken zip",
+        "text": "A worn zip can make a school bag hard to use even when the cloth and straps are strong. A repair shop could replace the zip. Another pupil could reuse the bag once the zip works. If the cloth has torn in several places, a workshop might still use sound pieces to make small cases. Recycling goes a step further by processing material so it can be made into new products. Different fabrics, metal fittings and plastic coatings may need separate treatment. The idea of a circular economy is to keep products and materials useful for longer and reduce demand for fresh resources. Local skills and nearby facilities influence which options work. A school with a tailor nearby has different choices from one that must send every damaged item to a workshop across the city.",
+        "simpler": "A bag has a broken zip. The cloth and straps are still strong. A shop could fix the zip. Another pupil could then reuse the bag. A workshop could cut good cloth from a badly torn bag to make a case. Recycling turns old material into material for new goods. In a circular economy, people keep things in use for longer. They need places and skills to do that. A local tailor can help save more bags."
+      },
+      {
+        "heading": "Counting what stays in use",
+        "text": "Imagine a school collects 100 used bags. Volunteers find 35 ready for reuse, 40 that need repairs and 25 too damaged to carry books. The school can pay for 20 repairs this term. If each repaired bag finds a user along with the 35 sound ones, 55 bags return to use. The remaining 45 include 20 still awaiting repair. A collection total alone would hide this difference. A useful follow-up would check how many pupils still use the bags after six months and whether the materials sent away reached a workshop able to process them.",
+        "simpler": "A school collects 100 old bags. Imagine 35 can go to new users now. Another 40 need repairs. The last 25 are badly damaged. The school can fix 20 this term. Now 35 plus 20 makes 55 bags ready for use. That leaves 20 still waiting for repair and 25 badly damaged. Check again after six months. How many pupils still use a bag?"
+      }
+    ],
+    "glossary": [
+      {
+        "word": "repair",
+        "definition": "Work that makes a damaged item useful again.",
+        "example": "A repair gives the bag a new zip."
+      },
+      {
+        "word": "reuse",
+        "definition": "Using an item again for the same or a different purpose.",
+        "example": "A pupil can reuse a second-hand bag."
+      },
+      {
+        "word": "recycling",
+        "definition": "Processing used materials to make new materials or goods.",
+        "example": "Recycling cloth can involve separating different fibres."
+      },
+      {
+        "word": "circular economy",
+        "definition": "A system that keeps products and materials useful and limits waste.",
+        "example": "Repair shops support a circular economy."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Should the next grant pay for more repairs or for a workshop to recover materials? Defend one choice using the counts and a question about what happens next.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would pay for repairs first because 20 bags are still waiting. If all find users, 75 out of 100 could return to use. The workshop could help with 25 badly damaged bags. I would check demand for repaired bags before spending. Repair would keep more bags whole and reduce the need to make new ones from raw materials."
+  },
+  "speak": {
+    "partnerTask": "Describe two different routes a damaged bag could follow after collection. Take turns explaining the evidence.",
+    "independentTask": "Describe two different routes a damaged bag could follow after collection. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might counting the bags collected give a misleading picture of success?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 55."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "One path takes a bag through a zip repair back to use. Another separates the bag into cloth and fittings for processing.",
+    "src": "visuals/WG-58-A.svg",
+    "credit": null,
+    "alt": "One path takes a bag through a zip repair back to use. Another separates the bag into cloth and fittings for processing.",
+    "caption": "The upper loop keeps the bag intact. The lower route recovers materials when the whole bag cannot be used."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A row of 100 units splits into 35 ready, 40 needing repair and 25 badly damaged. The 40 split into two groups of 20.",
+    "src": "visuals/WG-58-B.svg",
+    "credit": null,
+    "alt": "A row of 100 units splits into 35 ready, 40 needing repair and 25 badly damaged. The 40 split into two groups of 20.",
+    "caption": "With 20 repairs, the group ready for use reaches 55. Another 20 bags still need work."
+  },
+  "sources": [
+    {
+      "label": "US EPA · Sustainable materials management basics",
+      "url": "https://www.epa.gov/smm/sustainable-materials-management-basics"
+    },
+    {
+      "label": "US EPA · Materials and waste management hierarchy",
+      "url": "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Accept either option with evidence. A bag collected for recycling is not necessarily processed or made into a new item."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

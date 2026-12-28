@@ -1,0 +1,109 @@
+{
+  "title": "Membandingkan kepadatan penduduk",
+  "essentialQuestion": "Mengapakah daerah yang kurang penduduk boleh berwarna lebih gelap pada peta?",
+  "learningGoal": "Kira kepadatan penduduk dan baca petunjuk peta.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah daerah yang kurang penduduk boleh berwarna lebih gelap pada peta?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Daerah A",
+            "details": [
+              "600 orang di kawasan seluas 3 kilometer persegi."
+            ]
+          },
+          {
+            "caption": "Daerah B",
+            "details": [
+              "800 orang di kawasan seluas 8 kilometer persegi."
+            ]
+          },
+          {
+            "caption": "Petunjuk",
+            "details": [
+              "Warna gelap bermula pada 150 orang bagi setiap kilometer persegi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Bahagikan dengan keluasan",
+        "text": "Bayangkan dua daerah di sebuah pulau di Asia Tenggara. Daerah A mempunyai 600 penduduk di kawasan seluas tiga kilometer persegi. Daerah B mempunyai 800 penduduk di kawasan seluas lapan kilometer persegi. Daerah manakah yang mempunyai lebih ramai penduduk? Daerah manakah yang mempunyai lebih ramai orang bagi setiap kilometer persegi? Untuk mengira kepadatan penduduk, bahagikan jumlah penduduk dengan keluasan tanah. Bagi A, 600 dibahagi dengan 3 memberikan purata 200 orang bagi setiap kilometer persegi. Bagi B, 800 dibahagi dengan 8 memberikan 100. Walaupun penduduk B lebih ramai, kepadatannya hanya separuh daripada kepadatan A.",
+        "simpler": "Setiap daerah mempunyai keluasan tertentu. Kepadatan ialah purata bilangan penduduk bagi setiap unit keluasan. Bahagikan jumlah penduduk dengan keluasan tanah. A mempunyai 600 orang di kawasan seluas 3 kilometer persegi. Puratanya 200 orang bagi setiap kilometer persegi. B mempunyai 800 orang di kawasan seluas 8 kilometer persegi. Puratanya 100."
+      },
+      {
+        "heading": "Warna pada peta",
+        "text": "Baca petunjuk peta sebelum membandingkan warna. Dalam contoh ini, warna gelap bermaksud sekurang-kurangnya 150 orang bagi setiap kilometer persegi. A berwarna gelap dan B berwarna cerah. Warna berubah mengikut sempadan daerah, walaupun rumah di kedua-dua belah jalan pada sempadan mungkin sama rapat. Sebuah kampung yang padat mungkin terletak di daerah yang berwarna cerah. Sebelum menentukan lokasi perhentian bas, perancang perlu melihat peta yang menunjukkan kedudukan rumah dan jalan ke kampung itu.",
+        "simpler": "Baca petunjuk peta. Warna gelap bermula pada 150 orang bagi setiap kilometer persegi. A gelap dan B cerah. Satu warna untuk seluruh daerah tidak menunjukkan tempat rumah berkumpul. Cari jalan yang menuju ke rumah itu."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "daerah",
+        "definition": "Kawasan pentadbiran yang mempunyai sempadan sendiri.",
+        "example": "Daerah B lebih luas."
+      },
+      {
+        "word": "kepadatan",
+        "definition": "Bilangan penduduk bagi setiap unit keluasan tanah.",
+        "example": "Kepadatan penduduk A lebih tinggi."
+      },
+      {
+        "word": "purata",
+        "definition": "Nilai yang diperoleh apabila jumlah dibahagi sama rata antara unit.",
+        "example": "Purata di A ialah 200 orang bagi setiap kilometer persegi."
+      },
+      {
+        "word": "petunjuk",
+        "definition": "Penerangan tentang simbol atau warna pada peta.",
+        "example": "Petunjuk menerangkan maksud warna gelap."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tunjukkan cara kamu memilih warna bagi setiap daerah. Apakah satu lagi perkara yang perlu diketahui oleh perancang laluan bas?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Bagi A, 600 dibahagi dengan 3 ialah 200 orang bagi setiap kilometer persegi, jadi saya memilih warna gelap. Bagi B, 800 dibahagi dengan 8 ialah 100, jadi saya memilih warna cerah. Saya akan menyemak lokasi rumah. Sebuah kampung di B mungkin mempunyai banyak rumah berhampiran tapak perhentian yang sesuai."
+  },
+  "speak": {
+    "partnerTask": "Terangkan cara daerah yang lebih luas boleh mempunyai lebih ramai penduduk tetapi kepadatan yang lebih rendah. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan cara daerah yang lebih luas boleh mempunyai lebih ramai penduduk tetapi kepadatan yang lebih rendah. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang mungkin terlepas daripada perhatian kamu jika kamu hanya melihat kawasan gelap?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 27."
+  },
+  "visual": {
+    "alt": "Tiga petak di A mewakili kawasan dengan 600 orang dan lapan petak di B mewakili kawasan dengan 800 orang.",
+    "caption": "Setiap petak mewakili satu kilometer persegi. Bilangan penduduk ini direka untuk latihan."
+  },
+  "secondVisual": {
+    "alt": "A berwarna gelap dan B berwarna cerah. Petunjuk memisahkan dua warna pada 150 orang bagi setiap kilometer persegi.",
+    "caption": "Warna menunjukkan purata kepadatan penduduk tanpa menunjukkan kedudukan setiap rumah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · New Mexico Department of Health"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan jumlah penduduk daripada kepadatan. Gunakan unit yang betul. Sempadan daerah rekaan sama pada kedua-dua peta."
+  ]
+}

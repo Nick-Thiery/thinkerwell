@@ -1,6 +1,6 @@
 {
-  "title": "Ôn tập phần: Giải thích nơi chốn",
-  "intro": "6 câu hỏi về Bài 1–3. Cứ thong thả. Bạn có thể xem lại các bài học và thử lại bao nhiêu lần cũng được.",
+  "title": "Ôn tập phần: Bản đồ và kĩ năng địa lí",
+  "intro": "10 câu hỏi về Bài 1–5. Cứ thong thả. Bạn có thể xem lại các bài học và thử lại bao nhiêu lần cũng được.",
   "questions": [
     {
       "question": "Chú giải trên bản đồ có tác dụng gì?",
@@ -41,11 +41,87 @@
       ]
     },
     {
+      "question": "Điểm ở 4° nam, 112° đông. Phần nào là vĩ độ?",
+      "options": [
+        {
+          "text": "4° nam",
+          "feedback": "Đúng rồi. Vĩ độ đo góc về bắc hay nam so với Xích đạo."
+        },
+        {
+          "text": "112° đông",
+          "feedback": "Chưa đúng lắm. Vĩ độ đo góc về bắc hay nam so với Xích đạo. Xem lại Bài 2."
+        },
+        {
+          "text": "4° đông",
+          "feedback": "Chưa đúng lắm. Vĩ độ đo góc về bắc hay nam so với Xích đạo. Xem lại Bài 2."
+        }
+      ]
+    },
+    {
+      "question": "Tàu đi từ 6° nam, 108° đông đến 2° nam, 108° đông. Tàu đi hướng nào?",
+      "options": [
+        {
+          "text": "Nam",
+          "feedback": "Chưa đúng lắm. Cả hai điểm ở phía nam Xích đạo. Vĩ độ nam nhỏ hơn là xa hơn về bắc. Xem lại Bài 2."
+        },
+        {
+          "text": "Bắc",
+          "feedback": "Đúng rồi. Cả hai điểm ở phía nam Xích đạo. Vĩ độ nam nhỏ hơn là xa hơn về bắc."
+        },
+        {
+          "text": "Đông",
+          "feedback": "Chưa đúng lắm. Cả hai điểm ở phía nam Xích đạo. Vĩ độ nam nhỏ hơn là xa hơn về bắc. Xem lại Bài 2."
+        }
+      ]
+    },
+    {
+      "stimulus": {
+        "title": "Bằng chứng để so sánh",
+        "items": [
+          "Thước tỉ lệ — Một lần thước ứng với 250 mét.",
+          "Đường thẳng — A đến B bằng năm lần thước.",
+          "Đường bộ — Hai đoạn bằng bốn lần và ba lần thước."
+        ]
+      },
+      "question": "Lối đi dài sáu lần thước, mỗi lần 200 mét. Lối đi dài bao nhiêu?",
+      "options": [
+        {
+          "text": "0,3 kilômét",
+          "feedback": "Chưa đúng lắm. Sáu nhân 200 bằng 1.200 mét. Chia 1.000 để đổi sang kilômét. Xem lại Bài 3."
+        },
+        {
+          "text": "12 kilômét",
+          "feedback": "Chưa đúng lắm. Sáu nhân 200 bằng 1.200 mét. Chia 1.000 để đổi sang kilômét. Xem lại Bài 3."
+        },
+        {
+          "text": "1,2 kilômét",
+          "feedback": "Đúng rồi. Sáu nhân 200 bằng 1.200 mét. Chia 1.000 để đổi sang kilômét."
+        }
+      ]
+    },
+    {
+      "question": "Bản đồ và thước trên điện thoại cùng rộng gấp đôi. Cầu từng dài ba lần thước. Nay dài mấy lần thước?",
+      "options": [
+        {
+          "text": "Ba",
+          "feedback": "Đúng rồi. Cầu và thước tỉ lệ cùng phóng to theo một hệ số."
+        },
+        {
+          "text": "Sáu",
+          "feedback": "Chưa đúng lắm. Cầu và thước tỉ lệ cùng phóng to theo một hệ số. Xem lại Bài 3."
+        },
+        {
+          "text": "Một rưỡi",
+          "feedback": "Chưa đúng lắm. Cầu và thước tỉ lệ cùng phóng to theo một hệ số. Xem lại Bài 3."
+        }
+      ]
+    },
+    {
       "question": "Vùng là gì?",
       "options": [
         {
           "text": "Bất kì quốc gia nào có chính phủ riêng",
-          "feedback": "Chưa đúng lắm. Quốc gia là một khu vực chính trị. Vùng được nhóm lại theo những đặc điểm người ta chọn. Xem lại Bài 2."
+          "feedback": "Chưa đúng lắm. Quốc gia là một khu vực chính trị. Vùng được nhóm lại theo những đặc điểm người ta chọn. Xem lại Bài 4."
         },
         {
           "text": "Một khu vực được nhóm theo đặc điểm đã chọn",
@@ -53,7 +129,7 @@
         },
         {
           "text": "Một nhóm nước đã kí một thỏa thuận",
-          "feedback": "Chưa đúng lắm. Đó là một tổ chức, như ASEAN. Vùng được nhóm theo những đặc điểm đã chọn. Xem lại Bài 2."
+          "feedback": "Chưa đúng lắm. Đó là một tổ chức, như ASEAN. Vùng được nhóm theo những đặc điểm đã chọn. Xem lại Bài 4."
         }
       ]
     },
@@ -62,11 +138,11 @@
       "options": [
         {
           "text": "Chính phủ nào quản lí thị trấn này?",
-          "feedback": "Chưa đúng lắm. Bản đồ biên giới cho thấy chính phủ nào chịu trách nhiệm. Bản đồ lưu vực cho thấy nước chảy về đâu. Xem lại Bài 2."
+          "feedback": "Chưa đúng lắm. Bản đồ biên giới cho thấy chính phủ nào chịu trách nhiệm. Bản đồ lưu vực cho thấy nước chảy về đâu. Xem lại Bài 4."
         },
         {
           "text": "Biên giới các nước gặp nhau ở đâu?",
-          "feedback": "Chưa đúng lắm. Đó là câu hỏi cho bản đồ chính trị có biên giới. Xem lại Bài 2."
+          "feedback": "Chưa đúng lắm. Đó là câu hỏi cho bản đồ chính trị có biên giới. Xem lại Bài 4."
         },
         {
           "text": "Vùng đất nào đổ nước vào con sông này?",
@@ -83,11 +159,11 @@
         },
         {
           "text": "Lấy lại đất từ một nước láng giềng",
-          "feedback": "Chưa đúng lắm. Lấn biển là tạo đất từ nước, không phải lấy đất của người khác. Xem lại Bài 3."
+          "feedback": "Chưa đúng lắm. Lấn biển là tạo đất từ nước, không phải lấy đất của người khác. Xem lại Bài 5."
         },
         {
           "text": "Trồng cây trên vùng đất trống",
-          "feedback": "Chưa đúng lắm. Trồng cây không phải là lấn biển. Lấn biển tạo ra đất ở nơi từng là nước. Xem lại Bài 3."
+          "feedback": "Chưa đúng lắm. Trồng cây không phải là lấn biển. Lấn biển tạo ra đất ở nơi từng là nước. Xem lại Bài 5."
         }
       ]
     },
@@ -96,7 +172,7 @@
       "options": [
         {
           "text": "Vì sao từng đoạn bờ biển thay đổi",
-          "feedback": "Chưa đúng lắm. Để biết vì sao, bạn cần những tài liệu khác, như hồ sơ dự án. Xem lại Bài 3."
+          "feedback": "Chưa đúng lắm. Để biết vì sao, bạn cần những tài liệu khác, như hồ sơ dự án. Xem lại Bài 5."
         },
         {
           "text": "Đường bờ biển trông khác đi",
@@ -104,14 +180,14 @@
         },
         {
           "text": "Mọi người gần đó cảm thấy thế nào",
-          "feedback": "Chưa đúng lắm. Ảnh vệ tinh không cho thấy cảm xúc. Cần những loại bằng chứng khác. Xem lại Bài 3."
+          "feedback": "Chưa đúng lắm. Ảnh vệ tinh không cho thấy cảm xúc. Cần những loại bằng chứng khác. Xem lại Bài 5."
         }
       ]
     }
   ],
   "results": {
-    "high": "Làm tốt lắm. Bạn biết bản đồ, vùng và hình ảnh giúp giải thích nơi chốn như thế nào.",
+    "high": "Tốt lắm. Hãy dùng một chi tiết trong hình để giải thích một câu trả lời.",
     "middle": "Tốt lắm. Bạn nhớ được nhiều ý chính. Hãy xem lại bất kỳ bài học nào bạn muốn kiểm tra.",
-    "low": "Cảm ơn bạn đã thử. Xem lại Bài 1–3, rồi thử lại bất cứ lúc nào bạn muốn."
+    "low": "Cảm ơn bạn đã thử. Xem lại Bài 1–5, rồi thử lại bất cứ lúc nào bạn muốn."
   }
 }

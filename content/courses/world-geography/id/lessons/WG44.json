@@ -1,0 +1,109 @@
+{
+  "title": "Hidup di kedua sisi perbatasan",
+  "essentialQuestion": "Bagaimana batas memisahkan sekaligus menghubungkan?",
+  "learningGoal": "Bedakan perjalanan dan jumlah orang.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana batas memisahkan sekaligus menghubungkan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Woodlands",
+            "details": [
+              "Sekitar 96.000 lintasan angkutan umum sehari pada Desember 2023."
+            ]
+          },
+          {
+            "caption": "Contoh satu jam",
+            "details": [
+              "40 satu arah dan 30 sebaliknya."
+            ]
+          },
+          {
+            "caption": "Selisih",
+            "details": [
+              "10 lintasan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jalan penghubung",
+        "text": "Batas politik menandai wilayah kewenangan pemerintah. Tambak Johor menghubungkan Johor Bahru di Malaysia dan Woodlands di Singapura melalui pos pemeriksaan dokumen. Seorang komuter bisa tinggal di satu negara dan bekerja di negara lain. Peta perjalanan menghubungkan kedua kawasan meski peta politik memisahkannya.",
+        "simpler": "Batas politik memisahkan dua negara. Komuter melintasi batas untuk bekerja. Petugas memeriksa dokumen di pos pemeriksaan."
+      },
+      {
+        "heading": "Menghitung arus",
+        "text": "Pada Desember 2023 sekitar 96.000 perjalanan harian dengan angkutan umum tercatat di Woodlands. Arus perjalanan menghitung setiap lintasan. Seseorang yang berangkat dan kembali dapat tercatat dua kali. Dalam contoh satu jam, 40 perjalanan ke satu arah dan 30 ke arah lain memberi total 70 dan selisih 10.",
+        "simpler": "Arus menghitung perjalanan. Satu orang bisa melintas dua kali. Contohnya 40 pergi dan 30 kembali. Jumlahnya 70."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "batas politik",
+        "definition": "Garis pemisah wilayah pemerintahan.",
+        "example": "Jalan melintasi batas politik."
+      },
+      {
+        "word": "pos pemeriksaan",
+        "definition": "Tempat dokumen diperiksa.",
+        "example": "Bus melewati pos pemeriksaan."
+      },
+      {
+        "word": "komuter",
+        "definition": "Orang yang rutin bepergian ke tempat kerja.",
+        "example": "Komuter naik bus."
+      },
+      {
+        "word": "arus",
+        "definition": "Jumlah pergerakan dalam waktu tertentu.",
+        "example": "Arus diukur per jam."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Sebuah berita menyebutkan 70 orang berbeda melintas dalam satu jam. Apakah kamu akan menerbitkannya? Gunakan contoh hitungan dan jelaskan hubungan kedua kawasan melalui Tambak Johor.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku akan mengubah judulnya menjadi 70 lintasan. Jalan menghubungkan rumah dan pekerjaan lintas negara. Sebanyak 40 perjalanan ditambah 30 menjadi 70 lintasan. Orang yang sama dapat melintas dua kali sehingga jumlah orang dan tujuan perjalanan belum diketahui."
+  },
+  "speak": {
+    "partnerTask": "Mengapa peta perjalanan mengelompokkan dua kota berbeda negara? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa peta perjalanan mengelompokkan dua kota berbeda negara? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Data apa yang membantu menentukan jam tambahan bus?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 35."
+  },
+  "visual": {
+    "alt": "Jalan melintasi air dan garis putus-putus antara Johor Bahru dan Woodlands.",
+    "caption": "Sketsa hubungan Malaysia dan Singapura tanpa jarak atau batas persis."
+  },
+  "secondVisual": {
+    "alt": "Panah berlawanan menunjukkan 40 dan 30 perjalanan sejam.",
+    "caption": "Angka rekaan berjumlah 70 lintasan dan terpisah dari angka resmi."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Singapore Ministry of Transport"
+    },
+    {
+      "label": "Sumber 2 · Land Transport Authority"
+    }
+  ],
+  "educatorNotes": [
+    "Pisahkan angka resmi dan contoh satu jam."
+  ]
+}

@@ -844,27 +844,27 @@ export type ArtLesson = z.infer<typeof artLessonSchema>;
 // --------------------------------------------- World Geography: People and Places
 //
 // content/courses/world-geography/: a preview course (src/content/courses.ts),
-// from Justin's handoff of December 2026. Eighteen lessons in four sections
-// (3, 5, 5, 5) about how places, people and environments are connected, most
-// of them grounded in Southeast Asia. Each lesson has two pictures: real,
-// credited photos, maps and satellite images (JPEGs from Wikimedia Commons,
-// NASA, USGS and other public sources), and original diagrams (SVGs, translated
-// like Southeast Asia Through Time's). Read teaches; it asks nothing (no
-// warm-up, no quick check). No Watch step: the handoff's written alternatives
-// are in the course's README.
-
+// Twelve units with two local visuals per lesson. Original lesson URLs are stable.
 export const WORLD_GEOGRAPHY_SECTION_IDS = [
   'explaining-places',
+  'plates-and-hazards',
+  'rivers-and-coasts',
   'land-water-climate',
+  'ecosystems-and-conservation',
   'population-movement-cities',
+  'migration-and-borders',
+  'urban-life',
+  'food-and-water',
+  'development-and-inequality',
   'resources-global-connections',
+  'climate-and-planning',
 ] as const;
 export type WorldGeographySectionId = (typeof WORLD_GEOGRAPHY_SECTION_IDS)[number];
 
 export const worldGeographySectionSchema = sectionSchema.extend({ id: z.enum(WORLD_GEOGRAPHY_SECTION_IDS) });
 
 export const worldGeographyCourseFileSchema = courseFileSchema.extend({
-  sections: z.array(worldGeographySectionSchema).length(4),
+  sections: z.array(worldGeographySectionSchema).length(WORLD_GEOGRAPHY_SECTION_IDS.length),
 });
 export type WorldGeographyCourseFile = z.infer<typeof worldGeographyCourseFileSchema>;
 

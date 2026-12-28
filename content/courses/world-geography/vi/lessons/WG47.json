@@ -1,0 +1,109 @@
+{
+  "title": "Qua thị trấn nhanh hơn",
+  "essentialQuestion": "Thay đổi nào giúp người dân tới trường nhiều nhất?",
+  "learningGoal": "So tổng thời gian hành trình để chọn cách cải thiện giao thông.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Thay đổi nào giúp người dân tới trường nhiều nhất?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Hiện tại",
+            "details": [
+              "Đi bộ 15 phút, chờ 5 và đi xe 20."
+            ]
+          },
+          {
+            "caption": "A",
+            "details": [
+              "Đi bộ 5 phút, chờ 5 và đi xe 20."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Đi bộ 15 phút, chờ 5 và đi xe 12."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Từ nhà tới xe buýt",
+        "text": "Hãy hình dung xe buýt trường học chạy nhanh trên đường thoáng nhưng đến được bến lại rất lâu. Kênh ngăn cách nhà và bến. Từ nhà nhìn thấy bến, học sinh vẫn phải men kênh tới cây cầu xa rồi quay lại. Bản đồ tuyến xe buýt bỏ qua đoạn đường này. Cơ quan Giao thông Đường bộ Singapore cải thiện nhiều chặng. Lối đi có mái che giúp người đi bộ tới bến dễ chịu hơn khi mưa to. Trên một số đường, làn riêng tạo ưu tiên cho xe buýt, giúp giảm chậm trễ khi đông xe. Hiệu quả tùy nơi xuất phát của khách.",
+        "simpler": "Xe buýt chạy nhanh nhưng học sinh phải đi vòng qua cầu xa để đến bến bên kia kênh. Bản đồ tuyến xe thiếu đoạn đi bộ này. Ở Singapore, mái che giúp người đi bộ tránh mưa. Làn riêng dành ưu tiên cho xe buýt khi đường đông."
+      },
+      {
+        "heading": "Hai cách tiết kiệm thời gian",
+        "text": "Ở thị trấn giả định, đi bộ mất 15 phút, đợi 5 phút và đi xe 20 phút, tổng 40 phút. Phương án A thêm cầu đi bộ nên đi bộ chỉ mất 5 phút. B thêm làn xe buýt nên đi xe chỉ mất 12 phút. Cầu giúp học sinh bên kia kênh tiết kiệm nhiều thời gian hơn. Làn riêng có thể giúp nhiều hành khách hơn, kể cả người lên xe sau đó. Kế hoạch giao thông bền vững còn xét số người có thể đi chung và khả năng thay vài chuyến ô tô ngắn bằng đi bộ an toàn. Đếm khách ở từng bến có thể làm ta đổi ý.",
+        "simpler": "Đi bộ 15 phút, chờ 5 và đi xe 20 thành 40 phút. A làm cầu để đi bộ chỉ còn 5 phút. B thêm làn để đi xe còn 12 phút. Cầu giúp học sinh bên kia kênh. Làn xe còn giúp hành khách lên sau. Giao thông bền vững xét cả việc đi chung và đi bộ an toàn."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tuyến",
+        "definition": "Đường đi từ nơi này đến nơi khác.",
+        "example": "Tuyến đường men kênh."
+      },
+      {
+        "word": "ưu tiên",
+        "definition": "Quyền được đi trước.",
+        "example": "Làn này ưu tiên xe buýt."
+      },
+      {
+        "word": "hành khách",
+        "definition": "Người đi trên xe mà không lái xe.",
+        "example": "Một hành khách lên ở bến sau."
+      },
+      {
+        "word": "giao thông bền vững",
+        "definition": "Cách đi lại đáp ứng nhu cầu mà hạn chế tác hại lâu dài.",
+        "example": "Làn xe đạp hỗ trợ giao thông bền vững."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Nên chi tiền cho phương án nào trước? Dùng thời gian, nêu người hưởng lợi và điều có thể làm bạn đổi ý.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn cầu. Chuyến đi từ bên kia kênh giảm từ 40 còn 30 phút. Làn xe giúp giảm còn 32. Nếu nhiều người lên xe ở các bến sau, làn riêng có thể tiết kiệm nhiều thời gian hơn cho cả thị trấn."
+  },
+  "speak": {
+    "partnerTask": "Mô tả ba chặng và giải thích mỗi phương án thay đổi chặng nào. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Mô tả ba chặng và giải thích mỗi phương án thay đổi chặng nào. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Đếm khách giúp bổ sung gì khi so thời gian?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 40."
+  },
+  "visual": {
+    "alt": "Kênh ngăn nhà và bến xe. Đường dài qua bên trái. Đường đứt ở A sẽ đi thẳng qua.",
+    "caption": "A thêm cầu đi bộ trong thị trấn giả định. B đổi giao thông trên đường xe buýt."
+  },
+  "secondVisual": {
+    "alt": "Các thanh cho biết hiện tại 15, 5, 20 phút, A là 5, 5, 20 và B là 15, 5, 12.",
+    "caption": "Đọc từ trái sang phải theo thứ tự đi bộ, đợi và đi xe. Cả thanh là tổng số phút."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · LTA"
+    },
+    {
+      "label": "Nguồn 2 · LTA"
+    }
+  ],
+  "educatorNotes": [
+    "Chấp nhận cả hai nếu có lí do. Thời gian thuộc thị trấn giả định, không phải ở Singapore."
+  ]
+}

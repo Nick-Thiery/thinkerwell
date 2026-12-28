@@ -1,0 +1,109 @@
+{
+  "title": "Chọn nơi đặt nhà máy",
+  "essentialQuestion": "Khi nào đặt nhà máy xa cảng hơn lại tiết kiệm tiền?",
+  "learningGoal": "So sánh chi phí hai địa điểm và giải thích vì sao nơi rẻ nhất có thể thay đổi.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Khi nào đặt nhà máy xa cảng hơn lại tiết kiệm tiền?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Chở đến 20, chở đi 50, thuê 20."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Chở đến 50, chở đi 20, thuê 30."
+            ]
+          },
+          {
+            "caption": "Khoản có thể phát sinh",
+            "details": [
+              "Xe công nhân ở A tốn 15 mỗi ngày."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Những gì cần vận chuyển?",
+        "text": "Nhà máy xoài đóng hộp cần chở tới xoài tươi, hộp và vật tư khác, rồi chở thành phẩm đi. Địa điểm gần vườn cây ăn quả rút ngắn hành trình của xoài dễ dập. Gần cảng thì thuận tiện đưa hàng đi tàu. Nơi tốt nhất phụ thuộc một phần vào lượng hàng vận chuyển và chi phí từng tuyến. Bản đồ khoảng cách không cho biết chất lượng đường và thời gian chờ. Nhà máy còn cần lao động, điện ổn định, nước sạch và cách xử lí chất thải. Khảo sát tận nơi có thể phát hiện cầu hẹp mà xe tải đầy hàng khó qua.",
+        "simpler": "Nhà máy cần xoài, hộp và vật tư. Xoài dễ dập nên địa điểm gần vườn cây ăn quả có lợi. Gần cảng lại dễ gửi sản phẩm đi. Cần biết lượng hàng vận chuyển và giá cước. Bản đồ không cho biết phải đợi bao lâu. Nhà máy còn cần người, điện, nước sạch và xử lí chất thải."
+      },
+      {
+        "heading": "So sánh các khoản phải trả",
+        "text": "Ở tỉnh giả định, A gần trại, mỗi ngày vận chuyển đầu vào tốn 20 đơn vị, đầu ra 50 và tiền thuê 20. Ở B gần cảng, các khoản lần lượt là 50, 20 và 30. Vận chuyển cộng lại đều là 70. Nhờ tiền thuê, A rẻ hơn mười đơn vị mỗi ngày. Giả sử xe đưa đón công nhân tốn thêm 15 mỗi ngày ở A, còn B đã có xe phù hợp. Thứ tự sẽ đảo lại. Khi so chi phí, cần ghi rõ khoản chưa tính để có thể kiểm tra lại kết quả khi có thông tin mới.",
+        "simpler": "Mỗi ngày A tốn 20 để chở hàng tới và 50 để chở đi. Tiền thuê là 20. Ở B ba số là 50, 20 và 30. Cước cả hai đều 70. A rẻ hơn mười nhờ tiền thuê. Nếu thêm xe chở công nhân giá 15 ở A, B sẽ rẻ hơn vì đã có xe."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "địa điểm",
+        "definition": "Khu đất dùng cho một mục đích cụ thể.",
+        "example": "Địa điểm đặt nhà máy ở gần đường."
+      },
+      {
+        "word": "vườn cây ăn quả",
+        "definition": "Đất trồng cây cho quả hoặc hạt.",
+        "example": "Xe tải rời vườn cây ăn quả."
+      },
+      {
+        "word": "hàng vận chuyển",
+        "definition": "Hàng hóa được chở từ nơi này tới nơi khác.",
+        "example": "Tàu hỏa có thể đưa hàng vận chuyển tới cảng."
+      },
+      {
+        "word": "tiền thuê",
+        "definition": "Khoản trả để sử dụng đất hay tòa nhà.",
+        "example": "Nhà máy gần cảng trả tiền thuê cao hơn."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "So tổng chi mỗi ngày trước và sau khi thêm xe công nhân ở A. Nêu một yếu tố cần kiểm tra thêm.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Ban đầu A tốn 90 và B tốn 100. Khi thêm xe, A tốn 105 còn B vẫn 100. Mình sẽ xem cả hai nơi có nước ổn định không vì mất nước có thể làm ngừng sản xuất."
+  },
+  "speak": {
+    "partnerTask": "Bản đồ đường giúp người quản lí nhà máy thế nào và còn thiếu thông tin gì? Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Bản đồ đường giúp người quản lí nhà máy thế nào và còn thiếu thông tin gì? Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Điều gì có thể khiến một chuyến đi xa hơn lại rẻ hơn?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 51."
+  },
+  "visual": {
+    "alt": "Vườn và cảng ở hai đầu đường. A gần vườn và B gần cảng.",
+    "caption": "Sơ đồ chỉ chặng đường được rút ngắn ở mỗi nơi. Con đường không cho biết cước."
+  },
+  "secondVisual": {
+    "alt": "A có chi phí 20, 50, 20 và phần viền thêm 15. B có 50, 20 và 30.",
+    "caption": "Đọc từ trái sang phải là cước đến, cước đi và tiền thuê. Phần viền tiền xe làm thay đổi kết quả."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · UNIDO"
+    },
+    {
+      "label": "Nguồn 2 · UNIDO"
+    }
+  ],
+  "educatorNotes": [
+    "Giá mỗi ngày là giả định. B đã có xe. Giữ các khoản khác như cũ."
+  ]
+}

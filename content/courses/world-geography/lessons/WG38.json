@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-28",
+  "oldId": null,
+  "number": 28,
+  "section": "population-movement-cities",
+  "title": "Why populations grow or shrink",
+  "essentialQuestion": "How could a town grow even if more people move out than move in?",
+  "learningGoal": "Combine births, deaths and migration to explain a population change.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How could a town grow even if more people move out than move in?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Births and deaths",
+            "details": [
+              "90 births and 40 deaths during the year."
+            ]
+          },
+          {
+            "caption": "Moves",
+            "details": [
+              "60 people arrived and 80 left."
+            ]
+          },
+          {
+            "caption": "Starting population",
+            "details": [
+              "5,000 people lived inside the boundary."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Changes within a town",
+        "text": "A town council needs to estimate how many people will use local services next year. Start with the number of residents at the beginning of this year. In a fictional port town, that number is 5,000. Over the year the town records 90 births and 40 deaths among its residents. The difference between births and deaths is called natural change. Here, births exceed deaths by 50, so the town has a natural increase. If deaths exceeded births, there would be a natural decrease. This calculation leaves out anyone who moved into or out of the town during the year. That is why a second set of records matters.",
+        "simpler": "Imagine a town with 5,000 residents. These are the people who live there. The town records 90 births this year. It also records 40 deaths. Subtract 40 from 90. This gives a rise of 50 people. We call the difference between births and deaths natural change. It can be a rise or a fall. We still need to count the people who moved. Some moved in from other towns. Some left to live elsewhere."
+      },
+      {
+        "heading": "Counting moves across the boundary",
+        "text": "In the same year, 60 people moved into the town and 80 moved away. To calculate net migration, subtract the number leaving from the number arriving. The result is negative 20. Combine this loss with the natural increase of 50 and the town gains 30 residents overall. Its final population is 5,030. A family that moves from one street to another inside the town changes the population of each street. The move has no effect on the town total. A second family arriving from a nearby village would add to the town total, even if the journey was shorter. Good estimates use the same boundary and the same dates for all four counts. Otherwise, a change in the mapped area could be mistaken for a change in the number of people moving.",
+        "simpler": "Now look at moves across the town boundary. This line marks the edge of town. Sixty people moved in. Eighty moved away. Arrivals minus departures gives net migration. Here the town lost 20 people through moves. It gained 50 from natural change. The town grew by 30 people in all. It now has 5,030 residents. A move between streets inside town leaves this total the same. Check the dates on the records. Use figures from the same year."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "residents",
+        "definition": "People who live in a place.",
+        "example": "The town began with 5,000 residents."
+      },
+      {
+        "word": "natural change",
+        "definition": "Births minus deaths in a place over a period.",
+        "example": "The natural change was a rise of 50."
+      },
+      {
+        "word": "net migration",
+        "definition": "The number moving in minus the number moving out.",
+        "example": "More departures than arrivals gave negative net migration."
+      },
+      {
+        "word": "boundary",
+        "definition": "A line marking the edge of an area.",
+        "example": "The move crossed the town boundary."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how the town grew despite losing people through migration. Show each part of your calculation.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Births outnumbered deaths by 50. I subtracted 80 departures from 60 arrivals and got a loss of 20 through migration. The gain of 50 was larger than the loss of 20. That left a gain of 30 for the town. Its population went from 5,000 to 5,030. Both the birth records and the records of moves cover the same year. Looking at moves alone would have suggested a fall."
+  },
+  "speak": {
+    "partnerTask": "Explain how a move can change the population of a street but leave the town total unchanged. Take turns explaining the evidence.",
+    "independentTask": "Explain how a move can change the population of a street but leave the town total unchanged. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which records would help you check a claim that a town grew because people moved in?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 28."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "One pair of bars shows 90 births and 40 deaths. A second pair shows 60 arrivals and 80 departures.",
+    "src": "visuals/WG-38-A.svg",
+    "credit": null,
+    "alt": "One pair of bars shows 90 births and 40 deaths. A second pair shows 60 arrivals and 80 departures.",
+    "caption": "The first pair records natural change and the second records moves. Plus and minus signs show which numbers to add or subtract."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "The town boundary encloses two homes and a path between them. Arrows mark 60 people entering and 80 leaving.",
+    "src": "visuals/WG-38-B.svg",
+    "credit": null,
+    "alt": "The town boundary encloses two homes and a path between them. Arrows mark 60 people entering and 80 leaving.",
+    "caption": "Moving between homes inside the boundary changes neither the arrival count nor the departure count for the town."
+  },
+  "sources": [
+    {
+      "label": "US Census Bureau · How populations change",
+      "url": "https://www.census.gov/newsroom/blogs/random-samplings/2016/03/growth-or-decline-understanding-how-populations-change.html"
+    },
+    {
+      "label": "US Census Bureau · Net migration and population estimates",
+      "url": "https://www.census.gov/newsroom/blogs/random-samplings/2017/10/net_migration_andpo.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use a fixed boundary and one year. Keep counts of people separate from rates per thousand."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

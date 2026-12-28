@@ -1,0 +1,109 @@
+{
+  "title": "Hasil produksi per orang",
+  "essentialQuestion": "Apakah produksi total terbesar selalu berarti lebih banyak per orang?",
+  "learningGoal": "Hitung dan tafsirkan hasil per kapita.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apakah produksi total terbesar selalu berarti lebih banyak per orang?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Pulau A",
+            "details": [
+              "12 juta koin dan 6.000 orang."
+            ]
+          },
+          {
+            "caption": "Pulau B",
+            "details": [
+              "9 juta koin dan 3.000 orang."
+            ]
+          },
+          {
+            "caption": "Perbandingan",
+            "details": [
+              "Tahun dan mata uang sama, harga serupa."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Menghindari hitungan ganda",
+        "text": "Nilai produksi mencakup barang akhir dan jasa yang dihasilkan selama suatu periode. Beras senilai satu koin diolah menjadi mi senilai tiga koin lalu dijual sebagai hidangan lima koin. Menambahkan semua harga akan menghitung beras berulang kali. Nilai tambahan tiap tahap adalah satu, dua dan dua.",
+        "simpler": "Barang akhir siap dipakai. Jasa juga bernilai. Harga hidangan sudah mencakup beras. Hitung hasil produksi sekali."
+      },
+      {
+        "heading": "Membagi dengan penduduk",
+        "text": "Hasil per kapita diperoleh dengan membagi nilai produksi dengan jumlah penduduk. Pulau A menghasilkan 12 juta koin untuk 6.000 orang dan B menghasilkan 9 juta untuk 3.000 orang. Bandingkan tahun, mata uang dan tingkat harga yang sesuai. Rata-rata tidak menunjukkan pembagian penghasilan.",
+        "simpler": "Per kapita berarti per orang. A memiliki lebih banyak penduduk. B menghasilkan lebih sedikit secara total. Rata-rata B lebih tinggi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "barang akhir",
+        "definition": "Barang untuk pemakai terakhir.",
+        "example": "Hidangan adalah barang akhir."
+      },
+      {
+        "word": "jasa",
+        "definition": "Pekerjaan yang memberi manfaat bagi pengguna.",
+        "example": "Pengiriman termasuk jasa."
+      },
+      {
+        "word": "produksi",
+        "definition": "Kegiatan menghasilkan barang dan jasa.",
+        "example": "Nilai produksi dihitung setahun."
+      },
+      {
+        "word": "per kapita",
+        "definition": "Untuk setiap orang secara rata-rata.",
+        "example": "Hasil per kapita B lebih tinggi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa B menghasilkan lebih sedikit tetapi lebih banyak per orang? Jelaskan satu batas.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "A menghasilkan 12 juta dibagi 6.000 yaitu 2.000 per orang. B menghasilkan 9 juta dibagi 3.000 yaitu 3.000. Penduduk A dua kali lipat. Rata-rata tidak menunjukkan upah individu."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan cara menghitung harga hidangan tanpa menghitung beras dua kali. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan cara menghitung harga hidangan tanpa menghitung beras dua kali. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Data keluarga apa yang melengkapi hasil per kapita?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 46."
+  },
+  "visual": {
+    "alt": "Beras satu koin menjadi mi tiga koin dan hidangan lima koin.",
+    "caption": "Nilai tambahan 1, 2 dan 2 berjumlah lima koin."
+  },
+  "secondVisual": {
+    "alt": "Total A dan B adalah 12 dan 9 juta. Per orang A 2.000 dan B 3.000.",
+    "caption": "Bandingkan pasangan kiri untuk total dan kanan untuk per orang."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · IMF"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan nilai produksi dari penghasilan individu."
+  ]
+}

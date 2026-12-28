@@ -1,0 +1,142 @@
+{
+  "id": "wg-field-22",
+  "oldId": null,
+  "number": 22,
+  "section": "ecosystems-and-conservation",
+  "title": "Life above and below a rainforest canopy",
+  "essentialQuestion": "How can a fallen leaf help another tree grow?",
+  "learningGoal": "Trace the movement of light and nutrients through a tropical rainforest.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How can a fallen leaf help another tree grow?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "A few tall trees reach strong sunlight."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Overlapping crowns intercept much of the light."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Small plants live in the shade below."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "A forest in layers",
+        "text": "Imagine standing in a lowland rainforest on the island of Borneo at noon. A few spots of sunlight reach the ground. Look up and you may see several layers of plants. The crowns of tall trees overlap to make a leafy roof called the canopy. A few even taller trees rise above it into bright light and stronger winds. Smaller trees and young plants grow in the shade below the canopy. This layer is the understorey. Large, broad leaves can help some plants catch the little light available here. When a tall tree falls, a gap opens in the roof. More light reaches the ground and some young trees grow quickly into the space left by the fallen tree.",
+        "simpler": "Think of a forest on Borneo. The tallest trees stand in bright sunlight. Below them many treetops meet. This leafy roof is the canopy. It keeps much of the sunlight from reaching the ground. Small trees grow in the shade. They form the understorey. Some have wide leaves that catch light. A tall tree may fall. Light then enters the gap. Young trees below it may grow faster."
+      },
+      {
+        "heading": "Following a leaf",
+        "text": "A leaf lying on the forest floor contains nutrients such as nitrogen that plants need for growth. Small animals may chew it into pieces. Fungi and bacteria break down the remains in a process called decomposition. Warm, damp conditions often help this happen quickly. Roots take up nutrients released into the soil. The tree can use these materials to build new leaves, which may later fall. Heavy rain can also wash some nutrients below the reach of roots. A lush forest can grow on soil that holds few available nutrients at any one time. Much of the supply may be in living plants.",
+        "simpler": "A fallen leaf still holds materials that plants need to grow. These are called nutrients. Small animals break up the leaf. Fungi and bacteria help it rot. This is called decomposition. This happens quickly in many warm, wet forests. Roots take in nutrients from the soil. The tree uses them to grow new leaves. Rain can wash some of the nutrients away. Many nutrients stay in the trees themselves. Tall trees can grow on poor soil."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "canopy",
+        "definition": "The layer formed by many treetops in a forest.",
+        "example": "A gap in the canopy lets in light."
+      },
+      {
+        "word": "understorey",
+        "definition": "The layer of smaller plants below the canopy.",
+        "example": "A young tree grew in the understorey."
+      },
+      {
+        "word": "nutrients",
+        "definition": "Substances that living things need to grow.",
+        "example": "Roots absorb nutrients from the soil."
+      },
+      {
+        "word": "decomposition",
+        "definition": "The breakdown of dead material by living things.",
+        "example": "Fungi help with decomposition."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain how a fallen tree could help a young tree grow in two ways. Trace one change above ground and one change in the soil.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A gap opens in the canopy when the tree falls. The young tree gets more light. Fungi and bacteria break down leaves from the fallen tree. The roots of the young tree can then take up some of the nutrients released into the soil. It can use those nutrients to make new leaves. More leaves can help it capture more light as it grows."
+  },
+  "speak": {
+    "partnerTask": "Trace the journey of a nutrient from an old leaf into a new leaf. Take turns explaining the evidence.",
+    "independentTask": "Trace the journey of a nutrient from an old leaf into a new leaf. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Why might a tall forest grow on soil with few available nutrients?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 22."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A tall crown at A rises above the leafy canopy at B. Smaller plants at C grow below it.",
+    "src": "visuals/WG-34-A.svg",
+    "credit": null,
+    "alt": "A tall crown at A rises above the leafy canopy at B. Smaller plants at C grow below it.",
+    "caption": "A simplified view of a tropical forest. Follow the paths of sunlight through gaps in the leaves."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Arrows link leaves on a tree to fallen leaves, soil organisms and roots, then back to the crown.",
+    "src": "visuals/WG-34-B.svg",
+    "credit": null,
+    "alt": "Arrows link leaves on a tree to fallen leaves, soil organisms and roots, then back to the crown.",
+    "caption": "A nutrient can pass from an old leaf into soil and back into a tree. Some nutrients also leave this cycle."
+  },
+  "sources": [
+    {
+      "label": "Smithsonian Tropical Research Institute · Rainforest layers",
+      "url": "https://striresearch.si.edu/rainforest/home/rainforest-layers/"
+    },
+    {
+      "label": "University at Buffalo · Nutrient cycling",
+      "url": "https://soil.evs.buffalo.edu/index.php/Nutrient_Cycling"
+    },
+    {
+      "label": "National Geographic · Rainforest",
+      "url": "https://education.nationalgeographic.org/resource/rain-forest/?form=MY01SV"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Distinguish the recycling of materials from the flow of sunlight into the forest. Avoid assuming all tropical soils are alike."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

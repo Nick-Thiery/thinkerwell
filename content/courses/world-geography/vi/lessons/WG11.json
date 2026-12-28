@@ -70,13 +70,13 @@
     ]
   },
   "write": {
-    "prompt": "Hãy giải thích một nhu cầu quy hoạch mà Hà Nội cho thấy và một nhu cầu mà Nairobi cho thấy.",
+    "prompt": "Một người quy hoạch nói rằng ảnh chứng minh dân số Jakarta tăng gấp đôi. Bạn thấy gì và cần hồ sơ nào để kiểm tra? Sau đó so sánh một nhu cầu của Hà Nội và Nairobi.",
     "sentenceStarters": [
       "Hà Nội cho thấy rằng ...",
       "Nairobi cho thấy rằng ...",
       "Các ảnh Jakarta cho thấy ..."
     ],
-    "example": "Hà Nội cho thấy rằng một thành phố đang lớn lên cần quy hoạch nơi đặt các công trình mới. Cơ quan Vũ trụ châu Âu phát hiện rằng một số công trình mới được xây ở những nơi có thể bị ngập, nên vị trí cũng quan trọng như quy mô. Nairobi cho thấy rằng một thành phố cần cơ sở hạ tầng lớn lên cùng với nó. Dự án của Ngân hàng Thế giới đã giúp thêm nhiều nhà được nối với nước và cống thoát nước. Không ví dụ nào đại diện cho cả một châu lục, và mỗi nguồn đều có ngày tháng và giới hạn riêng."
+    "example": "Năm 2019, vùng xây dựng lan sâu hơn vào đất liền. Mình sẽ so sánh số dân trong cùng ranh giới ở cả hai năm. Hà Nội cho thấy rằng một thành phố đang lớn lên cần quy hoạch nơi đặt các công trình mới. Cơ quan Vũ trụ châu Âu phát hiện rằng một số công trình mới được xây ở những nơi có thể bị ngập, nên vị trí cũng quan trọng như quy mô. Nairobi cho thấy rằng một thành phố cần cơ sở hạ tầng lớn lên cùng với nó. Dự án của Ngân hàng Thế giới đã giúp thêm nhiều nhà được nối với nước và cống thoát nước. Không ví dụ nào đại diện cho cả một châu lục, và mỗi nguồn đều có ngày tháng và giới hạn riêng."
   },
   "speak": {
     "partnerTask": "Cùng một bạn học, hãy giải thích vì sao dân số của một thành phố có thể tăng ngay cả khi không ai chuyển đến.",
@@ -88,7 +88,7 @@
         "text": "Một loại bằng chứng mình sẽ dùng để hiểu một thành phố đang thay đổi là ..., vì ..."
       }
     ],
-    "completionMessage": "Bạn đã hoàn thành Bài 11. Bạn đã phân biệt đô thị hóa với sự mở rộng về mặt vật chất và so sánh Jakarta, Hà Nội và Nairobi."
+    "completionMessage": "Bạn đã hoàn thành Bài 36. Bạn đã phân biệt đô thị hóa với sự mở rộng về mặt vật chất và so sánh Jakarta, Hà Nội và Nairobi."
   },
   "visual": {
     "alt": "Ảnh vệ tinh năm 1990 của Jakarta và bờ biển, với đất đô thị tập trung trong một khu vực nhỏ hơn so với ảnh năm 2019 đi kèm.",

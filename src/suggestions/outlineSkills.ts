@@ -1,3 +1,4 @@
+import { outlineQuestionId } from '../content/outlineQuestionId';
 import type { CourseOutline } from '../content/outlineTypes';
 import type { LessonLike, QuizLike } from './observations';
 import type { Skill } from './rules';
@@ -21,7 +22,7 @@ export function skillsFromOutline(outline: CourseOutline): { lessons: LessonLike
         const correct = Number(match[2]);
         return [
           {
-            id: `${s.id}-${String(i + 1).padStart(2, '0')}`,
+            id: outlineQuestionId(s.id, i),
             lesson: Number(match[3]),
             skill: BY_LETTER[match[1]!]!,
             options: [0, 1, 2].map((o) => ({ correct: o === correct })),

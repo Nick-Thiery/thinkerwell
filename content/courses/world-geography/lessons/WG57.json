@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-54",
+  "oldId": null,
+  "number": 54,
+  "section": "resources-global-connections",
+  "title": "When several trade routes share one weak point",
+  "essentialQuestion": "How could three suppliers depend on the same crossing?",
+  "learningGoal": "Trace a network and test how much supply survives a disruption.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How could three suppliers depend on the same crossing?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Shared bridge",
+            "details": [
+              "A sends 50 tyres and B sends 30 each day."
+            ]
+          },
+          {
+            "caption": "Separate road",
+            "details": [
+              "C sends 20 tyres each day."
+            ]
+          },
+          {
+            "caption": "Ferry plan",
+            "details": [
+              "B can send 15 tyres a day by ferry during a closure."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Finding a link that matters",
+        "text": "A bicycle factory needs tyres before it can ship a finished bicycle. Buying tyres from more than one supplier can reduce the effect of a problem at one workshop. Geographers also ask how those deliveries reach the factory. A network consists of places linked by routes. A port, a junction or a warehouse can be a point where many routes meet. If several suppliers use one bridge, a closure there can delay all their deliveries at once. A map that draws straight lines from each workshop to the factory might hide that shared crossing. We need the routes that lorries actually follow to see the risk. The same method works for a network of ships that must pass through a narrow strait to reach different ports.",
+        "simpler": "A factory buys tyres to make bicycles. Each seller is a supplier. If one workshop closes, other workshops may still send tyres. But their lorries might use the same bridge. If that bridge closes, several deliveries could stop at once. A network shows places and the routes between them. A straight line from each workshop to the factory may miss an important crossing. Follow the roads to find it. Find each junction where roads meet."
+      },
+      {
+        "heading": "Testing a second route",
+        "text": "In a fictional network, supplier A sends 50 tyres a day and B sends 30. Both use the same bridge. Supplier C sends 20 by another road. If the bridge closes, only 20 of the usual 100 tyres arrive unless someone changes route. One proposal gives B access to a ferry carrying 15 tyres a day. That raises deliveries to 35 while the bridge stays closed. A second option is to keep spare tyres at the factory. A reserve can buy time, but it runs out if deliveries stay low. The cost of a backup route depends partly on how often people expect to use it.",
+        "simpler": "Imagine A sends 50 tyres each day and B sends 30. Both use the bridge. C uses a separate road and sends 20. If the bridge closes, only 20 tyres arrive each day. A ferry could bring 15 more from B. Then 35 arrive. The factory could keep a reserve of spare tyres. Those tyres help at first but can run out. A ferry can keep bringing more if it runs each day."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "supplier",
+        "definition": "A person or business providing goods or services.",
+        "example": "The supplier delivers tyres."
+      },
+      {
+        "word": "network",
+        "definition": "Places or points connected by links.",
+        "example": "Two roads meet in this network."
+      },
+      {
+        "word": "junction",
+        "definition": "A place where routes meet.",
+        "example": "The lorries turn at a junction."
+      },
+      {
+        "word": "reserve",
+        "definition": "A supply kept for later use.",
+        "example": "The factory stores a reserve of tyres."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Calculate deliveries during a bridge closure with and without the ferry. Explain why three suppliers do not guarantee three independent routes.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A and B use the same bridge, so together they lose a route for 80 tyres a day. C still sends 20. With the ferry B sends another 15, giving 35 in total. A failure at one crossing can affect more than one business. Counting suppliers alone hides their dependence on the bridge. I would trace each route before recommending a backup."
+  },
+  "speak": {
+    "partnerTask": "Explain how storing tyres and opening a ferry would help over different lengths of time. Take turns explaining the evidence.",
+    "independentTask": "Explain how storing tyres and opening a ferry would help over different lengths of time. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which link would you examine first if you had only a list of suppliers?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 54."
+  },
+  "visual": {
+    "type": "map",
+    "description": "Routes from A and B meet at one bridge. C reaches the factory on a separate road. A dashed ferry route starts from B.",
+    "src": "visuals/WG-57-A.svg",
+    "credit": null,
+    "alt": "Routes from A and B meet at one bridge. C reaches the factory on a separate road. A dashed ferry route starts from B.",
+    "caption": "The factory normally receives 50, 30 and 20 tyres from A, B and C. The dashed line shows a proposed alternative."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Three bars show 100 tyres on a normal day, 20 with the bridge closed and 35 with the ferry in use during closure.",
+    "src": "visuals/WG-57-B.svg",
+    "credit": null,
+    "alt": "Three bars show 100 tyres on a normal day, 20 with the bridge closed and 35 with the ferry in use during closure.",
+    "caption": "The ferry adds 15 daily deliveries to the 20 that still arrive by road."
+  },
+  "sources": [
+    {
+      "label": "WTO · Economic resilience and trade",
+      "url": "https://www.wto.org/english/res_e/booksp_e/wtr21_e/04_wtr21_e.pdf"
+    },
+    {
+      "label": "World Bank · Global value chains",
+      "url": "https://wits.worldbank.org/gvc/global-value-chains.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Assume no rerouting except the proposed ferry. The question asks about incoming deliveries, not the number of bicycles assembled."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

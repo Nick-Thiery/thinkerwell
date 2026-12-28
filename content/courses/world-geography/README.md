@@ -1,30 +1,148 @@
 # World Geography: People and Places
 
-A focused course about how places, people and environments are connected, from Justin's handoff of December 2026 (it replaces the earlier geography draft). Eighteen lessons in four sections, most of them grounded in Southeast Asia with comparisons from around the world. It is open on every device (`open: true` in `src/content/courses.ts`), at `/course/world-geography`.
+[Course outline](course.json) · 60 lessons · 12 units · about 30 hours · `/course/world-geography`
 
-| Section | Lessons |
-|---|---|
-| Explaining places (`explaining-places`) | 1–3 |
-| Land, water and climate (`land-water-climate`) | 4–8 |
-| Population, movement and cities (`population-movement-cities`) | 9–13 |
-| Resources and global connections (`resources-global-connections`) | 14–18 |
+Learners use maps, numerical evidence and regional case studies to explain how places change. Each five-lesson unit ends with a ten-question check. In the final investigation, learners compare flood exposure and journey times for two possible clinic sites. Either choice can earn a strong evaluation if it accounts for both villages and explains what evidence is still missing.
 
-The lesson ids keep the handoff's stable ids (`wg-02-…`, `wg-19-…`), which are not consecutive; the lessons are numbered 1–18.
+## Teaching sequence
 
-## How the lessons are built
+The standard readings target grades 8–9. A shorter reading covers the same key terms. Each lesson includes two figures, a writing task with a model response, a discussion or independent speaking task, a reflection, sources and notes for educators. Learners can complete the course without taking a check.
 
-- **Read teaches; it asks nothing.** No warm-up and no quick check, as the handoff asks ("Read does not require an activity or quiz"). Reading length and level are set in `READING_LIMITS` in `scripts/check_lesson.py` (260–480 words, simpler 140–300).
-- **Two pictures per lesson**: real, credited photos, maps and satellite images (JPEGs in `visuals/`, `WG-NN-A.jpg` and `WG-NN-B.jpg`) and original diagrams (SVGs, `WG-NN-B.svg`). Either slot can hold either kind (`geographyPictureSchema` in `src/content/schema.ts`). The diagrams are drawn to `docs/content/VISUALS_SPEC.md` and translated into each language (`<code>/visuals/`).
-- **No Watch step** (`watch: null`): no video has been screened or approved. The handoff's short written alternatives are kept below for when a video is chosen.
-- **Four section checks** (`quizzes/`, two questions per lesson, `docs/content/QUIZ_SPEC.md`), added at Nick's request although the handoff asked for no extra quizzes. They never block anything, like every check, and are translated with the lessons.
-- **No recordings yet**: Listen uses the device's voice (`SKIPPED_COURSES` in `tools/audio/utterances.ts`). Record with `npm run audio:generate -- --all-courses` on a computer that can run the voice models, then take the course out of that list.
-- **Translations**: Bahasa Indonesia, Bahasa Melayu, Tiếng Việt and ภาษาไทย, drafted by AI like the other courses and flagged for native-speaker review (terms in `docs/translation/<code>/notes/courses/world-geography/TERMS.md`).
+The 15 tasks marked **Open** ask learners to defend a judgement or explain a limitation. In the other 45, the prompt guides learners through a particular comparison, calculation or explanation.
+
+### 1. Maps and geographical skills
+
+What can a map tell us about a place? [Unit check](quizzes/explaining-places.json)
+
+- 1. [How do map choices change what we notice?](lessons/WG01.json)
+- 2. [Finding a place with coordinates](lessons/WG19.json)
+- 3. [Measuring a journey on a map](lessons/WG20.json) **Open**
+- 4. [How can a region cross national borders?](lessons/WG02.json)
+- 5. [How can we explain a changing coastline?](lessons/WG03.json) **Open**
+
+### 2. Earth’s structure and natural hazards
+
+Why can one event affect nearby places differently? [Unit check](quizzes/plates-and-hazards.json)
+
+- 6. [Inside a moving Earth](lessons/WG21.json)
+- 7. [What happens at plate boundaries?](lessons/WG22.json)
+- 8. [One earthquake, different effects](lessons/WG23.json)
+- 9. [Why do people live near mountains and volcanoes?](lessons/WG07.json)
+- 10. [Reading a tsunami hazard map](lessons/WG24.json) **Open**
+
+### 3. Rivers, coasts and landforms
+
+How do water and rock reshape a landscape? [Unit check](quizzes/rivers-and-coasts.json)
+
+- 11. [How a rock becomes river sediment](lessons/WG25.json)
+- 12. [Following a river bend](lessons/WG26.json)
+- 13. [How do rivers build places and connect people?](lessons/WG04.json)
+- 14. [A shoreline under pressure](lessons/WG27.json) **Open**
+- 15. [Reading a valley on a contour map](lessons/WG28.json) **Open**
+
+### 4. Weather and climate
+
+Why does rainfall vary from one place to another? [Unit check](quizzes/land-water-climate.json)
+
+- 16. [Sunlight and moving air](lessons/WG29.json)
+- 17. [Why do seasons bring different kinds of weather?](lessons/WG05.json)
+- 18. [Why one side of a mountain gets more rain](lessons/WG30.json)
+- 19. [Reading Singapore's climate graphs](lessons/WG31.json) **Open**
+- 20. [How tropical cyclones grow](lessons/WG32.json)
+
+### 5. Ecosystems and biodiversity
+
+What happens when a habitat is divided? [Unit check](quizzes/ecosystems-and-conservation.json)
+
+- 21. [Tracing energy through a forest](lessons/WG33.json)
+- 22. [Life above and below a rainforest canopy](lessons/WG34.json)
+- 23. [How do coastal ecosystems support people and places?](lessons/WG06.json)
+- 24. [What changes when a forest breaks up?](lessons/WG35.json)
+- 25. [Connecting habitats across a busy landscape](lessons/WG36.json) **Open**
+
+### 6. Population and demographic change
+
+What can an average hide about a population? [Unit check](quizzes/population-movement-cities.json)
+
+- 26. [Why do people live in some places more than others?](lessons/WG09.json)
+- 27. [Comparing population densities on a map](lessons/WG37.json)
+- 28. [Why populations grow or shrink](lessons/WG38.json)
+- 29. [Reading a population pyramid](lessons/WG39.json)
+- 30. [The demographic transition](lessons/WG40.json) **Open**
+
+### 7. Migration, culture and borders
+
+How do people keep connections across borders? [Unit check](quizzes/migration-and-borders.json)
+
+- 31. [Why do people move between places?](lessons/WG10.json)
+- 32. [Mapping displacement with care](lessons/WG41.json)
+- 33. [Money and care across distances](lessons/WG42.json)
+- 34. [Languages on the street](lessons/WG43.json)
+- 35. [Living across a national border](lessons/WG44.json) **Open**
+
+### 8. Urbanisation and sustainable cities
+
+Who can reach the services a city offers? [Unit check](quizzes/urban-life.json)
+
+- 36. [How do cities grow and change?](lessons/WG11.json)
+- 37. [City land use and the cost of space](lessons/WG45.json)
+- 38. [What makes a place accessible?](lessons/WG13.json)
+- 39. [Improving services with residents](lessons/WG46.json) **Open**
+- 40. [A faster journey across town](lessons/WG47.json) **Open**
+
+### 9. Agriculture, food and water
+
+Who depends on the water used by a farm? [Unit check](quizzes/food-and-water.json)
+
+- 41. [How are rural places and cities connected?](lessons/WG12.json)
+- 42. [How does the food on a plate connect different places?](lessons/WG14.json)
+- 43. [How do people share and change a landscape?](lessons/WG17.json)
+- 44. [From small farms and large estates to one mill](lessons/WG48.json)
+- 45. [Sharing a river in the dry season](lessons/WG49.json) **Open**
+
+### 10. Development and inequality
+
+How can we measure differences in living conditions? [Unit check](quizzes/development-and-inequality.json)
+
+- 46. [What can output per person tell us?](lessons/WG50.json)
+- 47. [Reading a human development profile](lessons/WG51.json)
+- 48. [Averages and the places they hide](lessons/WG52.json)
+- 49. [From a rice field to a market stall](lessons/WG53.json)
+- 50. [Choosing a public investment](lessons/WG54.json) **Open**
+
+### 11. Industry, trade and globalisation
+
+How can a change at one point affect a whole supply chain? [Unit check](quizzes/resources-global-connections.json)
+
+- 51. [Choosing a site for a factory](lessons/WG55.json)
+- 52. [The journey behind a cotton shirt](lessons/WG56.json)
+- 53. [How do ports connect distant places?](lessons/WG16.json)
+- 54. [When several trade routes share one weak point](lessons/WG57.json)
+- 55. [A second life for a school bag](lessons/WG58.json) **Open**
+
+### 12. Climate change and environmental planning
+
+How can a community choose between competing plans? [Unit check](quizzes/climate-and-planning.json)
+
+- 56. [Earth's energy balance and climate action](lessons/WG59.json)
+- 57. [How are communities adapting to a changing climate?](lessons/WG08.json)
+- 58. [Why do places use different sources of energy?](lessons/WG15.json)
+- 59. [How can we explain a place through its connections?](lessons/WG18.json)
+- 60. [A clinic for two villages](lessons/WG60.json) **Open**
+
+## Editing and review
+
+- Follow the lesson number inside each file for teaching order. Files WG01–WG18 retain their original IDs and links for saved work. WG19–WG60 hold the new investigations. Renumbering a lesson must leave its ID unchanged.
+- The four existing unit URLs still work. Their new check questions have versioned IDs so earlier choices cannot be counted against different questions.
+- English supplies the structure, source links and answer keys. Indonesian, Malay, Vietnamese, Thai and Khmer supply translated text and figures. Have native speakers review the drafts and a geography teacher check the explanations. Follow the sensitive-topic guidance before discussing displacement or hazards. Learners can work entirely with the examples supplied.
+- The new sketches illustrate relationships. Use the captions, evidence cards and source links to distinguish schematic and fictional places from observations. The hazard maps are classroom examples only.
+- Listen uses the device voice. There are no screened videos or new recordings. The original written alternatives below are for future video review.
 
 ## Pictures
 
-Every real picture was resized and saved as a JPEG on this site; nothing is loaded from another server. Each lesson's credit gives the title, creator, date, licence and what was changed, and Credits lists them all.
+The 120 figure slots use 24 credited images and 96 original diagrams or maps. All pictures are served locally. New SVGs are paired with their lesson files, with a separate basin sketch for lesson 4. The table records the original assets by file number. WG-02-A.jpg is retained for attribution and has been replaced in the lesson by WG-04-basin.svg.
 
-| Lesson | File | What | Creator | Licence | Source |
+| Original file number | File | What | Creator | Licence | Source |
 |---|---|---|---|---|---|
 | 1 | `WG-01-A.jpg` | Mercator-projection.jpg | Mdf, from NASA Blue Marble images | Public domain | [record](https://commons.wikimedia.org/wiki/File:Mercator-projection.jpg) |
 | 1 | `WG-01-B.svg` | Original diagram (diagram) | Thinkerwell | — | — |
@@ -63,47 +181,42 @@ Every real picture was resized and saved as a JPEG on this site; nothing is load
 | 18 | `WG-18-A.jpg` | MarinaBarrage-Singapore-20081129.jpg | Shiny Things | CC BY 2.0 | [record](https://commons.wikimedia.org/wiki/File:MarinaBarrage-Singapore-20081129.jpg) |
 | 18 | `WG-18-B.jpg` | Benthemplein terrain basket gestion eau.jpg | Cathrotterdam | CC BY-SA 4.0 | [record](https://commons.wikimedia.org/wiki/File:Benthemplein_terrain_basket_gestion_eau.jpg) |
 
-### Still to check
+The original low-resolution photographs of Mount Merapi and the solar array are displayed at their native sizes. A larger version with equivalent rights would be useful.
 
-- **Small images**: `WG-07-A.jpg` (Mount Merapi, USGS: the original is only 350×229) and `WG-15-B.jpg` (solar array, EIA: 400×267) are shown at their original size. Replace them if a larger copy with the same rights turns up.
-- **A geography teacher** should check the facts, and a partner organisation the sensitive topics flagged in `sensitiveNotes` (disaster risk in Lesson 7, climate change in Lesson 8, migration in Lesson 10, Balinese water temples in Lesson 17).
+## Written Watch alternatives
 
-## Written Watch alternatives (from the handoff)
+**Lesson 1. How do map choices change what we notice?** A globe shows a continuous curved surface. When that surface is represented on a flat world map, the mapmaker chooses which properties to preserve most closely and which distortions to accept.
 
-For when a video is screened for a lesson. Until then the lessons have no Watch step.
+**Lesson 4. How can a region cross national borders?** One map can show national borders while another shows shared seas and routes. Both describe the region, but they draw attention to different relationships.
 
-**Lesson 1: How do map choices change what we notice?.** A globe shows a continuous curved surface. When that surface is represented on a flat world map, the mapmaker chooses which properties to preserve most closely and which distortions to accept.
+**Lesson 5. How can we explain a changing coastline?** A sequence of satellite images can make a changing coastline visible. Written project records help explain the purpose of some changes, while people's experiences and ecological effects require other evidence.
 
-**Lesson 2: How can a region cross national borders?.** One map can show national borders while another shows shared seas and routes. Both describe the region, but they draw attention to different relationships.
+**Lesson 13. How do rivers build places and connect people?** A river basin can contain many tributaries and settlements. Follow the illustrated water route from uplands to the delta, then notice how sediment and seasonal flow connect distant places.
 
-**Lesson 3: How can we explain a changing coastline?.** A sequence of satellite images can make a changing coastline visible. Written project records help explain the purpose of some changes, while people's experiences and ecological effects require other evidence.
+**Lesson 17. Why do seasons bring different kinds of weather?** Winds do not stay the same throughout the year in monsoon regions. The season diagram shows how changing wind patterns can bring different rainfall conditions, while individual days still vary.
 
-**Lesson 4: How do rivers build places and connect people?.** A river basin can contain many tributaries and settlements. Follow the illustrated water route from uplands to the delta, then notice how sediment and seasonal flow connect distant places.
+**Lesson 23. How do coastal ecosystems support people and places?** A coastal ecosystem has connections above and below the water. The mangrove and reef photographs show different habitats; the reading explains how sediment, wave energy and livelihoods can connect places beyond one beach.
 
-**Lesson 5: Why do seasons bring different kinds of weather?.** Winds do not stay the same throughout the year in monsoon regions. The season diagram shows how changing wind patterns can bring different rainfall conditions, while individual days still vary.
+**Lesson 9. Why do people live near mountains and volcanoes?** A plate boundary can help explain the location of mountains, earthquakes and volcanoes. The subduction schematic explains one physical process. The reading adds buildings, exposure, warnings and resources to explain disaster risk.
 
-**Lesson 6: How do coastal ecosystems support people and places?.** A coastal ecosystem has connections above and below the water. The mangrove and reef photographs show different habitats; the reading explains how sediment, wave energy and livelihoods can connect places beyond one beach.
+**Lesson 57. How are communities adapting to a changing climate?** Rising seas and sinking land can both change a coast's relative height. The delta illustration follows water through different zones and shows why adaptation needs information about local conditions and people's livelihoods.
 
-**Lesson 7: Why do people live near mountains and volcanoes?.** A plate boundary can help explain the location of mountains, earthquakes and volcanoes. The subduction schematic explains one physical process. The reading adds buildings, exposure, warnings and resources to explain disaster risk.
+**Lesson 26. Why do people live in some places more than others?** Imagine a map viewed from far away, then zoomed into one city. The national average stays the same, but the closer view shows where people actually concentrate and why local information matters.
 
-**Lesson 8: How are communities adapting to a changing climate?.** Rising seas and sinking land can both change a coast's relative height. The delta illustration follows water through different zones and shows why adaptation needs information about local conditions and people's livelihoods.
+**Lesson 31. Why do people move between places?** The same border-crossing route can be used by people with very different circumstances. A geographical account needs evidence about the people, time, and setting as well as the route.
 
-**Lesson 9: Why do people live in some places more than others?.** Imagine a map viewed from far away, then zoomed into one city. The national average stays the same, but the closer view shows where people actually concentrate and why local information matters.
+**Lesson 36. How do cities grow and change?** The Jakarta image pair records changes in buildings and land cover. The Hanoi and Nairobi accounts add questions about flood exposure and service networks that the image pair cannot answer by itself.
 
-**Lesson 10: Why do people move between places?.** The same border-crossing route can be used by people with very different circumstances. A geographical account needs evidence about the people, time, and setting as well as the route.
+**Lesson 41. How are rural places and cities connected?** Follow an illustrative basket of vegetables from a grower through transport and a market to a household. Then follow payments and information in the other direction to see why the connection is more than a one-way delivery.
 
-**Lesson 11: How do cities grow and change?.** The Jakarta image pair records changes in buildings and land cover. The Hanoi and Nairobi accounts add questions about flood exposure and service networks that the image pair cannot answer by itself.
+**Lesson 38. What makes a place accessible?** A journey includes several connected stages: leaving home, reaching a stop, using transport, and reaching the destination. An improvement to one stage can help, but barriers at another stage can still prevent the whole trip.
 
-**Lesson 12: How are rural places and cities connected?.** Follow an illustrative basket of vegetables from a grower through transport and a market to a household. Then follow payments and information in the other direction to see why the connection is more than a one-way delivery.
+**Lesson 42. How does the food on a plate connect different places?** Follow the rice diagram from the field to a household. Water supports production, while processing, transport and markets connect the field to consumers; a problem at one stage can affect other stages.
 
-**Lesson 13: What makes a place accessible?.** A journey includes several connected stages: leaving home, reaching a stop, using transport, and reaching the destination. An improvement to one stage can help, but barriers at another stage can still prevent the whole trip.
+**Lesson 58. Why do places use different sources of energy?** Follow an energy source through generating equipment and connections to a home. The resource is only the first part of a system: equipment, networks and maintenance make the energy useful.
 
-**Lesson 14: How does the food on a plate connect different places?.** Follow the rice diagram from the field to a household. Water supports production, while processing, transport and markets connect the field to consumers; a problem at one stage can affect other stages.
+**Lesson 53. How do ports connect distant places?** Follow this illustrative journey in words: a producing port sends goods through an intermediate shipping hub, then to another port and onward inland. The port photographs show real infrastructure, but do not document a named product's complete journey.
 
-**Lesson 15: Why do places use different sources of energy?.** Follow an energy source through generating equipment and connections to a home. The resource is only the first part of a system: equipment, networks and maintenance make the energy useful.
+**Lesson 43. How do people share and change a landscape?** Trace the diagram from the water source to connected fields. The landscape is sustained by water, farming work, institutions and cultural practices, so a change to land use can influence several parts at once.
 
-**Lesson 16: How do ports connect distant places?.** Follow this illustrative journey in words: a producing port sends goods through an intermediate shipping hub, then to another port and onward inland. The port photographs show real infrastructure, but do not document a named product's complete journey.
-
-**Lesson 17: How do people share and change a landscape?.** Trace the diagram from the water source to connected fields. The landscape is sustained by water, farming work, institutions and cultural practices, so a change to land use can influence several parts at once.
-
-**Lesson 18: How can we explain a place through its connections?.** Compare the Marina Barrage and dry Benthemplein photographs with their source explanations. Revisit the port photographs from Lesson 16 if useful. Physical appearance, transport connections and water-management functions each add a different part of the explanation.
+**Lesson 59. How can we explain a place through its connections?** Compare the Marina Barrage and dry Benthemplein photographs with their source explanations. Revisit the port photographs from Lesson 16 if useful. Physical appearance, transport connections and water-management functions each add a different part of the explanation.

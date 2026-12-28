@@ -1,0 +1,109 @@
+{
+  "title": "Vì sao dân số tăng hay giảm?",
+  "essentialQuestion": "Vì sao thị trấn vẫn tăng dân số khi số người đi nhiều hơn số người đến?",
+  "learningGoal": "Kết hợp số sinh, số tử và di cư để giải thích biến động dân số.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao thị trấn vẫn tăng dân số khi số người đi nhiều hơn số người đến?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Sinh và tử",
+            "details": [
+              "90 trẻ ra đời và 40 người qua đời trong năm."
+            ]
+          },
+          {
+            "caption": "Chuyển chỗ ở",
+            "details": [
+              "60 người đến và 80 người đi."
+            ]
+          },
+          {
+            "caption": "Đầu năm",
+            "details": [
+              "5.000 người sống trong thị trấn."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Thay đổi trong thị trấn",
+        "text": "Hội đồng thị trấn muốn ước tính số người dùng dịch vụ địa phương năm sau. Hãy bắt đầu từ số cư dân đầu năm nay. Ở thị trấn cảng giả định có 5.000 người. Trong năm có 90 trẻ ra đời và 40 người qua đời trong số cư dân. Biến động tự nhiên là số sinh trừ số tử. Ở đây sinh nhiều hơn tử 50 người nên dân số tăng tự nhiên. Nếu tử nhiều hơn sinh thì dân số giảm tự nhiên. Phép tính này chưa tính người chuyển tới và chuyển đi trong năm. Ta cần thêm hồ sơ về các lần chuyển chỗ ở.",
+        "simpler": "Thị trấn có 5.000 cư dân, tức người sống ở đó. Năm nay có 90 trẻ ra đời. Có 40 người qua đời. Lấy 90 trừ 40 được 50. Đó là mức tăng do biến động tự nhiên. Số sinh trừ số tử có thể cho kết quả tăng hoặc giảm. Ta còn phải đếm người đến và người đi."
+      },
+      {
+        "heading": "Đếm người qua ranh giới",
+        "text": "Cùng năm đó có 60 người chuyển tới và 80 người rời thị trấn. Lấy số đến trừ số đi để tính di cư thuần. Kết quả là âm 20. Kết hợp mức giảm này với mức tăng tự nhiên 50, thị trấn tăng 30 người, thành 5.030. Một gia đình đổi phố trong thị trấn làm thay đổi dân số từng phố nhưng tổng số không đổi. Một gia đình từ làng cạnh bên chuyển tới lại làm tổng số tăng dù đi gần hơn. Cần dùng cùng ranh giới và thời gian cho cả bốn số liệu để tránh nhầm thay đổi địa giới với di cư.",
+        "simpler": "Xem ai đi qua ranh giới thị trấn. Có 60 người đến và 80 người đi. Di cư thuần là số đến trừ số đi. Thị trấn giảm 20 người do chuyển nhà, tăng tự nhiên 50 người. Tổng cộng tăng 30, thành 5.030 người. Đổi phố trong thị trấn không đổi tổng số. Hãy dùng số liệu cùng năm."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "cư dân",
+        "definition": "Người sống tại một nơi.",
+        "example": "Ban đầu thị trấn có 5.000 cư dân."
+      },
+      {
+        "word": "biến động tự nhiên",
+        "definition": "Số sinh trừ số tử ở một nơi trong một khoảng thời gian.",
+        "example": "Biến động tự nhiên làm tăng 50 người."
+      },
+      {
+        "word": "di cư thuần",
+        "definition": "Số người đến ở trừ số người rời đi.",
+        "example": "Số đi nhiều hơn số đến nên di cư thuần âm."
+      },
+      {
+        "word": "ranh giới",
+        "definition": "Đường phân chia các khu vực.",
+        "example": "Gia đình chuyển qua ranh giới thị trấn."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Giải thích vì sao dân số tăng dù giảm do di cư. Trình bày từng phép tính.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Số sinh hơn số tử 50. Mình lấy 60 người đến trừ 80 người đi, được âm 20. Mức tăng 50 lớn hơn mức giảm 20 nên thị trấn tăng 30 người, từ 5.000 lên 5.030. Các con số cùng một năm. Nếu chỉ xem di cư, mình có thể nghĩ dân số giảm."
+  },
+  "speak": {
+    "partnerTask": "Giải thích vì sao đổi chỗ ở có thể đổi dân số một phố nhưng không đổi tổng số của thị trấn. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích vì sao đổi chỗ ở có thể đổi dân số một phố nhưng không đổi tổng số của thị trấn. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn cần hồ sơ nào để kiểm tra ý kiến rằng dân số tăng vì có người chuyển đến?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 28."
+  },
+  "visual": {
+    "alt": "Cặp cột đầu cho thấy 90 ca sinh và 40 ca tử. Cặp sau có 60 người đến và 80 người đi.",
+    "caption": "Cặp đầu là biến động tự nhiên. Cặp sau là di cư. Dấu cộng và trừ cho biết cách tính."
+  },
+  "secondVisual": {
+    "alt": "Hai nhà và lối đi nằm trong thị trấn. Mũi tên cho thấy 60 người vào và 80 người ra.",
+    "caption": "Chuyển nhà trong ranh giới không làm tăng số người đến hoặc đi của thị trấn."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · US Census Bureau"
+    },
+    {
+      "label": "Nguồn 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Giữ nguyên ranh giới và thời gian một năm. Phân biệt số người với tỉ suất trên một nghìn dân."
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "wg-11-where-people-live",
   "oldId": null,
-  "number": 9,
+  "number": 26,
   "section": "population-movement-cities",
   "title": "Why do people live in some places more than others?",
   "essentialQuestion": "Why do people live in some places more than others?",
@@ -37,7 +37,8 @@
           }
         ]
       }
-    ]
+    ],
+    "context": "To compare one region with the whole country, divide its share of people by its share of land. A region with 20% of the people on 10% of the land has twice the national average density."
   },
   "read": {
     "sections": [
@@ -105,7 +106,7 @@
         "required": true
       }
     ],
-    "completionMessage": "You finished Lesson 9. You told population distribution from density and compared Java with Mongolia."
+    "completionMessage": "You finished Lesson 26. You told population distribution from density and compared Java with Mongolia."
   },
   "visual": {
     "type": "photo",

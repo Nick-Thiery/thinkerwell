@@ -1,0 +1,109 @@
+{
+  "title": "Vì sao một sườn núi mưa nhiều hơn?",
+  "essentialQuestion": "Hai thung lũng gần nhau có thể khác lượng mưa thế nào?",
+  "learningGoal": "Liên hệ hướng gió và địa hình với sự hình thành vùng bóng mưa.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Hai thung lũng gần nhau có thể khác lượng mưa thế nào?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Gió",
+            "details": [
+              "Tháng này chủ yếu từ tây sang đông."
+            ]
+          },
+          {
+            "caption": "Trạm tây",
+            "details": [
+              "180 milimét mưa."
+            ]
+          },
+          {
+            "caption": "Trạm đông",
+            "details": [
+              "60 milimét mưa."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Không khí đi lên sườn núi",
+        "text": "Qua dãy Cascade ở Oregon, bạn có thể thấy rừng dày phía tây và đất khô hơn nhiều phía đông. Ảnh vệ tinh NASA cho thấy khác biệt ấy. Hình dạng và độ cao mặt đất tạo nên địa hình. Muốn hiểu ảnh hưởng của địa hình tới mưa, trước hết hãy xét hướng gió. Không khí ẩm từ Thái Bình Dương gặp sườn tây đầu tiên. Đây là sườn đón gió. Càng lên cao áp suất càng giảm. Không khí giãn ra và lạnh đi. Nếu đủ lạnh, hơi nước thành giọt nhỏ hoặc tinh thể băng. Mây hình thành và một phần nước rơi xuống thành mưa hoặc tuyết.",
+        "simpler": "Phía tây dãy Cascade có rừng rậm. Phía đông khô hơn. Địa hình là hình dạng và độ cao mặt đất. Không khí ẩm từ biển gặp sườn tây trước. Đó là sườn đón gió. Không khí lên cao, giãn ra và lạnh đi. Mây có thể tạo mưa hoặc tuyết."
+      },
+      {
+        "heading": "Xuống sườn bên kia",
+        "text": "Qua đỉnh núi là sườn khuất gió. Không khí vượt đỉnh có thể đã mất bớt nước. Khi hạ xuống, nó ấm lên nên khó tạo mây. Vùng tương đối khô phía sau núi gọi là vùng bóng mưa. Trên đảo giả định có dãy núi chạy theo hướng bắc nam, một tháng gió chủ yếu từ tây. Trạm phía tây đo được 180 milimét mưa, trạm đông đo 60. Chênh lệch này phù hợp mô hình. Đặt hai trạm cùng độ cao giúp so ảnh hưởng hướng gió. Mùa khác gió đảo chiều, sườn đông có thể đón gió.",
+        "simpler": "Sườn bên kia là sườn khuất gió. Không khí hạ xuống ấm lên, khó tạo mây. Sau núi có thể có vùng bóng mưa khô hơn. Trên đảo giả định gió từ tây. Tháng này phía tây mưa 180 milimét, phía đông 60. Mùa khác gió có thể đổi chiều."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "địa hình",
+        "definition": "Hình dạng mặt đất và chênh lệch độ cao.",
+        "example": "Dãy núi là một phần địa hình đảo."
+      },
+      {
+        "word": "đón gió",
+        "definition": "Hướng về phía gió thổi tới.",
+        "example": "Không khí lên sườn đón gió."
+      },
+      {
+        "word": "khuất gió",
+        "definition": "Nằm ở phía được che khỏi gió thổi tới.",
+        "example": "Không khí có thể ấm lên ở sườn khuất gió."
+      },
+      {
+        "word": "vùng bóng mưa",
+        "definition": "Nơi ít mưa hơn vì núi chắn khí ẩm.",
+        "example": "Thung lũng khô nằm trong vùng bóng mưa."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Dùng cả hai số đo để giải thích vì sao dãy núi có thể tạo chênh lệch.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Phía tây nhận 180 milimét, phía đông 60, chênh 120. Khí ẩm từ tây bốc lên, lạnh đi và gây mưa ở sườn này. Không khí hạ xuống phía đông ấm lên nên mây khó hình thành. Phía đông có thể nằm trong vùng bóng mưa."
+  },
+  "speak": {
+    "partnerTask": "Theo dõi khí ẩm qua núi khi gió từ phía đông. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Theo dõi khí ẩm qua núi khi gió từ phía đông. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao lượng mưa một tháng chưa cho biết đầy đủ về đảo?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 18."
+  },
+  "visual": {
+    "alt": "Mũi tên lên sườn xanh dưới mây rồi xuống sườn khô bên phải.",
+    "caption": "Khí ẩm lên sườn đón gió. Sườn khuất gió có thể thuộc vùng bóng mưa."
+  },
+  "secondVisual": {
+    "alt": "Trạm A phía tây đo 180 milimét và B phía đông đo 60.",
+    "caption": "Tổng mưa tháng giả định dùng cùng thang đứng. A nhận gấp ba lần B."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · National Weather Service"
+    },
+    {
+      "label": "Nguồn 2 · NASA"
+    }
+  ],
+  "educatorNotes": [
+    "Phía tây không phải lúc nào cũng đón gió. Số đo giả định tách biệt với ví dụ Oregon."
+  ]
+}

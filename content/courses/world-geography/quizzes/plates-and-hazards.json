@@ -1,0 +1,272 @@
+{
+  "section": "plates-and-hazards",
+  "title": "Section check: Earth’s structure and natural hazards",
+  "intro": "10 questions about Lessons 6–10. Take your time. You can look back at the lessons and try again as often as you like.",
+  "questions": [
+    {
+      "lesson": 6,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Which materials move together as a tectonic plate?",
+      "options": [
+        {
+          "text": "Crust and the entire mantle",
+          "correct": false,
+          "feedback": "Not quite. The stiff shell includes the crust and just the uppermost part of the mantle. Look back at Lesson 6."
+        },
+        {
+          "text": "Upper mantle and liquid outer core",
+          "correct": false,
+          "feedback": "Not quite. The stiff shell includes the crust and just the uppermost part of the mantle. Look back at Lesson 6."
+        },
+        {
+          "text": "Crust and stiff upper mantle",
+          "correct": true,
+          "feedback": "Yes. The stiff shell includes the crust and just the uppermost part of the mantle."
+        }
+      ],
+      "id": "plates-and-hazards-01"
+    },
+    {
+      "lesson": 6,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Two points move apart by 4 centimetres each year. How much does their separation grow in 20 years?",
+      "options": [
+        {
+          "text": "80 centimetres",
+          "correct": true,
+          "feedback": "Yes. Each of the twenty years adds four centimetres to the gap."
+        },
+        {
+          "text": "5 centimetres",
+          "correct": false,
+          "feedback": "Not quite. Each of the twenty years adds four centimetres to the gap. Look back at Lesson 6."
+        },
+        {
+          "text": "24 centimetres",
+          "correct": false,
+          "feedback": "Not quite. Each of the twenty years adds four centimetres to the gap. Look back at Lesson 6."
+        }
+      ],
+      "id": "plates-and-hazards-02"
+    },
+    {
+      "lesson": 7,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Which motion can add new ocean floor at a ridge?",
+      "options": [
+        {
+          "text": "Plates sliding past each other",
+          "correct": false,
+          "feedback": "Not quite. As plates spread, rising rock can partly melt and form new crust. Look back at Lesson 7."
+        },
+        {
+          "text": "Plates spreading apart",
+          "correct": true,
+          "feedback": "Yes. As plates spread, rising rock can partly melt and form new crust."
+        },
+        {
+          "text": "Plates pushing together",
+          "correct": false,
+          "feedback": "Not quite. As plates spread, rising rock can partly melt and form new crust. Look back at Lesson 7."
+        }
+      ],
+      "id": "plates-and-hazards-03"
+    },
+    {
+      "lesson": 7,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A road crossing a fault has shifted sideways. Markers on both sides move parallel to the fault in opposite directions. Which boundary fits?",
+      "options": [
+        {
+          "text": "Divergent",
+          "correct": false,
+          "feedback": "Not quite. The markers move along the fault, so sideways sliding fits both clues. Look back at Lesson 7."
+        },
+        {
+          "text": "Convergent",
+          "correct": false,
+          "feedback": "Not quite. The markers move along the fault, so sideways sliding fits both clues. Look back at Lesson 7."
+        },
+        {
+          "text": "Transform",
+          "correct": true,
+          "feedback": "Yes. The markers move along the fault, so sideways sliding fits both clues."
+        }
+      ],
+      "id": "plates-and-hazards-04"
+    },
+    {
+      "lesson": 8,
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "A — 20 kilometres from the source, firm rock, moderate shaking.",
+          "B — 20 kilometres from the source, soft sediment, stronger shaking.",
+          "C — 45 kilometres from the source, firm rock, weaker shaking."
+        ]
+      },
+      "question": "Which measure describes the size of an earthquake at its source?",
+      "options": [
+        {
+          "text": "Magnitude",
+          "correct": true,
+          "feedback": "Yes. Magnitude describes the event itself. Intensity describes shaking at a particular place."
+        },
+        {
+          "text": "Local intensity",
+          "correct": false,
+          "feedback": "Not quite. Magnitude describes the event itself. Intensity describes shaking at a particular place. Look back at Lesson 8."
+        },
+        {
+          "text": "Distance from the fault",
+          "correct": false,
+          "feedback": "Not quite. Magnitude describes the event itself. Intensity describes shaking at a particular place. Look back at Lesson 8."
+        }
+      ],
+      "id": "plates-and-hazards-05"
+    },
+    {
+      "lesson": 8,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "Two buildings on the same street experienced similar shaking. One had more damage. Which comparison would best help explain this?",
+      "options": [
+        {
+          "text": "The magnitude reported for the town",
+          "correct": false,
+          "feedback": "Not quite. Different building designs and materials can change how buildings respond to similar shaking. Look back at Lesson 8."
+        },
+        {
+          "text": "Their designs and materials",
+          "correct": true,
+          "feedback": "Yes. Different building designs and materials can change how buildings respond to similar shaking."
+        },
+        {
+          "text": "The distance between the town and another island",
+          "correct": false,
+          "feedback": "Not quite. Different building designs and materials can change how buildings respond to similar shaking. Look back at Lesson 8."
+        }
+      ],
+      "id": "plates-and-hazards-06"
+    },
+    {
+      "id": "plates-and-hazards-07",
+      "lesson": 9,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Why are there volcanoes and earthquakes in Java?",
+      "options": [
+        {
+          "text": "Because it has many mountains already",
+          "correct": false,
+          "feedback": "Not quite. Mountains alone do not explain them. Moving plates do. Look back at Lesson 9."
+        },
+        {
+          "text": "One plate moves under another near it",
+          "correct": true,
+          "feedback": "Yes. This is called subduction. It helps explain Java's earthquakes and volcanoes."
+        },
+        {
+          "text": "Because the weather there is very hot",
+          "correct": false,
+          "feedback": "Not quite. Weather does not cause volcanoes. Movements of Earth's plates do. Look back at Lesson 9."
+        }
+      ]
+    },
+    {
+      "id": "plates-and-hazards-08",
+      "lesson": 9,
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "Two made-up villages",
+        "body": "Two villages sit near the same volcano. Village A has strong buildings, warning sirens and a clear plan to leave. Village B has none of these."
+      },
+      "question": "Which village is better able to cope if the volcano erupts?",
+      "options": [
+        {
+          "text": "Village B, because the hazard is the same",
+          "correct": false,
+          "feedback": "Not quite. The hazard is the same, but risk also depends on how ready people are. Look back at Lesson 9."
+        },
+        {
+          "text": "Neither, because the volcano decides everything",
+          "correct": false,
+          "feedback": "Not quite. People's choices and resources change what happens in a disaster. Look back at Lesson 9."
+        },
+        {
+          "text": "Village A, which has more capacity",
+          "correct": true,
+          "feedback": "Yes. Strong buildings, warnings and plans help people prepare and respond."
+        }
+      ]
+    },
+    {
+      "lesson": 10,
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "A, market — 80 people at midday and 5 at night.",
+          "B, homes — 20 people at midday and 70 at night.",
+          "C, school — Outside the shaded area for this scenario."
+        ]
+      },
+      "question": "What does a shaded inundation area represent?",
+      "options": [
+        {
+          "text": "Land a model suggests could flood",
+          "correct": true,
+          "feedback": "Yes. The model estimates flooding under particular conditions. The outline can follow low ground."
+        },
+        {
+          "text": "Land with the highest population density",
+          "correct": false,
+          "feedback": "Not quite. The model estimates flooding under particular conditions. The outline can follow low ground. Look back at Lesson 10."
+        },
+        {
+          "text": "Land at a fixed distance from the coast",
+          "correct": false,
+          "feedback": "Not quite. The model estimates flooding under particular conditions. The outline can follow low ground. Look back at Lesson 10."
+        }
+      ],
+      "id": "plates-and-hazards-09"
+    },
+    {
+      "lesson": 10,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Two sites inside a modelled flood area have 40 and 65 visitors at noon. What can the counts establish?",
+      "options": [
+        {
+          "text": "The second site would face deeper water.",
+          "correct": false,
+          "feedback": "Not quite. The counts show how many visitors are present. Water depth and access to warnings need other evidence. Look back at Lesson 10."
+        },
+        {
+          "text": "The second site has more visitors exposed at noon.",
+          "correct": true,
+          "feedback": "Yes. The counts show how many visitors are present. Water depth and access to warnings need other evidence."
+        },
+        {
+          "text": "The second site has less access to warnings.",
+          "correct": false,
+          "feedback": "Not quite. The counts show how many visitors are present. Water depth and access to warnings need other evidence. Look back at Lesson 10."
+        }
+      ],
+      "id": "plates-and-hazards-10"
+    }
+  ],
+  "results": {
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
+    "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
+    "low": "Thank you for trying. Look back at Lessons 6–10, then try again whenever you like."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "title": "Điều gì xảy ra ở ranh giới mảng?",
+  "essentialQuestion": "Hai mũi tên cho ta biết gì về địa hình?",
+  "learningGoal": "Ghép ba dạng chuyển động tương đối với địa hình chúng có thể tạo ra.",
+  "evidence": {
+    "question": "Hai mũi tên cho ta biết gì về địa hình?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Mũi tên chỉ ra xa đường ranh."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Mũi tên hướng về đường ranh."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Mũi tên ngược chiều dọc đường ranh."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tách ra và xích lại",
+        "text": "Nơi hai mảng gặp nhau là ranh giới mảng. Mũi tên trên bản đồ cho biết chúng chuyển động so với nhau thế nào. Ở ranh giới phân kì, hai mảng tách xa nhau. Đá nóng dâng lên dưới sống núi đang mở rộng. Khi áp suất giảm, một phần đá nóng chảy rồi có thể nguội thành vỏ đại dương mới. Điều này diễn ra dọc sống núi giữa Đại Tây Dương, giữa châu Mỹ và các lục địa phía đông. Hai mũi tên hướng vào nhau chỉ ranh giới hội tụ. Phía nam Java, mảng mang đáy biển uốn xuống dưới một mảng khác. Rãnh dài và sâu đánh dấu nơi mảng bắt đầu chìm.",
+        "simpler": "Hai mảng gặp nhau ở ranh giới. Mũi tên chỉ cách chúng di chuyển. Ở nơi phân kì, hai mảng tách ra. Đá nóng dâng lên, một phần nóng chảy rồi nguội thành vỏ mới. Ở nơi hội tụ, hai mảng xích lại. Phía nam Java, một mảng chui dưới mảng khác. Có rãnh sâu ở chỗ mảng chìm xuống."
+      },
+      {
+        "heading": "Trượt ngang qua nhau",
+        "text": "Hai mảng cũng có thể trượt ngang qua nhau dọc ranh giới chuyển dạng như đứt gãy San Andreas ở California. Các mũi tên song song với ranh giới nhưng ngược chiều. Một dòng suối chảy xuống dốc thoải qua đứt gãy có thể bị đẩy lệch ngang khiến hai đoạn không còn thẳng hàng. Kiểu trượt này thường không tạo dải đáy biển mới hay đưa mảng xuống sâu. Nhưng từng đoạn đứt gãy có thể bị kẹt. Khi nơi khác vẫn chuyển động, đá gần đó bị uốn dưới ứng suất. Cú trượt đột ngột giải phóng năng lượng gây động đất. Động đất cũng có thể xảy ra ở nơi các mảng tách ra hoặc gặp nhau.",
+        "simpler": "Ở ranh giới chuyển dạng, hai mảng trượt ngang qua nhau. Mũi tên dọc đường ranh chỉ hai hướng ngược nhau. Hai đoạn suối có thể lệch nhau. Đá có thể kẹt rồi trượt bất ngờ gây động đất. Hai kiểu ranh giới khác cũng có động đất."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ranh giới",
+        "definition": "Nơi hai mảng tiếp giáp.",
+        "example": "Hai mũi tên gặp nhau ở ranh giới."
+      },
+      {
+        "word": "phân kì",
+        "definition": "Di chuyển xa nhau.",
+        "example": "Ranh giới phân kì có thể tạo sống núi."
+      },
+      {
+        "word": "hội tụ",
+        "definition": "Di chuyển về phía nhau.",
+        "example": "Rãnh sâu có thể đánh dấu ranh giới hội tụ."
+      },
+      {
+        "word": "chuyển dạng",
+        "definition": "Kiểu ranh giới nơi các mảng trượt ngang qua nhau.",
+        "example": "Suối cắt qua ranh giới chuyển dạng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Ghép ba cặp mũi tên với ba loại ranh giới. Vì sao suối ở C có thể lệch ngang?",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "A phân kì, B hội tụ, C chuyển dạng. Đá hai bên C trượt ngang qua nhau. Dòng suối cắt qua đường ranh nên một đoạn có thể lệch ngang so với đoạn kia."
+  },
+  "speak": {
+    "partnerTask": "Dùng hai tay minh họa từng chuyển động và nêu một địa hình có thể hình thành. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Dùng hai tay minh họa từng chuyển động và nêu một địa hình có thể hình thành. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Vì sao chỉ biết có động đất chưa đủ để xác định loại ranh giới?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 7."
+  },
+  "visual": {
+    "alt": "Ba cặp mũi tên tách xa ở A, hướng vào nhau ở B và trượt ngang ở C.",
+    "caption": "Đường đậm là ranh giới. Mũi tên chỉ chuyển động tương đối nhìn từ trên xuống."
+  },
+  "secondVisual": {
+    "alt": "Hai đoạn suối ở hai phía đứt gãy nằm lệch nhau.",
+    "caption": "Sơ đồ ranh giới chuyển dạng cho thấy mặt đất có thể kéo lòng suối lệch ngang."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · National Park Service"
+    },
+    {
+      "label": "Nguồn 2 · National Park Service"
+    }
+  ],
+  "educatorNotes": [
+    "So sánh chuyển động dọc và ngang qua ranh giới. Va chạm lục địa có thể tạo núi mà không hình thành rãnh biển."
+  ]
+}

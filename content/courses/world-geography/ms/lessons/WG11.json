@@ -76,13 +76,13 @@
     ]
   },
   "write": {
-    "prompt": "Terangkan satu keperluan perancangan yang ditunjukkan oleh Hanoi dan satu yang ditunjukkan oleh Nairobi.",
+    "prompt": "Seorang perancang berkata gambar itu membuktikan penduduk Jakarta telah berganda. Apakah yang kelihatan dan rekod apakah yang diperlukan untuk mengujinya? Bandingkan juga satu keperluan Hanoi dan Nairobi.",
     "sentenceStarters": [
       "Hanoi menunjukkan bahawa ...",
       "Nairobi menunjukkan bahawa ...",
       "Imej Jakarta itu menunjukkan ..."
     ],
-    "example": "Hanoi menunjukkan bahawa bandar yang berkembang perlu merancang lokasi bangunan baharu. Agensi Angkasa Eropah mendapati bahawa sebahagian bangunan baharu dibina di tempat yang boleh dilanda banjir, jadi lokasi penting, bukan saiz sahaja. Nairobi menunjukkan bahawa sesebuah bandar memerlukan infrastruktur yang berkembang bersamanya. Projek Bank Dunia membantu lebih banyak rumah disambungkan kepada air dan pembetung. Kedua-dua kes tidak mewakili seluruh benua, dan setiap sumber mempunyai tarikh dan batasan."
+    "example": "Pada 2019 kawasan binaan meluas ke pedalaman. Saya akan membandingkan jumlah penduduk dalam sempadan yang sama pada kedua-dua tahun. Hanoi menunjukkan bahawa bandar yang berkembang perlu merancang lokasi bangunan baharu. Agensi Angkasa Eropah mendapati bahawa sebahagian bangunan baharu dibina di tempat yang boleh dilanda banjir, jadi lokasi penting, bukan saiz sahaja. Nairobi menunjukkan bahawa sesebuah bandar memerlukan infrastruktur yang berkembang bersamanya. Projek Bank Dunia membantu lebih banyak rumah disambungkan kepada air dan pembetung. Kedua-dua kes tidak mewakili seluruh benua, dan setiap sumber mempunyai tarikh dan batasan."
   },
   "speak": {
     "partnerTask": "Bersama rakan, terangkan bagaimana penduduk sesebuah bandar boleh bertambah walaupun tiada orang yang berpindah masuk.",
@@ -94,7 +94,7 @@
         "text": "Satu jenis bukti yang akan saya gunakan untuk memahami bandar yang berubah ialah ..., kerana ..."
       }
     ],
-    "completionMessage": "Kamu telah menamatkan Pelajaran 11. Kamu membezakan pembandaran daripada perkembangan fizikal dan membandingkan Jakarta, Hanoi dan Nairobi."
+    "completionMessage": "Kamu telah menamatkan Pelajaran 36. Kamu membezakan pembandaran daripada perkembangan fizikal dan membandingkan Jakarta, Hanoi dan Nairobi."
   },
   "visual": {
     "alt": "Pandangan satelit Jakarta dan pantainya pada tahun 1990, dengan kawasan bandar tertumpu di kawasan yang lebih kecil berbanding pandangan 2019 yang dipadankan dengannya.",

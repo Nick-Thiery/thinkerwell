@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-27",
+  "oldId": null,
+  "number": 27,
+  "section": "population-movement-cities",
+  "title": "Comparing population densities on a map",
+  "essentialQuestion": "Why might the district with fewer people look darker on a population density map?",
+  "learningGoal": "Calculate residents per square kilometre and read a shaded map.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why might the district with fewer people look darker on a population density map?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "District A",
+            "details": [
+              "600 residents on 3 square kilometres."
+            ]
+          },
+          {
+            "caption": "District B",
+            "details": [
+              "800 residents on 8 square kilometres."
+            ]
+          },
+          {
+            "caption": "Map key",
+            "details": [
+              "The darker band starts at 150 residents per square kilometre."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "One district, one average",
+        "text": "Imagine two districts on an island in Southeast Asia. District A has 600 residents on 3 square kilometres of land. District B has 800 residents on 8 square kilometres. Which district has more people? Which has more people for each square kilometre of land? These questions have different answers. To find population density, divide the number of residents by the land area. For A, divide 600 by 3. Imagine spreading the residents evenly over all the land in their district. The result is an average of 200 people per square kilometre. For B, divide 800 by 8 and get 100. More people live in B, yet its land area is large enough for its average density to be half that of A. The comparison uses the same unit of area in both places.",
+        "simpler": "Look at two made-up districts on an island. A district is part of a larger area. A resident is someone who lives there. A has 600 people. Its land area is 3 square kilometres. B has 800 people on 8 square kilometres. To find density, divide the number of people by the land area. For A, divide 600 by 3. The average is 200 people per square kilometre. Now divide 800 by 8. B has 100 per square kilometre."
+      },
+      {
+        "heading": "Reading the shades",
+        "text": "A shaded map can group districts into bands of density. Read the legend before comparing colours. In our example, the darker shade means at least 150 people per square kilometre. A belongs in that band. B belongs in the lighter band. The boundary between shades follows the district line. The people on one side of a street might live just as close together as the people opposite. A map of individual buildings could reveal a busy village in a lightly shaded district. Before choosing where to run a bus, a planner would also want to see which roads reach the village.",
+        "simpler": "The legend tells you what each colour means. The dark shade means 150 or more people per square kilometre. A gets the dark shade. B gets the light shade. More people live in B. It has more land too. So each square kilometre has fewer people on average. A map gives one colour to each district. Some streets in B may be busy. Look at a map of homes to find them."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "district",
+        "definition": "One part of a country or city with its own boundary.",
+        "example": "The river marks the edge of the district."
+      },
+      {
+        "word": "density",
+        "definition": "The number of people per unit of land area.",
+        "example": "The smaller district has a higher density."
+      },
+      {
+        "word": "average",
+        "definition": "A value found by sharing a total equally across units.",
+        "example": "The average here is 200 people per square kilometre."
+      },
+      {
+        "word": "legend",
+        "definition": "A key explaining symbols or colours on a map.",
+        "example": "The legend gives a range for each shade."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Show how you would choose a shade for each district. Explain one thing a bus planner still needs to know.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "For A, 600 divided by 3 gives 200 people per square kilometre. That puts A in the darker band. For B, 800 divided by 8 gives 100, in the lighter band. I would ask where the homes are inside each district. A bus stop far from the homes might have few users. A village in B might have many people living close to a suitable stop."
+  },
+  "speak": {
+    "partnerTask": "Explain how the larger district can have more people and a lower density. Take turns explaining the evidence.",
+    "independentTask": "Explain how the larger district can have more people and a lower density. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What might you miss if you look only at the darkest areas?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 27."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A grid shows three squares in A and eight in B. A has 600 residents and B has 800.",
+    "src": "visuals/WG-37-A.svg",
+    "credit": null,
+    "alt": "A grid shows three squares in A and eight in B. A has 600 residents and B has 800.",
+    "caption": "One square represents one square kilometre. The numbers of residents are invented for this exercise."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A is shaded dark and B light. The legend splits the two shades at 150 people per square kilometre.",
+    "src": "visuals/WG-37-B.svg",
+    "credit": null,
+    "alt": "A is shaded dark and B light. The legend splits the two shades at 150 people per square kilometre.",
+    "caption": "A darker district has a higher average density. The map leaves the location of individual homes open."
+  },
+  "sources": [
+    {
+      "label": "World Bank · Population density",
+      "url": "https://databank.worldbank.org/metadataglossary/jobs/series/EN.POP.DNST"
+    },
+    {
+      "label": "New Mexico Department of Health · Grouping data on shaded maps",
+      "url": "https://ibis.doh.nm.gov/resource/MapChoroClasses.html"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Keep the units in each answer. These fictional districts have the same boundaries on both maps."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}
