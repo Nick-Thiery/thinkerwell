@@ -308,6 +308,7 @@ describe('old Base44 paths', () => {
     const router = await renderAt('/courses');
     await waitFor(() => expect(heading()).toHaveTextContent(t('courseChoice.label')));
     expect(where(router)).toBe('/courses');
+    expect(screen.getByRole('link', { name: 'Print worksheets' })).toHaveAttribute('href', '/educators/guides?print=1');
     const links = [...document.querySelectorAll('main a.tw-course-row')].map((a) => a.getAttribute('href'));
     expect(links).toHaveLength(7);
     expect(links[0]).toBe('/course');

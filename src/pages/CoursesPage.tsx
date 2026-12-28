@@ -1,6 +1,8 @@
 import { useMemo } from 'react';
 import { CourseRows } from '../app/CourseRows';
+import { worksheetsPath } from '../app/lessonUrls';
 import { useFullPageTitle } from '../app/usePageTitle';
+import { Button } from '../components/ds';
 import { courseSummaries } from '../content/catalog';
 import { DEFAULT_COURSE_ID } from '../content/courses';
 import { useCatalog } from '../content/useCatalog';
@@ -26,9 +28,14 @@ export function CoursesPage() {
   return (
     <div className="tw-courses-page">
       <header className="tw-courses-head">
-        <h1 className="h1" tabIndex={-1}>
-          {t('courseChoice.label')}
-        </h1>
+        <div className="tw-courses-title">
+          <h1 className="h1" tabIndex={-1}>
+            {t('courseChoice.label')}
+          </h1>
+          <Button variant="secondary" icon="Printer" href={worksheetsPath()} className="tw-no-print">
+            {t('courseChoice.printWorksheets')}
+          </Button>
+        </div>
         <p className="body-lg">{t('pages.home.dashboard.coursesIntro')}</p>
       </header>
       <CourseRows completedIn={completedIn} heading="h2" />
