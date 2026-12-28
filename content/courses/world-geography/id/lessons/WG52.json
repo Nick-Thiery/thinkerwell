@@ -1,0 +1,109 @@
+{
+  "title": "Rata-rata dan ketimpangan wilayah",
+  "essentialQuestion": "Apa yang tersembunyi di balik satu angka?",
+  "learningGoal": "Gabungkan data dua lingkungan secara adil.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa yang tersembunyi di balik satu angka?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "72 dari 80 rumah memiliki keran."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "8 dari 20 memiliki keran."
+            ]
+          },
+          {
+            "caption": "Distrik",
+            "details": [
+              "80 dari 100 memiliki keran."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Menghitung persentase",
+        "text": "Survei rumah tangga mencatat bahwa 72 dari 80 rumah di A memiliki keran sedangkan di B hanya 8 dari 20 rumah. Untuk mendapatkan persentase, bagi jumlah rumah dengan keran dengan seluruh rumah di daerah itu lalu kalikan seratus. Hasilnya 90 persen di A dan 40 persen di B.",
+        "simpler": "Hitung rumah tangga dengan keran. Bagi dengan seluruh rumah. Kalikan seratus untuk mendapat persentase. A mencapai 90 persen. B hanya 40 persen."
+      },
+      {
+        "heading": "Menggabungkan dua wilayah",
+        "text": "Selisih antara 90 dan 40 persen disebut 50 poin persentase. Rata-rata sederhana sebesar 65 persen mengabaikan bahwa jumlah rumah di A empat kali lipat jumlah di B. Gabungkan dahulu semua rumah lalu hitung kembali. Angka gabungan dapat menyembunyikan ketimpangan antarwilayah.",
+        "simpler": "Selisihnya 50 poin persentase. Jumlah rumah berbeda. Gabungkan rumah dahulu. Periksa ketimpangan antara kedua wilayah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "rumah tangga",
+        "definition": "Orang yang mengatur kebutuhan bersama.",
+        "example": "Satu rumah tangga memakai keran."
+      },
+      {
+        "word": "persentase",
+        "definition": "Bagian dari seratus.",
+        "example": "Persentase A lebih tinggi."
+      },
+      {
+        "word": "poin persentase",
+        "definition": "Satuan selisih dua persentase.",
+        "example": "Selisihnya 50 poin persentase."
+      },
+      {
+        "word": "ketimpangan",
+        "definition": "Perbedaan akses atau keadaan antarkelompok.",
+        "example": "Peta menunjukkan ketimpangan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa distrik mencapai 80 persen dan bukan 65? Apa manfaat menyimpan angka setempat?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Jumlah rumah dengan keran adalah 80 dari 100. Angka 65 memberi bobot sama kepada A dan B meskipun A lebih besar. Angka setempat menunjukkan kurang dari separuh rumah di B memiliki keran."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan masalah peta satu warna untuk seluruh distrik. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan masalah peta satu warna untuk seluruh distrik. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang belum diketahui tentang pasokan air?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 48."
+  },
+  "visual": {
+    "alt": "Kisi menunjukkan 80 rumah di A dan 20 di B. Terisi 72 di A dan 8 di B.",
+    "caption": "Kotak kosong berarti rumah tanpa keran."
+  },
+  "secondVisual": {
+    "alt": "Peta pertama menunjukkan 80 persen. Peta kedua membagi A 90 persen dan B 40 persen.",
+    "caption": "Tampilan terperinci mengungkap perbedaan. Luas gambar tidak mewakili jumlah rumah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WHO and UNICEF"
+    },
+    {
+      "label": "Sumber 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan selisih poin dari persentase perubahan."
+  ]
+}

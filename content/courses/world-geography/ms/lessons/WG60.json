@@ -1,0 +1,109 @@
+{
+  "title": "Klinik untuk dua kampung",
+  "essentialQuestion": "Lokasi mana yang akan kamu cadangkan?",
+  "learningGoal": "Gabungkan peta banjir dan tinjauan perjalanan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Lokasi mana yang akan kamu cadangkan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kampung 1",
+            "details": [
+              "600 penduduk. A 10 minit dan B 20."
+            ]
+          },
+          {
+            "caption": "Kampung 2",
+            "details": [
+              "400 penduduk. A 15 minit dan B 12."
+            ]
+          },
+          {
+            "caption": "Peta",
+            "details": [
+              "A dalam kawasan banjir sebelum ini dan B di luar."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membaca peta",
+        "text": "Dua kampung berada di tebing sungai yang berlawanan. Lokasi A berada dalam kawasan yang pernah dilanda banjir manakala B berada di luar lorekan. Peta hanya merekodkan satu kejadian sehingga tidak menjamin B selalu kering. Laluan dari kampung pertama menuju B juga melintasi sungai dan boleh terganggu.",
+        "simpler": "Banjir pernah mencapai A. B di luar lorekan. Laluan ke B melintasi sungai. Air boleh menghalang jalan. Peta hanya merekodkan satu kejadian."
+      },
+      {
+        "heading": "Menimbang pilihan",
+        "text": "Tinjauan ketika cuaca kering menunjukkan bahawa 600 penduduk kampung pertama memerlukan 10 minit ke A atau 20 ke B. Bagi 400 penduduk kampung kedua perjalanan memerlukan 15 minit ke A atau 12 ke B. Cadangan perlu menunjukkan siapa yang mendapat manfaat dan siapa yang menempuh perjalanan lebih lama. Minta data semasa hujan sebelum memastikan pilihan.",
+        "simpler": "Tinjauan mengukur masa ketika cuaca kering. Kampung pertama lebih dekat ke A. Kampung kedua lebih dekat ke B. Jelaskan alasan cadangan. Semak jalan semasa hujan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "banjir",
+        "definition": "Air melimpah menutupi daratan.",
+        "example": "Banjir mencapai A."
+      },
+      {
+        "word": "laluan",
+        "definition": "Jalan untuk sampai ke sesuatu tempat.",
+        "example": "Laluan melintasi sungai."
+      },
+      {
+        "word": "tinjauan",
+        "definition": "Pengumpulan maklumat secara teratur.",
+        "example": "Tinjauan merekodkan masa."
+      },
+      {
+        "word": "cadangan",
+        "definition": "Pilihan yang dikemukakan berserta alasan.",
+        "example": "Cadangan menggunakan bukti."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih A atau B. Gunakan satu ciri peta dan masa kedua-dua kampung. Siapa yang dirugikan dan bukti apakah yang boleh mengubah pilihan?",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih B kerana berada di luar kawasan banjir yang direkodkan. Kampung 2 menjimatkan tiga minit daripada 15 kepada 12. Seramai 600 penduduk kampung 1 menempuh 20 minit dan bukan 10. Jika jalan kerap ditutup semasa hujan, saya akan menilai semula."
+  },
+  "speak": {
+    "partnerTask": "Berikan alasan terbaik untuk lokasi lain dan ulas dengan bukti peta atau tinjauan. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Berikan alasan terbaik untuk lokasi lain dan ulas dengan bukti peta atau tinjauan. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang perlu diukur semasa hujan sebelum memberi cadangan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 60."
+  },
+  "visual": {
+    "alt": "Dua kampung bertentangan. A dalam lorekan, B di atasnya. Jalan kampung 1 ke B melintasi sungai.",
+    "caption": "Lorekan menunjukkan satu banjir di lembah rekaan. Ikuti jalan dari 1 dan 2."
+  },
+  "secondVisual": {
+    "alt": "Ketika cuaca kering, kampung 1 ke A 10 minit dan B 20. Kampung 2 ke A 15 dan B 12.",
+    "caption": "Pasangan pertama mewakili 600 penduduk dan kedua 400. Panjang palang menunjukkan minit."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WHO"
+    },
+    {
+      "label": "Sumber 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Terima kedua-dua pilihan jika disokong oleh peta, masa dan satu batasan."
+  ]
+}

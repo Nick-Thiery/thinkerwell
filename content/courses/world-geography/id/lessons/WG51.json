@@ -1,0 +1,109 @@
+{
+  "title": "Membaca indeks pembangunan manusia",
+  "essentialQuestion": "Apa arti dua ukuran pendidikan?",
+  "learningGoal": "Bandingkan kesehatan, pendidikan dan pendapatan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa arti dua ukuran pendidikan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Dewasa 8 tahun, anak baru diperkirakan 13."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Dewasa 10 tahun, anak baru diperkirakan 12."
+            ]
+          },
+          {
+            "caption": "Pendapatan",
+            "details": [
+              "Kedua negara rekaan serupa per orang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tiga unsur",
+        "text": "Indeks Pembangunan Manusia menggabungkan ukuran kesehatan, pendidikan dan pendapatan agar perbandingan tidak hanya bertumpu pada uang. Harapan hidup saat lahir menggambarkan kesehatan berdasarkan pola kematian yang berlaku. Dua negara dengan pendapatan per orang serupa dapat memiliki hasil pendidikan berbeda.",
+        "simpler": "Indeks merangkum beberapa ukuran. Harapan hidup mewakili kesehatan. Pendidikan juga dihitung. Pendapatan melengkapi perbandingan."
+      },
+      {
+        "heading": "Dua generasi",
+        "text": "Indikator pertama menghitung rata-rata tahun sekolah yang telah diselesaikan orang dewasa berumur 25 tahun atau lebih. Indikator kedua memperkirakan lama sekolah anak yang baru masuk berdasarkan pola pendaftaran saat ini. Keduanya tidak langsung mengukur kemampuan membaca atau keterampilan lain yang diperoleh di sekolah.",
+        "simpler": "Satu indikator menghitung tahun sekolah orang dewasa. Yang lain memakai data pendaftaran. Hasilnya perkiraan bagi anak baru. Belajar belum tentu sama."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "indeks",
+        "definition": "Gabungan beberapa ukuran.",
+        "example": "Indeks memudahkan perbandingan."
+      },
+      {
+        "word": "harapan hidup",
+        "definition": "Perkiraan lama hidup menurut pola kematian.",
+        "example": "Harapan hidup dapat berubah."
+      },
+      {
+        "word": "indikator",
+        "definition": "Ukuran yang memberi petunjuk.",
+        "example": "Lama sekolah menjadi indikator."
+      },
+      {
+        "word": "pendaftaran",
+        "definition": "Pencatatan siswa yang masuk sekolah.",
+        "example": "Data pendaftaran membantu perkiraan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Apakah B unggul dalam pendidikan? Gunakan kedua indikator.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Orang dewasa B menyelesaikan 10 tahun dibanding 8 di A. Anak baru di A diperkirakan belajar 13 tahun dibanding 12 di B. Kesimpulan tergantung kelompok dan belum menunjukkan hasil belajar."
+  },
+  "speak": {
+    "partnerTask": "Ajukan satu pertanyaan untuk setiap unsur indeks. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Ajukan satu pertanyaan untuk setiap unsur indeks. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Data apa yang menunjukkan hasil belajar?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 47."
+  },
+  "visual": {
+    "alt": "Jantung, buku dan koin terhubung ke lingkaran pusat.",
+    "caption": "Kesehatan, pendidikan dan pendapatan masuk satu indeks. Lambang tidak menunjukkan rumus."
+  },
+  "secondVisual": {
+    "alt": "Batang dewasa A dan B menunjukkan 8 dan 10 tahun. Anak baru 13 dan 12.",
+    "caption": "Urutannya berubah antara tahun yang diselesaikan dan yang diperkirakan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNDP"
+    },
+    {
+      "label": "Sumber 2 · UNDP"
+    }
+  ],
+  "educatorNotes": [
+    "Jangan menganggap perkiraan sebagai jaminan."
+  ]
+}

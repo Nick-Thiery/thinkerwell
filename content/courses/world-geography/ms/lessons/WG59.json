@@ -1,0 +1,112 @@
+{
+  "title": "Tenaga Bumi dan tindakan iklim",
+  "essentialQuestion": "Bagaimana dua perubahan mengurangkan pelepasan?",
+  "learningGoal": "Hubungkan kesan rumah hijau dan penggunaan elektrik.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana dua perubahan mengurangkan pelepasan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Awal",
+            "details": [
+              "100 kali 2 menghasilkan 200 unit pelepasan."
+            ]
+          },
+          {
+            "caption": "Lampu jimat tenaga",
+            "details": [
+              "80 kali 2 menghasilkan 160."
+            ]
+          },
+          {
+            "caption": "Kedua-dua perubahan",
+            "details": [
+              "80 kali 1 menghasilkan 80."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tenaga yang keluar",
+        "text": "Sebahagian sinar matahari dipantulkan manakala selebihnya memanaskan permukaan Bumi. Permukaan memancarkan sinaran inframerah yang sebahagiannya diserap oleh gas rumah hijau seperti karbon dioksida. Gas memancarkan tenaga ke pelbagai arah termasuk kembali ke bawah. Penambahan gas ini melambatkan pelepasan tenaga ke angkasa pada suhu yang sama sehingga Bumi menjadi lebih panas.",
+        "simpler": "Matahari memanaskan Bumi. Permukaan memancarkan sinaran inframerah. Karbon dioksida menyerap sebahagian tenaga. Gas memancarkannya ke pelbagai arah. Tambahan gas dapat meningkatkan suhu."
+      },
+      {
+        "heading": "Dua faktor",
+        "text": "Mitigasi merangkumi pengurangan pelepasan gas rumah hijau dengan menjimatkan elektrik atau menggunakan sumber yang menghasilkan kurang gas setiap unit elektrik. Darabkan penggunaan elektrik sekolah dengan kadar pelepasan setiap unit. Lampu jimat tenaga mengubah faktor pertama dan penjana yang lebih bersih mengubah faktor kedua.",
+        "simpler": "Mitigasi membantu mengehadkan perubahan iklim. Lampu jimat tenaga mengurangkan keperluan elektrik. Sumber lebih bersih mengurangkan pelepasan setiap unit. Kedua-dua cara boleh digabungkan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sinaran inframerah",
+        "definition": "Tenaga yang tidak kelihatan dan dipancarkan oleh permukaan panas.",
+        "example": "Bumi memancarkan sinaran inframerah."
+      },
+      {
+        "word": "karbon dioksida",
+        "definition": "Gas rumah hijau yang juga dihasilkan pembakaran bahan api fosil.",
+        "example": "Karbon dioksida menyerap tenaga."
+      },
+      {
+        "word": "mitigasi",
+        "definition": "Usaha mengehadkan punca perubahan iklim.",
+        "example": "Penjimatan menyokong mitigasi."
+      },
+      {
+        "word": "pelepasan",
+        "definition": "Kemasukan gas atau zarah ke udara.",
+        "example": "Pelepasan berkurang."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan kesan setiap perubahan pada pelepasan harian sekolah.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Lampu mengurangkan penggunaan elektrik daripada 100 kepada 80 sehingga pelepasan turun daripada 200 kepada 160. Sumber baharu mengurangkan kadar pelepasan daripada 2 kepada 1 sehingga jumlah turun lagi menjadi 80."
+  },
+  "speak": {
+    "partnerTask": "Ikuti tenaga dari matahari ke tanah dan kembali ke angkasa. Jelaskan peranan gas rumah hijau. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Ikuti tenaga dari matahari ke tanah dan kembali ke angkasa. Jelaskan peranan gas rumah hijau. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa bil elektrik sahaja belum menunjukkan sumber tenaga?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 56."
+  },
+  "visual": {
+    "alt": "Cahaya datang dan sebahagian dipantulkan. Tenaga inframerah dapat keluar atau diserap dan dipancarkan lagi.",
+    "caption": "Anak panah lurus emas menunjukkan cahaya, anak panah beralun inframerah. Lebar tidak menunjukkan jumlah."
+  },
+  "secondVisual": {
+    "alt": "Ketinggian palang turun daripada 200 kepada 160 dan kemudian 80, bersamaan dengan 100 kali 2, 80 kali 2 dan 80 kali 1.",
+    "caption": "Lampu mengubah faktor pertama dan penjana faktor kedua dalam contoh rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NASA"
+    },
+    {
+      "label": "Sumber 2 · NASA"
+    },
+    {
+      "label": "Sumber 3 · IPCC"
+    }
+  ],
+  "educatorNotes": [
+    "Angka rekaan menunjukkan dua faktor berbeza."
+  ]
+}

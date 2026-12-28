@@ -1,0 +1,140 @@
+{
+  "id": "wg-field-10",
+  "oldId": null,
+  "number": 10,
+  "section": "plates-and-hazards",
+  "title": "Reading a tsunami hazard map",
+  "essentialQuestion": "How can the same hazard affect different numbers of people?",
+  "learningGoal": "Compare a model of possible flooding with records of where people spend time.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can the same hazard affect different numbers of people?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "A, market",
+            "details": [
+              "80 people at midday and 5 at night."
+            ]
+          },
+          {
+            "caption": "B, homes",
+            "details": [
+              "20 people at midday and 70 at night."
+            ]
+          },
+          {
+            "caption": "C, school",
+            "details": [
+              "Outside the shaded area for this scenario."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What the shaded area means",
+        "text": "An earthquake that suddenly lifts or lowers part of the seabed can move a large volume of water. The resulting series of waves is called a tsunami. At the coast, water may spread across low ground and follow river channels inland. Scientists study the height of the land, the shape of the seabed and evidence from earlier events. They can use a computer model to explore what might happen under a particular set of conditions. A map can show the area that water might cover in that scenario. Flooding of land by water is called inundation. The shaded area marks a possible extent of flooding. A different event could produce a different outline.",
+        "simpler": "An earthquake can lift or lower the seabed. A large amount of water moves. A series of waves can form. We call this a tsunami. Water can spread across low land by the sea. This flooding is called inundation. Scientists use a model to study one possible event. They shade the land that could flood. Another event might flood a different area."
+      },
+      {
+        "heading": "Adding people to the map",
+        "text": "In an invented coastal town, the shaded area includes a fish market at A and a row of homes at B. A school at C lies beyond the line. A count at midday finds 80 people at the market and 20 at home. These counts refer to people present at each site, including visitors from outside town. At night the same sites have 5 and 70 people respectively. The hazard map stays the same, but exposure changes as people move. To estimate the risk of harm, planners also study building conditions and access to warnings. For real emergencies, follow official local guidance. This classroom sketch gives no evacuation directions.",
+        "simpler": "Our invented town has a market at A and homes at B. Both are in the shaded area. A school at C is outside it. At midday 80 people are at A and 20 at B. At night 5 are at A and 70 at B. Exposure means being where the water might reach. Exposure changes with time. Planners also need to know who can get warnings. In real emergencies follow official local advice."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tsunami",
+        "definition": "A series of waves caused by a sudden movement of water.",
+        "example": "A shift of the seabed can cause a tsunami."
+      },
+      {
+        "word": "model",
+        "definition": "A simplified way of representing how something works.",
+        "example": "The model shows where water might spread."
+      },
+      {
+        "word": "inundation",
+        "definition": "Flooding of land by water.",
+        "example": "The map shows possible inundation."
+      },
+      {
+        "word": "exposure",
+        "definition": "The presence of people or things in a place a hazard could reach.",
+        "example": "Exposure changes as people move."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "A researcher can visit one site twice to study changes in exposure. Choose A or B. Use two counts to defend your choice and explain one limit of the map.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would choose A because the count falls from 80 to 5, a change of 75 people. At B the count changes by 50. A has the larger change. The map shows only one possible flood and cannot tell me how many people would hear a warning. At night I would focus on the homes because the larger group is there then."
+  },
+  "speak": {
+    "partnerTask": "Describe how a hazard map and a count of people answer different questions. Take turns explaining the evidence.",
+    "independentTask": "Describe how a hazard map and a count of people answer different questions. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What might a survey at midday miss?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 10."
+  },
+  "visual": {
+    "type": "map",
+    "description": "An imagined coast has a shaded area following a river inland. A and B lie inside it and C lies outside.",
+    "src": "visuals/WG-24-A.svg",
+    "credit": null,
+    "alt": "An imagined coast has a shaded area following a river inland. A and B lie inside it and C lies outside.",
+    "caption": "The hatching marks one modelled flood area. This classroom map cannot guide an evacuation."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Paired bars show 80 and 5 people at A, 20 and 70 at B.",
+    "src": "visuals/WG-24-B.svg",
+    "credit": null,
+    "alt": "Paired bars show 80 and 5 people at A, 20 and 70 at B.",
+    "caption": "The sun stands for midday and the moon for night. These are invented counts."
+  },
+  "sources": [
+    {
+      "label": "UNESCO IOC · Tsunami hazard assessment for Dominica",
+      "url": "https://tsunami.ioc.unesco.org/sites/default/files/medias/fichiers/2024/09/DM_hazard_report_PM.pdf"
+    },
+    {
+      "label": "UNESCO IOC · Tsunami evacuation maps and procedures",
+      "url": "https://tsunami.ioc.unesco.org/en/tempp"
+    }
+  ],
+  "sensitiveNotes": [
+    "Use the imagined town only. Do not ask about personal experience or invite students to plan a real evacuation from this sketch."
+  ],
+  "educatorNotes": [
+    "Accept B for a focus on increasing night exposure. The diagram is fictional and cannot identify a safe location or an evacuation route."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

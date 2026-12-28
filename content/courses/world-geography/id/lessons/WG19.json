@@ -1,0 +1,109 @@
+{
+  "title": "Menentukan lokasi dengan koordinat",
+  "essentialQuestion": "Bagaimana dua angka menunjukkan satu titik di Bumi?",
+  "learningGoal": "Gunakan lintang dan bujur untuk membandingkan dua lokasi.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana dua angka menunjukkan satu titik di Bumi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "5° utara, 110° timur."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "5° utara, 115° timur."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "10° utara, 115° timur."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Garis tengah Bumi",
+        "text": "Sebuah kapal mengambil sampel air di Laut Cina Selatan, jauh dari daratan. Awak kapal melaporkan koordinat agar peneliti lain dapat menemukan lokasi yang sama. Angka pertama menunjukkan lintang, yaitu sudut ke utara atau selatan dari khatulistiwa. Kapal yang bergerak ke timur mengikuti garis khatulistiwa tetap berada pada lintang nol derajat.",
+        "simpler": "Kapal jauh dari daratan. Awak kapal memberi dua angka. Itulah koordinat. Lintang diukur dari khatulistiwa. Garis ini bernilai nol derajat."
+      },
+      {
+        "heading": "Dari kutub ke kutub",
+        "text": "Garis bujur menghubungkan kedua kutub dan diukur ke timur atau barat dari garis nol yang melewati Greenwich di Inggris. Pada peta latihan, kapal berangkat dari A di 5° utara dan 110° timur. Perjalanan ke timur menuju B mengubah bujur. Saat kapal berbelok ke utara menuju C, hanya lintangnya yang berubah. Menukar utara dengan selatan akan menempatkan kapal di sisi lain khatulistiwa.",
+        "simpler": "Bujur diukur ke timur atau barat. Garis nol melewati Greenwich. Kapal bergerak ke timur dari A ke B. Bujurnya berubah. Lalu kapal ke utara menuju C. Lintangnya berubah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "koordinat",
+        "definition": "Pasangan angka penentu lokasi.",
+        "example": "Catat koordinat kapal."
+      },
+      {
+        "word": "lintang",
+        "definition": "Sudut ke utara atau selatan khatulistiwa.",
+        "example": "Kedua kapal punya lintang sama."
+      },
+      {
+        "word": "khatulistiwa",
+        "definition": "Garis khayal pada lintang nol.",
+        "example": "Kapal melintasi khatulistiwa."
+      },
+      {
+        "word": "bujur",
+        "definition": "Sudut ke timur atau barat garis nol.",
+        "example": "Bujur berubah saat kapal ke timur."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Tulis koordinat B dan C. Jelaskan arah perjalanan dari B ke C.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "B di 5° utara, 115° timur. C di 10° utara, 115° timur. Bujur tetap sama. Lintang bertambah ke utara sehingga kapal bergerak ke utara."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan perjalanan dari C melalui B ke A dengan arah dan koordinat. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan perjalanan dari C melalui B ke A dengan arah dan koordinat. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa satu angka saja tidak cukup?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 2."
+  },
+  "visual": {
+    "alt": "Garis mendatar nol derajat mengelilingi Bumi. Garis nol lain menghubungkan kutub.",
+    "caption": "Khatulistiwa mengelilingi Bumi. Meridian utama menghubungkan kedua kutub."
+  },
+  "secondVisual": {
+    "alt": "A di 5° utara dan 110° timur, B di 5° utara dan 115° timur, C di 10° utara dan 115° timur.",
+    "caption": "Utara di atas dan timur di kanan. Ikuti dua tahap pelayaran rekaan ini."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NOAA"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan arah garis dengan arah pertambahan nilainya."
+  ]
+}

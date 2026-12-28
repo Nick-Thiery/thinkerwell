@@ -1,0 +1,109 @@
+{
+  "title": "Menghubungkan habitat",
+  "essentialQuestion": "Di mana satwa dapat melintas?",
+  "learningGoal": "Pilih jalur dengan mempertimbangkan kebutuhan warga.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Di mana satwa dapat melintas?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Delapan dari sepuluh malam di kebun."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Lima dari sepuluh malam dekat sungai."
+            ]
+          },
+          {
+            "caption": "Akses",
+            "details": [
+              "Warga melewati sungai menuju sumur."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua jalur",
+        "text": "Koridor dapat menghubungkan dua kawasan cagar alam yang dipisahkan kebun. Jalur pendek A melewati tanaman pangan sedangkan B mengikuti sungai dekat jalan menuju sumur. Menanam pohon pada jalur pilihan dapat memudahkan satwa berpindah tetapi juga mengubah akses warga ke lahan atau air.",
+        "simpler": "Cagar alam melindungi satwa. Koridor menghubungkan hutan. A melewati kebun. B dekat sumur. Warga memakai kedua tempat."
+      },
+      {
+        "heading": "Menguji hubungan",
+        "text": "Kamera merekam satwa delapan dari sepuluh malam di A dan lima di B. Pengamatan ini menunjukkan kehadiran satwa tetapi belum membuktikan perjalanan lengkap. Untuk memantau jalur, peneliti dapat membandingkan jejak dan memeriksa apakah hewan bertanda yang sama mencapai ujung lain.",
+        "simpler": "Pengamatan kamera menunjukkan satwa hadir. Satu foto belum cukup. Kita perlu memantau kedua ujung. Cari tanda yang sama."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "koridor",
+        "definition": "Jalur penghubung habitat.",
+        "example": "Koridor melintasi lahan."
+      },
+      {
+        "word": "cagar alam",
+        "definition": "Kawasan perlindungan alam.",
+        "example": "Hutan menjadi cagar alam."
+      },
+      {
+        "word": "pengamatan",
+        "definition": "Catatan tentang sesuatu yang dilihat.",
+        "example": "Kamera membantu pengamatan."
+      },
+      {
+        "word": "memantau",
+        "definition": "Mengikuti perubahan dari waktu ke waktu.",
+        "example": "Peneliti memantau jejak."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih jalur untuk dikaji. Gunakan dua peta, satu dampak bagi warga dan cara menguji pilihan.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih B. Satwa terlihat lima malam dan kebun tetap dapat dipakai. Jalur lebih panjang dan tanaman bisa menghalangi sumur. Aku akan berjalan bersama warga dan memeriksa jejak di kedua ujung."
+  },
+  "speak": {
+    "partnerTask": "Mengapa foto di satu ujung belum cukup? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa foto di satu ujung belum cukup? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Siapa yang perlu diajak berdiskusi?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 25."
+  },
+  "visual": {
+    "alt": "A melintasi kebun di antara hutan. B mengikuti sungai melewati sumur.",
+    "caption": "Bandingkan penggunaan lahan di kedua jalur rekaan."
+  },
+  "secondVisual": {
+    "alt": "Kamera di A memiliki delapan lingkaran terisi dan B lima dari sepuluh.",
+    "caption": "Satu lingkaran terisi berarti satu malam dengan satwa terlihat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NParks Singapore"
+    },
+    {
+      "label": "Sumber 2 · IUCN"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan jumlah malam dari jumlah hewan."
+  ]
+}

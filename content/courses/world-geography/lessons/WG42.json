@@ -1,0 +1,140 @@
+{
+  "id": "wg-field-33",
+  "oldId": null,
+  "number": 33,
+  "section": "migration-and-borders",
+  "title": "Money and care across distances",
+  "essentialQuestion": "How can the same amount sent home lead to two different amounts received?",
+  "learningGoal": "Follow a remittance and compare the cost of two ways to send it.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "How can the same amount sent home lead to two different amounts received?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Service A",
+            "details": [
+              "100 minus 4 leaves 96 to exchange at 2 each."
+            ]
+          },
+          {
+            "caption": "Service B",
+            "details": [
+              "All 100 units are exchanged at 1.8 each."
+            ]
+          },
+          {
+            "caption": "Collection",
+            "details": [
+              "The household may need to pay for transport."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Connections in both directions",
+        "text": "A person working in a city may send part of their pay to a household in a rural area. Money sent this way is called a remittance. It can travel across a country or across an international border. A household may use the money to pay for food, transport to school or repairs to a fishing boat. These choices can affect other people in the village. A boat repair, for example, provides work for a local mechanic. A map of money flows captures one part of the relationship. A relative in the village might look after a child or help make decisions about the next harvest. Advice and news can travel both ways, by phone or during visits between the two places.",
+        "simpler": "A worker in a city sends money home. We call this a remittance. The money may go to a village far away. It may cross a border. A household is a group of people who live together. The household could use the money for food. It could pay someone to fix a boat. Relatives can also share news and help make plans. This help can go both ways. People can stay in touch by phone."
+      },
+      {
+        "heading": "How much arrives?",
+        "text": "Compare two invented services. A worker has 100 units of money to send, including the fee. Service A takes 4 units and converts each of the remaining 96 into 2 units of the receiving currency. The household gets 192 units. Service B charges no fee but offers a different exchange rate. Each of the 100 units becomes 1.8 units, giving the household 180. The exchange rate tells us how much of one currency a unit of another buys. The service with the smaller fee may deliver less money. A trip to collect the money can also take time and cost a bus fare, which leaves less for the household to spend.",
+        "simpler": "Imagine a worker with 100 units of money. A fee is a charge for a service. Service A takes 4 units. It changes each of the 96 left into 2 new units. The family gets 192. Service B takes no fee. Its exchange rate gives only 1.8 new units for each unit sent. The family gets 180. Look at the amount that arrives. A lower fee can still mean less money at home."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "remittance",
+        "definition": "Money someone sends back to another household, often from earnings.",
+        "example": "The remittance helped pay for school travel."
+      },
+      {
+        "word": "household",
+        "definition": "One person or a group sharing a home and daily needs.",
+        "example": "The household paid a mechanic."
+      },
+      {
+        "word": "fee",
+        "definition": "The amount charged for a service.",
+        "example": "The fee came out of the amount sent."
+      },
+      {
+        "word": "exchange rate",
+        "definition": "How much one currency buys in another currency.",
+        "example": "The exchange rate affected the final amount."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Compare the amounts received from A and B. Explain why a map showing only the flow of money leaves part of family life out.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A delivers 192 units because 96 times 2 is 192. B delivers 180 because 100 times 1.8 is 180. The higher exchange rate at A more than makes up for the fee. The map also needs to show how people share care and advice. A family member may help plan the harvest even from far away. A relative at home may also care for a child during the school week."
+  },
+  "speak": {
+    "partnerTask": "Trace one way a remittance could affect a worker in the receiving village. Take turns explaining the evidence.",
+    "independentTask": "Trace one way a remittance could affect a worker in the receiving village. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What else would you need to know to compare the two services fairly?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 33."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A solid arrow with coins runs from city buildings to village homes. Two dashed arrows point in opposite directions.",
+    "src": "visuals/WG-42-A.svg",
+    "credit": null,
+    "alt": "A solid arrow with coins runs from city buildings to village homes. Two dashed arrows point in opposite directions.",
+    "caption": "Money may flow towards a village while news and advice travel in both directions."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Two paths start with 100 units. A subtracts 4 and doubles the remainder to reach 192. B multiplies by 1.8 to reach 180.",
+    "src": "visuals/WG-42-B.svg",
+    "credit": null,
+    "alt": "Two paths start with 100 units. A subtracts 4 and doubles the remainder to reach 192. B multiplies by 1.8 to reach 180.",
+    "caption": "Compare both services in the same receiving currency. These rates and fees are invented."
+  },
+  "sources": [
+    {
+      "label": "World Bank · Measuring remittance costs",
+      "url": "https://remittanceprices.worldbank.org/methodology"
+    },
+    {
+      "label": "IFAD · Remittances",
+      "url": "https://www.ifad.org/en/remittances/"
+    }
+  ],
+  "sensitiveNotes": [
+    "Families may live apart for many reasons. Keep the discussion on the fictional example."
+  ],
+  "educatorNotes": [
+    "All prices and currencies are invented. Compare the same total amount spent and use no personal financial information."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

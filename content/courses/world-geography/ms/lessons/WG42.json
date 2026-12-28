@@ -1,0 +1,112 @@
+{
+  "title": "Kiriman wang dan hubungan keluarga",
+  "essentialQuestion": "Mengapakah jumlah kiriman yang sama boleh menghasilkan dua jumlah penerimaan yang berlainan?",
+  "learningGoal": "Ikuti kiriman wang dan bandingkan kos dua perkhidmatan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah jumlah kiriman yang sama boleh menghasilkan dua jumlah penerimaan yang berlainan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Perkhidmatan A",
+            "details": [
+              "100 ditolak 4 tinggal 96 pada kadar 2."
+            ]
+          },
+          {
+            "caption": "Perkhidmatan B",
+            "details": [
+              "Semua 100 unit ditukar pada kadar 1.8."
+            ]
+          },
+          {
+            "caption": "Pengambilan",
+            "details": [
+              "Keluarga mungkin perlu membayar tambang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Hubungan dua hala",
+        "text": "Pekerja di bandar boleh menghantar sebahagian daripada pendapatan kepada isi rumah di kampung. Kiriman wang ini boleh merentasi daerah atau sempadan negara. Keluarga boleh membeli makanan, membayar tambang ke sekolah atau membaiki bot nelayan. Pembaikan bot juga memberi kerja kepada mekanik tempatan. Peta aliran wang hanya menunjukkan sebahagian hubungan ini. Saudara di kampung mungkin menjaga anak atau membantu membuat keputusan tentang musim menuai. Berita dan nasihat boleh bergerak dalam kedua-dua arah.",
+        "simpler": "Kiriman wang daripada pekerja di bandar sampai kepada isi rumah di kampung. Keluarga boleh membeli makanan atau membayar mekanik untuk membaiki bot. Mekanik juga mendapat pendapatan. Keluarga di kedua-dua tempat boleh bertukar berita dan nasihat."
+      },
+      {
+        "heading": "Jumlah yang diterima",
+        "text": "Bandingkan dua perkhidmatan rekaan. Seorang pekerja mempunyai 100 unit wang termasuk caj perkhidmatan. A menolak 4 unit dan menukar setiap satu daripada baki 96 unit kepada 2 unit mata wang penerima. Keluarga menerima 192 unit. B tidak mengenakan caj tetapi menawarkan kadar pertukaran yang berlainan. Setiap unit ditukar kepada 1.8 unit, jadi penerima mendapat 180 unit. Kadar pertukaran menunjukkan nilai satu unit mata wang dalam mata wang lain. Caj yang lebih rendah masih boleh menyebabkan keluarga menerima kurang wang. Tambang untuk mengambil wang juga menambah kos.",
+        "simpler": "Tolak caj dahulu. Kemudian darabkan baki dengan kadar pertukaran. A menukar 96 unit pada kadar 2 dan menghasilkan 192 unit. B menukar 100 unit pada kadar 1.8 dan menghasilkan 180 unit. Bandingkan jumlah yang diterima oleh keluarga."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kiriman wang",
+        "definition": "Wang yang dihantar kepada orang lain, biasanya daripada pendapatan.",
+        "example": "Kiriman wang membantu keluarga membayar tambang."
+      },
+      {
+        "word": "isi rumah",
+        "definition": "Orang yang tinggal bersama dan berkongsi keperluan harian.",
+        "example": "Isi rumah itu membeli makanan."
+      },
+      {
+        "word": "caj",
+        "definition": "Bayaran untuk sesuatu perkhidmatan.",
+        "example": "Caj A ialah empat unit."
+      },
+      {
+        "word": "kadar pertukaran",
+        "definition": "Nilai satu unit mata wang dalam mata wang lain.",
+        "example": "Kadar pertukaran A lebih tinggi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan jumlah yang diterima melalui A dan B. Apakah yang tidak kelihatan pada peta aliran wang?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "A menghasilkan 96 darab 2, iaitu 192 unit. B menghasilkan 100 darab 1.8, iaitu 180 unit. Kelebihan kadar pertukaran A melebihi cajnya. Peta aliran wang tidak menunjukkan bantuan menjaga anak dan nasihat tentang hasil tuaian."
+  },
+  "speak": {
+    "partnerTask": "Terangkan satu kesan kiriman wang kepada pekerja di kampung penerima. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan satu kesan kiriman wang kepada pekerja di kampung penerima. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah lagi yang perlu kamu ketahui untuk membandingkan perkhidmatan dengan adil?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 33."
+  },
+  "visual": {
+    "alt": "Anak panah dengan syiling menghala dari bandar ke kampung. Dua anak panah putus-putus menghala ke arah bertentangan.",
+    "caption": "Wang boleh mengalir ke kampung sementara berita dan nasihat bergerak dalam kedua-dua arah."
+  },
+  "secondVisual": {
+    "alt": "A menolak 4 daripada 100 dan menggandakan baki menjadi 192. B mendarabkan 100 dengan 1.8 menjadi 180.",
+    "caption": "Bandingkan kedua-duanya dalam mata wang penerima yang sama. Kadar dan caj ini rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · IFAD"
+    }
+  ],
+  "sensitiveNotes": [
+    "Keluarga tinggal berjauhan atas pelbagai sebab. Gunakan contoh rekaan sahaja. Jangan minta maklumat kewangan keluarga."
+  ],
+  "educatorNotes": [
+    "Gunakan jumlah perbelanjaan awal dan mata wang penerima yang sama. Semua angka rekaan."
+  ]
+}

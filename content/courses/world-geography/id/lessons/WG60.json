@@ -1,0 +1,109 @@
+{
+  "title": "Klinik untuk dua desa",
+  "essentialQuestion": "Lokasi mana yang akan kamu sarankan?",
+  "learningGoal": "Gabungkan peta banjir dan survei perjalanan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Lokasi mana yang akan kamu sarankan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Desa 1",
+            "details": [
+              "600 warga. A 10 menit dan B 20."
+            ]
+          },
+          {
+            "caption": "Desa 2",
+            "details": [
+              "400 warga. A 15 menit dan B 12."
+            ]
+          },
+          {
+            "caption": "Peta",
+            "details": [
+              "A dalam wilayah banjir sebelumnya dan B di luar."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Membaca peta",
+        "text": "Dua desa berada di sisi sungai yang berlawanan. Lokasi A berada dalam daerah yang pernah terkena banjir sedangkan B berada di luar arsiran. Peta hanya mencatat satu kejadian sehingga tidak menjamin B selalu kering. Rute dari desa pertama menuju B juga melintasi sungai dan bisa terganggu.",
+        "simpler": "Banjir pernah mencapai A. B di luar arsiran. Rute ke B melintasi sungai. Air bisa menghalangi jalan. Peta hanya mencatat satu kejadian."
+      },
+      {
+        "heading": "Menimbang pilihan",
+        "text": "Survei saat kering menunjukkan bahwa 600 warga desa pertama memerlukan 10 menit ke A atau 20 ke B. Bagi 400 warga desa kedua perjalanan memerlukan 15 menit ke A atau 12 ke B. Rekomendasi perlu menunjukkan siapa yang diuntungkan dan siapa yang menempuh perjalanan lebih lama. Mintalah data saat hujan sebelum memastikan pilihan.",
+        "simpler": "Survei mengukur waktu saat kering. Desa pertama lebih dekat ke A. Desa kedua lebih dekat ke B. Jelaskan alasan rekomendasi. Periksa jalan saat hujan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "banjir",
+        "definition": "Air meluap menutupi daratan.",
+        "example": "Banjir mencapai A."
+      },
+      {
+        "word": "rute",
+        "definition": "Jalur untuk mencapai tempat.",
+        "example": "Rute melintasi sungai."
+      },
+      {
+        "word": "survei",
+        "definition": "Pengumpulan informasi secara teratur.",
+        "example": "Survei mencatat waktu."
+      },
+      {
+        "word": "rekomendasi",
+        "definition": "Usulan dengan alasan.",
+        "example": "Rekomendasi memakai bukti."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih A atau B. Gunakan satu ciri peta dan waktu kedua desa. Siapa yang dirugikan dan bukti apa yang bisa mengubah pilihan?",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih B karena berada di luar wilayah banjir tercatat. Desa 2 menghemat tiga menit dari 15 menjadi 12. Sebanyak 600 warga desa 1 menempuh 20 menit dan bukan 10. Bila jalan sering tutup saat hujan aku akan menilai ulang."
+  },
+  "speak": {
+    "partnerTask": "Berikan alasan terbaik untuk lokasi lain dan tanggapi dengan bukti peta atau survei. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Berikan alasan terbaik untuk lokasi lain dan tanggapi dengan bukti peta atau survei. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang perlu diukur saat hujan sebelum memberi saran?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 60."
+  },
+  "visual": {
+    "alt": "Dua desa berseberangan. A dalam arsiran, B di atasnya. Jalan desa 1 ke B melintasi sungai.",
+    "caption": "Arsiran menunjukkan satu banjir di lembah rekaan. Ikuti jalan dari 1 dan 2."
+  },
+  "secondVisual": {
+    "alt": "Saat kering desa 1 ke A 10 menit dan B 20. Desa 2 ke A 15 dan B 12.",
+    "caption": "Pasangan pertama mewakili 600 warga dan kedua 400. Panjang batang menunjukkan menit."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · WHO"
+    },
+    {
+      "label": "Sumber 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Terima kedua pilihan jika didukung peta, waktu dan satu keterbatasan."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-47",
+  "oldId": null,
+  "number": 47,
+  "section": "development-and-inequality",
+  "title": "Reading a human development profile",
+  "essentialQuestion": "What could two places with similar incomes reveal about education and health?",
+  "learningGoal": "Interpret life expectancy and two schooling measures in a development profile.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "What could two places with similar incomes reveal about education and health?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Country A",
+            "details": [
+              "Adults completed 8 years on average. New pupils can expect 13."
+            ]
+          },
+          {
+            "caption": "Country B",
+            "details": [
+              "Adults completed 10 years on average. New pupils can expect 12."
+            ]
+          },
+          {
+            "caption": "Income",
+            "details": [
+              "The two fictional countries have similar income per person."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Three parts of an index",
+        "text": "How would you compare the opportunities open to a child in two countries? Income gives one clue. You might also want to know how long people live and how many years they spend in school. The United Nations Development Programme brings those three dimensions together in the Human Development Index, or HDI. An index combines several measures into one number. The HDI uses life expectancy at birth for health. This estimates how long a newborn would live if current patterns of death at each age continued. For living standards it uses gross national income per person. That measure includes income residents receive from abroad and subtracts income paid to people abroad.",
+        "simpler": "Imagine two countries with similar incomes. Do people live as long in both places? How long do they go to school? The Human Development Index is called the HDI. It covers health, education and income. Life expectancy gives a clue about health. It estimates how long a baby might live. It assumes current death rates at each age continue. The income measure includes money earned from abroad."
+      },
+      {
+        "heading": "Two ways to measure schooling",
+        "text": "One education indicator counts the average years of school completed by adults aged 25 or older. The other estimates how many years a child starting school can expect if enrolment patterns continue. Imagine two countries with similar income per person. In A, adults completed eight years of schooling and new pupils can expect thirteen. In B the figures are ten and twelve. Adults in B have more years behind them, yet children in A have more years ahead under current conditions. The figures alone cannot tell us how much pupils learn. A comparison of reading skills could help answer that different question. School records from different provinces could also reveal places where children leave school much earlier than the national figures suggest.",
+        "simpler": "One indicator covers adults aged 25 or older. It measures their average years of school. Another uses enrolment today. It estimates years of school for new pupils. Imagine adults finished eight years in A and ten in B. Children starting school can expect thirteen years in A and twelve in B. A leads on one measure and B on the other. Years in school tell us little about reading skills. A short reading task could help with that."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "index",
+        "definition": "A number that brings together several measures.",
+        "example": "The index combines three parts of development."
+      },
+      {
+        "word": "life expectancy",
+        "definition": "The average years a person could live under given patterns of death by age.",
+        "example": "Life expectancy at birth helps compare health."
+      },
+      {
+        "word": "indicator",
+        "definition": "A measure that gives evidence about a condition.",
+        "example": "Years of schooling is one education indicator."
+      },
+      {
+        "word": "enrolment",
+        "definition": "Registration as a student at a school or other place of learning.",
+        "example": "Enrolment can change from year to year."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Use both education indicators to explain why a claim that B leads in schooling needs more detail.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "Adults in B completed ten years on average, two more than adults in A. But new pupils in A can expect thirteen years, one more than in B. The answer depends on which group we compare. Neither figure measures what pupils learned. I would therefore name both age groups before drawing a conclusion about the education systems."
+  },
+  "speak": {
+    "partnerTask": "Name one question for each of the three parts of the HDI. Take turns explaining the evidence.",
+    "independentTask": "Name one question for each of the three parts of the HDI. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What information could help you judge how much children learn in school?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 47."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "A heart, a book and coins connect to one central circle.",
+    "src": "visuals/WG-51-A.svg",
+    "credit": null,
+    "alt": "A heart, a book and coins connect to one central circle.",
+    "caption": "Health, education and income contribute to one index. The symbols do not show the calculation."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "The first pair of bars shows 8 years in A and 10 in B for adults. The second shows 13 in A and 12 in B for new pupils.",
+    "src": "visuals/WG-51-B.svg",
+    "credit": null,
+    "alt": "The first pair of bars shows 8 years in A and 10 in B for adults. The second shows 13 in A and 12 in B for new pupils.",
+    "caption": "The order changes between completed years on the left and expected years on the right. These are fictional profiles."
+  },
+  "sources": [
+    {
+      "label": "UNDP · Human Development Index",
+      "url": "https://hdr.undp.org/data-center/human-development-index"
+    },
+    {
+      "label": "UNDP · What the index can show",
+      "url": "https://hdr.undp.org/content/human-development-index-what-it-and-what-it-not"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Do not rank the countries by HDI from this incomplete profile. Expected years depend on current enrolment patterns."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

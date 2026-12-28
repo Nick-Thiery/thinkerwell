@@ -1,0 +1,109 @@
+{
+  "title": "Membaca Indeks Pembangunan Manusia",
+  "essentialQuestion": "Apakah maksud dua ukuran pendidikan?",
+  "learningGoal": "Bandingkan kesihatan, pendidikan dan pendapatan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Apakah maksud dua ukuran pendidikan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Dewasa 8 tahun, murid baharu dianggarkan 13."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Dewasa 10 tahun, murid baharu dianggarkan 12."
+            ]
+          },
+          {
+            "caption": "Pendapatan",
+            "details": [
+              "Pendapatan per kapita kedua-dua negara rekaan hampir sama."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tiga unsur",
+        "text": "Indeks Pembangunan Manusia menggabungkan ukuran kesihatan, pendidikan dan pendapatan agar perbandingan tidak hanya bertumpu pada wang. Jangka hayat ketika lahir menggambarkan kesihatan berdasarkan corak kematian yang berlaku. Dua negara dengan pendapatan bagi setiap orang serupa dapat mempunyai hasil pendidikan berbeza.",
+        "simpler": "Indeks meringkaskan beberapa ukuran. Jangka hayat mewakili kesihatan. Pendidikan juga dikira. Pendapatan melengkapi perbandingan."
+      },
+      {
+        "heading": "Dua generasi",
+        "text": "Penunjuk pertama mengira purata tempoh persekolahan yang telah dilalui oleh orang dewasa berumur 25 tahun atau lebih. Penunjuk kedua menganggarkan tempoh persekolahan murid yang baru masuk berdasarkan corak pendaftaran semasa. Kedua-duanya tidak mengukur secara langsung keupayaan membaca atau kemahiran lain yang diperoleh di sekolah.",
+        "simpler": "Satu penunjuk mengira tahun sekolah orang dewasa. Yang lain menggunakan data pendaftaran. Hasilnya anggaran bagi murid baharu. Hasil pembelajaran mungkin berbeza."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "indeks",
+        "definition": "Gabungan beberapa ukuran.",
+        "example": "Indeks memudahkan perbandingan."
+      },
+      {
+        "word": "jangka hayat",
+        "definition": "Anggaran tempoh hidup menurut corak kematian.",
+        "example": "Jangka hayat dapat berubah."
+      },
+      {
+        "word": "penunjuk",
+        "definition": "Ukuran yang memberi petunjuk.",
+        "example": "Tempoh persekolahan menjadi penunjuk."
+      },
+      {
+        "word": "pendaftaran",
+        "definition": "Perekodan murid yang masuk sekolah.",
+        "example": "Data pendaftaran membantu anggaran."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Adakah B lebih baik dalam pendidikan? Gunakan kedua-dua penunjuk.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Orang dewasa B menyelesaikan 10 tahun berbanding 8 di A. Murid baharu di A dianggarkan belajar 13 tahun berbanding 12 di B. Kesimpulan bergantung pada kumpulan dan belum menunjukkan hasil pembelajaran."
+  },
+  "speak": {
+    "partnerTask": "Kemukakan satu soalan untuk setiap unsur indeks. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Kemukakan satu soalan untuk setiap unsur indeks. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah data yang menunjukkan hasil pembelajaran?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 47."
+  },
+  "visual": {
+    "alt": "Jantung, buku dan syiling bersambung ke bulatan pusat.",
+    "caption": "Kesihatan, pendidikan dan pendapatan digabungkan dalam satu indeks. Lambang tidak menunjukkan rumus."
+  },
+  "secondVisual": {
+    "alt": "Palang bagi orang dewasa di A dan B menunjukkan 8 dan 10 tahun. Murid baharu 13 dan 12.",
+    "caption": "Urutannya berubah antara tahun yang diselesaikan dan yang dianggarkan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNDP"
+    },
+    {
+      "label": "Sumber 2 · UNDP"
+    }
+  ],
+  "educatorNotes": [
+    "Jangan menganggap anggaran sebagai jaminan."
+  ]
+}

@@ -3,62 +3,176 @@
   "course": {
     "title": "World Geography: People and Places",
     "description": "Discover how places work and how people and environments shape one another. Explore maps, rivers, climate, cities, resources and connections through Southeast Asian case studies and comparisons around the world.",
-    "totalLessons": 18,
-    "estimatedHours": 10
+    "totalLessons": 60,
+    "estimatedHours": 30
   },
   "sections": [
     {
       "id": "explaining-places",
       "number": 1,
-      "title": "Explaining places",
-      "question": "How do maps, regions and evidence change the way we explain a place?",
-      "description": "See how map choices, regions that cross borders and a changing coastline in Singapore need different kinds of explanation.",
+      "title": "Maps and geographical skills",
+      "question": "What can a map tell us about a place?",
+      "description": "Use coordinates and scale, trace a river basin across borders and compare two views of Singapore’s coast.",
       "lessons": [
         1,
         2,
-        3
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "plates-and-hazards",
+      "number": 2,
+      "title": "Earth’s structure and natural hazards",
+      "question": "Why can one event affect nearby places differently?",
+      "description": "Follow the movement of plates. Compare shaking, volcanic activity and the number of people exposed to a tsunami.",
+      "lessons": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "rivers-and-coasts",
+      "number": 3,
+      "title": "Rivers, coasts and landforms",
+      "question": "How do water and rock reshape a landscape?",
+      "description": "Follow a grain of sediment from a hillslope to a coast. Use contour lines and a flood map to compare sites.",
+      "lessons": [
+        11,
+        12,
+        13,
+        14,
+        15
       ]
     },
     {
       "id": "land-water-climate",
-      "number": 2,
-      "title": "Land, water and climate",
-      "question": "How do natural processes and people's decisions shape the places where people live?",
-      "description": "Follow the Mekong from its basin to its delta, compare monsoon seasons, explore mangroves and reefs, volcanoes in Java and the Andes, and how delta communities adapt to change.",
+      "number": 4,
+      "title": "Weather and climate",
+      "question": "Why does rainfall vary from one place to another?",
+      "description": "Connect the angle of sunlight to moving air. Read a Singapore climate graph and investigate tropical storms.",
       "lessons": [
-        4,
-        5,
-        6,
-        7,
-        8
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    {
+      "id": "ecosystems-and-conservation",
+      "number": 5,
+      "title": "Ecosystems and biodiversity",
+      "question": "What happens when a habitat is divided?",
+      "description": "Trace energy through a food web and nutrients through a forest. Compare routes for wildlife between habitats.",
+      "lessons": [
+        21,
+        22,
+        23,
+        24,
+        25
       ]
     },
     {
       "id": "population-movement-cities",
-      "number": 3,
-      "title": "Population, movement and cities",
-      "question": "Why do people live where they do, and how do places connect and change?",
-      "description": "Compare Java and Mongolia, learn why people move, see how Jakarta, Hanoi and Nairobi grow, follow food between farms and cities, and ask what makes a place easy to reach.",
+      "number": 6,
+      "title": "Population and demographic change",
+      "question": "What can an average hide about a population?",
+      "description": "Calculate density and population change. Read age groups on a population pyramid and test a model against birth and death rates.",
       "lessons": [
-        9,
-        10,
-        11,
-        12,
-        13
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "id": "migration-and-borders",
+      "number": 7,
+      "title": "Migration, culture and borders",
+      "question": "How do people keep connections across borders?",
+      "description": "Distinguish routes from reasons for moving. Explore displacement, money sent home, language and border regions.",
+      "lessons": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "id": "urban-life",
+      "number": 8,
+      "title": "Urbanisation and sustainable cities",
+      "question": "Who can reach the services a city offers?",
+      "description": "Compare satellite images of Jakarta. Use land prices, housing conditions and travel times to evaluate plans for a city.",
+      "lessons": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": "food-and-water",
+      "number": 9,
+      "title": "Agriculture, food and water",
+      "question": "Who depends on the water used by a farm?",
+      "description": "Trace a food supply chain, investigate Bali’s irrigation system and balance competing claims on a river.",
+      "lessons": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "id": "development-and-inequality",
+      "number": 10,
+      "title": "Development and inequality",
+      "question": "How can we measure differences in living conditions?",
+      "description": "Compare output per person, health, education and jobs. Use evidence to recommend a local investment.",
+      "lessons": [
+        46,
+        47,
+        48,
+        49,
+        50
       ]
     },
     {
       "id": "resources-global-connections",
-      "number": 4,
-      "title": "Resources and global connections",
-      "question": "How do places depend on each other for food, energy, goods and land?",
-      "description": "Trace rice from the Mekong Delta and Australia, compare geothermal and solar energy, follow ports in Singapore and Rotterdam, study Bali's subak landscape, and explain a place through its connections.",
+      "number": 11,
+      "title": "Industry, trade and globalisation",
+      "question": "How can a change at one point affect a whole supply chain?",
+      "description": "Choose a factory site, follow goods through ports, investigate a broken transport link and plan for reuse.",
       "lessons": [
-        14,
-        15,
-        16,
-        17,
-        18
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "id": "climate-and-planning",
+      "number": 12,
+      "title": "Climate change and environmental planning",
+      "question": "How can a community choose between competing plans?",
+      "description": "Compare ways to cut emissions and adapt to flooding. Use a flood map and travel times to recommend a clinic site.",
+      "lessons": [
+        56,
+        57,
+        58,
+        59,
+        60
       ]
     }
   ],

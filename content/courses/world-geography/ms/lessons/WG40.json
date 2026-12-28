@@ -1,0 +1,109 @@
+{
+  "title": "Peralihan demografi",
+  "essentialQuestion": "Bilakah pertumbuhan penduduk boleh bertambah cepat walaupun kadar kelahiran menurun?",
+  "learningGoal": "Bandingkan jurang antara kadar kelahiran dengan kadar kematian untuk menjelaskan pertumbuhan semula jadi.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bilakah pertumbuhan penduduk boleh bertambah cepat walaupun kadar kelahiran menurun?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Tempoh A",
+            "details": [
+              "36 kelahiran dan 32 kematian bagi setiap 1,000 orang."
+            ]
+          },
+          {
+            "caption": "Tempoh B",
+            "details": [
+              "30 kelahiran dan 12 kematian bagi setiap 1,000 orang."
+            ]
+          },
+          {
+            "caption": "Tempoh C",
+            "details": [
+              "12 kelahiran dan 10 kematian bagi setiap 1,000 orang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua garis pada skala yang sama",
+        "text": "Dua negara boleh mencatatkan bilangan kelahiran yang sama walaupun penduduk satu negara dua kali ganda penduduk negara yang satu lagi. Kadar kelahiran mengukur bilangan kelahiran bagi setiap 1,000 penduduk dalam setahun. Kadar kematian mengukur kematian dengan cara yang sama. Dalam model rekaan, terdapat 36 kelahiran dan 32 kematian bagi setiap 1,000 penduduk pada awalnya. Jurangnya 4. Kemudian, kadar kelahiran turun kepada 30 dan kadar kematian turun kepada 12. Jurang meningkat kepada 18. Kematian turun lebih banyak, jadi pertumbuhan semula jadi bertambah cepat.",
+        "simpler": "Kadar kelahiran mengira bayi yang lahir. Kadar kematian mengira orang yang meninggal dunia. Kedua-duanya dikira bagi setiap 1,000 orang setahun. Pada awalnya, 36 kelahiran ditolak 32 kematian memberi beza 4. Kemudian, 30 kelahiran ditolak 12 kematian memberi beza 18. Pertumbuhan semula jadi bertambah cepat."
+      },
+      {
+        "heading": "Satu pola, pelbagai laluan",
+        "text": "Peralihan demografi menggambarkan perubahan jangka panjang daripada kadar kelahiran dan kematian yang tinggi kepada kadar yang rendah. Bekalan makanan yang lebih baik, air bersih dan penjagaan kesihatan boleh membantu lebih ramai orang hidup lebih lama. Kadar kelahiran mungkin menurun kemudian apabila lebih ramai kanak-kanak terus hidup, pendidikan meluas dan orang ramai mempunyai lebih banyak pilihan tentang masa untuk mendapat anak. Dalam tempoh terakhir, terdapat 12 kelahiran dan 10 kematian bagi setiap 1,000 orang. Jurang mengecil kepada 2. Pertumbuhan semula jadi masih berlaku tetapi lebih perlahan. Model ini mengetepikan migrasi supaya kita boleh mengkaji kelahiran dan kematian secara berasingan.",
+        "simpler": "Peralihan demografi ialah perubahan kadar kelahiran dan kematian daripada tinggi kepada rendah. Air bersih dan makanan boleh membantu orang hidup lebih lama. Kemudian, keluarga mungkin mempunyai kurang anak. Pada akhir contoh, 12 kelahiran ditolak 10 kematian memberi beza 2. Migrasi juga boleh mengubah jumlah penduduk. Setiap negara mempunyai pengalaman tersendiri."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "kadar kelahiran",
+        "definition": "Bilangan kelahiran bagi setiap seribu penduduk setahun.",
+        "example": "Kadar kelahiran A tinggi."
+      },
+      {
+        "word": "kadar kematian",
+        "definition": "Bilangan kematian bagi setiap seribu penduduk setahun.",
+        "example": "Kadar kematian menurun dengan lebih cepat pada awalnya."
+      },
+      {
+        "word": "peralihan demografi",
+        "definition": "Perubahan jangka panjang kadar kelahiran dan kematian daripada tinggi kepada rendah.",
+        "example": "Peralihan demografi boleh mengambil masa berpuluh-puluh tahun."
+      },
+      {
+        "word": "migrasi",
+        "definition": "Perpindahan untuk tinggal di tempat lain.",
+        "example": "Migrasi boleh menambah penduduk bandar."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Adakah kadar kelahiran tertinggi semestinya membawa pertumbuhan paling cepat? Gunakan dua tempoh dan nyatakan satu ukuran yang masih diperlukan.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "A mempunyai kadar kelahiran tertinggi tetapi jurangnya hanya 4 bagi setiap 1,000 orang. B mempunyai jurang 18, jadi pertumbuhan semula jadinya lebih cepat. Saya masih memerlukan angka migrasi bersih untuk membandingkan pertumbuhan keseluruhan. Ramai pendatang baharu pada tempoh A boleh mengubah keputusan."
+  },
+  "speak": {
+    "partnerTask": "Terangkan perubahan jarak antara dua garis dari A hingga C. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan perubahan jarak antara dua garis dari A hingga C. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapakah dua negara mungkin mengikuti pola yang berlainan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 30."
+  },
+  "visual": {
+    "alt": "Garis penuh bagi kelahiran turun daripada 36 kepada 30 dan kemudian 12. Garis putus-putus bagi kematian turun daripada 32 kepada 12 dan kemudian 10.",
+    "caption": "Skala menegak menunjukkan kadar tahunan bagi setiap 1,000 orang dalam tiga tempoh rekaan."
+  },
+  "secondVisual": {
+    "alt": "Bar A, B dan C menunjukkan 4, 18 dan 2 bagi setiap 1,000 orang.",
+    "caption": "Setiap bar mewakili kadar kelahiran ditolak kadar kematian. Bar tertinggi menunjukkan pertumbuhan semula jadi paling cepat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Our World in Data"
+    },
+    {
+      "label": "Sumber 2 · UN DESA"
+    }
+  ],
+  "educatorNotes": [
+    "Tempoh ini rekaan. Elakkan menggunakan model sebagai jadual tetap atau untuk menentukan kedudukan sesebuah masyarakat."
+  ]
+}

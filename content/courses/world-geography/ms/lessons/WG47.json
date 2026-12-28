@@ -1,0 +1,109 @@
+{
+  "title": "Perjalanan bandar lebih pantas",
+  "essentialQuestion": "Bahagian perjalanan mana yang sepatutnya dipendekkan?",
+  "learningGoal": "Bandingkan masa dari rumah ke sekolah.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bahagian perjalanan mana yang sepatutnya dipendekkan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Sekarang",
+            "details": [
+              "15 minit berjalan, 5 menunggu, 20 naik bas."
+            ]
+          },
+          {
+            "caption": "A",
+            "details": [
+              "5 berjalan, 5 menunggu, 20 naik bas."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "15 berjalan, 5 menunggu, 12 naik bas."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Menyeberangi terusan",
+        "text": "Laluan terpendek pada peta belum tentu boleh dilalui kerana terusan memisahkan rumah daripada perhentian bas. Penumpang berjalan 15 minit ke jambatan dan kembali ke seberang, menunggu 5 minit kemudian naik bas 20 minit. Jambatan baharu A memendekkan masa berjalan menjadi 5 minit.",
+        "simpler": "Terusan menghalang laluan terus. Penumpang berjalan mengikut lencongan. Jambatan baharu memendekkan jalan. Masa menunggu tetap sama."
+      },
+      {
+        "heading": "Menentukan keutamaan",
+        "text": "Laluan khusus B memberi keutamaan kepada bas dan mengurangkan masa di dalam kenderaan menjadi 12 minit. Pengangkutan mampan perlu mempertimbangkan kemudahan perjalanan bagi pelbagai pengguna serta kesan alam sekitar. Jambatan membantu penduduk berhampiran terusan manakala laluan khusus juga membantu penumpang yang naik kemudian.",
+        "simpler": "Laluan B memberi keutamaan kepada bas. Perjalanan bas menjadi 12 minit. Pengangkutan mampan memberi perhatian kepada penduduk dan alam sekitar. Kira semua penumpang."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "laluan",
+        "definition": "Jalan untuk sampai ke sesuatu tempat.",
+        "example": "Laluan melintasi terusan."
+      },
+      {
+        "word": "penumpang",
+        "definition": "Orang yang naik kenderaan.",
+        "example": "Penumpang menunggu bas."
+      },
+      {
+        "word": "keutamaan",
+        "definition": "Hal yang didahulukan.",
+        "example": "Bas mendapat keutamaan."
+      },
+      {
+        "word": "pengangkutan mampan",
+        "definition": "Perjalanan yang memenuhi keperluan dan menjaga alam sekitar dalam jangka panjang.",
+        "example": "Berjalan menyokong pengangkutan mampan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih rancangan pertama dengan membandingkan masa, penerima manfaat dan satu fakta yang boleh mengubah pilihan.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih jambatan kerana perjalanan penduduk seberang terusan berkurang daripada 40 kepada 30 minit. Dengan laluan khas bas, perjalanan mengambil masa 32 minit. Jika ramai penumpang naik kemudian, laluan bas mungkin lebih bermanfaat."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan tiga tahap dan bahagian yang berubah pada setiap rancangan. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jelaskan tiga tahap dan bahagian yang berubah pada setiap rancangan. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah manfaat mengira penumpang?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 40."
+  },
+  "visual": {
+    "alt": "Terusan memisahkan rumah dan perhentian bas. Garisan putus-putus A merentasi terusan.",
+    "caption": "A menambah jambatan pejalan kaki. B memberikan keutamaan kepada bas."
+  },
+  "secondVisual": {
+    "alt": "Palang menunjukkan 15, 5, 20 sekarang, 5, 5, 20 untuk A dan 15, 5, 12 untuk B.",
+    "caption": "Baca dari kiri sebagai berjalan, menunggu dan naik bas dalam minit."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · LTA"
+    },
+    {
+      "label": "Sumber 2 · LTA"
+    }
+  ],
+  "educatorNotes": [
+    "Bandingkan masa seluruh perjalanan."
+  ]
+}

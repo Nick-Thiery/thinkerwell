@@ -1,0 +1,112 @@
+{
+  "title": "Satu gempa, berbagai dampak",
+  "essentialQuestion": "Mengapa guncangan berbeda antarkota?",
+  "learningGoal": "Bandingkan magnitudo, intensitas dan bukti dari bangunan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Mengapa guncangan berbeda antarkota?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "20 kilometer, batuan keras, guncangan sedang."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "20 kilometer, sedimen lunak, guncangan lebih kuat."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "45 kilometer, batuan keras, guncangan lebih lemah."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Ukuran gempa",
+        "text": "Saat batuan bergeser tiba-tiba di sepanjang sesar, gelombang menyebar dan tercatat oleh alat di berbagai kota. Ilmuwan memakai catatan itu untuk memperkirakan magnitudo gempa pada sumbernya. Data tambahan dapat memperbaiki perkiraan tersebut. Intensitas menggambarkan kuatnya guncangan dan dampaknya di tempat tertentu.",
+        "simpler": "Batuan bergeser pada sesar. Gelombang menyebar. Magnitudo menunjukkan ukuran gempa. Intensitas menunjukkan dampak setempat. Nilainya dapat berbeda."
+      },
+      {
+        "heading": "Tanah dan bangunan",
+        "text": "Kota A dan B sama jauhnya dari sumber gempa, tetapi B berdiri di atas sedimen lunak yang ditinggalkan sungai. Tanah ini dapat memperkuat guncangan dibandingkan batuan keras di A. Kota C lebih jauh dan berbatu. Rancangan dan bahan bangunan juga menentukan kerusakan pada jalan yang sama.",
+        "simpler": "A berdiri di atas batuan. B di atas sedimen lunak. B berguncang lebih kuat. C paling jauh. Guncangannya paling kecil. Desain bangunan juga penting."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sesar",
+        "definition": "Retakan tempat batuan bergeser.",
+        "example": "Gelombang berasal dari sesar."
+      },
+      {
+        "word": "magnitudo",
+        "definition": "Ukuran gempa di sumbernya.",
+        "example": "Catatan membantu menghitung magnitudo."
+      },
+      {
+        "word": "intensitas",
+        "definition": "Tingkat guncangan dan dampak setempat.",
+        "example": "Intensitas di B tinggi."
+      },
+      {
+        "word": "sedimen",
+        "definition": "Bahan yang dibawa dan diendapkan.",
+        "example": "Sungai meninggalkan sedimen."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan A dan B. Mengapa jarak saja tidak cukup? Bukti apa lagi diperlukan?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Keduanya berjarak 20 kilometer. Sedimen lunak di B dapat memperkuat guncangan. Untuk menilai kerusakan aku juga perlu membandingkan bahan dan rancangan bangunan."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan mengapa satu gempa memiliki beberapa tingkat intensitas. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan mengapa satu gempa memiliki beberapa tingkat intensitas. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Dua kota mana yang memiliki tanah serupa tetapi jarak berbeda?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 8."
+  },
+  "visual": {
+    "alt": "Gelombang menyebar dari satu titik. A dan B sama jauh. C lebih jauh.",
+    "caption": "Bintang menandai sumber gempa pada penampang sederhana."
+  },
+  "secondVisual": {
+    "alt": "Gelombang terbesar di B, sedang di A dan terkecil di C.",
+    "caption": "Catatan rekaan memakai skala sama untuk membandingkan gerakan tanah."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · USGS"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gunakan kota rekaan saja. Hindari meminta pengalaman pribadi."
+  ],
+  "educatorNotes": [
+    "Pisahkan ukuran gempa dari dampak setempat."
+  ]
+}

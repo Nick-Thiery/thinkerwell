@@ -1,0 +1,112 @@
+{
+  "title": "Menambah baik perkhidmatan bersama penduduk",
+  "essentialQuestion": "Perkhidmatan manakah yang patut ditambah baik dahulu?",
+  "learningGoal": "Gunakan peta kejiranan dan laporan penduduk untuk membandingkan dua pilihan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Perkhidmatan manakah yang patut ditambah baik dahulu?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Kejiranan",
+            "details": [
+              "Tinjauan meliputi 40 rumah."
+            ]
+          },
+          {
+            "caption": "Air",
+            "details": [
+              "Penghuni 24 rumah berkongsi paip air."
+            ]
+          },
+          {
+            "caption": "Perjalanan",
+            "details": [
+              "Penghuni 16 rumah melaporkan laluan terputus semasa hujan lebat."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Bekalan air di rumah",
+        "text": "Paip utama mungkin melalui deretan rumah tetapi penduduk masih perlu berjalan ke paip air yang dikongsi. Peta bandar menunjukkan kedudukan rangkaian paip. Kita juga perlu tahu rumah yang mempunyai sambungan yang berfungsi dan waktu air mengalir. Di penempatan tidak formal, penduduk mungkin sukar mendapatkan perkhidmatan awam atau mendapat pengiktirafan untuk terus tinggal di rumah mereka. Jaminan hak menduduki rumah melindungi penduduk daripada pengusiran tanpa perlindungan yang sewajarnya. Keluarga yang kurang pasti sama ada mereka boleh terus tinggal di situ mungkin keberatan membayar kos sambungan baharu. Pilihan tempat tinggal juga terhad jika rumah mampu milik jauh dari tempat kerja.",
+        "simpler": "Paip utama dekat rumah belum tentu mempunyai sambungan ke rumah itu. Penduduk penempatan tidak formal mungkin sukar mendapat perkhidmatan. Jaminan hak menduduki rumah membantu melindungi keluarga daripada pengusiran sewenang-wenangnya. Kos rumah dekat tempat kerja juga mungkin terlalu tinggi."
+      },
+      {
+        "heading": "Laluan ketika hujan",
+        "text": "Di Thailand, program Baan Mankong menyokong usaha penduduk merancang penambahbaikan perumahan dan kemudahan asas. Sekarang bayangkan satu kawasan rekaan yang mempunyai 40 rumah. Penghuni 24 rumah berkongsi paip air. Penghuni 16 rumah melaporkan laluan ke perhentian bas terputus semasa hujan lebat. Sambungan air baharu boleh memendekkan perjalanan harian. Sistem saliran yang baik pula boleh memastikan laluan terus dibuka. Sesetengah rumah mungkin menghadapi kedua-dua masalah. Sebelum memilih projek, tanya penduduk tentang kekerapan masalah dan kos setiap penyelesaian.",
+        "simpler": "Dalam contoh rekaan, penghuni 24 daripada 40 rumah berkongsi paip air. Penghuni 16 rumah sukar sampai ke perhentian bas apabila hujan lebat. Saliran yang baik boleh mengalirkan air dari laluan itu. Sesetengah rumah mungkin mengalami kedua-dua masalah. Tanya penduduk tentang kesannya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sambungan",
+        "definition": "Penghubung antara rumah dengan rangkaian perkhidmatan.",
+        "example": "Paip melalui rumah itu tetapi tiada sambungan ke rumah."
+      },
+      {
+        "word": "penempatan tidak formal",
+        "definition": "Kawasan kediaman yang mungkin kekurangan jaminan tempat tinggal atau perkhidmatan asas.",
+        "example": "Penduduk penempatan tidak formal mencadangkan paip baharu."
+      },
+      {
+        "word": "jaminan hak menduduki rumah",
+        "definition": "Perlindungan daripada kehilangan rumah tanpa langkah perlindungan sewajarnya.",
+        "example": "Jaminan hak menduduki rumah membantu keluarga merancang pembaikan."
+      },
+      {
+        "word": "saliran",
+        "definition": "Sistem untuk mengalirkan air yang berlebihan.",
+        "example": "Saliran yang baik membantu memastikan laluan tidak ditenggelami air."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Projek manakah yang akan kamu kaji dahulu? Gunakan kedua-dua angka, jelaskan satu manfaat dan nyatakan perkara yang boleh diterangkan oleh penduduk.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya akan mengkaji saliran dahulu supaya penghuni 16 rumah dapat sampai ke perhentian bas. Penghuni 24 rumah berkongsi paip tetapi saya belum tahu berapa lama mereka perlu berjalan. Saya akan bertanya berapa kerap laluan ditenggelami air dan sama ada terdapat jalan lain. Gangguan yang kerap boleh menjejaskan perjalanan ke sekolah atau tempat kerja."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah peta paip belum membuktikan air sampai ke setiap rumah? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah peta paip belum membuktikan air sampai ke setiap rumah? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang boleh ditambah oleh penduduk pada peta perkhidmatan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 39."
+  },
+  "visual": {
+    "alt": "Sepuluh blok dengan empat rumah setiap satu terletak di tepi paip utama. Enam blok berkongsi paip air.",
+    "caption": "Dalam contoh ini, penghuni 24 rumah berkongsi paip. Kedudukan paip utama belum membuktikan rumah mendapat bekalan air."
+  },
+  "secondVisual": {
+    "alt": "Laluan ke perhentian bas dari empat blok ditenggelami air. Dua blok itu juga berkongsi paip air.",
+    "caption": "Penghuni 16 rumah sukar sampai ke perhentian bas ketika hujan lebat. Blok berwarna menunjukkan satu kemungkinan pertindihan antara kumpulan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UN-Habitat"
+    },
+    {
+      "label": "Sumber 2 · ODI"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gunakan kawasan rekaan. Jangan minta murid menerangkan keadaan rumah, bil atau dokumen peribadi."
+  ],
+  "educatorNotes": [
+    "Terima kedua-dua pilihan jika disokong alasan. Kedua-dua kumpulan boleh bertindih. Jangan simpulkan kedudukan undang-undang seseorang daripada rupa bangunan."
+  ]
+}

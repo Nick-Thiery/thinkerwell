@@ -1,0 +1,144 @@
+{
+  "id": "wg-field-32",
+  "oldId": null,
+  "number": 32,
+  "section": "migration-and-borders",
+  "title": "Mapping displacement with care",
+  "essentialQuestion": "What can a map tell us about people forced to leave home?",
+  "learningGoal": "Distinguish two patterns of forced movement and explain how to protect privacy.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "What can a map tell us about people forced to leave home?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Route A",
+            "details": [
+              "The longer route stays within one country."
+            ]
+          },
+          {
+            "caption": "Route B",
+            "details": [
+              "The shorter route crosses an international border."
+            ]
+          },
+          {
+            "caption": "School map",
+            "details": [
+              "Requests are grouped by district without showing homes."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Two journeys on a map",
+        "text": "Imagine a map of two invented countries. A conflict has forced people to leave their homes. This is an example of displacement. On route A, people travel a long way and stay inside their own country. People forced from home who remain within their country are internally displaced. On route B, people travel a shorter distance but cross an international border. A refugee is someone who has fled their country and needs protection because of threats such as persecution or conflict. Persecution means serious harm linked to something such as a person's religion or political views. A line crossing a border by itself cannot tell us why a person moved or what protection they need.",
+        "simpler": "These maps show two invented countries. Fighting forces people to leave home. This is one kind of displacement. On route A they stay in their country. People forced to move inside their country are internally displaced. Route B crosses a border. A refugee has fled their country and needs protection from danger. Fighting can cause this danger. A line alone cannot explain a move. Long and short trips may both cross borders. Look at where the line goes."
+      },
+      {
+        "heading": "Choosing what to share",
+        "text": "A team wants to show which areas need more space in schools. One proposed map marks individual homes and traces the route each child takes to reach the nearest school. Another groups requests for places by district. The second map can help planners compare demand while protecting privacy. In a small community even a detailed location without a name could identify a family. Teams can combine small areas or leave sensitive information out. They can invite people to help decide how their communities appear on a map. People who have moved also bring skills and ideas to their new neighbourhoods. A map of requests shows only one part of their lives.",
+        "simpler": "A team wants to plan school places. It can count requests by district. It can leave out names and homes. This helps protect privacy. A dot on a map may show where someone lives. This can put people at risk. The team can ask people what they want to share. People who move bring skills and ideas. One map cannot tell their whole story."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "displacement",
+        "definition": "Being forced to leave home.",
+        "example": "Conflict can cause displacement."
+      },
+      {
+        "word": "internally displaced",
+        "definition": "Forced from home while staying in the same country.",
+        "example": "The internally displaced group stayed within the border."
+      },
+      {
+        "word": "refugee",
+        "definition": "Someone who fled their country and needs international protection from serious threats.",
+        "example": "A refugee may seek protection from conflict."
+      },
+      {
+        "word": "privacy",
+        "definition": "Control over who can see or share personal information.",
+        "example": "Grouping the figures helps protect privacy."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Using only the invented maps, explain why distance alone cannot distinguish the two routes. Give one way to share school needs while protecting privacy.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The longer route stays inside one country, while the shorter one crosses a border. Distance alone misses that difference. I would show the total requests for each large district and leave out the locations of individual homes. That would let the team see where places are needed without showing a family's address. I would check that no small group can be identified."
+  },
+  "speak": {
+    "partnerTask": "Use the invented map to describe one thing an arrow shows and one thing it leaves out. You may skip this discussion. Take turns explaining the evidence.",
+    "independentTask": "Use the invented map to describe one thing an arrow shows and one thing it leaves out. You may skip this discussion. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What information could a school map safely leave out?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 32."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Both routes start left of a dashed international border. The longer route A stays on the left. The shorter route B crosses the line.",
+    "src": "visuals/WG-41-A.svg",
+    "credit": null,
+    "alt": "Both routes start left of a dashed international border. The longer route A stays on the left. The shorter route B crosses the line.",
+    "caption": "These countries and routes are invented. The distance travelled and the crossing of a border answer different questions."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Three fictional districts show 40, 70 and 50 requests for school places. No homes are marked.",
+    "src": "visuals/WG-41-B.svg",
+    "credit": null,
+    "alt": "Three fictional districts show 40, 70 and 50 requests for school places. No homes are marked.",
+    "caption": "Grouping requests by area helps planners compare needs while keeping individual locations private."
+  },
+  "sources": [
+    {
+      "label": "UNHCR · Refugees",
+      "url": "https://www.unhcr.org/asia/about-unhcr/who-we-protect/refugees"
+    },
+    {
+      "label": "UNHCR · Internally displaced people",
+      "url": "https://www.unhcr.org/ie/about-unhcr/who-we-protect/internally-displaced-people"
+    },
+    {
+      "label": "UNHCR · Ethical communications",
+      "url": "https://www.unhcr.org/sites/default/files/2024-12/unhcr-ethical-communications-guidelines-executive-summary.pdf"
+    }
+  ],
+  "sensitiveNotes": [
+    "Forced displacement and conflict. Never ask for personal journeys, status, names or addresses. Allow learners to pass."
+  ],
+  "educatorNotes": [
+    "Keep discussion on the invented maps. Make no inference about status from a route. Offer a neutral alternative using travel to school."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

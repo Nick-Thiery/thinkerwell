@@ -1,0 +1,276 @@
+{
+  "section": "rivers-and-coasts",
+  "title": "Section check: Rivers, coasts and landforms",
+  "intro": "10 questions about Lessons 11–15. Take your time. You can look back at the lessons and try again as often as you like.",
+  "questions": [
+    {
+      "lesson": 11,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "A root splits a rock. Its two parts stay in place. Which process is clearest?",
+      "options": [
+        {
+          "text": "Physical weathering",
+          "correct": true,
+          "feedback": "Yes. The root breaks the rock without changing its material or carrying it away."
+        },
+        {
+          "text": "Chemical weathering",
+          "correct": false,
+          "feedback": "Not quite. The root breaks the rock without changing its material or carrying it away. Look back at Lesson 11."
+        },
+        {
+          "text": "Erosion by water",
+          "correct": false,
+          "feedback": "Not quite. The root breaks the rock without changing its material or carrying it away. Look back at Lesson 11."
+        }
+      ],
+      "id": "rivers-and-coasts-01"
+    },
+    {
+      "lesson": 11,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A student suspects that weak acid changes limestone. Which test best isolates the effect of acidity?",
+      "options": [
+        {
+          "text": "Compare limestone in weak acid with granite in water.",
+          "correct": false,
+          "feedback": "Not quite. Changing only the liquid makes it easier to link a difference in the rocks to acidity. Look back at Lesson 11."
+        },
+        {
+          "text": "Compare similar limestone pieces in equal amounts of weak acid and plain water.",
+          "correct": true,
+          "feedback": "Yes. Changing only the liquid makes it easier to link a difference in the rocks to acidity."
+        },
+        {
+          "text": "Compare two limestone pieces in the same amount of weak acid.",
+          "correct": false,
+          "feedback": "Not quite. Changing only the liquid makes it easier to link a difference in the rocks to acidity. Look back at Lesson 11."
+        }
+      ],
+      "id": "rivers-and-coasts-02"
+    },
+    {
+      "lesson": 12,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Outer bank — Water is often faster and deeper.",
+          "Inner bank — Sand collects in shallower water.",
+          "Survey — The water edge on the inner bank moved from 10 to 13 metres from a post."
+        ]
+      },
+      "question": "Where is a point bar most likely to grow?",
+      "options": [
+        {
+          "text": "In faster water cutting the outer bank",
+          "correct": false,
+          "feedback": "Not quite. Sand and gravel can settle where flow slows along the inside of the bend. Look back at Lesson 12."
+        },
+        {
+          "text": "In the deepest part of the outer bend",
+          "correct": false,
+          "feedback": "Not quite. Sand and gravel can settle where flow slows along the inside of the bend. Look back at Lesson 12."
+        },
+        {
+          "text": "In slower water along the inner bank",
+          "correct": true,
+          "feedback": "Yes. Sand and gravel can settle where flow slows along the inside of the bend."
+        }
+      ],
+      "id": "rivers-and-coasts-03"
+    },
+    {
+      "lesson": 12,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "A second photo shows a wider sand bar during a dry month. What would best test whether more sand has accumulated?",
+      "options": [
+        {
+          "text": "Photos from the same position at matching water levels",
+          "correct": true,
+          "feedback": "Yes. Matching water levels helps separate new sediment from old sand uncovered by lower water."
+        },
+        {
+          "text": "Another photo from farther away on the same dry day",
+          "correct": false,
+          "feedback": "Not quite. Matching water levels helps separate new sediment from old sand uncovered by lower water. Look back at Lesson 12."
+        },
+        {
+          "text": "A count of bends farther downstream",
+          "correct": false,
+          "feedback": "Not quite. Matching water levels helps separate new sediment from old sand uncovered by lower water. Look back at Lesson 12."
+        }
+      ],
+      "id": "rivers-and-coasts-04"
+    },
+    {
+      "id": "rivers-and-coasts-05",
+      "lesson": 13,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What is a tributary?",
+      "options": [
+        {
+          "text": "Flat land beside a river that can flood",
+          "correct": false,
+          "feedback": "Not quite. That is a floodplain. A tributary is a smaller river that joins a bigger one. Look back at Lesson 13."
+        },
+        {
+          "text": "A smaller river that joins a larger one",
+          "correct": true,
+          "feedback": "Yes. Small rivers bring water to the main river."
+        },
+        {
+          "text": "Land built where a river meets the sea",
+          "correct": false,
+          "feedback": "Not quite. That is a delta. A tributary is a smaller river that joins a bigger one. Look back at Lesson 13."
+        }
+      ]
+    },
+    {
+      "id": "rivers-and-coasts-06",
+      "lesson": 13,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Why can a change far upstream affect a town downstream?",
+      "options": [
+        {
+          "text": "Because rivers flow uphill in the dry season",
+          "correct": false,
+          "feedback": "Not quite. Rivers flow downhill. The Tonle Sap River is a special case that changes with the seasons. Look back at Lesson 13."
+        },
+        {
+          "text": "Because borders stop water from moving",
+          "correct": false,
+          "feedback": "Not quite. Borders do not stop rivers. Water and sediment cross them. Look back at Lesson 13."
+        },
+        {
+          "text": "Because water and sediment flow down the river",
+          "correct": true,
+          "feedback": "Yes. What happens upstream travels down the river, even across borders."
+        }
+      ]
+    },
+    {
+      "lesson": 14,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Site A — A road lies beside a narrow beach with strong waves.",
+          "Site B — A wide muddy shore lies inside a sheltered bay.",
+          "Survey — Monthly readings use the same post and tide level."
+        ]
+      },
+      "question": "Why measure beach width at a similar tide level each month?",
+      "options": [
+        {
+          "text": "To keep the strength of waves the same",
+          "correct": false,
+          "feedback": "Not quite. At high tide the water covers more beach. Matching levels makes the widths easier to compare. Look back at Lesson 14."
+        },
+        {
+          "text": "To reduce the effect of changing water height",
+          "correct": true,
+          "feedback": "Yes. At high tide the water covers more beach. Matching levels makes the widths easier to compare."
+        },
+        {
+          "text": "To control how much sand moves between visits",
+          "correct": false,
+          "feedback": "Not quite. At high tide the water covers more beach. Matching levels makes the widths easier to compare. Look back at Lesson 14."
+        }
+      ],
+      "id": "rivers-and-coasts-07"
+    },
+    {
+      "lesson": 14,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "A bay has gentle waves and mud where native plants already grow. Which finding most supports testing a living shoreline?",
+      "options": [
+        {
+          "text": "The road has recently been widened.",
+          "correct": false,
+          "feedback": "Not quite. Trapped sediment is direct evidence that roots can help retain material at that site. Look back at Lesson 14."
+        },
+        {
+          "text": "The tide reaches the bay twice each day.",
+          "correct": false,
+          "feedback": "Not quite. Trapped sediment is direct evidence that roots can help retain material at that site. Look back at Lesson 14."
+        },
+        {
+          "text": "Roots trap sediment near the existing plants.",
+          "correct": true,
+          "feedback": "Yes. Trapped sediment is direct evidence that roots can help retain material at that site."
+        }
+      ],
+      "id": "rivers-and-coasts-08"
+    },
+    {
+      "lesson": 15,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Plot A — Between 10 and 15 metres above sea level.",
+          "Plot B — Between 20 and 25 metres above sea level.",
+          "Flood model — The water reaches only one plot in this example."
+        ]
+      },
+      "question": "A field lies between the 15 and 20 metre contours. Which height fits the field?",
+      "options": [
+        {
+          "text": "18 metres",
+          "correct": true,
+          "feedback": "Yes. The field lies above the lower line and below the upper line."
+        },
+        {
+          "text": "13 metres",
+          "correct": false,
+          "feedback": "Not quite. The field lies above the lower line and below the upper line. Look back at Lesson 15."
+        },
+        {
+          "text": "22 metres",
+          "correct": false,
+          "feedback": "Not quite. The field lies above the lower line and below the upper line. Look back at Lesson 15."
+        }
+      ],
+      "id": "rivers-and-coasts-09"
+    },
+    {
+      "lesson": 15,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Two paths of equal length climb a hill. One crosses four contour intervals and the other crosses two. Both rise all the way. Which has the greater average slope?",
+      "options": [
+        {
+          "text": "The path crossing two intervals",
+          "correct": false,
+          "feedback": "Not quite. On the same map, crossing more intervals uphill means a greater rise over the same distance. Look back at Lesson 15."
+        },
+        {
+          "text": "Both have the same average slope",
+          "correct": false,
+          "feedback": "Not quite. On the same map, crossing more intervals uphill means a greater rise over the same distance. Look back at Lesson 15."
+        },
+        {
+          "text": "The path crossing four intervals",
+          "correct": true,
+          "feedback": "Yes. On the same map, crossing more intervals uphill means a greater rise over the same distance."
+        }
+      ],
+      "id": "rivers-and-coasts-10"
+    }
+  ],
+  "results": {
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
+    "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
+    "low": "Thank you for trying. Look back at Lessons 11–15, then try again whenever you like."
+  }
+}

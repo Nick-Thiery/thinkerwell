@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-52",
+  "oldId": null,
+  "number": 52,
+  "section": "resources-global-connections",
+  "title": "The journey behind a cotton shirt",
+  "essentialQuestion": "How much of a shirt's journey can a trade record reveal?",
+  "learningGoal": "Trace inputs across borders and distinguish a national trade record from evidence about one product.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": false,
+    "label": null,
+    "question": "How much of a shirt's journey can a trade record reveal?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Trade record",
+            "details": [
+              "Viet Nam imported woven cotton fabric from China in 2023."
+            ]
+          },
+          {
+            "caption": "Fictional delivery",
+            "details": [
+              "A factory receives fabric batch 27."
+            ]
+          },
+          {
+            "caption": "Fictional cutting record",
+            "details": [
+              "Workers use batch 27 for shirt order 84."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Looking beyond a clothing label",
+        "text": "A label may tell you where workers sewed a shirt. To trace the fabric you need more clues. Cotton growers harvest fibres. A spinning mill twists those fibres into yarn. A weaving mill turns yarn into cloth, which another business may dye. At a garment factory, workers cut the cloth and sew the pieces together. This supply chain can cross several national borders. Companies may buy from a particular mill because it can deliver the right fabric in large batches on time. A cut in electricity at one mill could delay a shipment of shirts even if every sewing machine at the garment factory works. A buyer might need to check the delivery date before promising a shop when its order will arrive.",
+        "simpler": "A shirt label can say where workers sewed it. Where did the cloth come from? Farmers grow cotton. A mill turns cotton into yarn. Another mill weaves the yarn into cloth. Workers cut the cloth and sew the shirt. These steps make a supply chain. The steps can take place in different countries. A delay at one mill could leave a factory waiting for cloth. That could make the order late."
+      },
+      {
+        "heading": "Tracing a particular batch",
+        "text": "In 2023, Viet Nam recorded imports of a type of woven cotton fabric from China. The World Bank's trade database reports a quantity of more than 19 million kilograms for that category and route. This record supports a link between two countries. It cannot tell us whether a particular shirt contains any of that cloth. For a closer look, imagine a factory that keeps a delivery note for fabric batch 27. A cutting record lists batch 27 beside order 84. If a shop receives shirts marked with order 84, we can begin to connect the delivery to those shirts. Tracing the cotton farm would require evidence from earlier stages.",
+        "simpler": "In 2023 Viet Nam recorded imports of cotton cloth from China. One kind alone weighed over 19 million kilograms. That tells us about trade between countries. It cannot trace one shirt. Imagine a factory receives fabric batch 27. Workers record that they use it for order 84. The shop receives shirts from order 84. These matching records help us follow the cloth. We still need a record to find the cotton farm."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "yarn",
+        "definition": "A long thread made from fibres.",
+        "example": "A mill weaves yarn into cloth."
+      },
+      {
+        "word": "supply chain",
+        "definition": "Connected steps that bring materials and products to users.",
+        "example": "A delay can travel along the supply chain."
+      },
+      {
+        "word": "imports",
+        "definition": "Goods or services bought from another country.",
+        "example": "The imports include cotton fabric."
+      },
+      {
+        "word": "batch",
+        "definition": "A group of goods made or handled together.",
+        "example": "A delivery note identifies the batch."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Explain what the national record establishes and how two factory records help trace order 84.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "The national record shows that cotton fabric moved from China to Viet Nam. It cannot identify a shop's shirts. The delivery note identifies batch 27, and the cutting record links that batch to order 84. We still need evidence of where batch 27 came from. A supplier invoice with the same batch number could help us check the origin of the cloth."
+  },
+  "speak": {
+    "partnerTask": "Follow the shirt backwards from a shop to a farm and name one record that might help at each step. Take turns explaining the evidence.",
+    "independentTask": "Follow the shirt backwards from a shop to a farm and name one record that might help at each step. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Which part of a shirt's journey would a label alone leave uncertain?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 52."
+  },
+  "visual": {
+    "type": "diagram",
+    "description": "Cotton leads to a spool, woven cloth and a shirt in a sequence of four stages.",
+    "src": "visuals/WG-56-A.svg",
+    "credit": null,
+    "alt": "Cotton leads to a spool, woven cloth and a shirt in a sequence of four stages.",
+    "caption": "Different businesses can carry out growing, spinning, weaving and sewing in separate places."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "A delivery marked 27 links to a cutting record marked 27 and 84. A shirt tag carries 84.",
+    "src": "visuals/WG-56-B.svg",
+    "credit": null,
+    "alt": "A delivery marked 27 links to a cutting record marked 27 and 84. A shirt tag carries 84.",
+    "caption": "Shared numbers connect the fictional records. The cotton farm remains unknown."
+  },
+  "sources": [
+    {
+      "label": "World Bank WITS · Viet Nam cotton fabric imports, 2023, code 5208",
+      "url": "https://wits.worldbank.org/trade/comtrade/en/country/VNM/year/2023/tradeflow/Imports/partner/ALL/product/5208"
+    },
+    {
+      "label": "World Bank · Global value chains",
+      "url": "https://www.worldbank.org/en/publication/wdr2020"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "The 2023 figure is for trade category 5208, not all cotton fabrics. Never infer a specific supplier from the country totals."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

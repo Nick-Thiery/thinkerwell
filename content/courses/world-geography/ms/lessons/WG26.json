@@ -1,0 +1,109 @@
+{
+  "title": "Mengikut liku sungai",
+  "essentialQuestion": "Bagaimanakah alur sungai boleh beralih ke sisi?",
+  "learningGoal": "Gunakan keratan rentas dan dua ukuran untuk menjelaskan perubahan tebing.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimanakah alur sungai boleh beralih ke sisi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Tebing luar",
+            "details": [
+              "Air biasanya lebih dalam dan arus lebih deras."
+            ]
+          },
+          {
+            "caption": "Tebing dalam",
+            "details": [
+              "Pasir berkumpul di kawasan air cetek."
+            ]
+          },
+          {
+            "caption": "Ukuran",
+            "details": [
+              "Jarak dari pancang ke gigi air berubah daripada 10 kepada 13 meter."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tebing luar",
+        "text": "Liku sungai ialah bahagian sungai yang berkelok. Di tebing luar, air selalunya lebih dalam dan mengalir lebih deras. Arus mengikis kaki tebing sehingga tanah di atasnya boleh runtuh ke dalam alur sungai. Hakisan ini menyebabkan tebing luar berundur. Lumpur halus dibawa arus manakala butiran yang lebih besar boleh bergolek di dasar sungai.",
+        "simpler": "Liku sungai ialah kelokan sungai. Air di tebing luar biasanya dalam. Arus deras mengikis tebing. Ini hakisan. Tanah boleh runtuh."
+      },
+      {
+        "heading": "Tebing dalam",
+        "text": "Di sebelah dalam liku, arus selalunya lebih perlahan. Pemendapan pasir dan batu kelikir di situ membentuk beting pasir. Alur sungai boleh beralih ke arah tebing luar. Dalam contoh ini, jarak dari pancang tetap ke gigi air bertambah daripada 10 kepada 13 meter. Air yang surut juga boleh mendedahkan lebih banyak pasir. Oleh itu, kita perlu mencatat aras air semasa membuat setiap ukuran.",
+        "simpler": "Arus di tebing dalam lebih perlahan. Pemendapan pasir berlaku. Beting pasir terbentuk. Jarak bertambah tiga meter. Air mungkin surut. Semak aras air juga."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "liku sungai",
+        "definition": "Bahagian alur sungai yang berkelok.",
+        "example": "Air mengalir melalui liku sungai."
+      },
+      {
+        "word": "hakisan",
+        "definition": "Proses mengikis dan memindahkan bahan.",
+        "example": "Hakisan menyebabkan tebing berundur."
+      },
+      {
+        "word": "pemendapan",
+        "definition": "Proses bahan yang dibawa air mendap di sesuatu tempat.",
+        "example": "Arus perlahan membantu pemendapan."
+      },
+      {
+        "word": "beting pasir",
+        "definition": "Timbunan pasir atau batu kelikir di sungai.",
+        "example": "Beting pasir terbentuk di tebing dalam."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Terangkan cara liku sungai beralih. Mengapakah aras air perlu dicatat?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Tebing luar terhakis dan pasir mendap di tebing dalam. Alur beralih ke arah tebing luar. Jarak bertambah tiga meter tetapi air surut juga mendedahkan pasir. Bandingkan ukuran pada aras air yang sama."
+  },
+  "speak": {
+    "partnerTask": "Ikuti perjalanan sebutir pasir dari tebing di hulu hingga ke beting pasir. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Ikuti perjalanan sebutir pasir dari tebing di hulu hingga ke beting pasir. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapakah sekeping gambar sahaja kurang memadai untuk membuktikan perubahan alur?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 12."
+  },
+  "visual": {
+    "alt": "Pasir di A berada di tebing dalam. Tebing curam di B berada di sebelah luar.",
+    "caption": "Anak panah mengikut arus di liku sungai. A menunjukkan beting pasir."
+  },
+  "secondVisual": {
+    "alt": "Keratan rentas menunjukkan air cetek di A dan air dalam di B.",
+    "caption": "Tebing dalam landai dan tebing luar curam."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Park Service"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Gunakan titik rujukan tetap yang sama bagi kedua-dua ukuran."
+  ]
+}

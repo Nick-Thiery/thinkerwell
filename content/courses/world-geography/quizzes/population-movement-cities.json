@@ -1,11 +1,11 @@
 {
   "section": "population-movement-cities",
-  "title": "Section check: Population, movement and cities",
-  "intro": "10 questions about Lessons 9–13. Take your time. You can look back at the lessons and try again as often as you like.",
+  "title": "Section check: Population and demographic change",
+  "intro": "10 questions about Lessons 26–30. Take your time. You can look back at the lessons and try again as often as you like.",
   "questions": [
     {
-      "id": "population-movement-cities-01",
-      "lesson": 9,
+      "id": "population-movement-cities-v2-01",
+      "lesson": 26,
       "skill": "vocabulary",
       "stimulus": null,
       "question": "What does population density compare?",
@@ -18,247 +18,267 @@
         {
           "text": "People in a home with its rooms",
           "correct": false,
-          "feedback": "Not quite. That is crowding inside a home. Density compares people with land area. Look back at Lesson 9."
+          "feedback": "Not quite. That is crowding inside a home. Density compares people with land area. Look back at Lesson 26."
         },
         {
           "text": "Old maps with new maps",
           "correct": false,
-          "feedback": "Not quite. Density is not about maps. It compares people with the size of an area. Look back at Lesson 9."
+          "feedback": "Not quite. Density is not about maps. It compares people with the size of an area. Look back at Lesson 26."
         }
       ]
     },
     {
-      "id": "population-movement-cities-02",
-      "lesson": 9,
+      "lesson": 26,
       "skill": "evidence",
       "stimulus": null,
-      "question": "In 2020, Java held 56.10% of Indonesia's people on about 7% of its land. What does this show?",
+      "question": "In 2020 Java had about 56% of Indonesia’s population on 7% of its land. About how many times the national average was Java’s population density?",
       "options": [
         {
-          "text": "Every part of Java looks the same",
+          "text": "4 times",
           "correct": false,
-          "feedback": "Not quite. The figures show a concentration. They do not show that all of Java is alike. Look back at Lesson 9."
+          "feedback": "Not quite. Divide the share of people by the share of land. 56 divided by 7 gives 8. Look back at Lesson 26."
         },
         {
-          "text": "Many people live on one island",
+          "text": "8 times",
           "correct": true,
-          "feedback": "Yes. A large share of people live on a small share of the land."
+          "feedback": "Yes. Divide the share of people by the share of land. 56 divided by 7 gives 8."
         },
         {
-          "text": "Java's population will never change",
+          "text": "0.125 times",
           "correct": false,
-          "feedback": "Not quite. The figures describe 2020. They are not an unchanging fact. Look back at Lesson 9."
+          "feedback": "Not quite. Divide the share of people by the share of land. 56 divided by 7 gives 8. Look back at Lesson 26."
         }
-      ]
+      ],
+      "id": "population-movement-cities-v2-02"
     },
     {
-      "id": "population-movement-cities-03",
-      "lesson": 10,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What is internal migration?",
-      "options": [
-        {
-          "text": "Moving across a border to live in a new country",
-          "correct": false,
-          "feedback": "Not quite. That is moving to a new country. Internal migration stays in one country. Look back at Lesson 10."
-        },
-        {
-          "text": "A short trip to a market and back home",
-          "correct": false,
-          "feedback": "Not quite. A trip home the same day does not change where you usually live. Look back at Lesson 10."
-        },
-        {
-          "text": "Moving to live somewhere else in the same country",
-          "correct": true,
-          "feedback": "Yes. A move from Bandung to Jakarta is internal migration."
-        }
-      ]
-    },
-    {
-      "id": "population-movement-cities-04",
-      "lesson": 10,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "What does the lesson say about why people move?",
-      "options": [
-        {
-          "text": "Many influences can work together",
-          "correct": true,
-          "feedback": "Yes. Work, family, housing, safety and hopes can all play a part."
-        },
-        {
-          "text": "Everyone moves for the same reason",
-          "correct": false,
-          "feedback": "Not quite. People move for many reasons, and their stories are different. Look back at Lesson 10."
-        },
-        {
-          "text": "People only leave bad places for good ones",
-          "correct": false,
-          "feedback": "Not quite. The lesson says this simple story misses a lot. Look back at Lesson 10."
-        }
-      ]
-    },
-    {
-      "id": "population-movement-cities-05",
-      "lesson": 11,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What is infrastructure?",
-      "options": [
-        {
-          "text": "The people who live in a city",
-          "correct": false,
-          "feedback": "Not quite. Infrastructure means systems, not people. Look back at Lesson 11."
-        },
-        {
-          "text": "Roads, pipes and power lines",
-          "correct": true,
-          "feedback": "Yes. Nairobi's project extended water pipes and sewers, which are infrastructure."
-        },
-        {
-          "text": "The official edge of a city",
-          "correct": false,
-          "feedback": "Not quite. That is a boundary. Infrastructure means basic systems a place needs. Look back at Lesson 11."
-        }
-      ]
-    },
-    {
-      "id": "population-movement-cities-06",
-      "lesson": 11,
+      "lesson": 27,
       "skill": "evidence",
-      "stimulus": null,
-      "question": "NASA images of Jakarta from 1990 and 2019 show built-up land spreading. What can they not show?",
-      "options": [
-        {
-          "text": "Where buildings spread",
-          "correct": false,
-          "feedback": "Not quite. The images do show where built-up land spread. Look back at Lesson 11."
-        },
-        {
-          "text": "Changes along the coast",
-          "correct": false,
-          "feedback": "Not quite. The images show changes along parts of the coast. Look back at Lesson 11."
-        },
-        {
-          "text": "How many people live there",
-          "correct": true,
-          "feedback": "Yes. The images record land cover. They do not count residents."
-        }
-      ]
-    },
-    {
-      "id": "population-movement-cities-07",
-      "lesson": 12,
-      "skill": "apply",
       "stimulus": {
         "type": "items",
-        "title": "A made-up small town",
+        "title": "Evidence to compare",
         "items": [
-          "People from villages sell food at the market.",
-          "Traders pay the farmers.",
-          "People in the town go to the big city to see a doctor."
+          "District A — 600 residents on 3 square kilometres.",
+          "District B — 800 residents on 8 square kilometres.",
+          "Map key — The darker band starts at 150 residents per square kilometre."
         ]
       },
-      "question": "What does this example show?",
+      "question": "Why is A darker even though fewer people live there?",
       "options": [
         {
-          "text": "Flows go in several directions",
+          "text": "It has more square kilometres of land.",
+          "correct": false,
+          "feedback": "Not quite. A has 200 people per square kilometre and B has 100. Look back at Lesson 27."
+        },
+        {
+          "text": "It has more residents in total.",
+          "correct": false,
+          "feedback": "Not quite. A has 200 people per square kilometre and B has 100. Look back at Lesson 27."
+        },
+        {
+          "text": "It has more people per square kilometre.",
           "correct": true,
-          "feedback": "Yes. Goods, money and people move between rural and urban places."
-        },
-        {
-          "text": "Towns depend only on farming",
-          "correct": false,
-          "feedback": "Not quite. Towns have markets, services and links to cities too. Look back at Lesson 12."
-        },
-        {
-          "text": "Food comes only from distant farms",
-          "correct": false,
-          "feedback": "Not quite. In this example, food comes from nearby villages. Look back at Lesson 12."
+          "feedback": "Yes. A has 200 people per square kilometre and B has 100."
         }
-      ]
+      ],
+      "id": "population-movement-cities-v2-03"
     },
     {
-      "id": "population-movement-cities-08",
-      "lesson": 12,
-      "skill": "vocabulary",
-      "stimulus": null,
-      "question": "What is a peri-urban area?",
-      "options": [
-        {
-          "text": "The busy centre of a city",
-          "correct": false,
-          "feedback": "Not quite. A peri-urban area is at the edge, where city and countryside meet. Look back at Lesson 12."
-        },
-        {
-          "text": "A village far from any city",
-          "correct": false,
-          "feedback": "Not quite. A peri-urban area is close to a city, where the two meet. Look back at Lesson 12."
-        },
-        {
-          "text": "A place where city and countryside meet",
-          "correct": true,
-          "feedback": "Yes. Farms, homes, workshops and roads can sit close together there."
-        }
-      ]
-    },
-    {
-      "id": "population-movement-cities-09",
-      "lesson": 13,
+      "lesson": 27,
       "skill": "apply",
-      "stimulus": {
-        "type": "text",
-        "title": "A made-up clinic",
-        "body": "A clinic is only 500 metres from Lina's home. To reach it she must cross a busy road with no crossing and climb steep stairs. Her grandmother uses a walking stick."
-      },
-      "question": "What does this example show about accessibility?",
+      "stimulus": null,
+      "question": "A district has 900 residents on 6 square kilometres. The dark band starts at 150 people per square kilometre. Which shade should it have?",
       "options": [
         {
-          "text": "The clinic is easy to reach because it is close",
-          "correct": false,
-          "feedback": "Not quite. Being near does not always make a place easy to reach. Look back at Lesson 13."
-        },
-        {
-          "text": "Barriers can make a near place hard to reach",
+          "text": "Dark, because its density is 150",
           "correct": true,
-          "feedback": "Yes. The road and stairs make the trip hard, even though it is short."
+          "feedback": "Yes. Divide 900 by 6 to get 150. A band starting at 150 includes that value."
         },
         {
-          "text": "Distance is the only thing that matters",
+          "text": "Light, because its density is 15",
           "correct": false,
-          "feedback": "Not quite. Cost, safety, stairs and crossings matter as well as distance. Look back at Lesson 13."
+          "feedback": "Not quite. Divide 900 by 6 to get 150. A band starting at 150 includes that value. Look back at Lesson 27."
+        },
+        {
+          "text": "Light, because the dark band starts above 150",
+          "correct": false,
+          "feedback": "Not quite. Divide 900 by 6 to get 150. A band starting at 150 includes that value. Look back at Lesson 27."
         }
-      ]
+      ],
+      "id": "population-movement-cities-v2-04"
     },
     {
-      "id": "population-movement-cities-10",
-      "lesson": 13,
-      "skill": "understand",
-      "stimulus": null,
-      "question": "Which change removes a barrier for some people?",
+      "lesson": 28,
+      "skill": "vocabulary",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Births and deaths — 90 births and 40 deaths during the year.",
+          "Moves — 60 people arrived and 80 left.",
+          "Starting population — 5,000 people lived inside the boundary."
+        ]
+      },
+      "question": "Which pair of numbers gives the natural change in a population?",
       "options": [
         {
-          "text": "A bus that comes less often",
+          "text": "Arrivals and departures",
           "correct": false,
-          "feedback": "Not quite. Fewer buses make trips harder, not easier. Look back at Lesson 13."
+          "feedback": "Not quite. Natural change is births minus deaths over the same period. Look back at Lesson 28."
         },
         {
-          "text": "More stairs at a station",
-          "correct": false,
-          "feedback": "Not quite. Stairs are a barrier for some people. Look back at Lesson 13."
-        },
-        {
-          "text": "A lift at a footbridge",
+          "text": "Births and deaths",
           "correct": true,
-          "feedback": "Yes. Lifts help people who cannot use stairs."
+          "feedback": "Yes. Natural change is births minus deaths over the same period."
+        },
+        {
+          "text": "Births and arrivals",
+          "correct": false,
+          "feedback": "Not quite. Natural change is births minus deaths over the same period. Look back at Lesson 28."
         }
-      ]
+      ],
+      "id": "population-movement-cities-v2-05"
+    },
+    {
+      "lesson": 28,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A village records 30 births, 20 deaths, 5 arrivals and 9 departures. How does its population change?",
+      "options": [
+        {
+          "text": "It grows by 14.",
+          "correct": false,
+          "feedback": "Not quite. The village gains 10 from natural change and loses 4 from migration. The net gain is 6. Look back at Lesson 28."
+        },
+        {
+          "text": "It falls by 4.",
+          "correct": false,
+          "feedback": "Not quite. The village gains 10 from natural change and loses 4 from migration. The net gain is 6. Look back at Lesson 28."
+        },
+        {
+          "text": "It grows by 6.",
+          "correct": true,
+          "feedback": "Yes. The village gains 10 from natural change and loses 4 from migration. The net gain is 6."
+        }
+      ],
+      "id": "population-movement-cities-v2-06"
+    },
+    {
+      "lesson": 29,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Ages 0 to 4 — 60 males and 50 females.",
+          "Ages 5 to 9 — 40 males and 40 females.",
+          "Five years later — The current youngest group will be aged 5 to 9."
+        ]
+      },
+      "question": "Why do we add two bars to find the number aged 0 to 4?",
+      "options": [
+        {
+          "text": "Each bar covers a different year.",
+          "correct": false,
+          "feedback": "Not quite. The two sides split the same age group by sex. Look back at Lesson 29."
+        },
+        {
+          "text": "Each bar shows one part of that age group.",
+          "correct": true,
+          "feedback": "Yes. The two sides split the same age group by sex."
+        },
+        {
+          "text": "Each bar gives the whole town total.",
+          "correct": false,
+          "feedback": "Not quite. The two sides split the same age group by sex. Look back at Lesson 29."
+        }
+      ],
+      "id": "population-movement-cities-v2-07"
+    },
+    {
+      "lesson": 29,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A pyramid shows 70 people on one side and 50 on the other for ages 10 to 14. If all stay and survive, where will these 120 people appear five years later?",
+      "options": [
+        {
+          "text": "In the bars for ages 10 to 14",
+          "correct": false,
+          "feedback": "Not quite. Adding five years to each age moves the cohort into the 15 to 19 group. Look back at Lesson 29."
+        },
+        {
+          "text": "In the bars for ages 20 to 24",
+          "correct": false,
+          "feedback": "Not quite. Adding five years to each age moves the cohort into the 15 to 19 group. Look back at Lesson 29."
+        },
+        {
+          "text": "In the bars for ages 15 to 19",
+          "correct": true,
+          "feedback": "Yes. Adding five years to each age moves the cohort into the 15 to 19 group."
+        }
+      ],
+      "id": "population-movement-cities-v2-08"
+    },
+    {
+      "lesson": 30,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Period A — 36 births and 32 deaths per 1,000.",
+          "Period B — 30 births and 12 deaths per 1,000.",
+          "Period C — 12 births and 10 deaths per 1,000."
+        ]
+      },
+      "question": "What does the gap between birth and death rates measure here?",
+      "options": [
+        {
+          "text": "Natural change per 1,000 people",
+          "correct": true,
+          "feedback": "Yes. Subtracting the death rate from the birth rate gives the rate of natural change."
+        },
+        {
+          "text": "Total births in the country",
+          "correct": false,
+          "feedback": "Not quite. Subtracting the death rate from the birth rate gives the rate of natural change. Look back at Lesson 30."
+        },
+        {
+          "text": "Net migration per 1,000 people",
+          "correct": false,
+          "feedback": "Not quite. Subtracting the death rate from the birth rate gives the rate of natural change. Look back at Lesson 30."
+        }
+      ],
+      "id": "population-movement-cities-v2-09"
+    },
+    {
+      "lesson": 30,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "Births fall from 24 to 18 per 1,000 and deaths fall from 14 to 12. How does natural growth change?",
+      "options": [
+        {
+          "text": "It rises from 10 to 12 per 1,000.",
+          "correct": false,
+          "feedback": "Not quite. The first gap is 24 minus 14. The second is 18 minus 12. The gap becomes smaller. Look back at Lesson 30."
+        },
+        {
+          "text": "It stays at 10 per 1,000.",
+          "correct": false,
+          "feedback": "Not quite. The first gap is 24 minus 14. The second is 18 minus 12. The gap becomes smaller. Look back at Lesson 30."
+        },
+        {
+          "text": "It slows from 10 to 6 per 1,000.",
+          "correct": true,
+          "feedback": "Yes. The first gap is 24 minus 14. The second is 18 minus 12. The gap becomes smaller."
+        }
+      ],
+      "id": "population-movement-cities-v2-10"
     }
   ],
   "results": {
-    "high": "Well done. You understand where people live, why they move and how cities change.",
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
     "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
-    "low": "Thank you for trying. Look back at Lessons 9–13, then try again whenever you like."
+    "low": "Thank you for trying. Look back at Lessons 26–30, then try again whenever you like."
   }
 }

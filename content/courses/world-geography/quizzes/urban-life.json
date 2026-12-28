@@ -1,0 +1,280 @@
+{
+  "section": "urban-life",
+  "title": "Section check: Urbanisation and sustainable cities",
+  "intro": "10 questions about Lessons 36–40. Take your time. You can look back at the lessons and try again as often as you like.",
+  "questions": [
+    {
+      "id": "urban-life-01",
+      "lesson": 36,
+      "skill": "vocabulary",
+      "stimulus": null,
+      "question": "What is infrastructure?",
+      "options": [
+        {
+          "text": "The people who live in a city",
+          "correct": false,
+          "feedback": "Not quite. Infrastructure means systems, not people. Look back at Lesson 36."
+        },
+        {
+          "text": "Roads, pipes and power lines",
+          "correct": true,
+          "feedback": "Yes. Nairobi's project extended water pipes and sewers, which are infrastructure."
+        },
+        {
+          "text": "The official edge of a city",
+          "correct": false,
+          "feedback": "Not quite. That is a boundary. Infrastructure means basic systems a place needs. Look back at Lesson 36."
+        }
+      ]
+    },
+    {
+      "id": "urban-life-02",
+      "lesson": 36,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "NASA images of Jakarta from 1990 and 2019 show built-up land spreading. What can they not show?",
+      "options": [
+        {
+          "text": "Where buildings spread",
+          "correct": false,
+          "feedback": "Not quite. The images do show where built-up land spread. Look back at Lesson 36."
+        },
+        {
+          "text": "Changes along the coast",
+          "correct": false,
+          "feedback": "Not quite. The images show changes along parts of the coast. Look back at Lesson 36."
+        },
+        {
+          "text": "How many people live there",
+          "correct": true,
+          "feedback": "Yes. The images record land cover. They do not count residents."
+        }
+      ]
+    },
+    {
+      "lesson": 37,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Site A — 30 units per square metre each month near the station.",
+          "Site B — 12 units per square metre each month beside a truck road.",
+          "Small shop — 20 square metres of space needed."
+        ]
+      },
+      "question": "Why could a bakery pay more for a smaller shop by a station?",
+      "options": [
+        {
+          "text": "Passing customers could bring extra sales.",
+          "correct": true,
+          "feedback": "Yes. Extra trade could cover the higher cost of a busy corner."
+        },
+        {
+          "text": "Trucks need more space by a station.",
+          "correct": false,
+          "feedback": "Not quite. Extra trade could cover the higher cost of a busy corner. Look back at Lesson 37."
+        },
+        {
+          "text": "The shop would need fewer customers to cover higher rent.",
+          "correct": false,
+          "feedback": "Not quite. Extra trade could cover the higher cost of a busy corner. Look back at Lesson 37."
+        }
+      ],
+      "id": "urban-life-03"
+    },
+    {
+      "lesson": 37,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A store needs 50 square metres. One site costs 8 units per square metre a month and another costs 11. What is the extra monthly rent at the second site?",
+      "options": [
+        {
+          "text": "3 units",
+          "correct": false,
+          "feedback": "Not quite. Each square metre costs 3 more units. Multiply by 50 for the full difference. Look back at Lesson 37."
+        },
+        {
+          "text": "550 units",
+          "correct": false,
+          "feedback": "Not quite. Each square metre costs 3 more units. Multiply by 50 for the full difference. Look back at Lesson 37."
+        },
+        {
+          "text": "150 units",
+          "correct": true,
+          "feedback": "Yes. Each square metre costs 3 more units. Multiply by 50 for the full difference."
+        }
+      ],
+      "id": "urban-life-04"
+    },
+    {
+      "id": "urban-life-05",
+      "lesson": 38,
+      "skill": "apply",
+      "stimulus": {
+        "type": "text",
+        "title": "A made-up clinic",
+        "body": "A clinic is only 500 metres from Lina's home. To reach it she must cross a busy road with no crossing and climb steep stairs. Her grandmother uses a walking stick."
+      },
+      "question": "What does this example show about accessibility?",
+      "options": [
+        {
+          "text": "The clinic is easy to reach because it is close",
+          "correct": false,
+          "feedback": "Not quite. Being near does not always make a place easy to reach. Look back at Lesson 38."
+        },
+        {
+          "text": "Barriers can make a near place hard to reach",
+          "correct": true,
+          "feedback": "Yes. The road and stairs make the trip hard, even though it is short."
+        },
+        {
+          "text": "Distance is the only thing that matters",
+          "correct": false,
+          "feedback": "Not quite. Cost, safety, stairs and crossings matter as well as distance. Look back at Lesson 38."
+        }
+      ]
+    },
+    {
+      "id": "urban-life-06",
+      "lesson": 38,
+      "skill": "understand",
+      "stimulus": null,
+      "question": "Which change removes a barrier for some people?",
+      "options": [
+        {
+          "text": "A bus that comes less often",
+          "correct": false,
+          "feedback": "Not quite. Fewer buses make trips harder, not easier. Look back at Lesson 38."
+        },
+        {
+          "text": "More stairs at a station",
+          "correct": false,
+          "feedback": "Not quite. Stairs are a barrier for some people. Look back at Lesson 38."
+        },
+        {
+          "text": "A lift at a footbridge",
+          "correct": true,
+          "feedback": "Yes. Lifts help people who cannot use stairs."
+        }
+      ]
+    },
+    {
+      "lesson": 39,
+      "skill": "understand",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Neighbourhood — 40 homes in the survey.",
+          "Water — 24 homes rely on a shared tap.",
+          "Travel — 16 homes report a blocked path in heavy rain."
+        ]
+      },
+      "question": "Which fact best shows that homes can use the water network?",
+      "options": [
+        {
+          "text": "People report that their household taps supply water regularly.",
+          "correct": true,
+          "feedback": "Yes. A working tap gives direct evidence of access to water at home."
+        },
+        {
+          "text": "A large pipe runs under the road.",
+          "correct": false,
+          "feedback": "Not quite. A working tap gives direct evidence of access to water at home. Look back at Lesson 39."
+        },
+        {
+          "text": "A city plan shows where a pipe could go.",
+          "correct": false,
+          "feedback": "Not quite. A working tap gives direct evidence of access to water at home. Look back at Lesson 39."
+        }
+      ],
+      "id": "urban-life-07"
+    },
+    {
+      "lesson": 39,
+      "skill": "evidence",
+      "stimulus": null,
+      "question": "In a survey, 24 homes share a tap and 16 report a flooded path. Why might fewer than 40 homes report at least one problem?",
+      "options": [
+        {
+          "text": "Both counts must refer to different streets.",
+          "correct": false,
+          "feedback": "Not quite. Adding the counts would count a home in both groups twice. Look back at Lesson 39."
+        },
+        {
+          "text": "Some homes may face both problems.",
+          "correct": true,
+          "feedback": "Yes. Adding the counts would count a home in both groups twice."
+        },
+        {
+          "text": "A larger group always includes the smaller group.",
+          "correct": false,
+          "feedback": "Not quite. Adding the counts would count a home in both groups twice. Look back at Lesson 39."
+        }
+      ],
+      "id": "urban-life-08"
+    },
+    {
+      "lesson": 40,
+      "skill": "evidence",
+      "stimulus": {
+        "type": "items",
+        "title": "Evidence to compare",
+        "items": [
+          "Today — 15 minutes walking, 5 waiting and 20 riding.",
+          "Plan A — 5 minutes walking, 5 waiting and 20 riding.",
+          "Plan B — 15 minutes walking, 5 waiting and 12 riding."
+        ]
+      },
+      "question": "What explains the long walk to a nearby bus stop?",
+      "options": [
+        {
+          "text": "The bus serves several stops along its route.",
+          "correct": false,
+          "feedback": "Not quite. The canal forces a detour before students even reach the stop. Look back at Lesson 40."
+        },
+        {
+          "text": "The next bus takes five minutes to arrive.",
+          "correct": false,
+          "feedback": "Not quite. The canal forces a detour before students even reach the stop. Look back at Lesson 40."
+        },
+        {
+          "text": "The only crossing is far from the homes.",
+          "correct": true,
+          "feedback": "Yes. The canal forces a detour before students even reach the stop."
+        }
+      ],
+      "id": "urban-life-09"
+    },
+    {
+      "lesson": 40,
+      "skill": "apply",
+      "stimulus": null,
+      "question": "A trip takes 12 minutes on foot, 6 waiting and 18 riding. A lane cuts the ride by one third. How long is the new trip?",
+      "options": [
+        {
+          "text": "30 minutes",
+          "correct": true,
+          "feedback": "Yes. One third of 18 is 6. Subtract those 6 minutes from the original 36."
+        },
+        {
+          "text": "24 minutes",
+          "correct": false,
+          "feedback": "Not quite. One third of 18 is 6. Subtract those 6 minutes from the original 36. Look back at Lesson 40."
+        },
+        {
+          "text": "32 minutes",
+          "correct": false,
+          "feedback": "Not quite. One third of 18 is 6. Subtract those 6 minutes from the original 36. Look back at Lesson 40."
+        }
+      ],
+      "id": "urban-life-10"
+    }
+  ],
+  "results": {
+    "high": "Well done. Try explaining one answer using a detail from a figure.",
+    "middle": "Good work. You remember many of the main ideas. Look back at any lesson you want to check.",
+    "low": "Thank you for trying. Look back at Lessons 36–40, then try again whenever you like."
+  }
+}

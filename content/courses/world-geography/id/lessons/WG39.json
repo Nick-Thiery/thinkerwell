@@ -1,0 +1,109 @@
+{
+  "title": "Membaca piramida penduduk",
+  "essentialQuestion": "Berapa anak yang mungkin memerlukan sekolah?",
+  "learningGoal": "Baca dua sisi grafik dan ikuti kelompok umur.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Berapa anak yang mungkin memerlukan sekolah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Usia 0–4",
+            "details": [
+              "60 laki-laki dan 50 perempuan."
+            ]
+          },
+          {
+            "caption": "Usia 5–9",
+            "details": [
+              "40 laki-laki dan 40 perempuan."
+            ]
+          },
+          {
+            "caption": "Lima tahun lagi",
+            "details": [
+              "Kelompok termuda berusia 5–9."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua sisi grafik",
+        "text": "Piramida penduduk mengelompokkan orang menurut umur dengan laki-laki di kiri dan perempuan di kanan. Pada dasar grafik terdapat anak usia 0 sampai 4 tahun sebanyak 60 di kiri dan 50 di kanan. Skala menunjukkan jumlah orang dalam puluhan. Kelompok berikutnya memiliki 40 orang di setiap sisi.",
+        "simpler": "Piramida penduduk menunjukkan umur. Anak kecil di dasar grafik. Baca skala. Tambahkan kedua sisi. Ada 110 anak kecil."
+      },
+      {
+        "heading": "Lima tahun kemudian",
+        "text": "Kohor adalah kelompok yang lahir pada kurun waktu sama. Lima tahun kemudian anak berumur 0 sampai 4 akan berumur 5 sampai 9. Perkiraan ini membantu sekolah merencanakan ruang kelas tetapi perpindahan keluarga dan kematian dapat mengubah jumlah anak yang benar-benar hadir.",
+        "simpler": "Kohor mengikuti kelompok kelahiran yang sama. Anak bertambah umur. Lima tahun lagi mereka berusia 5 sampai 9. Keluarga bisa pindah."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "piramida penduduk",
+        "definition": "Grafik jumlah orang menurut umur dan jenis kelamin.",
+        "example": "Baca piramida penduduk dari bawah."
+      },
+      {
+        "word": "dasar",
+        "definition": "Bagian terbawah grafik.",
+        "example": "Anak termuda di dasar."
+      },
+      {
+        "word": "skala",
+        "definition": "Penunjuk nilai tiap jarak pada grafik.",
+        "example": "Skala memakai puluhan."
+      },
+      {
+        "word": "kohor",
+        "definition": "Kelompok kelahiran pada masa sama.",
+        "example": "Kohor ini bertambah umur."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hitung selisih kedua kelompok termuda. Apa yang dapat mengubah kebutuhan tempat sekolah?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "60 ditambah 50 menghasilkan 110. Kelompok kedua 40 ditambah 40 yaitu 80. Selisihnya 30. Periksa pendaftaran baru karena keluarga dapat pindah dan anak dari luar kota bisa datang."
+  },
+  "speak": {
+    "partnerTask": "Mengapa satu sisi menghasilkan jumlah terlalu kecil? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa satu sisi menghasilkan jumlah terlalu kecil? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang mengubah jumlah anggota kohor?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 29."
+  },
+  "visual": {
+    "alt": "Laki-laki di kiri dan perempuan di kanan. Dua baris termuda menunjukkan 60 dan 50 lalu 40 dan 40.",
+    "caption": "Skala puluhan. Baris atas mencakup semua umur mulai 20 tahun."
+  },
+  "secondVisual": {
+    "alt": "Panah memindahkan 110 anak usia 0–4 ke usia 5–9.",
+    "caption": "Contoh ini menganggap semua tetap tinggal selama lima tahun."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · US Census Bureau"
+    },
+    {
+      "label": "Sumber 2 · US Census Bureau"
+    }
+  ],
+  "educatorNotes": [
+    "Periksa apakah grafik memakai jumlah atau persentase."
+  ]
+}

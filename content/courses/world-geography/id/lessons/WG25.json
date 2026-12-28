@@ -1,0 +1,108 @@
+{
+  "title": "Dari batuan ke sedimen sungai",
+  "essentialQuestion": "Apa beda pelapukan dan erosi?",
+  "learningGoal": "Amati ukuran, susunan dan posisi batuan.",
+  "evidence": {
+    "question": "Apa beda pelapukan dan erosi?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Akar tumbuh dalam celah."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Pecahan terletak di sisi celah."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Air membawa pecahan bertanda ke hilir."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Batuan retak",
+        "text": "Akar yang tumbuh dalam celah batu kapur menekan batuan hingga pecah tanpa mengubah bahannya. Proses ini disebut pelapukan fisik. Air hujan menyerap karbon dioksida dari udara dan tanah sehingga menjadi sedikit asam dan dapat melarutkan batu kapur. Perubahan ini termasuk pelapukan kimia.",
+        "simpler": "Akar membelah batu kapur. Bahannya tetap sama. Ini pelapukan fisik. Air asam dapat melarutkan batu. Ini pelapukan kimia."
+      },
+      {
+        "heading": "Pecahan berpindah",
+        "text": "Ketika air membawa pecahan dari tempat semula, terjadi erosi. Sungai mengangkut sedimen berupa pasir dan pecahan batu ke hilir. Menemukan batu serupa di hilir belum membuktikan asalnya karena banyak batu memiliki bentuk sama. Dalam percobaan kita dapat menandai satu batu untuk mengikuti gerakannya.",
+        "simpler": "Air membawa pecahan pergi. Ini erosi. Sungai membawa sedimen ke hilir. Banyak batu mirip. Tandai satu batu. Ikuti gerakannya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "batu kapur",
+        "definition": "Batuan yang dapat larut dalam asam lemah.",
+        "example": "Akar tumbuh di celah batu kapur."
+      },
+      {
+        "word": "pelapukan",
+        "definition": "Penguraian batu di tempatnya.",
+        "example": "Akar menyebabkan pelapukan."
+      },
+      {
+        "word": "erosi",
+        "definition": "Pengikisan dan pemindahan bahan.",
+        "example": "Air menyebabkan erosi."
+      },
+      {
+        "word": "sedimen",
+        "definition": "Butiran yang diangkut atau diendapkan.",
+        "example": "Pasir termasuk sedimen."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan perubahan A ke B dan B ke C. Mana yang menunjukkan erosi?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Akar memecahkan batu. Di B pecahan masih di tempatnya sehingga terlihat pelapukan fisik. Di C air sudah membawanya pergi. Perpindahan itu menunjukkan erosi."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan kegunaan tanda cat untuk melacak batu. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan kegunaan tanda cat untuk melacak batu. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa dua batu mirip bisa menyesatkan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 11."
+  },
+  "visual": {
+    "alt": "Di A akar mengisi celah. Di B akar menebal dan melepaskan pecahan.",
+    "caption": "Pecahan masih berada di sisi tanaman."
+  },
+  "secondVisual": {
+    "alt": "Titik menandai batu di tepi sungai. Panah mengikutinya ke hilir.",
+    "caption": "Tanda membantu melacak batu yang sama sampai tahap C."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Park Service"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Pisahkan pecahnya batu dari perpindahannya."
+  ]
+}

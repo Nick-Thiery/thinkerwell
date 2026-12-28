@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-51",
+  "oldId": null,
+  "number": 51,
+  "section": "resources-global-connections",
+  "title": "Choosing a site for a factory",
+  "essentialQuestion": "When could a factory save money by moving farther from a port?",
+  "learningGoal": "Compare costs at two locations and explain why the cheapest site may change.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "When could a factory save money by moving farther from a port?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Site A",
+            "details": [
+              "20 for supplies in, 50 for goods out, 20 for rent."
+            ]
+          },
+          {
+            "caption": "Site B",
+            "details": [
+              "50 for supplies in, 20 for goods out, 30 for rent."
+            ]
+          },
+          {
+            "caption": "Possible extra cost",
+            "details": [
+              "A bus for workers costs 15 a day at A."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "What has to move?",
+        "text": "A factory that packs mangoes into tins has to bring in fresh fruit, tins and other supplies. It has to send the packed goods out again. A site near an orchard can shorten the trip for fruit that bruises easily. A site by a port can make shipping the finished goods easier. The best location depends partly on how much freight moves along each route and what it costs to move it. A map showing distance alone misses differences in road quality and time spent waiting. The factory will also need workers, reliable electricity, clean water and a way to treat waste from production. A visit to each site could reveal a narrow bridge that a loaded lorry would struggle to cross.",
+        "simpler": "A factory puts mangoes into tins. It brings in fruit and empty tins. It sends out the packed food. An orchard grows fruit trees. A site near it shortens the trip for fresh fruit. A site near a port can help move the full tins onto ships. A short road may still be slow. The factory needs workers, clean water and power as well. Freight may need a longer route."
+      },
+      {
+        "heading": "Comparing the bills",
+        "text": "Consider two possible sites in a fictional province. At A near the farms, bringing in supplies costs 20 units a day and shipping out goods costs 50. Daily rent is 20. At B near the port, the three costs are 50, 20 and 30. Transport adds up to 70 at either site. Rent puts A ahead by ten units a day. Suppose a bus service for workers would cost an extra 15 each day at A, while B already has a suitable service. The ranking would change. A cost comparison should list what it leaves out so that people can test the result when new information comes in.",
+        "simpler": "Imagine two sites. A is near the farms. It costs 20 to bring supplies in and 50 to send tins out. B is near the port. It costs 50 to bring supplies in and 20 to send tins out. Both totals are 70. Rent adds 20 at A and 30 at B. A costs less so far. A new bus for workers at A could add 15. Then B would cost less."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "site",
+        "definition": "A particular piece of land used for a purpose.",
+        "example": "The factory site is close to a road."
+      },
+      {
+        "word": "orchard",
+        "definition": "Land where people grow fruit or nut trees.",
+        "example": "A lorry leaves the mango orchard."
+      },
+      {
+        "word": "freight",
+        "definition": "Goods carried from place to place.",
+        "example": "A train can carry freight to a port."
+      },
+      {
+        "word": "rent",
+        "definition": "A payment for using land or a building.",
+        "example": "The factory pays more rent by the port."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "Compare both daily totals before and after adding the bus service at A. Explain one further check.",
+    "sentenceStarters": [
+      "The evidence shows ...",
+      "This helps explain ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "A costs 90 and B costs 100 at first. With the bus, A costs 105 and B still costs 100. I would find out if both places have a reliable water supply because interruptions could stop production. The bus more than cancels the saving on rent. Looking only at the distance to the orchard would have missed this expense."
+  },
+  "speak": {
+    "partnerTask": "Explain how a map of the roads could help a factory manager and what a map leaves out. Take turns explaining the evidence.",
+    "independentTask": "Explain how a map of the roads could help a factory manager and what a map leaves out. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "What could make a longer journey cheaper than a shorter one?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 51."
+  },
+  "visual": {
+    "type": "map",
+    "description": "An orchard and a port stand at opposite ends of a road. Site A sits near the orchard and B near the port.",
+    "src": "visuals/WG-55-A.svg",
+    "credit": null,
+    "alt": "An orchard and a port stand at opposite ends of a road. Site A sits near the orchard and B near the port.",
+    "caption": "The sketch shows which journey each site shortens. The road does not give a price for moving freight."
+  },
+  "secondVisual": {
+    "type": "diagram",
+    "description": "Site A has costs of 20, 50 and 20 with an extra 15 outlined. B has costs of 50, 20 and 30.",
+    "src": "visuals/WG-55-B.svg",
+    "credit": null,
+    "alt": "Site A has costs of 20, 50 and 20 with an extra 15 outlined. B has costs of 50, 20 and 30.",
+    "caption": "Read incoming freight, outgoing freight and rent from left to right. The outlined bus cost changes the comparison."
+  },
+  "sources": [
+    {
+      "label": "UNIDO · Location and industrial park planning",
+      "url": "https://ipp.unido.org/industrial-parks-guidelines/phase-one-demand-analysis-developing-business-case-and-pre-feasibility"
+    },
+    {
+      "label": "UNIDO · Feasibility studies for industrial parks",
+      "url": "https://ipp.unido.org/industrial-parks-guidelines/phase-two-planning-design-and-policy-framework"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Treat costs as fictional daily units. A bus connection already exists at B. Assume the other costs remain unchanged."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

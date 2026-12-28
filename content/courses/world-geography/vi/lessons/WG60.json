@@ -1,0 +1,109 @@
+{
+  "title": "Một phòng khám cho hai làng",
+  "essentialQuestion": "Nên xây phòng khám ở đâu nếu đường nhanh nhất đôi lúc ngập?",
+  "learningGoal": "Dùng bản đồ lũ và khảo sát đi lại để đề xuất địa điểm, nêu sự đánh đổi và bằng chứng còn thiếu.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Nên xây phòng khám ở đâu nếu đường nhanh nhất đôi lúc ngập?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Làng 1",
+            "details": [
+              "600 dân. Tới A mất 10 phút và B mất 20."
+            ]
+          },
+          {
+            "caption": "Làng 2",
+            "details": [
+              "400 dân. Tới A mất 15 phút và B mất 12."
+            ]
+          },
+          {
+            "caption": "Bản đồ lũ",
+            "details": [
+              "A trong vùng từng ngập. B ở ngoài."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Xem bản đồ trước khi đọc bảng",
+        "text": "Một huyện giả định có tiền xây một phòng khám. Sông chảy dưới đáy thung lũng giữa hai làng. Dải tô màu trên bản đồ cho biết nơi nước từng tới trong một trận lũ được ghi lại. A gần sông và nằm trong dải. B trên đất cao hơn bên ngoài. Dải này ghi một sự kiện quá khứ. Nó không cho biết trận lũ sau sẽ xảy ra khi nào hay nước dừng ở đâu. Nhà trên cao vẫn có thể khó tới nếu tuyến đường đi qua đất thấp. Hãy lần theo từng đường từ làng tới lối vào dự kiến trước khi đánh giá. Người dùng các đường khác nhau có thể đánh giá cùng địa điểm khác nhau.",
+        "simpler": "Huyện chỉ đủ tiền xây một phòng khám. Sông chảy giữa hai làng. Dải tô màu là nơi nước từng tới trong một trận lũ. A ở trong dải, B cao hơn ở ngoài. Lũ sau có thể khác. Tuyến đường đến B vẫn có thể qua đất thấp. Hãy xem đường từ cả hai làng."
+      },
+      {
+        "heading": "Ai sẽ đi lâu hơn?",
+        "text": "Khảo sát ước tính thời gian đi vào ngày khô. Từ làng 1 có 600 dân, đi tới A mất mười phút, tới B hai mươi. Từ làng 2 có 400 dân, tới A mất mười lăm phút, tới B mười hai. Chọn B khiến mỗi người đi từ làng lớn mất thêm mười phút nhưng người từ làng nhỏ bớt ba phút. Người dân có thể coi trọng đường đi được khi mưa lớn hơn chuyến đi ngắn khi trời khô. Huyện chưa biết thời gian đi khi lũ hay chi phí nâng đường. Một đề xuất hữu ích nêu rõ ưu tiên và bằng chứng nào có thể thay đổi lựa chọn.",
+        "simpler": "Khảo sát ngày khô cho thấy làng 1 có 600 dân, tới A mất 10 phút và B mất 20. Làng 2 có 400 dân, tới A mất 15 phút và B mất 12. Chọn B, làng lớn thêm mười phút, làng nhỏ bớt ba. Chưa biết lúc lũ đi bao lâu và nâng đường tốn bao nhiêu. Đề xuất cần nêu ưu tiên và điều có thể làm bạn đổi ý."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "lũ",
+        "definition": "Nước tràn lên đất thường khô.",
+        "example": "Bản đồ cho thấy phạm vi một trận lũ."
+      },
+      {
+        "word": "tuyến đường",
+        "definition": "Lối đi dùng cho một hành trình.",
+        "example": "Tuyến đường lên cao có thể qua thung lũng."
+      },
+      {
+        "word": "khảo sát",
+        "definition": "Thu thập thông tin theo kế hoạch.",
+        "example": "Khảo sát cho biết thời gian ngày khô."
+      },
+      {
+        "word": "đề xuất",
+        "definition": "Phương án có lí do đi kèm.",
+        "example": "Huyện cần một đề xuất địa điểm."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Đề xuất A hoặc B. Dùng một đặc điểm bản đồ và thời gian đi từ cả hai làng. Ai chịu bất lợi? Bằng chứng nào có thể làm bạn đổi ý?",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn B vì ở ngoài vùng ngập đã ghi nhận. Làng 2 bớt ba phút, từ mười lăm còn mười hai. 600 dân làng 1 phải đi hai mươi thay vì mười phút. Mình sẽ kiểm tra đường của họ khi mưa lớn. Nếu đường thường bị chặn, mình sẽ cân nhắc lại."
+  },
+  "speak": {
+    "partnerTask": "Trình bày lí do mạnh nhất cho nơi bạn không chọn. Phản hồi bằng một bằng chứng từ bản đồ hoặc khảo sát. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Trình bày lí do mạnh nhất cho nơi bạn không chọn. Phản hồi bằng một bằng chứng từ bản đồ hoặc khảo sát. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn sẽ đo gì ngày mưa trước khi tư vấn cho huyện?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 60."
+  },
+  "visual": {
+    "alt": "Hai làng ở hai bên sông. A trong dải ngập, B cao hơn dải. Đường từ làng 1 tới B qua sông.",
+    "caption": "Vùng tô ghi một trận lũ cũ ở thung lũng giả định. Theo đường từ 1 và 2 tới từng nơi."
+  },
+  "secondVisual": {
+    "alt": "Ngày khô, từ làng 1 tới A mất 10 phút, B mất 20. Từ làng 2 tới A mất 15, B mất 12.",
+    "caption": "Cặp cột đầu ứng với 600 dân, cặp sau 400. Chiều dài cột cho biết số phút, không phải dân số."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · WHO"
+    },
+    {
+      "label": "Nguồn 2 · WHO"
+    }
+  ],
+  "educatorNotes": [
+    "Chấp nhận cả hai nơi nếu có bằng chứng, sự đánh đổi và giới hạn. Vùng từng ngập cho thấy có phơi nhiễm. Tránh khẳng định nơi nào an toàn trước lũ tương lai."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Dari sawah ke pasar",
+  "essentialQuestion": "Bagaimana pekerjaan berubah?",
+  "learningGoal": "Bandingkan jumlah pekerja dan bahagiannya.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana pekerjaan berubah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Tinjauan pertama",
+            "details": [
+              "40 pertanian, 20 industri, 40 perkhidmatan."
+            ]
+          },
+          {
+            "caption": "Tinjauan kedua",
+            "details": [
+              "50 pertanian, 50 industri, 100 perkhidmatan."
+            ]
+          },
+          {
+            "caption": "Jumlah",
+            "details": [
+              "Daripada 100 menjadi 200 pekerja."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Tiga sektor",
+        "text": "Menanam padi termasuk sektor pertanian manakala kilang padi yang memproses padi menjadi beras termasuk industri. Pengangkut dan peruncit yang menjual beras kepada pembeli dalam sektor perkhidmatan. Dengan mengikuti perjalanan beras kita dapat melihat bagaimana satu produk menghubungkan pekerjaan yang berbeza.",
+        "simpler": "Sektor mengelompokkan pekerjaan. Sawah termasuk pertanian. Kilang padi termasuk industri. Peruncit menjual beras. Penjualan dalam sektor perkhidmatan."
+      },
+      {
+        "heading": "Pekerjaan baharu",
+        "text": "Tinjauan pertama mendapati 40 pekerja pertanian, 20 industri dan 40 perkhidmatan daripada 100 pekerja. Pada tinjauan seterusnya jumlahnya menjadi 50, 50 dan 100 daripada 200. Bahagian pertanian dapat mengecil walaupun jumlah pekerjanya bertambah kerana sektor lain berkembang lebih pantas. Jumlah pekerjaan belum menunjukkan upah atau jaminan pekerjaan.",
+        "simpler": "Pekerja bertambah daripada 100 ke 200. Pertanian naik daripada 40 ke 50. Perkhidmatan berkembang lebih pantas. Bandingkan bahagian setiap sektor."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sektor",
+        "definition": "Kumpulan kegiatan ekonomi.",
+        "example": "Ada tiga sektor dalam contoh."
+      },
+      {
+        "word": "pertanian",
+        "definition": "Kegiatan menanam atau memelihara ternakan.",
+        "example": "Padi hasil pertanian."
+      },
+      {
+        "word": "industri",
+        "definition": "Kegiatan memproses bahan menjadi barang.",
+        "example": "Kilang padi sebahagian daripada industri."
+      },
+      {
+        "word": "peruncit",
+        "definition": "Penjual kepada pengguna akhir.",
+        "example": "Peruncit menjual beras."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Mengapa bahagian pertanian turun semasa pekerjanya bertambah? Gunakan kedua-dua jumlah.",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Pada mulanya 40 daripada 100 bermakna 40 peratus. Kemudian 50 daripada 200 bermakna 25 peratus. Pertanian mendapat sepuluh pekerja tambahan tetapi perkhidmatan sendiri bertambah 60 sehingga bahagian pertanian turun."
+  },
+  "speak": {
+    "partnerTask": "Jejaki hasil tuaian melalui tiga sektor dan sebutkan tugasnya. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Jejaki hasil tuaian melalui tiga sektor dan sebutkan tugasnya. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah yang perlu ditanyakan untuk menilai mutu pekerjaan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 49."
+  },
+  "visual": {
+    "alt": "Tanaman padi menuju kilang padi kemudian lori dan pasaran. Dua yang terakhir dalam kumpulan yang sama.",
+    "caption": "Dari kiri ke kanan kelihatan pertanian, industri dan perkhidmatan."
+  },
+  "secondVisual": {
+    "alt": "Palang 100 dibahagi 40, 20, 40. Palang 200 dibahagi 50, 50, 100.",
+    "caption": "Setiap palang menunjukkan semua pekerja bandar rekaan itu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · ILO"
+    },
+    {
+      "label": "Sumber 2 · ILO"
+    }
+  ],
+  "educatorNotes": [
+    "Gunakan jumlah seluruh pekerja pada masa yang sesuai."
+  ]
+}

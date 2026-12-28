@@ -1,0 +1,109 @@
+{
+  "title": "Pantai yang terkikis",
+  "essentialQuestion": "Bagaimana memilih perlindungan pantai?",
+  "learningGoal": "Bandingkan dua lokasi dan pertimbangkan bukti.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Bagaimana memilih perlindungan pantai?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Jalan di pantai sempit dengan gelombang kuat."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Pantai berlumpur luas di teluk terlindung."
+            ]
+          },
+          {
+            "caption": "Survei",
+            "details": [
+              "Gunakan patok dan tinggi air sama setiap bulan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Melindungi jalan",
+        "text": "Gelombang mengangkut pasir dan menyebabkan erosi pantai. Tembok laut dapat melindungi jalan di A tetapi juga membatasi ruang pantai untuk bergeser ke darat. Pasir di depan tembok masih bisa hilang meskipun jalan di belakangnya tetap utuh.",
+        "simpler": "Erosi membawa pasir pergi. Tembok laut menjaga jalan. Pantai masih dapat menyempit. Ukur saat pasang serupa."
+      },
+      {
+        "heading": "Akar di teluk",
+        "text": "Pada pantai hidup di teluk terlindung, akar tanaman setempat dapat menangkap sedimen dan menyediakan habitat bagi hewan. Tanaman membutuhkan waktu untuk tumbuh dan gelombang kuat bisa mencabutnya. Pengukuran bulanan dari patok tetap saat tinggi air sama membantu membedakan perubahan jangka panjang dari pengaruh pasang.",
+        "simpler": "Pantai hidup memakai tanaman. Akar menahan lumpur. Tanaman menjadi habitat hewan. Gelombang kuat bisa mencabutnya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "erosi",
+        "definition": "Pengikisan bahan permukaan.",
+        "example": "Gelombang menyebabkan erosi."
+      },
+      {
+        "word": "tembok laut",
+        "definition": "Dinding pelindung tepi laut.",
+        "example": "Tembok laut melindungi jalan."
+      },
+      {
+        "word": "pantai hidup",
+        "definition": "Perlindungan pantai dengan unsur alami.",
+        "example": "Akar memperkuat pantai hidup."
+      },
+      {
+        "word": "habitat",
+        "definition": "Tempat hidup makhluk tertentu.",
+        "example": "Lumpur menjadi habitat kepiting."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih cara melindungi satu lokasi. Jelaskan manfaat, kelemahan dan bukti yang bisa mengubah keputusanmu.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku memilih pantai hidup di B. Akar dapat menahan lumpur saat gelombang kecil. Tanaman butuh waktu untuk tumbuh. Aku akan menilai ulang jika badai sering mencabutnya."
+  },
+  "speak": {
+    "partnerTask": "Mengapa jalan tetap utuh saat pantai menyempit? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa jalan tetap utuh saat pantai menyempit? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa manfaat pengukuran bulanan setelah badai?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 14."
+  },
+  "visual": {
+    "alt": "Gelombang menghantam pantai sempit di bawah tembok dan jalan A.",
+    "caption": "Tembok menjaga jalan tetapi mengurangi ruang pergeseran pantai."
+  },
+  "secondVisual": {
+    "alt": "Gelombang kecil mendekati akar di tepi berlumpur B.",
+    "caption": "Di teluk rekaan ini akar menahan sedimen."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NOAA Fisheries"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Bedakan perlindungan jalan dari pemeliharaan pantai."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Memperbaiki layanan bersama warga",
+  "essentialQuestion": "Apa yang tidak tampak pada peta pipa?",
+  "learningGoal": "Bandingkan kebutuhan air dan akses jalan.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa yang tidak tampak pada peta pipa?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Lingkungan",
+            "details": [
+              "40 rumah disurvei."
+            ]
+          },
+          {
+            "caption": "Air",
+            "details": [
+              "24 memakai keran bersama."
+            ]
+          },
+          {
+            "caption": "Perjalanan",
+            "details": [
+              "16 melaporkan jalan terhalang hujan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Air di rumah",
+        "text": "Pipa utama bisa melewati rumah tanpa sambungan yang berfungsi. Di permukiman informal sebagian warga sulit memperoleh layanan atau kepastian hak tinggal yang melindungi mereka dari pengusiran tanpa perlindungan memadai. Ketidakpastian ini dapat menghambat perbaikan rumah meski warga ingin berinvestasi.",
+        "simpler": "Pipa lewat dekat rumah. Sambungan belum tentu ada. Warga permukiman informal mungkin kekurangan layanan. Kepastian hak tinggal membantu mereka merencanakan perbaikan."
+      },
+      {
+        "heading": "Jalan saat hujan",
+        "text": "Dari 40 rumah, 24 memakai keran bersama dan 16 melaporkan jalan ke tempat bus terendam saat hujan lebat. Drainase yang baik dapat mengalirkan air dari jalan. Beberapa rumah menghadapi kedua masalah sehingga jumlah rumah terdampak perlu diperiksa bersama warga.",
+        "simpler": "Drainase membantu air mengalir. Jalan bisa tergenang. Ada 16 rumah kesulitan lewat. Sebagian juga berbagi keran. Tanyakan kepada warga."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "sambungan",
+        "definition": "Penghubung rumah ke jaringan.",
+        "example": "Air mengalir lewat sambungan."
+      },
+      {
+        "word": "permukiman informal",
+        "definition": "Kawasan tempat tinggal dengan pengakuan atau layanan terbatas.",
+        "example": "Warga permukiman informal mengusulkan perbaikan."
+      },
+      {
+        "word": "kepastian hak tinggal",
+        "definition": "Perlindungan dari pengusiran sewenang-wenang.",
+        "example": "Kepastian hak tinggal membantu perencanaan."
+      },
+      {
+        "word": "drainase",
+        "definition": "Sistem pengaliran air.",
+        "example": "Drainase menjaga jalan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Perbaikan mana yang akan kamu kaji dahulu? Gunakan kedua angka, satu manfaat dan pengetahuan warga.",
+    "sentenceStarters": [
+      "Aku memilih ...",
+      "Salah satu batasannya ..."
+    ],
+    "example": "Aku akan mengkaji drainase agar 16 rumah tetap dapat mencapai bus. Keran bersama melayani 24 rumah tetapi waktu berjalan belum diketahui. Aku akan menanyakan frekuensi banjir dan jalan lain kepada warga."
+  },
+  "speak": {
+    "partnerTask": "Mengapa peta pipa belum membuktikan air sampai ke rumah? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa peta pipa belum membuktikan air sampai ke rumah? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang bisa ditambahkan warga pada peta layanan?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 39."
+  },
+  "visual": {
+    "alt": "Sepuluh blok berisi empat rumah dekat pipa utama. Enam blok berbagi keran.",
+    "caption": "Dalam contoh ini 24 rumah berbagi keran. Letak pipa belum membuktikan layanan."
+  },
+  "secondVisual": {
+    "alt": "Empat blok kehilangan jalur bus saat banjir. Dua juga berbagi keran.",
+    "caption": "Arsiran menunjukkan contoh tumpang tindih dari 16 rumah yang kesulitan lewat."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UN-Habitat"
+    },
+    {
+      "label": "Sumber 2 · ODI"
+    }
+  ],
+  "sensitiveNotes": [
+    "Gunakan contoh rekaan tanpa meminta alamat atau status tempat tinggal."
+  ],
+  "educatorNotes": [
+    "Periksa kemungkinan tumpang tindih kelompok."
+  ]
+}

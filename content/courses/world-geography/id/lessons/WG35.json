@@ -1,0 +1,109 @@
+{
+  "title": "Hutan yang terpecah",
+  "essentialQuestion": "Apa yang hilang saat luasnya tetap sama?",
+  "learningGoal": "Bandingkan pola habitat pada dua peta.",
+  "evidence": {
+    "label": "Contoh fiksi yang dibuat untuk pelajaran ini.",
+    "question": "Apa yang hilang saat luasnya tetap sama?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Peta A",
+            "details": [
+              "Satu blok berisi 16 petak."
+            ]
+          },
+          {
+            "caption": "Peta B",
+            "details": [
+              "Empat blok masing-masing empat petak."
+            ]
+          },
+          {
+            "caption": "Aturan",
+            "details": [
+              "Keempat sisi harus berbatasan dengan hutan."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Luas dan bentuk",
+        "text": "Hutan menjadi habitat bagi hewan yang membutuhkan naungan dan makanan. Deforestasi mengubah hutan menjadi lahan untuk penggunaan lain. Fragmentasi memisahkan kawasan yang tadinya menyatu menjadi petak kecil. Dua kawasan dapat memiliki luas hutan sama tetapi menyediakan ruang berlindung yang berbeda.",
+        "simpler": "Hutan menyediakan habitat. Deforestasi menghilangkan hutan. Fragmentasi memecah hutan. Bentuk petak juga penting."
+      },
+      {
+        "heading": "Menghitung bagian dalam",
+        "text": "Pada peta latihan setiap petak hijau mewakili satu kilometer persegi. Petak bagian dalam berbatasan langsung dengan hutan pada keempat sisinya. Blok empat kali empat memiliki empat petak seperti itu, tetapi empat blok dua kali dua tidak memiliki satu pun. Angin dan cahaya lebih mudah mencapai tepi hutan.",
+        "simpler": "Petak bagian dalam dikelilingi empat petak hijau. A memiliki empat. B tidak punya. Tepi hutan lebih terang."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "habitat",
+        "definition": "Tempat hidup makhluk tertentu.",
+        "example": "Hutan menyediakan habitat burung."
+      },
+      {
+        "word": "deforestasi",
+        "definition": "Perubahan hutan menjadi lahan lain.",
+        "example": "Deforestasi mengurangi luas hutan."
+      },
+      {
+        "word": "fragmentasi",
+        "definition": "Pemisahan habitat menjadi petak kecil.",
+        "example": "Jalan menyebabkan fragmentasi."
+      },
+      {
+        "word": "bagian dalam",
+        "definition": "Kawasan jauh dari tepi.",
+        "example": "Bagian dalam lebih teduh."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan luas hutan dan kesesuaian bagi hewan yang perlu naungan.",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Keduanya 16 kilometer persegi. A memiliki empat petak dalam dan B tidak punya. A mungkin lebih teduh tetapi kita perlu memeriksa tinggi dan ketebalan tajuk."
+  },
+  "speak": {
+    "partnerTask": "Mengapa jalan lebih sulit dilintasi hewan tertentu? Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Mengapa jalan lebih sulit dilintasi hewan tertentu? Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apa yang tersembunyi dari luas total?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 24."
+  },
+  "visual": {
+    "alt": "A memiliki satu blok hijau empat kali empat.",
+    "caption": "Setiap petak mewakili satu kilometer persegi. Cari petak yang dikelilingi hutan."
+  },
+  "secondVisual": {
+    "alt": "B memiliki empat blok dua kali dua yang terpisah.",
+    "caption": "Kedua wilayah rekaan memiliki luas hutan sama. Hitung kembali petak dalam."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · Frontiers"
+    },
+    {
+      "label": "Sumber 2 · WWF"
+    }
+  ],
+  "educatorNotes": [
+    "Jangan menghitung petak diagonal sebagai sisi."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Memilih pelaburan awam",
+  "essentialQuestion": "Projek mana paling membantu penduduk?",
+  "learningGoal": "Bandingkan kos dan manfaat dua pilihan.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Projek mana paling membantu penduduk?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "Belanjawan",
+            "details": [
+              "60 unit untuk satu projek."
+            ]
+          },
+          {
+            "caption": "A",
+            "details": [
+              "600 penduduk jimat sepuluh minit setiap perjalanan."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "150 penduduk mendapat akses tambahan 30 hari setahun."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jalan ke sekolah",
+        "text": "Di Tocantins, Brazil, pembinaan jambatan dan saluran air membantu meningkatkan akses melalui jalan luar bandar. Untuk mengetahui kesannya terhadap kehadiran murid, bandingkan kampung serupa dengan dan tanpa jambatan baharu. Perubahan kos sekolah boleh mempengaruhi kedua-dua kampung pada masa yang sama.",
+        "simpler": "Akses ke sekolah boleh terganggu akibat hujan. Jambatan membantu lintasan. Bandingkan dua kampung. Kos sekolah juga penting."
+      },
+      {
+        "heading": "Menggunakan belanjawan",
+        "text": "Daerah rekaan mempunyai belanjawan 60 unit untuk satu pelaburan. Rancangan A menjimatkan sepuluh minit setiap perjalanan bagi 600 penduduk. Rancangan B memastikan jalan boleh digunakan selama 30 hari tambahan setahun bagi 150 penduduk yang boleh kehilangan satu-satunya laluan. Kos penyelenggaraan dan manfaat bagi kumpulan kecil perlu dinilai bersama.",
+        "simpler": "Belanjawan cukup untuk satu pelaburan. A menjimatkan masa. B memastikan jalan kekal terbuka. Penyelenggaraan juga memerlukan wang."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "akses",
+        "definition": "Kemudahan untuk sampai ke destinasi.",
+        "example": "Hujan mengehadkan akses."
+      },
+      {
+        "word": "belanjawan",
+        "definition": "Rancangan penggunaan dana tersedia.",
+        "example": "Belanjawan cukup untuk satu projek."
+      },
+      {
+        "word": "pelaburan",
+        "definition": "Penggunaan sumber untuk faedah masa hadapan.",
+        "example": "Jambatan ialah pelaburan."
+      },
+      {
+        "word": "penyelenggaraan",
+        "definition": "Pekerjaan menjaga kemudahan tetap berfungsi.",
+        "example": "Jalan perlu penyelenggaraan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih projek dengan dua angka. Akui kelebihan pilihan lain dan tentukan hasil yang akan disemak.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih B kerana 150 penduduk kehilangan satu-satunya jalan sekitar 30 hari. A membantu empat kali lebih ramai orang tetapi jalannya sudah terbuka. Saya akan mengira hari tanpa akses selepas pembinaan."
+  },
+  "speak": {
+    "partnerTask": "Mengapa kehadiran boleh berubah semasa jalan tetap sama? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapa kehadiran boleh berubah semasa jalan tetap sama? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Apakah kos tambahan yang dapat menghalang penyelenggaraan?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 50."
+  },
+  "visual": {
+    "alt": "Jalan menuju sekolah dari petempatan besar. Petempatan kecil di seberang sungai. A pembaikan jalan dan B lintasan baharu.",
+    "caption": "Pilihan ini memenuhi keperluan laluan berbeza di daerah rekaan."
+  },
+  "secondVisual": {
+    "alt": "Enam lambang untuk 600 penduduk A dan satu setengah untuk 150 penduduk B. Satu lambang bermakna 100 orang.",
+    "caption": "Lambang membandingkan jumlah penerima manfaat tanpa mengukur nilai manfaatnya."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · World Bank"
+    },
+    {
+      "label": "Sumber 2 · World Bank"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan hasil pembinaan dengan kesan jangka panjang."
+  ]
+}

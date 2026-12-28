@@ -1,0 +1,109 @@
+{
+  "title": "Từ ruộng lúa đến sạp chợ",
+  "essentialQuestion": "Một sản phẩm nối công việc ở nhiều khu vực kinh tế thế nào?",
+  "learningGoal": "Phân loại công việc và giải thích thay đổi tỉ trọng việc làm.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Một sản phẩm nối công việc ở nhiều khu vực kinh tế thế nào?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Khảo sát đầu",
+            "details": [
+              "40 làm nông nghiệp, 20 làm công nghiệp và 40 làm dịch vụ."
+            ]
+          },
+          {
+            "caption": "Khảo sát sau",
+            "details": [
+              "50 làm nông nghiệp, 50 làm công nghiệp và 100 làm dịch vụ."
+            ]
+          },
+          {
+            "caption": "Tổng số",
+            "details": [
+              "Lao động tăng từ 100 lên 200."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Một vụ mùa, nhiều nơi làm việc",
+        "text": "Theo bao gạo từ ruộng ở đồng bằng sông Cửu Long tới cửa hàng thành phố. Nông dân trồng lúa. Nhà máy xay xát bỏ vỏ trấu và chuẩn bị gạo để bán. Công ty vận tải chở bao tới cửa hàng, nơi người bán lẻ chia gạo thành phần nhỏ hơn để bán. Mỗi nơi thuộc một khu vực kinh tế, tức nhóm hoạt động có chung mục đích. Theo cách chia phổ biến, trồng lúa thuộc nông nghiệp. Xay xát thuộc công nghiệp. Vận tải và bán lẻ thuộc dịch vụ. Cùng một sản phẩm tạo việc ở cả ba khu vực cách nhau nhiều kilômét. Khách thành phố có thể biết cửa hàng mà chưa thấy nhà máy hay ruộng.",
+        "simpler": "Một bao gạo qua ba khu vực kinh tế. Trồng lúa thuộc nông nghiệp. Xay lúa thành gạo thuộc công nghiệp. Công ty chở gạo và người bán lẻ đều làm dịch vụ. Ruộng, nhà máy và cửa hàng có thể ở rất xa nhau."
+      },
+      {
+        "heading": "Đọc thay đổi việc làm",
+        "text": "Khảo sát thị trấn giả định ghi nhận năm đầu có 100 lao động. Có 40 người làm nông nghiệp, 20 làm công nghiệp và 40 làm dịch vụ. Mười năm sau có 200 lao động, lần lượt 50, 50 và 100 người. Nông nghiệp thêm mười người nhưng tỉ trọng giảm từ 40 xuống 25 phần trăm vì hai khu vực khác tăng nhanh hơn. Biểu đồ tỉ trọng giúp so hai năm, nhưng cũng cần xem tổng lao động. Để đánh giá đời sống, hãy tìm thêm bằng chứng về lương, giờ làm và độ ổn định việc làm.",
+        "simpler": "Ban đầu trong 100 người có 40 làm nông, 20 làm công nghiệp, 40 làm dịch vụ. Mười năm sau số người là 50, 50 và 100, tổng 200. Nông nghiệp thêm mười người nhưng tỉ trọng giảm từ 40 xuống 25 phần trăm. Việc khác tăng nhanh hơn. Còn cần xem lương và giờ làm."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "khu vực kinh tế",
+        "definition": "Nhóm hoạt động kinh tế liên quan với nhau.",
+        "example": "Vận tải thuộc khu vực kinh tế dịch vụ."
+      },
+      {
+        "word": "nông nghiệp",
+        "definition": "Công việc gồm trồng trọt và chăn nuôi.",
+        "example": "Trồng lúa là nông nghiệp."
+      },
+      {
+        "word": "công nghiệp",
+        "definition": "Nhóm hoạt động gồm chế tạo, khai khoáng và xây dựng.",
+        "example": "Nhà máy xay xát thuộc công nghiệp."
+      },
+      {
+        "word": "người bán lẻ",
+        "definition": "Cá nhân hoặc doanh nghiệp bán hàng cho người sử dụng.",
+        "example": "Người bán lẻ bán gạo theo túi."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Dùng cả hai tổng để giải thích vì sao nông nghiệp thêm lao động mà giảm tỉ trọng.",
+    "sentenceStarters": [
+      "Bằng chứng cho thấy ...",
+      "Điều này giúp giải thích ..."
+    ],
+    "example": "Lao động nông nghiệp tăng từ 40 lên 50. Cả thị trấn từ 100 lên 200. 50 trong 200 chỉ là 25 phần trăm, giảm từ 40 phần trăm. Các khu vực khác thêm việc nhanh hơn."
+  },
+  "speak": {
+    "partnerTask": "Theo một nông sản qua ba khu vực và nêu một việc ở mỗi khâu. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Theo một nông sản qua ba khu vực và nêu một việc ở mỗi khâu. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Bạn cần hỏi gì trước khi kết luận việc làm tốt hơn?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 49."
+  },
+  "visual": {
+    "alt": "Cây lúa nối với nhà máy, xe tải rồi sạp chợ. Hai hình cuối chung một dấu ngoặc.",
+    "caption": "Từ trái sang phải là nông nghiệp, công nghiệp và dịch vụ. Mũi tên theo hạt gạo."
+  },
+  "secondVisual": {
+    "alt": "Thanh đầu chia 100 lao động thành 40, 20 và 40. Thanh sau chia 200 thành 50, 50 và 100.",
+    "caption": "Mỗi thanh là toàn bộ lao động. Đọc từ trái sang phải theo nông nghiệp, công nghiệp và dịch vụ ở thị trấn giả định."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · ILO"
+    },
+    {
+      "label": "Nguồn 2 · ILO"
+    }
+  ],
+  "educatorNotes": [
+    "Phân loại theo hoạt động từng nơi. Dùng các doanh nghiệp riêng trong ví dụ để tránh xếp một doanh nghiệp hai lần."
+  ]
+}

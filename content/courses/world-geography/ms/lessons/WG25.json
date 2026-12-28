@@ -1,0 +1,108 @@
+{
+  "title": "Daripada batuan kepada sedimen sungai",
+  "essentialQuestion": "Apakah beza antara luluhawa dengan hakisan?",
+  "learningGoal": "Perhatikan saiz, kandungan dan kedudukan batuan.",
+  "evidence": {
+    "question": "Apakah beza antara luluhawa dengan hakisan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Akar tumbuh dalam rekahan."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Serpihan terletak di sebelah rekahan."
+            ]
+          },
+          {
+            "caption": "C",
+            "details": [
+              "Air membawa serpihan bertanda ke hilir."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Batuan merekah",
+        "text": "Akar yang tumbuh dalam rekahan batu kapur menekan batuan sehingga serpihannya terpisah tanpa mengubah bahan asalnya. Serpihan itu masih berada di tempat yang sama. Proses ini dipanggil luluhawa fizikal. Air hujan menyerap karbon dioksida daripada udara dan tanah lalu menjadi sedikit berasid. Air ini boleh melarutkan sebahagian batu kapur. Perubahan ini merupakan contoh luluhawa kimia.",
+        "simpler": "Akar memecahkan batu kapur. Bahannya kekal sama. Ini luluhawa fizikal. Air yang sedikit berasid boleh melarutkan batuan. Ini luluhawa kimia."
+      },
+      {
+        "heading": "Serpihan berpindah",
+        "text": "Apabila air membawa serpihan itu dari tempat asalnya, hakisan berlaku. Sungai mengangkut sedimen seperti pasir dan serpihan batu ke hilir. Menemui batu yang serupa di hilir belum membuktikan asalnya kerana banyak batu mempunyai bentuk yang sama. Dalam satu eksperimen, kita boleh membuat tanda dengan cat pada seketul batu untuk mengesan pergerakannya apabila air mengalir.",
+        "simpler": "Air membawa serpihan batu pergi. Ini hakisan. Sungai membawa sedimen ke hilir. Banyak batu kelihatan serupa. Tandakan seketul batu. Ikuti pergerakannya."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "batu kapur",
+        "definition": "Batuan yang boleh larut dalam asid lemah.",
+        "example": "Akar tumbuh dalam rekahan batu kapur."
+      },
+      {
+        "word": "luluhawa",
+        "definition": "Proses batuan pecah atau berubah secara kimia di tempat asalnya.",
+        "example": "Akar menyebabkan luluhawa fizikal."
+      },
+      {
+        "word": "hakisan",
+        "definition": "Proses mengikis dan memindahkan bahan.",
+        "example": "Air menyebabkan hakisan."
+      },
+      {
+        "word": "sedimen",
+        "definition": "Butiran bahan yang diangkut atau dimendapkan.",
+        "example": "Pasir ialah sejenis sedimen."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Jelaskan perubahan dari A ke B dan dari B ke C. Yang manakah menunjukkan hakisan?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Akar memecahkan batu. Di B serpihan masih di tempat asalnya. Ini menunjukkan luluhawa fizikal. Di C air telah membawa serpihan itu pergi. Perpindahan itu menunjukkan hakisan."
+  },
+  "speak": {
+    "partnerTask": "Terangkan kegunaan tanda cat untuk mengesan pergerakan batu. Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Terangkan kegunaan tanda cat untuk mengesan pergerakan batu. Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapakah dua batu yang serupa boleh mengelirukan kita?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 11."
+  },
+  "visual": {
+    "alt": "Di A akar memenuhi rekahan. Di B akar menebal dan menolak serpihan batu sehingga terpisah.",
+    "caption": "Serpihan masih berada di sebelah pokok."
+  },
+  "secondVisual": {
+    "alt": "Satu titik menandakan batu di tebing sungai. Anak panah mengikutinya ke hilir.",
+    "caption": "Tanda ini membantu kita mengesan batu yang sama hingga peringkat C."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · National Park Service"
+    },
+    {
+      "label": "Sumber 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan proses batuan pecah dengan proses serpihannya berpindah."
+  ]
+}

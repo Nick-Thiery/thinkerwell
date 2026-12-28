@@ -4,7 +4,7 @@ Last updated 25 December 2026.
 
 ## What it is
 
-Thinkerwell offers 206 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (18), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
+Thinkerwell offers 248 lessons across seven free social studies courses for refugee, displaced and under-served youth. Learners can begin with Exploring Our World (24 lessons) or browse by subject. History brings together Southeast Asia Through Time (12), World History (60) and East Asian History (55). The other subjects feature World Geography: People and Places (60), Art, Architecture and Society (20), and Digital World (17). The first course began on Base44 and was rewritten for this site.
 
 - Exploring Our World: 24 lessons in 4 sections: History & Human Stories (1–9), Geography & Our Environment (10–14), Culture, Society & Identity (15–19), Civics, Media & Everyday Economics (20–24).
 - Every lesson: warm-up, evidence, Read (standard or simpler English), quick check, Write, Speak, Watch (optional), Reflect. A preview course's lesson may leave out the warm-up and the quick check and teach through the reading alone (Justin's briefs of 4 and 7 November 2026); Our World's keep both.
@@ -194,13 +194,13 @@ Details and the reasons are in `docs/notes/local-language-videos.md`. A lesson's
 
 ### World Geography: People and Places (December 2026)
 
-**Built from Justin's handoff of December 2026 (it replaces the earlier geography draft) and open on every device** (`/course/world-geography`, Nick's call: open to everyone, in all five languages at once). A focused geography course: 18 lessons in four sections (Explaining places, 1–3; Land, water and climate, 4–8; Population, movement and cities, 9–13; Resources and global connections, 14–18), most grounded in Southeast Asia with comparisons from around the world. The handoff's stable lesson ids are kept (not consecutive); lessons are numbered 1–18.
+The [geography course](../content/courses/world-geography/README.md) is open on every device at `/course/world-geography`. Its 60 lessons in 12 units move from reading maps to investigating hazards, population, cities, development, trade and climate planning. The 18 original lesson links remain valid.
 
-- **Read teaches; it asks nothing**, as the handoff asks: no warm-up and no quick check. **Four section checks** (36 questions, two per lesson) were added at Nick's request, although the handoff asked for no extra quizzes; like every check, they never block anything.
-- **Two pictures per lesson**: 25 real, credited photos, maps and satellite images (Wikimedia Commons, NASA, USGS, NOAA, EIA), resized and served from this site, and 11 original diagrams, translated into each language.
-- **No Watch step**: no video has been screened. The handoff's written alternatives are kept in the course README.
-- **Translated** into Indonesian, Malay, Vietnamese and Thai by AI, flagged for native-speaker review like the other courses. **Not recorded yet**: Listen uses the device's voice until the recordings are made.
-- **Still to do**: four pictures still to be downloaded (one, the coral reef, needs a new licensed photo), a geography teacher's check of the facts, and a check of Exploring Our World's readings for passages the geography lessons repeat (the handoff asks for this before publication).
+- Learners can use a standard or simpler reading, work from two local figures and respond in writing and speech. Fifteen investigations invite a supported judgement or a discussion of limits.
+- Each optional unit check has ten questions with feedback. Every lesson contributes two questions.
+- The 120 figures include 24 credited images and 96 original maps and diagrams. The lesson files provide sources and guidance for sensitive topics.
+- Indonesian, Malay, Vietnamese, Thai and Khmer drafts need native-speaker review. Listen uses the device voice. The course has no Watch step.
+
 - **Where to start** (the handoff's wording, applied at Nick's request): Exploring Our World is the introductory course ("Start here", "An introduction to social studies", a new course-page paragraph) and every other course a focused course ("Focused course" badge, a one-line description on the learner Home, World Geography's learning-path note). The learner Home's course list carries the catalogue line "Start with the foundations. Explore a subject further." and its paragraph; the Educators page says how the courses fit together. The handoff's age range ("approximately 11–15") was not used: the site keeps "about 10 to 17" until the team decides.
 
 ### Art, Architecture and Society (8 November 2026)

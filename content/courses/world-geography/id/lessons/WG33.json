@@ -1,0 +1,108 @@
+{
+  "title": "Energi di hutan",
+  "essentialQuestion": "Bagaimana energi mencapai burung?",
+  "learningGoal": "Telusuri dua jalur makanan.",
+  "evidence": {
+    "question": "Bagaimana energi mencapai burung?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Daun dimakan ulat dan belalang."
+            ]
+          },
+          {
+            "caption": "B dan C",
+            "details": [
+              "Kedua serangga dimakan burung."
+            ]
+          },
+          {
+            "caption": "D dan E",
+            "details": [
+              "Burung makan keduanya. Kadal makan belalang."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Cahaya dan daun",
+        "text": "Bioma adalah wilayah luas dengan iklim dan kehidupan khas seperti hutan hujan tropis. Tumbuhan sebagai produsen memakai cahaya untuk membuat makanan melalui fotosintesis. Daun tinggi menerima lebih banyak cahaya daripada tanaman di bawah naungan.",
+        "simpler": "Hutan hujan adalah bioma. Tumbuhan adalah produsen. Cahaya membantu tumbuhan membuat makanan. Di bawah lebih teduh."
+      },
+      {
+        "heading": "Jalur energi",
+        "text": "Konsumen mendapat energi dengan memakan makhluk lain. Dalam jaring makanan ini ulat dan belalang memakan daun, burung memakan keduanya dan kadal memakan belalang. Panah mengarah dari makanan ke pemakannya. Jika daun berkurang, burung mungkin beralih ke makanan lain yang tidak terlihat pada gambar.",
+        "simpler": "Konsumen memakan makhluk lain. Jaring makanan menghubungkan banyak jalur. Ulat dan belalang makan daun. Burung memakan keduanya. Kadal makan belalang."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "bioma",
+        "definition": "Wilayah luas dengan iklim dan kehidupan khas.",
+        "example": "Hutan tropis termasuk bioma."
+      },
+      {
+        "word": "produsen",
+        "definition": "Makhluk yang membuat makanannya sendiri.",
+        "example": "Pohon adalah produsen."
+      },
+      {
+        "word": "konsumen",
+        "definition": "Makhluk yang memakan makhluk lain.",
+        "example": "Burung termasuk konsumen."
+      },
+      {
+        "word": "jaring makanan",
+        "definition": "Hubungan beberapa rantai makanan.",
+        "example": "Panah menghubungkan jaring makanan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Telusuri dua jalur dari daun ke burung. Apa dampak berkurangnya daun dan mengapa belum pasti?",
+    "sentenceStarters": [
+      "Buktinya menunjukkan ...",
+      "Ini membantu menjelaskan ..."
+    ],
+    "example": "Energi mencapai burung melalui ulat atau belalang. Daun yang lebih sedikit bisa mengurangi jumlah serangga. Burung mungkin menemukan makanan lain di luar gambar sehingga jumlah burung belum tentu turun."
+  },
+  "speak": {
+    "partnerTask": "Jelaskan arah panah saat kadal makan belalang. Bergiliranlah menjelaskan bukti.",
+    "independentTask": "Jelaskan arah panah saat kadal makan belalang. Ucapkan atau ketik jawabanmu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Hubungan lain apa yang dapat mengubah perkiraanmu?"
+      }
+    ],
+    "completionMessage": "Kamu sudah menyelesaikan Pelajaran 21."
+  },
+  "visual": {
+    "alt": "Tajuk tinggi terkena cahaya. Pohon kecil dan lantai hutan lebih teduh.",
+    "caption": "Cahaya berbeda menurut lapisan hutan."
+  },
+  "secondVisual": {
+    "alt": "A menuju ulat B dan belalang C. Keduanya menuju burung D. C juga menuju kadal E.",
+    "caption": "Ikuti panah dari makanan ke konsumen. Ada makanan lain di luar gambar."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NASA"
+    },
+    {
+      "label": "Sumber 2 · NOAA"
+    }
+  ],
+  "educatorNotes": [
+    "Panah menunjukkan aliran energi."
+  ]
+}

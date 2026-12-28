@@ -1,0 +1,109 @@
+{
+  "title": "Menghubungkan habitat",
+  "essentialQuestion": "Di manakah haiwan boleh melintas tanpa mengganggu kehidupan penduduk?",
+  "learningGoal": "Pilih laluan dengan meneliti pergerakan haiwan dan kegunaan tanah.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Di manakah haiwan boleh melintas tanpa mengganggu kehidupan penduduk?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "Haiwan kelihatan pada lapan daripada sepuluh malam di kebun."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "Haiwan kelihatan pada lima daripada sepuluh malam di tepi sungai."
+            ]
+          },
+          {
+            "caption": "Laluan penduduk",
+            "details": [
+              "Penduduk menyusuri sungai untuk ke telaga."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Jambatan yang ditumbuhi pokok",
+        "text": "Di Singapura, Eco-Link@BKE merentasi Lebuhraya Bukit Timah. Jambatan yang ditumbuhi pokok ini menghubungkan kawasan simpanan alam semula jadi Bukit Timah dan Central Catchment. Haiwan boleh melintas di atas lalu lintas. Jambatan ini ditutup kepada orang awam. Inilah contoh koridor hidupan liar yang menghubungkan dua habitat. Deretan pokok di tepi sungai atau di antara kebun juga boleh menjadi koridor. Sesetengah haiwan memerlukan laluan yang teduh. Haiwan lain mungkin mengikut aliran sungai.",
+        "simpler": "Di Singapura, haiwan boleh melintasi lebuh raya melalui jambatan yang ditumbuhi pokok. Jambatan itu menghubungkan dua kawasan simpanan alam semula jadi. Koridor ini ditutup kepada orang awam. Deretan pokok di tepi sungai juga boleh menghubungkan habitat."
+      },
+      {
+        "heading": "Menguji laluan",
+        "text": "Bayangkan dua hutan dipisahkan oleh kebun. Laluan A yang pendek merentasi kebun sayur. B lebih panjang dan menyusuri sungai dekat denai ke telaga. Sepanjang sepuluh malam, kamera merakam haiwan pada lapan malam di A dan lima malam di B. Pemerhatian ini mungkin melibatkan haiwan yang sama beberapa kali. Penduduk memerlukan kebun untuk makanan dan pendapatan serta denai untuk mengambil air. Sebelum memilih laluan, tanya penduduk tentang keperluan mereka. Selepas menanam pokok, pasukan boleh memantau kedua-dua hujung koridor untuk melihat sama ada haiwan sampai ke hutan sebelah.",
+        "simpler": "Dalam contoh rekaan, A merentasi kebun. B melalui tepi sungai dekat telaga. Pemerhatian kamera menunjukkan haiwan pada lapan malam di A dan lima malam di B. Seekor haiwan mungkin muncul berkali-kali. Tanya penduduk dan cuba memantau kedua-dua hujung laluan."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "koridor",
+        "definition": "Laluan yang menghubungkan habitat.",
+        "example": "Koridor ini merentasi jalan raya."
+      },
+      {
+        "word": "kawasan simpanan",
+        "definition": "Kawasan yang dikhaskan untuk perlindungan alam.",
+        "example": "Pokok di kawasan simpanan melindungi haiwan."
+      },
+      {
+        "word": "pemerhatian",
+        "definition": "Perkara yang dilihat atau dicatat semasa kajian.",
+        "example": "Kamera membantu pemerhatian pada waktu malam."
+      },
+      {
+        "word": "memantau",
+        "definition": "Memeriksa sesuatu dari semasa ke semasa untuk melihat perubahan.",
+        "example": "Penyelidik memantau laluan haiwan."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Pilih laluan untuk dikaji dahulu. Gunakan kedua-dua peta, nyatakan satu kesan terhadap penduduk dan cadangkan cara menguji pilihan kamu.",
+    "sentenceStarters": [
+      "Saya memilih ...",
+      "Satu batasannya ialah ..."
+    ],
+    "example": "Saya memilih B. Haiwan kelihatan pada lima malam dan kebun masih boleh digunakan. Namun, laluan lebih panjang dan pokok mungkin menghalang jalan ke telaga. Saya akan berjalan bersama penduduk dan memeriksa kesan tapak kaki di kedua-dua hujung laluan."
+  },
+  "speak": {
+    "partnerTask": "Mengapakah gambar di satu hujung koridor sahaja belum cukup sebagai bukti? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Mengapakah gambar di satu hujung koridor sahaja belum cukup sebagai bukti? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Siapakah yang patut kamu ajak berbincang sebelum memilih laluan? Mengapa?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 25."
+  },
+  "visual": {
+    "alt": "A merentasi kebun di antara dua hutan. B menyusuri sungai dan melalui telaga.",
+    "caption": "Bandingkan kegunaan tanah di sepanjang kedua-dua laluan rekaan."
+  },
+  "secondVisual": {
+    "alt": "Lapan daripada sepuluh bulatan di A dan lima di B diwarnakan.",
+    "caption": "Setiap bulatan berwarna mewakili satu malam apabila haiwan kelihatan, walaupun banyak haiwan lalu."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · NParks Singapore"
+    },
+    {
+      "label": "Sumber 2 · IUCN"
+    }
+  ],
+  "educatorNotes": [
+    "Bezakan bilangan malam daripada bilangan haiwan. Kedua-dua laluan rekaan berasingan daripada contoh Singapura."
+  ]
+}

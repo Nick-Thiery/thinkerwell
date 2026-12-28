@@ -1,0 +1,109 @@
+{
+  "title": "Memilih lokasi kilang",
+  "essentialQuestion": "Lokasi mana lebih murah?",
+  "learningGoal": "Kira kos pengangkutan dan sewa harian.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Lokasi mana lebih murah?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "20 masuk, 50 keluar dan 20 sewa."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "50 masuk, 20 keluar dan 30 sewa."
+            ]
+          },
+          {
+            "caption": "Tambahan",
+            "details": [
+              "Bas untuk A berharga 15 unit sehari."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Dua arah perjalanan",
+        "text": "Kilang dekat kebun buah menjimatkan kos membawa bahan masuk tetapi lebih jauh dari pelabuhan untuk menghantar barang siap. Lokasi A membayar 20 untuk bahan masuk dan 50 untuk barang keluar. Lokasi B membayar 50 dan 20. Kos pengangkutan barang sama walaupun laluannya berbeza.",
+        "simpler": "Kebun buah membekalkan bahan. Lokasi A dekat kebun. B dekat pelabuhan. Pengangkutan barang merangkumi dua perjalanan."
+      },
+      {
+        "heading": "Kos tambahan",
+        "text": "Sewa harian di A ialah 20 unit, berbanding 30 unit di B. Namun bas pekerja berharga 15 unit sehari di A boleh mengubah pilihan. Sebelum mengambil keputusan, semak kebolehpercayaan bekalan air dan elektrik kerana gangguan pengeluaran juga memerlukan kos.",
+        "simpler": "Sewa A lebih rendah. A perlu bas tambahan. Tambahkan 15 unit. Semak juga air dan elektrik."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "lokasi",
+        "definition": "Tempat suatu kegiatan.",
+        "example": "Lokasi B dekat pelabuhan."
+      },
+      {
+        "word": "kebun buah",
+        "definition": "Tanah untuk menanam buah.",
+        "example": "Kebun buah membekalkan kilang."
+      },
+      {
+        "word": "pengangkutan barang",
+        "definition": "Pemindahan bahan atau produk.",
+        "example": "Lori memenuhi keperluan pengangkutan barang."
+      },
+      {
+        "word": "sewa",
+        "definition": "Bayaran untuk menggunakan tempat.",
+        "example": "Sewa A lebih murah."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Bandingkan kos harian sebelum dan selepas bas. Apakah lagi yang perlu disemak?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Pada mulanya A berkos 90 dan B 100. Bas menaikkan kos A menjadi 105 sehingga B lebih murah. Semak bekalan air kerana gangguan dapat menghentikan pengeluaran."
+  },
+  "speak": {
+    "partnerTask": "Apakah manfaat dan batasan peta jalan bagi pengurus? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Apakah manfaat dan batasan peta jalan bagi pengurus? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Mengapa perjalanan jauh boleh lebih murah?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 51."
+  },
+  "visual": {
+    "alt": "A dekat kebun buah dan B dekat pelabuhan pada hujung jalan yang lain.",
+    "caption": "Jarak pada gambar tidak semestinya menunjukkan kos."
+  },
+  "secondVisual": {
+    "alt": "Kos A 20, 50, 20 dan tambahan 15. B 50, 20, 30.",
+    "caption": "Baca pengangkutan masuk, keluar dan sewa. Garisan luar menandakan bas."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · UNIDO"
+    },
+    {
+      "label": "Sumber 2 · UNIDO"
+    }
+  ],
+  "educatorNotes": [
+    "Asingkan kos pengangkutan daripada sewa."
+  ]
+}

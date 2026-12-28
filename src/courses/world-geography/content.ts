@@ -21,7 +21,7 @@ const lessonModules = import.meta.glob<WorldGeographyLesson>('../../../content/c
   import: 'default',
 });
 
-/** Its four section checks (content/courses/world-geography/quizzes/): the course's only quiz, since Read asks nothing (Nick's call, December 2026). */
+/** Each five-lesson unit ends with an optional ten-question check. */
 const quizModules = import.meta.glob<AnyQuizFile>('../../../content/courses/world-geography/quizzes/*.json', {
   eager: true,
   import: 'default',

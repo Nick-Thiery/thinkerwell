@@ -1,0 +1,138 @@
+{
+  "id": "wg-field-03",
+  "oldId": null,
+  "number": 3,
+  "section": "explaining-places",
+  "title": "Measuring a journey on a map",
+  "essentialQuestion": "Why might two people give different distances for the same trip?",
+  "learningGoal": "Use a scale bar to measure a route and judge which distance fits a question.",
+  "estimatedMinutes": [
+    25,
+    35
+  ],
+  "evidence": {
+    "fictional": true,
+    "label": "Fictional example created for this lesson.",
+    "question": "Why might two people give different distances for the same trip?",
+    "cards": [
+      {
+        "type": "sources",
+        "title": "Evidence to compare",
+        "sources": [
+          {
+            "caption": "Scale bar",
+            "details": [
+              "One bar represents 250 metres."
+            ]
+          },
+          {
+            "caption": "Straight line",
+            "details": [
+              "A to B measures five bars."
+            ]
+          },
+          {
+            "caption": "Walking route",
+            "details": [
+              "The two sections measure four bars and three bars."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "From the page to the ground",
+        "text": "A student in an island town wants to know how far the ferry landing is from the school. The map fits in one hand. The real town takes time to cross. The scale tells us how distances on the page relate to distances on the ground. On the original printed map one centimetre stands for 250 metres. A line four centimetres long represents 1,000 metres, or one kilometre. A second way to show scale is a short line called a scale bar. Lay a strip of paper along the bar. Mark the two ends on the paper. The gap between your marks now represents the distance printed beside the bar.",
+        "simpler": "A map shows a ferry landing and a school. The scale links a map distance to a real distance. On the printed map one centimetre means 250 metres. Four centimetres mean 1,000 metres. That is one kilometre. A scale bar is a line on the map. Copy its length onto a strip of paper. The gap between your marks stands for the distance beside the bar."
+      },
+      {
+        "heading": "Following a path",
+        "text": "On the screen, the straight line from A to B measures five short bar lengths. Each length stands for 250 metres. That gives a straight distance of 1,250 metres. A walker has to follow a path around a wet field. One section measures four bar lengths and the next measures three. Together these make seven lengths, or 1,750 metres. The difference between these two measurements is half a kilometre for a single trip. Enlarging the map on a phone also enlarges the bar. The paper marks have to be made again, but the real journey stays the same length. A centimetre on the enlarged screen may now represent a different distance.",
+        "simpler": "Look from A to B. The straight line measures five bars. Each stands for 250 metres. Five bars mean 1,250 metres. A path goes around a wet field. One part measures four bars. The next measures three. That makes seven bars, or 1,750 metres. The path is longer. When you zoom in, the bar grows with the map. Make new marks on your strip. The real journey stays the same."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "scale",
+        "definition": "A link between a distance on a map and the distance it represents.",
+        "example": "The scale helps us measure a trip."
+      },
+      {
+        "word": "scale bar",
+        "definition": "A line on a map marked with a real distance.",
+        "example": "The scale bar represents 250 metres."
+      },
+      {
+        "word": "kilometre",
+        "definition": "A unit equal to 1,000 metres.",
+        "example": "The bridge is one kilometre long."
+      },
+      {
+        "word": "path",
+        "definition": "A route people can follow on foot.",
+        "example": "The path turns at the field."
+      }
+    ],
+    "checks": []
+  },
+  "write": {
+    "prompt": "A school is preparing a walking guide. Which distance would you print? Defend your choice and name one thing to check in the field.",
+    "sentenceStarters": [
+      "I would choose ...",
+      "One limit is ..."
+    ],
+    "planningBoxes": [],
+    "selfCheck": [],
+    "example": "I would print 1,750 metres. The path adds four bars to three bars. Multiplying seven by 250 gives 1,750 metres. The shorter line crosses the wet field. I would check whether the path stays open after heavy rain. A visitor following the shorter distance might expect to arrive too soon. I would show the walking path beside the distance."
+  },
+  "speak": {
+    "partnerTask": "Explain how to measure a route that turns twice using just a strip of paper. Take turns explaining the evidence.",
+    "independentTask": "Explain how to measure a route that turns twice using just a strip of paper. Say it aloud or type your answer."
+  },
+  "watch": null,
+  "reflect": {
+    "prompts": [
+      {
+        "text": "When would you want the straight distance instead of the walking distance?",
+        "required": true
+      }
+    ],
+    "completionMessage": "You finished Lesson 3."
+  },
+  "visual": {
+    "type": "map",
+    "description": "A marked bar represents 250 metres. Four copies placed end to end reach 1,000 metres.",
+    "src": "visuals/WG-20-A.svg",
+    "credit": null,
+    "alt": "A marked bar represents 250 metres. Four copies placed end to end reach 1,000 metres.",
+    "caption": "A shorter bar can measure a longer distance through repeated steps."
+  },
+  "secondVisual": {
+    "type": "map",
+    "description": "A and B lie across a field. A straight line measures five bars. A path turns after four bars and continues for three.",
+    "src": "visuals/WG-20-B.svg",
+    "credit": null,
+    "alt": "A and B lie across a field. A straight line measures five bars. A path turns after four bars and continues for three.",
+    "caption": "This invented town has a ferry at A and a school at B. Each bar stands for 250 metres."
+  },
+  "sources": [
+    {
+      "label": "USGS · Finding your way with map and compass",
+      "url": "https://www.usgs.gov/educational-resources/finding-your-way-map-and-compass"
+    },
+    {
+      "label": "USGS · Map scales",
+      "url": "https://pubs.usgs.gov/fs/0038-00/report.pdf"
+    }
+  ],
+  "sensitiveNotes": [],
+  "educatorNotes": [
+    "Use the drawn bar on screen. The centimetre example applies only to the original print size."
+  ],
+  "changes": [
+    "December 2026. Original geography investigation and two teaching figures."
+  ]
+}

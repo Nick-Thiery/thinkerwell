@@ -3,17 +3,17 @@
   "essentialQuestion": "Một vùng có thể vượt qua biên giới quốc gia như thế nào?",
   "learningGoal": "Phân biệt một vùng với một quốc gia, giải thích vì sao ranh giới của một vùng phụ thuộc vào mục đích của nó, và mô tả các mối kết nối giữa đất liền và hải đảo mà không coi mọi thứ trong một vùng là giống nhau.",
   "evidence": {
-    "question": "Hai bản đồ đã xuất bản về Đông Nam Á: một bản cho thấy hình dạng của đất, bản kia cho thấy vị trí các nơi. Hãy tìm những đặc điểm vượt qua biên giới.",
+    "question": "Theo dòng sông từ A đến B. Đường nào là biên giới và đường nào giới hạn lưu vực?",
     "cards": [
       {
         "title": "Hai hình trong bài học này",
         "sources": [
           {
-            "caption": "Bản đồ địa hình phần đất liền Đông Nam Á, do Koba-chan làm từ dữ liệu DEMIS Mapserver, năm 2005",
+            "caption": "Lưu vực và biên giới",
             "details": [
-              "Địa hình được tô bóng, cho thấy các dãy núi, vùng đất thấp và bờ biển.",
-              "Bản đồ chỉ bao quát phần đất liền, không phải mọi hòn đảo trong vùng.",
-              "Bản đồ không có chú giải độ cao, nên chỉ cho thấy hình dạng, không cho thấy độ cao đo được."
+              "Nước chảy từ A về phía B.",
+              "C nằm ngoài đường xanh lá.",
+              "Biên giới có thể cắt ngang sông."
             ]
           },
           {
@@ -93,11 +93,11 @@
         "text": "Một ý nghĩ về một vùng mà giờ đây bạn sẽ kiểm tra kĩ hơn là gì?"
       }
     ],
-    "completionMessage": "Bạn đã hoàn thành Bài 2. Bạn đã so sánh vùng, biên giới và lưu vực sông, và thấy biển có thể kết nối các nước như thế nào."
+    "completionMessage": "Bạn đã hoàn thành Bài 4. Bạn đã so sánh vùng, biên giới và lưu vực sông, và thấy biển có thể kết nối các nước như thế nào."
   },
   "visual": {
-    "alt": "Bản đồ địa hình tô bóng cho thấy các dãy núi ở phía bắc và bên trong phần đất liền Đông Nam Á, những đồng bằng ven sông thấp hơn, và bán đảo Mã Lai.",
-    "caption": "Bản đồ địa hình phần đất liền Đông Nam Á. Các dãy núi, vùng đất thấp và đường bờ biển không dừng lại ở biên giới quốc gia."
+    "alt": "A và B nằm trong đường xanh lá và có đường đứt nét ngăn cách. C ở ngoài lưu vực.",
+    "caption": "Lưu vực sông Mê Công vượt qua biên giới. Sơ đồ dùng các điểm giả định. Màu xanh lá chỉ lưu vực, xanh lam chỉ sông, nét đứt chỉ biên giới. Hình dạng và khoảng cách chỉ để minh họa."
   },
   "secondVisual": {
     "alt": "Bản đồ Đông Nam Á cho thấy phần đất liền, bán đảo Mã Lai, Borneo, Sumatra, Java và Philippines, cùng những vùng biển giữa chúng.",
@@ -120,6 +120,6 @@
   "educatorNotes": [
     "Ý trả lời cho phần Viết: biên giới quốc gia cho thấy các khu vực chính trị; ranh giới lưu vực đi theo nơi nước chảy về, nên một lưu vực vượt biên giới nối những nơi do các chính quyền khác nhau quản lí. Chấp nhận lời giải thích về những câu hỏi khác nhau mà hai bản đồ trả lời, không phải một danh sách tên nước.",
     "Một vùng không nhất thiết là một quốc gia, và bên trong nó không phải mọi thứ đều giống nhau. Đừng coi đất liền và hải đảo là một quy tắc về văn hóa, tôn giáo hay sự phát triển của con người.",
-    "Đừng dạy một con số cố định về số thành viên ASEAN từ tài liệu cũ, và tránh các câu đố về biên giới ở những vùng lãnh thổ đang tranh chấp. Bản đồ địa hình chỉ bao quát phần đất liền; hãy gọi nó là cách nhìn phần đất liền, không phải một tập bản đồ đầy đủ của cả vùng."
+    "Dùng sơ đồ để theo dòng nước và bản đồ khu vực để tìm các nước. Sơ đồ không cho biết khoảng cách hay vị trí biên giới thực tế."
   ]
 }

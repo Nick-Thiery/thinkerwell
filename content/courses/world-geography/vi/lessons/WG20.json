@@ -1,0 +1,109 @@
+{
+  "title": "Đo hành trình trên bản đồ",
+  "essentialQuestion": "Vì sao hai người có thể nêu hai khoảng cách cho cùng chuyến đi?",
+  "learningGoal": "Dùng thước tỉ lệ để đo đường và chọn khoảng cách phù hợp với câu hỏi.",
+  "evidence": {
+    "label": "Ví dụ hư cấu, được tạo riêng cho bài học này.",
+    "question": "Vì sao hai người có thể nêu hai khoảng cách cho cùng chuyến đi?",
+    "cards": [
+      {
+        "title": "Bằng chứng để so sánh",
+        "sources": [
+          {
+            "caption": "Thước tỉ lệ",
+            "details": [
+              "Một lần thước ứng với 250 mét."
+            ]
+          },
+          {
+            "caption": "Đường thẳng",
+            "details": [
+              "A đến B bằng năm lần thước."
+            ]
+          },
+          {
+            "caption": "Đường bộ",
+            "details": [
+              "Hai đoạn bằng bốn lần và ba lần thước."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Từ trang giấy ra thực địa",
+        "text": "Một học sinh ở thị trấn trên đảo muốn biết từ bến phà đến trường bao xa. Bản đồ nằm gọn trong tay nhưng đi qua thị trấn cần thời gian. Tỉ lệ cho biết quan hệ giữa độ dài trên giấy và ngoài thực địa. Trên bản in gốc, một xentimét ứng với 250 mét. Bốn xentimét ứng với 1.000 mét, tức một kilômét. Ta cũng có thể dùng một đoạn gọi là thước tỉ lệ. Đặt dải giấy dọc thước rồi đánh dấu hai đầu. Khoảng giữa hai dấu ứng với độ dài ghi cạnh thước.",
+        "simpler": "Bản đồ có bến phà và trường. Tỉ lệ nối độ dài trên bản đồ với thực tế. Một xentimét trên bản in ứng với 250 mét. Bốn xentimét ứng với 1.000 mét, hay một kilômét. Đánh dấu hai đầu thước tỉ lệ lên giấy. Khoảng giữa hai dấu ứng với số ghi cạnh thước."
+      },
+      {
+        "heading": "Theo lối đi",
+        "text": "Trên màn hình, đường thẳng từ A đến B dài bằng năm lần thước. Mỗi lần ứng với 250 mét nên đường thẳng dài 1.250 mét. Người đi bộ phải theo lối đi vòng qua ruộng ngập. Đoạn đầu bằng bốn lần thước, đoạn sau bằng ba. Tổng là bảy lần, tức 1.750 mét. Hai cách đo chênh nhau nửa kilômét mỗi lượt. Phóng to bản đồ trên điện thoại cũng làm thước dài ra. Bạn cần đánh dấu lại trên giấy, còn quãng đường thật vẫn vậy. Một xentimét trên màn hình lúc này có thể ứng với khoảng cách khác.",
+        "simpler": "Từ A tới B theo đường thẳng dài năm lần thước. Mỗi lần là 250 mét, tổng 1.250 mét. Lối đi vòng qua ruộng ngập gồm bốn lần rồi ba lần thước. Bảy lần là 1.750 mét. Khi phóng to, thước dài ra cùng bản đồ. Hãy đánh dấu lại. Đường thật không đổi."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "tỉ lệ",
+        "definition": "Quan hệ giữa độ dài trên bản đồ và ngoài thực tế.",
+        "example": "Tỉ lệ giúp đo quãng đường."
+      },
+      {
+        "word": "thước tỉ lệ",
+        "definition": "Đoạn thẳng trên bản đồ ghi khoảng cách thật tương ứng.",
+        "example": "Thước tỉ lệ này ứng với 250 mét."
+      },
+      {
+        "word": "kilômét",
+        "definition": "Đơn vị bằng 1.000 mét.",
+        "example": "Cầu dài một kilômét."
+      },
+      {
+        "word": "lối đi",
+        "definition": "Đường người đi bộ có thể theo.",
+        "example": "Lối đi rẽ cạnh ruộng."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Trường làm hướng dẫn đi bộ. Bạn sẽ in khoảng cách nào? Nêu lí do và một điều cần kiểm tra thực tế.",
+    "sentenceStarters": [
+      "Mình sẽ chọn ...",
+      "Một hạn chế là ..."
+    ],
+    "example": "Mình chọn 1.750 mét. Bốn lần cộng ba lần bằng bảy lần thước. Bảy nhân 250 là 1.750 mét. Đường ngắn hơn cắt qua ruộng ngập. Mình sẽ kiểm tra xem sau mưa lớn còn đi được không."
+  },
+  "speak": {
+    "partnerTask": "Giải thích cách đo đường có hai chỗ rẽ bằng một dải giấy. Lần lượt giải thích các bằng chứng.",
+    "independentTask": "Giải thích cách đo đường có hai chỗ rẽ bằng một dải giấy. Nói thành tiếng hoặc gõ câu trả lời."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Khi nào bạn cần khoảng cách thẳng hơn là quãng đường đi bộ?"
+      }
+    ],
+    "completionMessage": "Bạn đã hoàn thành Bài 3."
+  },
+  "visual": {
+    "alt": "Một thước ứng với 250 mét. Bốn thước nối tiếp đạt 1.000 mét.",
+    "caption": "Có thể lặp nhiều lần một thước ngắn để đo khoảng cách dài."
+  },
+  "secondVisual": {
+    "alt": "A và B ở hai phía ruộng. Đường thẳng dài năm lần thước. Lối đi rẽ sau bốn lần và tiếp tục ba lần.",
+    "caption": "Thị trấn giả định có bến phà A và trường B. Một lần thước là 250 mét."
+  },
+  "sources": [
+    {
+      "label": "Nguồn 1 · USGS"
+    },
+    {
+      "label": "Nguồn 2 · USGS"
+    }
+  ],
+  "educatorNotes": [
+    "Dùng thước vẽ trên màn hình. Ví dụ tính theo xentimét chỉ áp dụng với kích thước in gốc."
+  ]
+}

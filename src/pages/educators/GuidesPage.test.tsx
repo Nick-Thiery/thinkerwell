@@ -63,8 +63,8 @@ describe('the other courses’ teacher guides', () => {
     expect(within(sat).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
     expect(within(course('art-architecture-society')).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
     const wg = course('world-geography');
-    expect(wg).toHaveTextContent('18 lessons');
-    expect(within(wg).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(4);
+    expect(wg).toHaveTextContent('60 lessons');
+    expect(within(wg).getAllByRole('link', { name: /^Answer key/ })).toHaveLength(12);
   });
 
   it('folds every course away until it is opened, or a link goes to it or to one of its sections', async () => {

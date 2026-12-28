@@ -1,0 +1,112 @@
+{
+  "title": "Guna tanah bandar dan kos ruang",
+  "essentialQuestion": "Mengapakah kedai roti dan gudang mungkin memilih jalan yang berlainan?",
+  "learningGoal": "Bandingkan sewa, ruang dan kemudahan pengangkutan di dua lokasi.",
+  "evidence": {
+    "label": "Contoh rekaan yang dibuat untuk pelajaran ini.",
+    "question": "Mengapakah kedai roti dan gudang mungkin memilih jalan yang berlainan?",
+    "cards": [
+      {
+        "title": "Bukti untuk dibandingkan",
+        "sources": [
+          {
+            "caption": "A",
+            "details": [
+              "30 unit bagi setiap meter persegi sebulan dekat stesen."
+            ]
+          },
+          {
+            "caption": "B",
+            "details": [
+              "12 unit bagi setiap meter persegi sebulan di tepi jalan lori."
+            ]
+          },
+          {
+            "caption": "Kedai",
+            "details": [
+              "Memerlukan 20 meter persegi."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "read": {
+    "sections": [
+      {
+        "heading": "Nilai sudut jalan yang sibuk",
+        "text": "Apabila kereta api tiba, penumpang berjalan dari stesen ke rumah sambil melalui kedai di sepanjang jalan. Sebuah kedai roti dekat pintu keluar stesen boleh menarik pelanggan yang lalu di situ. Jualan kepada pelanggan ini boleh menjadikan ruang kecil bernilai tinggi. Peniaga membayar sewa untuk menggunakan ruang itu. Jika ramai peniaga mahukan sudut yang sama, pemilik mungkin dapat mengenakan bayaran yang lebih tinggi. Sebaliknya, gudang memerlukan ruang luas untuk menyimpan barang dan untuk lori berpusing. Jalan yang mudah dilalui lori mungkin lebih penting daripada bilangan pejalan kaki.",
+        "simpler": "Pelanggan yang lalu di depan kedai roti dekat stesen mungkin singgah membeli roti. Kedai itu mungkin sanggup membayar sewa lebih tinggi. Gudang memerlukan ruang luas dan jalan masuk untuk lori. Tapak yang jauh dari stesen mungkin lebih sesuai."
+      },
+      {
+        "heading": "Membandingkan dua tapak",
+        "text": "Dalam bandar rekaan, tapak A dekat stesen berharga 30 unit bagi setiap meter persegi sebulan. Tapak B di tepi jalan lori berharga 12 unit. Kedai seluas 20 meter persegi membayar 600 unit di A atau 240 di B. Kedai perlu memperoleh 360 unit tambahan selepas kos lain untuk menampung beza itu. Peniaga juga perlu menyemak peraturan guna tanah. Di Singapura, pengezonan dalam pelan induk menjadi panduan bagi kegunaan sesuatu tapak. Sesetengah kawasan membenarkan kedai dan rumah dalam pembangunan yang sama. Sebuah keluarga mungkin tinggal beberapa tingkat di atas kedai roti.",
+        "simpler": "A berharga 30 unit bagi setiap meter persegi sebulan. B berharga 12 unit. Kedai memerlukan 20 meter persegi. Darabkan setiap harga dengan 20. A berharga 600 unit dan B berharga 240. A lebih mahal 360 unit. Semak juga peraturan pengezonan. Ada kawasan yang membenarkan kedai dan rumah dalam bangunan yang sama."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "pelanggan yang lalu",
+        "definition": "Orang yang singgah membeli semasa melalui kedai.",
+        "example": "Kedai itu menarik pelanggan yang lalu di situ."
+      },
+      {
+        "word": "sewa",
+        "definition": "Bayaran untuk menggunakan ruang atau bangunan bagi tempoh tertentu.",
+        "example": "Kedai membayar sewa bulanan."
+      },
+      {
+        "word": "gudang",
+        "definition": "Bangunan untuk menyimpan barang.",
+        "example": "Lori mengambil barang di gudang."
+      },
+      {
+        "word": "pengezonan",
+        "definition": "Penentuan kegunaan tanah mengikut kawasan.",
+        "example": "Pengezonan boleh membenarkan rumah di atas kedai."
+      }
+    ]
+  },
+  "write": {
+    "prompt": "Hitung beza sewa bulanan kedai itu. Mengapakah kedai roti mungkin memilih A tetapi pengusaha gudang memilih B?",
+    "sentenceStarters": [
+      "Bukti menunjukkan ...",
+      "Hal ini membantu menjelaskan ..."
+    ],
+    "example": "Di A, 20 darab 30 ialah 600 unit sebulan. Di B, 20 darab 12 ialah 240 unit. Beza 360 unit mungkin dapat ditampung melalui jualan roti kepada penumpang yang lalu. Gudang memerlukan lebih banyak ruang dan mendapat manfaat daripada sewa rendah serta laluan lori di B."
+  },
+  "speak": {
+    "partnerTask": "Bagaimanakah stesen baharu boleh mengubah permintaan terhadap ruang perniagaan berdekatan? Bergilir-gilir menerangkan bukti.",
+    "independentTask": "Bagaimanakah stesen baharu boleh mengubah permintaan terhadap ruang perniagaan berdekatan? Sebut atau taip jawapan kamu."
+  },
+  "reflect": {
+    "prompts": [
+      {
+        "text": "Kegiatan apakah yang boleh berkongsi bangunan dan apakah yang perlu kamu semak?"
+      }
+    ],
+    "completionMessage": "Kamu telah menamatkan Pelajaran 37."
+  },
+  "visual": {
+    "alt": "A dekat stesen dan laluan pejalan kaki. B dekat jalan yang dilalui lori.",
+    "caption": "Kawasan rekaan ini menunjukkan dua jenis kemudahan pengangkutan. Keutamaan bergantung pada jenis perniagaan."
+  },
+  "secondVisual": {
+    "alt": "Sewa kedai seluas 20 meter persegi ialah 600 di A dan 240 di B. Bezanya 360.",
+    "caption": "Bandingkan sewa bulanan bagi keluasan yang sama dalam unit rekaan."
+  },
+  "sources": [
+    {
+      "label": "Sumber 1 · University of Washington"
+    },
+    {
+      "label": "Sumber 2 · Singapore Urban Redevelopment Authority"
+    },
+    {
+      "label": "Sumber 3 · Singapore Urban Redevelopment Authority"
+    }
+  ],
+  "educatorNotes": [
+    "Bandingkan keluasan dan tempoh sewa yang sama. Angka rekaan ini tidak bermaksud sewa semestinya menurun apabila semakin jauh dari stesen."
+  ]
+}
