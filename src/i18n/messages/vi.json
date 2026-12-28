@@ -226,6 +226,7 @@
     "technology": "Công nghệ và xã hội"
   },
   "courseChoice": {
+    "printWorksheets": "In phiếu học tập",
     "label": "Các khóa học",
     "change": "Đổi khóa học",
     "browse": "Xem các khóa học"
@@ -1040,6 +1041,8 @@
     },
     "placeholder": "Trang này sắp ra mắt.",
     "guides": {
+      "backToCourses": "Quay lại danh sách khóa học",
+      "worksheetsIntro": "Chọn ngôn ngữ ở đầu trang. Mở một khóa học và một phần, rồi chọn In bên cạnh bài học. Bạn có thể in bài học hoặc lưu dưới dạng PDF.",
       "title": "Hướng dẫn giáo viên và đáp án",
       "intro": "Hướng dẫn giáo viên của mỗi bài học có một kế hoạch buổi học, đáp án và ghi chú giảng dạy, và mỗi bài học đều in được. Mở một khóa học, rồi mở một phần, để xem các bài học của phần đó.",
       "lessons": "Các bài {range}",
