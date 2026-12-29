@@ -77,6 +77,29 @@ describe('AboutPage', () => {
     expect(within(partners).queryByText(/friendsofthaidaughters\.org/)).not.toBeInTheDocument();
   });
 
+  it('shows both community partners after the pilot partners and links to their Google Maps locations', () => {
+    render(<AboutPage />);
+    const community = screen.getByRole('region', { name: 'Community Partners' });
+    expect(screen.getByRole('region', { name: 'Partner organisations' }).nextElementSibling).toBe(community);
+    expect(community).toHaveTextContent(
+      'Our community partners are local businesses that share our commitment to educational equality and help expand access to free social studies for underserved youth across Southeast Asia.',
+    );
+    for (const [name, area, logo, address] of [
+      ['Pranakorn', 'Serangoon', 'pranakorn', '326 Serangoon Ave 3, Singapore 550326'],
+      ['Hannibal Singapore', 'Robertson Quay', 'hannibal', '80 Mohamed Sultan Road, Singapore 239013'],
+    ] as const) {
+      const card = within(community).getByRole('article', { name });
+      expect(within(card).getByText(`${area}, Singapore`)).toBeInTheDocument();
+      expect(within(card).getByRole('img', { name: `${name} logo` })).toHaveAttribute('src', `/images/community-${logo}.webp`);
+      const link = within(card).getByRole('link', { name: `View ${name} on Google Maps (opens in a new tab)` });
+      const url = new URL(link.getAttribute('href')!);
+      expect(url.origin + url.pathname).toBe('https://www.google.com/maps/search/');
+      expect(url.searchParams.get('query')).toContain(address);
+      expect(link).toHaveAttribute('target', '_blank');
+      expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    }
+  });
+
   it('has an "Our mission" card with the approved mission and nothing else', () => {
     render(<AboutPage />);
     expect(screen.getByText('Free social studies learning for youth across Southeast Asia, especially those facing barriers to education.')).toBeInTheDocument();

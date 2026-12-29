@@ -1,7 +1,7 @@
 /**
  * Where Thinkerwell lives on the web, and which of its pages search engines
  * should index (docs/notes/seo.md). Pure data, shared by the app (the
- * footer's LinkedIn link) and the build (src/seo/build.ts, run from
+ * footer's social links) and the build (src/seo/build.ts, run from
  * vite.config.ts), so nothing here may import from the app.
  */
 
@@ -14,6 +14,7 @@ export const SITE_ORIGIN = 'https://thinkerwell.app';
  * tracking parameters (confirmed by the team, 8 October 2026).
  */
 export const THINKERWELL_LINKEDIN = 'https://www.linkedin.com/company/thinkerwell/';
+export const THINKERWELL_INSTAGRAM = 'https://www.instagram.com/thinkerwell.app/';
 
 /** The public pages besides the lessons: their address, the file the build writes for it, and their key under `seo` in en.json. */
 export const PUBLIC_PAGES = [

@@ -10,6 +10,7 @@ import { useI18n } from '../i18n';
 import { useAboutWords } from './about/words';
 import type { I18nContextValue } from '../i18n/I18nProvider';
 import './AboutPage.css';
+import { CommunityPartners } from './about/CommunityPartners';
 import { PartnerOrganisations } from './about/PartnerOrganisations';
 import { SiteVideo } from './siteVideo/SiteVideo';
 
@@ -298,6 +299,7 @@ export function AboutPage() {
       </section>
 
       <PartnerOrganisations />
+      <CommunityPartners />
 
       <section aria-labelledby="about-credits" className="tw-about-card tw-about-credits">
         <h2 id="about-credits" className="h2">

@@ -1,6 +1,6 @@
 import { Link, useLocation } from 'react-router';
 import { useI18n } from '../i18n';
-import { THINKERWELL_LINKEDIN } from '../seo/site';
+import { THINKERWELL_INSTAGRAM, THINKERWELL_LINKEDIN } from '../seo/site';
 import { contactPath, creditsPath, organisationsPath, privacyPath } from './lessonUrls';
 import './SiteFooter.css';
 
@@ -8,9 +8,8 @@ import './SiteFooter.css';
  * The foot of every page: For organisations, for the adults deciding on a
  * pilot (the header already links For educators and About), Contact (the
  * contact form, /contact), Credits, Privacy & Child Safeguarding
- * (/privacy-and-safeguarding), and
- * Thinkerwell's LinkedIn Page (src/seo/site.ts), which opens in a new tab.
- * A plain link: no LinkedIn script, feed or button. Never printed.
+ * (/privacy-and-safeguarding), then LinkedIn and Instagram.
+ * Plain links only, with no social scripts or feeds. Never printed.
  */
 export function SiteFooter() {
   const { t } = useI18n();
@@ -20,6 +19,10 @@ export function SiteFooter() {
     { href: contactPath(), label: t('footer.contact') },
     { href: creditsPath(), label: t('footer.credits') },
     { href: privacyPath(), label: t('footer.privacy') },
+  ];
+  const socialLinks = [
+    { href: THINKERWELL_LINKEDIN, label: t('footer.linkedin') },
+    { href: THINKERWELL_INSTAGRAM, label: t('footer.instagram') },
   ];
   return (
     <footer className="tw-site-footer">
@@ -32,12 +35,14 @@ export function SiteFooter() {
               </Link>
             </li>
           ))}
-          <li>
-            <a href={THINKERWELL_LINKEDIN} target="_blank" rel="noreferrer">
-              {t('footer.linkedin')}
-              <span className="tw-visually-hidden"> {t('pages.teacherTools.newTab')}</span>
-            </a>
-          </li>
+          {socialLinks.map((link) => (
+            <li key={link.href}>
+              <a href={link.href} target="_blank" rel="noreferrer">
+                {link.label}
+                <span className="tw-visually-hidden"> {t('pages.teacherTools.newTab')}</span>
+              </a>
+            </li>
+          ))}
         </ul>
       </nav>
     </footer>
