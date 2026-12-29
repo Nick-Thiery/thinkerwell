@@ -96,6 +96,10 @@ The home page has JSON-LD with two items. **WebSite** gives the name and address
 
 There is deliberately nothing else: no NGO or nonprofit type, legal name, postal address, awards, ratings, reviews or partners (CLAUDE.md rule 8). This makes no rich result likely; it only names the site.
 
+## The link-preview picture
+
+`public/social-card.png` (1200 x 630) is what WhatsApp, Safari's start page and others show for a link to the site: the mascot, the name and "Explore your world." on plain lemon to every edge (29 December 2026, Nick's call; before, a white panel over a drawn landscape with a black strip, too busy to read when small). `scripts/make_social_card.mjs` draws it and `scripts/optimise_images.py` makes the served copy. Its address ends in `?v=2` (`SOCIAL_CARD` in `src/seo/build.ts`): raise the number when it is redrawn, because apps keep a picture by its address. A device or app that already showed the old one may keep it until it loads the page again.
+
 ## The favicon
 
 The icon beside the site in Google Search results, and in browser tabs (Justin's request, 8 October 2026). It used to be the mascot picture itself, which is 422 x 423. Google Search shows only square favicons, so it showed a blank globe instead.

@@ -35,7 +35,7 @@ describe('link previews (the home page)', () => {
     ] as const) {
       expect(meta(attribute, `${prefix}:title`)).toBe('Thinkerwell | Free Social Studies Learning for Youth');
       expect(meta(attribute, `${prefix}:description`)).toMatch(/^Free social studies learning for youth across Southeast Asia, especially those facing barriers to education\./);
-      expect(meta(attribute, `${prefix}:image`)).toMatch(/^https:\/\/[^/]+\/social-card\.png$/);
+      expect(meta(attribute, `${prefix}:image`)).toMatch(/^https:\/\/[^/]+\/social-card\.png\?v=\d+$/);
       expect(meta(attribute, `${prefix}:image:alt`)).toBeTruthy();
     }
     expect(meta('name', 'twitter:card')).toBe('summary_large_image');
