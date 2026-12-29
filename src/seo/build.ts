@@ -46,8 +46,8 @@ export interface SeoPage {
 export const HEAD_START = '<!--page-metadata-->';
 export const HEAD_END = '<!--/page-metadata-->';
 
-/** The share picture (public/social-card.png, 1200 x 630) and the app icon Google may show for the site. */
-const SOCIAL_CARD = `${SITE_ORIGIN}/social-card.png`;
+/** The share picture (public/social-card.png, 1200 x 630; raise `v` when it is redrawn, because apps keep a picture by its address) and the app icon Google may show for the site. */
+const SOCIAL_CARD = `${SITE_ORIGIN}/social-card.png?v=2`;
 const LOGO = `${SITE_ORIGIN}/icons/icon-512.png`;
 
 function message(messages: unknown, key: string, params: Record<string, string | number> = {}): string {
