@@ -5,13 +5,17 @@ import { PARTNERS, type Partner } from './partners';
 /** One organisation: its logo on a white tile, then its badge, name, place, description, date line and link. */
 function PartnerCard({ partner }: { partner: Partner }) {
   const { t, formatDate } = useAboutWords();
-  const words = (part: 'name' | 'location' | 'description' | 'logoAlt') => t(`aboutPage.partners.${partner.key}.${part}`);
+  const words = (part: 'name' | 'location' | 'description') => t(`aboutPage.partners.${partner.key}.${part}`);
   const name = words('name');
   const headingId = `about-partner-${partner.key}`;
   return (
     <article aria-labelledby={headingId} className="tw-about-partner">
       <div className="tw-about-partner-logo">
-        <img src={partner.logo.src} alt={words('logoAlt')} width={partner.logo.width} height={partner.logo.height} />
+        {partner.logo ? (
+          <img src={partner.logo.src} alt={t(partner.logo.altKey)} width={partner.logo.width} height={partner.logo.height} />
+        ) : (
+          <Icon name="GraduationCap" size={72} strokeWidth={1.5} />
+        )}
       </div>
       <div className="tw-about-partner-text">
         {partner.relationship ? <span className="tw-about-partner-badge">{t(`aboutPage.partnerBadge.${partner.relationship}`)}</span> : null}

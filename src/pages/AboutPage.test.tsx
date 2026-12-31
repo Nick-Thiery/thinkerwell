@@ -75,6 +75,12 @@ describe('AboutPage', () => {
     expect(visit).toHaveTextContent('Visit organisation');
     // The address is only the link's destination, never written beside it.
     expect(within(partners).queryByText(/friendsofthaidaughters\.org/)).not.toBeInTheDocument();
+    // A partner with no logo file yet: a plain icon, and no date line until its start is agreed.
+    const agape = within(partners).getByRole('article', { name: 'Agape Refugee School' });
+    expect(within(agape).getByText('Pilot partner')).toBeInTheDocument();
+    expect(within(agape).getByText('Malaysia')).toBeInTheDocument();
+    expect(within(agape).queryByRole('img')).not.toBeInTheDocument();
+    expect(within(agape).queryByText(/Pilot starting/)).not.toBeInTheDocument();
   });
 
   it('shows both community partners after the pilot partners and links to their Google Maps locations', () => {
