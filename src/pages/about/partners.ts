@@ -40,7 +40,7 @@ export const PARTNERS: readonly Partner[] = [
     // Signed its pilot agreement on 31 December 2026, with its name and logo for announcing the pilot.
     key: 'agape',
     logo: { src: '/images/partner-agape-mission-school.png', width: 363, height: 224 },
-    website: 'https://stmaryscathedral.org.my/ministries/agape-mission-school/',
+    website: 'https://stmaryscathedral.org.my/newsletters/st-marys-agape-mission-school/',
     relationship: 'pilot',
     startsOn: new Date(2027, 1, 1),
   },
