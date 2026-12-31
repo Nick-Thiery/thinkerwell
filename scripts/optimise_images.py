@@ -67,7 +67,7 @@ MASCOTS = [
 UN_GOALS = ["sdg-04.png", "sdg-10.png", "sdg-16.png", "sdg-17.png"]
 PHOTOS = {"founder-justin-park.jpg": 208, "nick-thiery.jpg": 208}
 # name: width. Partner organisations' own logos (About), shown up to 200px wide.
-PARTNER_LOGOS = {"partner-friends-of-thai-daughters.png": 400}
+PARTNER_LOGOS = {"partner-friends-of-thai-daughters.png": 400, "partner-agape-mission-school.png": 363}
 SOCIAL_CARD = "social-card.png"
 ICON_BOX = 144
 # name: (square size, how tall the mascot is drawn in it)

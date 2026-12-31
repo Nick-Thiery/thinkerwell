@@ -14,12 +14,12 @@
  * docs/design-system/assets/ and made small by scripts/optimise_images.py.
  */
 /** Each partner's words in en.json (aboutPage.partners.<key>); add a key with its words. */
-export type PartnerKey = 'ftd';
+export type PartnerKey = 'ftd' | 'agape';
 
 export type PartnerRelationship = 'pilot';
 
 export type Partner = {
-  /** Its words: aboutPage.partners.<key>.name, .location, .description, .logoAlt. */
+  /** Its words: aboutPage.partners.<key>.name, .location, .description and .logoAlt. */
   key: PartnerKey;
   logo: { src: string; width: number; height: number };
   website: string;
@@ -35,5 +35,13 @@ export const PARTNERS: readonly Partner[] = [
     website: 'https://friendsofthaidaughters.org/',
     relationship: 'pilot',
     startsOn: new Date(2027, 0, 1),
+  },
+  {
+    // Signed its pilot agreement on 31 December 2026, with its name and logo for announcing the pilot.
+    key: 'agape',
+    logo: { src: '/images/partner-agape-mission-school.png', width: 363, height: 224 },
+    website: 'https://stmaryscathedral.org.my/ministries/agape-mission-school/',
+    relationship: 'pilot',
+    startsOn: new Date(2027, 1, 1),
   },
 ];
