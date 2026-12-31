@@ -19,10 +19,9 @@ export type PartnerKey = 'ftd' | 'agape';
 export type PartnerRelationship = 'pilot';
 
 export type Partner = {
-  /** Its words: aboutPage.partners.<key>.name, .location, .description, and .logoAlt where it has a logo. */
+  /** Its words: aboutPage.partners.<key>.name, .location, .description and .logoAlt. */
   key: PartnerKey;
-  /** Its own logo file. Without one yet, the card shows a plain icon: never another organisation's logo. */
-  logo?: { src: string; width: number; height: number; altKey: 'aboutPage.partners.ftd.logoAlt' };
+  logo: { src: string; width: number; height: number };
   website: string;
   relationship?: PartnerRelationship;
   /** The planned first session, shown as "Pilot starting <month year>" until it has happened. */
@@ -32,15 +31,17 @@ export type Partner = {
 export const PARTNERS: readonly Partner[] = [
   {
     key: 'ftd',
-    logo: { src: '/images/partner-friends-of-thai-daughters.png', width: 400, height: 282, altKey: 'aboutPage.partners.ftd.logoAlt' },
+    logo: { src: '/images/partner-friends-of-thai-daughters.png', width: 400, height: 282 },
     website: 'https://friendsofthaidaughters.org/',
     relationship: 'pilot',
     startsOn: new Date(2027, 0, 1),
   },
   {
-    // Confirmed on 31 December 2026. No start date yet, and its logo is still to come.
+    // Signed its pilot agreement on 31 December 2026, with its name and logo for announcing the pilot.
     key: 'agape',
+    logo: { src: '/images/partner-agape-mission-school.png', width: 363, height: 224 },
     website: 'https://stmaryscathedral.org.my/ministries/agape-mission-school/',
     relationship: 'pilot',
+    startsOn: new Date(2027, 1, 1),
   },
 ];
