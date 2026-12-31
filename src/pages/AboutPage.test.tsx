@@ -79,6 +79,7 @@ describe('AboutPage', () => {
     expect(within(agape).getByText('Pilot partner')).toBeInTheDocument();
     expect(within(agape).getByText('Malaysia')).toBeInTheDocument();
     expect(within(agape).getByText('Pilot starting February 2027')).toBeInTheDocument();
+    expect(within(agape).getByRole('link')).toHaveAttribute('href', 'https://stmaryscathedral.org.my/newsletters/st-marys-agape-mission-school/');
     expect(within(agape).getByRole('img', { name: "St Mary's Agape Mission School logo" })).toHaveAttribute('src', '/images/partner-agape-mission-school.png');
   });
 
