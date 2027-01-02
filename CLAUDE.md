@@ -207,6 +207,7 @@ Built in phase 6; see `docs/notes/phase-6.md`.
 ## How to work here
 
 - GitHub Actions (`.github/workflows/checks.yml`) runs every check (types, lint, unit tests, content, build, and the end-to-end tests at all three sizes) on each push to `main` and on every pull request. Keep it green.
+- Nirvan's pull requests share one preview link that never changes (`.github/workflows/nirvan-preview.yml` points the `nirvan-preview` branch at his newest commit, because Vercel's free plan gives an outside person access per branch). Never work on that branch: it is overwritten.
 
 - Work in small steps: one feature per branch and pull request. Run the tests and the content check before committing.
 - Claude Code checks a lesson, a section check or an Indonesian or Malay file as soon as it edits one, with the same checkers as `npm run check:content` (`.claude/hooks/check_content_edit.py`, set in `.claude/settings.json`), and fixes any errors straight away. Run `sh scripts/setup-python.sh` once so the wordfreq checks run too.

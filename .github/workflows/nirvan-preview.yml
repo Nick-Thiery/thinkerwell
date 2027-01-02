@@ -1,0 +1,38 @@
+# Keeps one preview link for Nirvan that never changes. Vercel remembers who may open
+# a preview per branch, so when he opens or updates a pull request, the `nirvan-preview`
+# branch is pointed at his newest commit and Vercel builds it there:
+# https://thinkerwell-git-nirvan-preview-nick-thierys-projects.vercel.app
+# With two pull requests open, it shows the one he updated last. It never touches main,
+# and nobody works on `nirvan-preview`: it is overwritten each time.
+name: Nirvan's preview
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nirvan-preview
+
+jobs:
+  point-at-newest:
+    if: >-
+      (github.event.pull_request.user.login == 'nirananand145' || github.head_ref == 'nirvan-preview-link') &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Point nirvan-preview at this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          if gh api "repos/$REPO/git/ref/heads/nirvan-preview" --silent 2>/dev/null; then
+            gh api -X PATCH "repos/$REPO/git/refs/heads/nirvan-preview" -f sha="$SHA" -F force=true --silent
+          else
+            gh api -X POST "repos/$REPO/git/refs" -f ref=refs/heads/nirvan-preview -f sha="$SHA" --silent
+          fi
+          echo "nirvan-preview is now at $SHA"
