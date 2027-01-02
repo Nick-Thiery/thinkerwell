@@ -97,6 +97,22 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [SAT60](SAT.md#sat60), The Indian Ocean tsunami of 2004 | 445 | 3 | Not approved |
 | [SAT11](SAT.md#sat11), Conserving Borobudur | 499 | 3 | Not approved |
 | [SAT12](SAT.md#sat12), A history exhibition across borders | 541 | 3 | Not approved |
+| [DW01](DW.md#dw01), What AI is, and what it isn't | 578 | 2 | Not approved |
+| [DW02](DW.md#dw02), Dreams of thinking machines | 601 | 4 | Not approved |
+| [DW03](DW.md#dw03), How AI learns from examples | 556 | 3 | Not approved |
+| [DW04](DW.md#dw04), What a large language model is | 615 | 3 | Not approved |
+| [DW05](DW.md#dw05), The hidden work behind AI | 632 | 3 | Not approved |
+| [DW06](DW.md#dw06), Chips, power and water | 611 | 4 | Not approved |
+| [DW07](DW.md#dw07), Does AI speak your language? | 623 | 3 | Not approved |
+| [DW08](DW.md#dw08), When AI gets it wrong | 622 | 4 | Not approved |
+| [DW09](DW.md#dw09), AI at work: jobs that change | 615 | 3 | Not approved |
+| [DW10](DW.md#dw10), AI in your community | 572 | 3 | Not approved |
+| [DW11](DW.md#dw11), AI at school: help or shortcut? | 595 | 3 | Not approved |
+| [DW12](DW.md#dw12), Cameras that know faces | 617 | 4 | Not approved |
+| [DW13](DW.md#dw13), Checking photos, videos and voices | 603 | 3 | Not approved |
+| [DW14](DW.md#dw14), Checking a claim before you share it | 606 | 2 | Not approved |
+| [DW15](DW.md#dw15), What your feed shows you | 625 | 3 | Not approved |
+| [DW17](DW.md#dw17), Project: design an AI helper | 611 | 3 | Not approved |
 
 ## Rules every draft follows
 
