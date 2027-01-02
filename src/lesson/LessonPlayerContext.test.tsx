@@ -3,13 +3,15 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes, useParams } from 'react-router';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { getLesson, type Lesson, type LessonStep } from '../content';
+import { withoutAdvanced } from '../content/advancedRelease';
 import { LearnerSessionProvider, useLearnerSession } from '../session';
 import { deleteAllData, getStore } from '../storage';
 import { listUnsavedProgress, recoverUnsavedProgress } from '../storage/unsavedProgress';
 import { getGuestProgress } from './guestMemory';
 import { LessonPlayerProvider, SAVE_DEBOUNCE_MS, useLessonPlayer } from './LessonPlayerContext';
 
-const lesson = getLesson('towns-near-rivers') as Lesson;
+/** Without its own Advanced reading, so that the tests choose when there is one. */
+const lesson = withoutAdvanced(getLesson('towns-near-rivers') as Lesson);
 
 afterEach(async () => {
   await deleteAllData();
@@ -32,6 +34,7 @@ function Probe() {
       <p data-testid="text">{player.progress.writing.text}</p>
       <p data-testid="done">{player.progress.stagesDone.join(',')}</p>
       <p data-testid="level">{player.readingLevel}</p>
+      <p data-testid="chosen-level">{player.chosenReadingLevel}</p>
       <button onClick={() => player.update((p) => ({ ...p, writing: { ...p.writing, text: `${p.writing.text}a` } }))}>
         Type
       </button>
@@ -40,16 +43,23 @@ function Probe() {
       </button>
       <button onClick={() => player.stageEvent({ stage: 'read', kind: 'continue' })}>Read done</button>
       <button onClick={() => player.setReadingLevel('simpler')}>Simpler</button>
+      <button onClick={() => player.setReadingLevel('advanced')}>Advanced</button>
       <button onClick={() => session.startLookAround()}>Look around</button>
     </div>
   );
 }
 
-function renderPlayer(step: LessonStep = 'write') {
+/** The same lesson with an Advanced reading in every part (made up for the tests). */
+const withAdvanced: Lesson = {
+  ...lesson,
+  read: { ...lesson.read, sections: lesson.read.sections.map((section, i) => ({ ...section, advanced: `An Advanced reading for part ${i + 1}.` })) },
+};
+
+function renderPlayer(step: LessonStep = 'write', shown: Lesson = lesson) {
   return render(
     <MemoryRouter initialEntries={[`/lesson/${lesson.id}/${step}`]}>
       <LearnerSessionProvider>
-        <LessonPlayerProvider lesson={lesson} step={step}>
+        <LessonPlayerProvider lesson={shown} step={step}>
           <Probe />
         </LessonPlayerProvider>
       </LearnerSessionProvider>
@@ -224,6 +234,39 @@ describe('LessonPlayerProvider (learner)', () => {
     await user.click(screen.getByText('Read done'));
     const store = await getStore();
     await waitFor(async () => expect((await store.getProgress(learnerId, lesson.id))?.readLevel).toBe('simpler'));
+  });
+
+  it('shows Advanced where the lesson has it, and saves it as the level Read was finished at', async () => {
+    const user = userEvent.setup();
+    const learnerId = await addCurrentLearner();
+    renderPlayer('read', withAdvanced);
+    await waitFor(() => expect(screen.getByTestId('status')).toHaveTextContent('ready'));
+    expect(screen.getByTestId('level')).toHaveTextContent('standard');
+    await user.click(screen.getByText('Advanced'));
+    await waitFor(() => expect(screen.getByTestId('level')).toHaveTextContent('advanced'));
+    await user.click(screen.getByText('Read done'));
+    const store = await getStore();
+    await waitFor(async () => expect((await store.getProgress(learnerId, lesson.id))?.readLevel).toBe('advanced'));
+    // Coming back at another level never changes what was saved.
+    await user.click(screen.getByText('Simpler'));
+    await waitFor(() => expect(screen.getByTestId('level')).toHaveTextContent('simpler'));
+    await user.click(screen.getByText('Read done'));
+    await user.click(screen.getByText('Warm up'));
+    await waitFor(async () => expect((await store.getProgress(learnerId, lesson.id))?.warmUpAnswer).toBe('Near the river'));
+    expect((await store.getProgress(learnerId, lesson.id))?.readLevel).toBe('advanced');
+  });
+
+  it('shows Standard, as Standard, where the lesson has no Advanced, and keeps the learner\'s choice', async () => {
+    const user = userEvent.setup();
+    const learnerId = await addCurrentLearner();
+    const store = await getStore();
+    await store.updateLearner(learnerId, { readingLevel: 'advanced' });
+    renderPlayer('read');
+    await waitFor(() => expect(screen.getByTestId('chosen-level')).toHaveTextContent('advanced'));
+    expect(screen.getByTestId('level')).toHaveTextContent('standard');
+    await user.click(screen.getByText('Read done'));
+    await waitFor(async () => expect((await store.getProgress(learnerId, lesson.id))?.readLevel).toBe('standard'));
+    expect((await store.getLearner(learnerId))?.readingLevel).toBe('advanced');
   });
 
   it('falls back to the device setting for a learner who has not chosen', async () => {

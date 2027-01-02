@@ -19,6 +19,9 @@
  *   English entry has none, and is dropped when the translation leaves it
  *   out, so English forms never mark translated text.
  * - Strings replace the English string. Only strings may be translated.
+ * - The Advanced reading (`advanced`) is never taken from the English: where
+ *   the translation leaves it out, the lesson has none in that language. A
+ *   translation has it for every part of the lesson or for none.
  *
  * scripts/i18n/translatable.py applies the same rules for the content
  * checker and the review spreadsheet; keep the two in step.
@@ -88,6 +91,9 @@ const FIXED_PATHS: ReadonlyArray<Path> = [
 /** Arrays replaced whole rather than item by item. */
 const WHOLE_LIST_KEYS = new Set(['forms']);
 
+/** Text a translation may leave out, and that is then left out of the lesson rather than shown in English. */
+const NOT_INHERITED_KEYS = new Set(['advanced']);
+
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 
 function isObject(value: unknown): value is Record<string, unknown> {
@@ -107,6 +113,11 @@ function isFixed(path: Path): boolean {
 function isWholeList(path: Path): boolean {
   const last = path[path.length - 1];
   return typeof last === 'string' && WHOLE_LIST_KEYS.has(last);
+}
+
+function isNotInherited(path: Path): boolean {
+  const last = path[path.length - 1];
+  return typeof last === 'string' && NOT_INHERITED_KEYS.has(last);
 }
 
 /** Every place a translation must cover, with the English text there. */
@@ -165,15 +176,15 @@ export function translationProblems(english: unknown, translation: unknown, path
   return [];
 }
 
-/** Translatable places the translation doesn't cover (`forms` may be left out). */
+/** Translatable places the translation doesn't cover (`forms` may be left out, and `advanced` if it is left out everywhere). */
 export function missingTranslations(english: unknown, translation: unknown): string[] {
-  return translatableStrings(english)
-    .filter(({ path }) => !isWholeList(path))
-    .filter(({ path }) => {
-      const value = valueAt(translation, path);
-      return typeof value !== 'string' || value.trim() === '';
-    })
-    .map(({ path }) => pathString(path));
+  const places = translatableStrings(english).filter(({ path }) => !isWholeList(path));
+  const isMissing = ({ path }: { path: Path }) => {
+    const value = valueAt(translation, path);
+    return typeof value !== 'string' || value.trim() === '';
+  };
+  const hasSomeNotInherited = places.some((place) => isNotInherited(place.path) && !isMissing(place));
+  return places.filter((place) => isMissing(place) && (hasSomeNotInherited || !isNotInherited(place.path))).map(({ path }) => pathString(path));
 }
 
 /** The English content with the translation laid over it. Neither input is changed. */
@@ -187,6 +198,7 @@ function merge(english: Json, translation: unknown): Json {
     const out: { [key: string]: Json } = {};
     for (const [key, value] of Object.entries(english)) {
       if (WHOLE_LIST_KEYS.has(key) && Object.keys(translation).length > 0 && !(key in translation)) continue;
+      if (NOT_INHERITED_KEYS.has(key) && typeof translation[key] !== 'string') continue;
       out[key] = key in translation ? merge(value, translation[key]) : value;
     }
     for (const key of WHOLE_LIST_KEYS) {

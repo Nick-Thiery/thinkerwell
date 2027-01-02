@@ -9,6 +9,7 @@
  *   const learners = await store.listLearners();
  */
 import { deleteDB, type IDBPDatabase } from 'idb';
+import { isReadingLevel } from '../content/readingLevels';
 import { LOCALE_CODE_PATTERN } from '../i18n/locales';
 import { DB_NAME, openThinkerwellDb, SETTINGS_KEY, type ThinkerwellDB } from './db';
 import { announceSettings } from './settingsEvents';
@@ -225,7 +226,7 @@ function createStore(db: IDBPDatabase<ThinkerwellDB>): ThinkerwellStore {
       // Check the patch first, so a bad one never opens a transaction.
       const name = patch.name === undefined ? undefined : cleanName(patch.name);
       if (patch.colour !== undefined) checkColour(patch.colour);
-      if (patch.readingLevel !== undefined && patch.readingLevel !== 'standard' && patch.readingLevel !== 'simpler') {
+      if (patch.readingLevel !== undefined && !isReadingLevel(patch.readingLevel)) {
         throw new Error(`Unknown reading level: ${String(patch.readingLevel)}`);
       }
       if (typeof patch.language === 'string') checkLanguage(patch.language);

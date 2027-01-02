@@ -5,9 +5,13 @@ import { describe, expect, it, vi } from 'vitest';
 import { routes } from '../../app/routes';
 import { getLesson, getLessons, getVisualUrl, type Lesson } from '../../content';
 import { LearnerSessionProvider } from '../../session';
+import { deleteAllData, getStore } from '../../storage';
 import { LessonPrintPage } from './LessonPrintPage';
 
-const L10 = getLesson('towns-near-rivers') as Lesson;
+const REAL_L10 = getLesson('towns-near-rivers') as Lesson;
+/** Lesson 10 without and with a made-up Advanced version, so these tests don't hang on a real one. */
+const L10: Lesson = { ...REAL_L10, read: { ...REAL_L10.read, sections: REAL_L10.read.sections.map(({ heading, text, simpler }) => ({ heading, text, simpler })) } };
+const WITH_ADVANCED: Lesson = { ...L10, read: { ...L10.read, sections: L10.read.sections.map((section, i) => ({ ...section, advanced: `Advanced part ${i + 1}. Floods made the soil fertile.` })) } };
 
 function renderPrint(lesson: Lesson) {
   return render(<LessonPrintPage lesson={lesson} />, {
@@ -36,6 +40,33 @@ describe('LessonPrintPage', () => {
     expect(screen.getByRole('heading', { level: 2, name: 'Reading: Simpler English' })).toBeInTheDocument();
     // The choice is for the screen: it never goes on paper.
     expect(levels.closest('.tw-no-print')).not.toBeNull();
+  });
+
+  it('prints Advanced on its own where the lesson has it, and "both" is still Standard and Simpler', async () => {
+    const user = userEvent.setup();
+    renderPrint(WITH_ADVANCED);
+    const levels = screen.getByRole('group', { name: 'Reading to print' });
+    expect(within(levels).getAllByRole('button').map((b) => b.textContent)).toEqual(['Standard', 'Simpler', 'Advanced', 'Standard and Simpler']);
+    await user.click(within(levels).getByRole('button', { name: 'Advanced' }));
+    expect(screen.getAllByRole('heading', { level: 2, name: /^Reading:/ }).map((h) => h.textContent)).toEqual(['Reading: Advanced']);
+    const sheet = () => screen.getByRole('article', { name: L10.title }).textContent ?? '';
+    expect(sheet()).toContain('Advanced part 3.');
+    expect(sheet()).not.toContain(opening(L10.read.sections[0]!.text));
+    await user.click(within(levels).getByRole('button', { name: 'Standard and Simpler' }));
+    expect(screen.getAllByRole('heading', { level: 2, name: /^Reading:/ })).toHaveLength(2);
+    expect(sheet()).not.toContain('Advanced part');
+  });
+
+  it('prints Standard, as Standard, for a learner who chose Advanced in a lesson that has none', async () => {
+    const store = await getStore();
+    const learner = await store.addLearner({ name: 'Amina', colour: 'lemon' });
+    await store.updateLearner(learner.id, { readingLevel: 'advanced' });
+    await store.setCurrentLearnerId(learner.id);
+    renderPrint(L10);
+    await waitFor(() => expect(within(screen.getByRole('group', { name: 'Reading to print' })).getByRole('button', { name: 'Standard' })).toHaveAttribute('aria-pressed', 'true'));
+    expect(screen.getByRole('heading', { level: 2, name: 'Reading: Standard English' })).toBeInTheDocument();
+    expect(screen.getByText((_, element) => element?.tagName === 'P' && !!element.textContent?.startsWith(opening(L10.read.sections[0]!.text)))).toBeInTheDocument();
+    await deleteAllData();
   });
 
   it('has the lesson, both reading levels when asked, the key words, the picture and every task', async () => {

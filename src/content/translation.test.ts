@@ -58,6 +58,35 @@ describe('applyTranslation', () => {
   });
 });
 
+describe('an Advanced reading', () => {
+  const part = (n: number) => ({ heading: `Part ${n}`, text: `Standard ${n}`, simpler: `Simpler ${n}`, advanced: `Advanced ${n}` });
+  const translated = (n: number) => ({ heading: `Bagian ${n}`, text: `Standar ${n}`, simpler: `Mudah ${n}` });
+  const english = { read: { sections: [part(1), part(2)] } };
+
+  it('is never shown in English inside a translated lesson', () => {
+    const merged = applyTranslation(english, { read: { sections: [translated(1), translated(2)] } });
+    expect(merged.read.sections).toEqual([translated(1), translated(2)]);
+    expect(JSON.stringify(merged)).not.toContain('Advanced');
+    // The English lesson itself keeps it.
+    expect(english.read.sections[0]!.advanced).toBe('Advanced 1');
+  });
+
+  it('may be left out of a translation, but never of only some of its parts', () => {
+    expect(missingTranslations(english, { read: { sections: [translated(1), translated(2)] } })).toEqual([]);
+    const some = { read: { sections: [{ ...translated(1), advanced: 'Lanjutan 1' }, translated(2)] } };
+    expect(missingTranslations(english, some)).toEqual(['read.sections.1.advanced']);
+    const all = { read: { sections: [1, 2].map((n) => ({ ...translated(n), advanced: `Lanjutan ${n}` })) } };
+    expect(missingTranslations(english, all)).toEqual([]);
+    expect(applyTranslation(english, all).read.sections.map((section) => section.advanced)).toEqual(['Lanjutan 1', 'Lanjutan 2']);
+  });
+
+  it('can only be translated from an English one, and never be empty', () => {
+    const plain = { read: { sections: [translated(1)] } };
+    expect(translationProblems(plain, { read: { sections: [{ ...translated(1), advanced: 'Lanjutan' }] } })).toEqual(['read.sections.0.advanced: not in the English file']);
+    expect(translationProblems(english, { read: { sections: [{ advanced: ' ' }, {}] } })).toEqual(['read.sections.0.advanced: empty']);
+  });
+});
+
 describe('translationProblems and missingTranslations', () => {
   const english = { id: 'x', title: 'T', items: ['a', 'b'], checks: [{ correct: true, text: 'c' }], changes: ['n'] };
 

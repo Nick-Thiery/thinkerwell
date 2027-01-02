@@ -129,8 +129,29 @@ export const readSectionSchema = z.strictObject({
   text,
   /** Simpler English. */
   simpler: text,
+  /** The Advanced reading (docs/notes/advanced-reading.md): optional, but in every part of a lesson or in none (readSectionsSchema). */
+  advanced: text.optional(),
 });
 export type ReadSection = z.infer<typeof readSectionSchema>;
+
+/** The same words, whatever their capitals and spacing. */
+const sameWords = (a: string, b: string) => a.toLowerCase().replace(/\s+/g, ' ').trim() === b.toLowerCase().replace(/\s+/g, ' ').trim();
+
+/** A reading's two or three parts. Advanced is all or nothing, and never another level's text under its name. */
+const readSectionsSchema = z
+  .array(readSectionSchema)
+  .min(2)
+  .max(3)
+  .superRefine((sections, ctx) => {
+    const some = sections.some((section) => section.advanced !== undefined);
+    sections.forEach((section, index) => {
+      const problem = (message: string) => ctx.addIssue({ code: 'custom', path: [index, 'advanced'], message });
+      if (section.advanced === undefined) {
+        if (some) problem('every part needs its Advanced reading, or none of them');
+      } else if (sameWords(section.advanced, section.text)) problem('is a copy of the Standard text');
+      else if (sameWords(section.advanced, section.simpler)) problem('is a copy of the Simpler text');
+    });
+  });
 
 /** Every language a glossary meaning can be in: the listed languages other than English (src/i18n/locales.ts). */
 // Not a language whose lessons are translated too (Indonesian): its learners
@@ -222,7 +243,7 @@ export const quickCheckSchema = z.discriminatedUnion('type', [choiceCheckSchema,
 export type QuickCheck = z.infer<typeof quickCheckSchema>;
 
 export const readSchema = z.strictObject({
-  sections: z.array(readSectionSchema).min(2).max(3),
+  sections: readSectionsSchema,
   glossary: z.array(glossaryEntrySchema).min(1),
   checks: z.array(quickCheckSchema).min(1),
   /**

@@ -157,6 +157,8 @@ def rows_for(lang, name):
             out.append((f"{name}:{key}", where_quiz(path, E), english, T.get_path(R, path), notes.get(key, {})))
     else:
         for path, english in lesson_paths(E) if name != "course" else T.translatable(E):
+            if path[-1] in T.NOT_INHERITED_KEYS and T.get_path(R, path) is None:
+                continue  # No Advanced reading in this language yet: nothing to review.
             key = T.path_str(path)
             where = where_course(path) if name == "course" else where_lesson(path, E)
             entry = dict(notes.get(key, {}))
@@ -300,7 +302,8 @@ def where_lesson(path, lesson):
     if head == "read":
         if p[1] == "sections":
             part = f"Read › part {n(p[2])}"
-            return part + {"heading": " › heading", "text": " › standard text", "simpler": " › SIMPLER text"}[p[3]]
+            return part + {"heading": " › heading", "text": " › standard text", "simpler": " › SIMPLER text",
+                           "advanced": " › ADVANCED text"}[p[3]]
         if p[1] == "glossary":
             word = f"Key word {n(p[2])}"
             return word + {"word": " › the word", "forms": " › other forms marked in the text (comma-separated)",
@@ -312,6 +315,8 @@ def where_lesson(path, lesson):
                 return q + (" (think question)" if check["type"] == "think" else "")
             if p[3] == "placeholder":
                 return q + " › hint inside the answer box"
+            if p[3] == "hints":
+                return q + f" › \"Give me a hint\" hint {n(p[4])} (must not give the answer away)"
             option = check["options"][p[4]]
             verdict = "the CORRECT answer" if option["correct"] else "a wrong answer"
             return f"{q} › option {letter(p[4])} ({verdict})" + (" › feedback" if p[5] == "feedback" else "")

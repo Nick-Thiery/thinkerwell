@@ -38,12 +38,15 @@ function LocationProbe() {
   return <p data-testid="search">{useLocation().search}</p>;
 }
 
-function Harness({ level = 'standard', initialSettings = DEFAULT_SETTINGS }: { level?: ReadingLevel; initialSettings?: DeviceSettings }) {
+/** Lesson 10 with a made-up Advanced version. */
+const WITH_ADVANCED: typeof L10 = { ...L10, read: { ...L10.read, sections: L10.read.sections.map((section, i) => ({ ...section, advanced: `Advanced part ${i + 1} starts here. Then it goes on.` })) } };
+
+function Harness({ level = 'standard', initialSettings = DEFAULT_SETTINGS, lesson = L10 }: { level?: ReadingLevel; initialSettings?: DeviceSettings; lesson?: typeof L10 }) {
   const [readingLevel, setReadingLevel] = useState<ReadingLevel>(level);
   const [settings, setSettings] = useState<DeviceSettings>(initialSettings);
   const value: LessonPlayerValue = {
-    lesson: L10,
-    section: getLessonSection(L10),
+    lesson,
+    section: getLessonSection(lesson),
     step: 'read',
     status: 'ready',
     mode: 'learner',
@@ -54,6 +57,7 @@ function Harness({ level = 'standard', initialSettings = DEFAULT_SETTINGS }: { l
     flush: () => Promise.resolve(),
     stageEvent: () => undefined,
     readingLevel,
+    chosenReadingLevel: readingLevel,
     setReadingLevel,
     settings,
     setListeningSpeed: (listeningSpeed) =>
@@ -72,10 +76,10 @@ function Harness({ level = 'standard', initialSettings = DEFAULT_SETTINGS }: { l
   );
 }
 
-function renderRead(search = '', level?: ReadingLevel, initialSettings?: DeviceSettings) {
+function renderRead(search = '', level?: ReadingLevel, initialSettings?: DeviceSettings, lesson?: typeof L10) {
   return render(
     <MemoryRouter initialEntries={[`/lesson/${L10.id}/read${search}`]}>
-      <Harness level={level} initialSettings={initialSettings} />
+      <Harness level={level} initialSettings={initialSettings} lesson={lesson} />
     </MemoryRouter>,
   );
 }
@@ -198,6 +202,28 @@ describe('Listen', () => {
     expect(speech.spoken.at(-1)?.text).toBe(said(S1.heading));
     finishHeading(speech);
     expect(marked()).toBe(sentences(S1.text)[0]);
+  });
+
+  it('reads Advanced, and never goes on with the Standard words after the switch', async () => {
+    const user = userEvent.setup();
+    const speech = mockSpeechSynthesis();
+    renderRead('?part=2', 'standard', undefined, WITH_ADVANCED);
+    await user.click(listenTool());
+    finishHeading(speech);
+    expect(marked()).toBe(sentences(S2.text)[0]);
+
+    const before = speech.spoken.length;
+    await user.click(screen.getByRole('button', { name: 'Advanced' }));
+    expect(marked()).toBeNull();
+    finishHeading(speech);
+    expect(marked()).toBe('Advanced part 2 starts here.');
+    act(() => speech.finish());
+    act(() => speech.finish());
+    // On to part 3, still Advanced.
+    expect(screen.getByTestId('search')).toHaveTextContent('?part=3');
+    finishHeading(speech);
+    expect(marked()).toBe('Advanced part 3 starts here.');
+    expect(speech.spoken.slice(before).map((said) => said.text).filter((text) => sentences(S2.text).includes(text))).toEqual([]);
   });
 
   it('moves on to the next part by itself without moving focus, and stops after the last part', async () => {

@@ -2,11 +2,12 @@ import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import words from 'virtual:thinkerwell/messages/classViews';
 import { describe, expect, it, vi } from 'vitest';
-import type { ClassDetail, ViewLearner } from '../../classes/protocol';
+import type { ClassDetail, UsageStats, ViewLearner } from '../../classes/protocol';
 import { useI18n, withWords, type I18nContextValue } from '../../i18n';
 import en from '../../i18n/messages/en.json';
 import { ClassView } from './ClassView';
 import { ConfirmAction } from './ConfirmAction';
+import { UsageCharts } from './UsageCharts';
 import type { FlatCourses } from './courses';
 
 // The class views' parts found confusing in the walkthrough of 20 November 2026 (docs/notes/online-classes.md).
@@ -64,6 +65,47 @@ describe('a class before anyone has started', () => {
     });
     render(<WithWords>{(i18n) => <ClassView detail={detail([started, learner({ id: 'b', name: 'Budi', number: 2 })])} courses={COURSES} i18n={i18n} now={new Date('2026-11-20T04:00:00Z')} />}</WithWords>);
     expect(screen.getAllByText('0 of 2 lessons finished')).toHaveLength(2);
+  });
+});
+
+describe('reading levels', () => {
+  const now = new Date('2026-11-20T04:00:00Z');
+
+  it('are named for what the learner chose, Advanced included, and left out for one who never chose', async () => {
+    const user = userEvent.setup();
+    for (const [readingLevel, label] of [
+      ['standard', 'Reading level: Standard'],
+      ['simpler', 'Reading level: Simpler'],
+      ['advanced', 'Reading level: Advanced'],
+      [null, null],
+    ] as const) {
+      const { unmount } = render(<WithWords>{(i18n) => <ClassView detail={detail([learner({ readingLevel })])} courses={COURSES} i18n={i18n} now={now} />}</WithWords>);
+      for (const closed of screen.queryAllByRole('button', { expanded: false })) await user.click(closed);
+      if (label) expect(screen.getByText(label)).toBeInTheDocument();
+      else expect(screen.queryByText(/Reading level:/)).not.toBeInTheDocument();
+      unmount();
+    }
+  });
+
+  it('are three separate rows in the usage charts', () => {
+    const stats: UsageStats = {
+      generatedAt: '2026-11-20T04:00:00Z',
+      totals: { orgs: 1, classes: 1, learners: 6, active7: 0, active30: 0, lessonsStarted: 0, lessonsFinished: 0, stagesDone: 0, checksTried: 0 },
+      weeks: [],
+      courses: [],
+      languages: [],
+      readingLevels: [
+        { level: 'standard', learners: 3 },
+        { level: 'simpler', learners: 2 },
+        { level: 'advanced', learners: 1 },
+      ],
+      stages: [],
+      dropOff: [],
+      retention: { cohort: 0, returned: 0 },
+      finishedBands: [],
+    };
+    render(<WithWords>{(i18n) => <UsageCharts stats={stats} courses={COURSES} scope="org" i18n={i18n} />}</WithWords>);
+    for (const level of ['Standard', 'Simpler', 'Advanced']) expect(screen.getAllByText(level)).toHaveLength(1);
   });
 });
 

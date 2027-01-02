@@ -18,7 +18,8 @@ import { missedWords } from './words';
  */
 export function ReadingSuggestion() {
   const { t } = useSuggestionWords();
-  const { readingLevel, setReadingLevel, settings, lesson } = useLessonPlayer();
+  // What the learner chose, not what this lesson can show: someone who chose Advanced is never asked to change level.
+  const { chosenReadingLevel, setReadingLevel, settings, lesson } = useLessonPlayer();
   const { activeLearner, reloadLearners } = useLearnerSession();
   const [progress, setProgress] = useState<LessonProgress[] | null>(null);
   const [answered, setAnswered] = useState(false);
@@ -38,7 +39,7 @@ export function ReadingSuggestion() {
   }, [on, learnerId, lesson.id]);
 
   if (!on || !activeLearner || !progress || answered) return null;
-  const suggestion = readingSuggestion(readingResultsFrom(progress), readingLevel, missedWords(activeLearner.words));
+  const suggestion = readingSuggestion(readingResultsFrom(progress), chosenReadingLevel, missedWords(activeLearner.words));
   if (!suggestion || (suggestion.kind !== 'try-simpler' && suggestion.kind !== 'try-standard')) return null;
   const toSimpler = suggestion.kind === 'try-simpler';
   const key: SuggestionKey = toSimpler ? 'reading:simpler' : 'reading:standard';

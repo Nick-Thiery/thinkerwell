@@ -21,6 +21,7 @@ import { textHash, piecesHash } from '../../src/audio/textHash.ts';
 import { parseContentFile } from '../../src/content/load.ts';
 import type { Lesson } from '../../src/content/schema.ts';
 import { applyTranslation } from '../../src/content/translation.ts';
+import { levelsOf } from '../../src/content/readingLevels.ts';
 import { COURSES, DEFAULT_COURSE_ID, type CourseDefinition } from '../../src/content/courses.ts';
 import { LOCALES } from '../../src/i18n/locales.ts';
 import { LISTEN_SAMPLES } from '../../src/speech/sampleText.ts';
@@ -57,7 +58,7 @@ export interface Piece {
 }
 
 export interface SectionUtterances {
-  /** "<lesson id>/<standard|simpler>/<part>", or "sample" for Settings' sample sentence. */
+  /** "<lesson id>/<standard|simpler|advanced>/<part>", or "sample" for Settings' sample sentence. */
   key: string;
   /** For people reading the manifest: "L10 part 2, simpler", "DW03 part 1, standard". */
   label: string;
@@ -79,8 +80,6 @@ export interface LanguageUtterances {
   normaliser: number;
   sections: SectionUtterances[];
 }
-
-const LEVELS = ['standard', 'simpler'] as const;
 
 function readJson(file: string): unknown {
   return JSON.parse(readFileSync(file, 'utf8'));
@@ -171,13 +170,14 @@ function sectionOf(lang: string, key: string, label: string, texts: readonly str
   };
 }
 
-/** Every reading section of a course's lessons in one language, both levels. */
+/** Every reading section of a course's lessons in one language, every level it has. */
 function lessonSections(lang: string, lessons: readonly Lesson[], course: CourseDefinition): SectionUtterances[] {
   const sections: SectionUtterances[] = [];
   const prefix = labelPrefix(course);
   for (const lesson of lessons) {
     lesson.read.sections.forEach((section, index) => {
-      for (const level of LEVELS) {
+      // Advanced only where the lesson has it in this language, never another level's words under its key.
+      for (const level of levelsOf(lesson.read.sections)) {
         const text = visibleSectionText(section, level);
         const ranges = sentenceRanges(text);
         const items = listenPieces(section.heading, text, ranges);

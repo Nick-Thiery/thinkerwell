@@ -105,6 +105,8 @@ describe('learners', () => {
       store.updateLearner(learner.id, { readingLevel: 'hard' as unknown as 'simpler' }),
     ).rejects.toThrow(/reading level/);
     expect((await store.getLearner(learner.id))?.readingLevel).toBe('simpler');
+    await store.updateLearner(learner.id, { readingLevel: 'advanced' });
+    expect((await store.getLearner(learner.id))?.readingLevel).toBe('advanced');
   });
 
   it("remembers a learner's language, and forgets it again, without a new database version", async () => {

@@ -71,6 +71,7 @@ function Player({ lesson, mode, initial, onProgress, onUpdate, children }: Playe
     flush: () => Promise.resolve(),
     stageEvent: () => undefined,
     readingLevel: 'standard',
+    chosenReadingLevel: 'standard',
     setReadingLevel: () => undefined,
     settings: DEFAULT_SETTINGS,
     setListeningSpeed: () => undefined,

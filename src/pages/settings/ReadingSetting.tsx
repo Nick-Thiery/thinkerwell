@@ -6,6 +6,7 @@
 import { useId } from 'react';
 import { recordingsOf } from '../../audio/recordings';
 import { SegmentedControl } from '../../components/ds';
+import { ADVANCED_OFFERED } from '../../content/advancedRelease';
 import { useI18n } from '../../i18n';
 import { speechLangFor, useListenVoice } from '../../speech';
 import type { ListeningSpeed, ReadingLevel } from '../../storage';
@@ -43,11 +44,13 @@ export function ReadingSetting({ deviceSettings }: { deviceSettings: DeviceSetti
           options={[
             { value: 'standard', label: t('lessonPlayer.read.levelStandard') },
             { value: 'simpler', label: t('lessonPlayer.read.levelSimpler') },
+            ...(ADVANCED_OFFERED ? [{ value: 'advanced', label: t('lessonPlayer.read.levelAdvanced') }] : []),
           ]}
           onChange={(value) => void save({ preferredReadingLevel: value as ReadingLevel })}
         />
         <p id={levelHelpId} className="tw-settings-help">
           {t('pages.settings.reading.levelHelp')}
+          {ADVANCED_OFFERED ? ` ${t('pages.settings.reading.advancedHelp')}` : ''}
           {failed === 'preferredReadingLevel' ? ` ${t('pages.settings.saveFailed')}` : ''}
         </p>
       </div>

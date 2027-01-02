@@ -90,6 +90,15 @@ describe('check:audio', () => {
     expect(problems).toContainEqual(expect.stringMatching(/old\.zz\.mp3: no section uses it/));
   });
 
+  it('lets an Advanced reading wait for its recording, but not change after it', () => {
+    const more = expected();
+    more[0]!.sections.push({ ...more[0]!.sections[0]!, key: 'rivers/advanced/1', label: 'L10 part 1, advanced' });
+    const manifest = recorded();
+    expect(audioProblems(more, manifest, root)).toEqual([]);
+    manifest.languages.en!.sections['rivers/advanced/1'] = { ...manifest.languages.en!.sections['rivers/standard/1']!, hash: 'older' };
+    expect(audioProblems(more, manifest, root)).toContainEqual(expect.stringMatching(/rivers\/advanced\/1.*text changed/));
+  });
+
   it('fails when nothing has been recorded, or the app points at other files', () => {
     expect(audioProblems(expected(), null, root)).toEqual([expect.stringMatching(/manifest\.json is missing/)]);
     const manifest = recorded();
@@ -194,7 +203,8 @@ describe('preview courses', () => {
     // Every ready language has recordings, except Khmer's other courses until its voice is approved (`recordings: false`).
     expect(tracks.filter((track) => track.ready !== true).map((track) => track.lang)).toEqual(['km', 'km', 'km', 'km', 'km']);
     for (const track of tracks.filter((t) => t.course === 'east-asian-history')) {
-      const keys = track.sections.map((section) => section.key);
+      // Standard and Simpler are in every lesson; Advanced only in some.
+      const keys = track.sections.map((section) => section.key).filter((key) => !key.includes('/advanced/'));
       expect(keys).toHaveLength(220);
       for (let number = 1; number <= 55; number++) {
         const id = 'eah-' + String(number).padStart(2, '0');

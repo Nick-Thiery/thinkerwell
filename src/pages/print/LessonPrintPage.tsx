@@ -15,26 +15,35 @@ import { lessonPath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
 import { type CourseLesson, type GlossaryEntry, type ReadSection } from '../../content';
 import { SegmentedControl } from '../../components/ds';
+import { levelShown, levelsOf } from '../../content/readingLevels';
 import { useLessonContent } from '../../content/useContent';
 import { AlwaysEn, En, useI18n } from '../../i18n';
 import { formatDuration, splitParagraphs } from '../../lesson';
 import { LessonSlot } from '../../lesson/extras';
+import { LEVEL_WORDS } from '../../lesson/levelWords';
 import { useLearnerSession } from '../../session';
 import type { ReadingLevel } from '../../storage';
 import { DEFAULT_COURSE_ID } from '../../content/courses';
 import { LessonEvidence } from '../lesson/evidence/LessonEvidence';
-import { buildReading } from '../lesson/read/readingPieces';
+import { buildReading, visibleSectionText } from '../lesson/read/readingPieces';
 import { AnswerLines, PrintToolbar } from './PrintToolbar';
 import './print.css';
 
 type PrintLevels = ReadingLevel | 'both';
 
+const READING_TITLES = {
+  standard: 'print.readingStandard',
+  simpler: 'print.readingSimpler',
+  advanced: 'print.readingAdvanced',
+} as const satisfies Record<ReadingLevel, string>;
+
 export function LessonPrintPage({ lesson }: { lesson: CourseLesson }) {
   const { t } = useI18n();
   usePageTitle(t('print.lessonPageTitle', { number: lesson.number }));
   const { activeLearner } = useLearnerSession();
+  const offered = levelsOf(lesson.read.sections);
   const [chosen, setChosen] = useState<PrintLevels | null>(null);
-  const shown: PrintLevels = chosen ?? activeLearner?.readingLevel ?? 'standard';
+  const shown: PrintLevels = chosen ?? levelShown(lesson.read.sections, activeLearner?.readingLevel ?? 'standard');
   return (
     <div className="tw-print-page">
       <PrintToolbar backHref={lessonPath(lesson.id, 'read')} backLabel={t('print.backToLesson')} />
@@ -46,9 +55,9 @@ export function LessonPrintPage({ lesson }: { lesson: CourseLesson }) {
         <SegmentedControl
           label={t('print.levelLabel')}
           options={[
-            { label: t('lessonPlayer.read.levelStandard'), value: 'standard' },
-            { label: t('lessonPlayer.read.levelSimpler'), value: 'simpler' },
-            { label: t('print.levelBoth'), value: 'both' },
+            ...offered.map((level) => ({ label: t(LEVEL_WORDS[level]), value: level })),
+            // "Both" is Standard and Simpler, named where there is a third to choose.
+            { label: t(offered.length > 2 ? 'print.levelStandardSimpler' : 'print.levelBoth'), value: 'both' },
           ]}
           value={shown}
           onChange={(value) => setChosen(value as PrintLevels)}
@@ -134,7 +143,7 @@ export function LessonPrintSheet({ lesson, titleId = 'print-title', newPage = fa
       {levels.map((level) => (
         <Reading
           key={level}
-          title={t(level === 'simpler' ? 'print.readingSimpler' : 'print.readingStandard')}
+          title={t(READING_TITLES[level])}
           sections={read.sections}
           level={level}
           glossary={read.glossary}
@@ -302,7 +311,7 @@ function Reading({ title, sections, level, glossary }: ReadingProps) {
       {sections.map((part, index) => (
         <Fragment key={index}>
           <h3 {...contentLang}>{part.heading}</h3>
-          {buildReading(level === 'simpler' ? part.simpler : part.text, glossary).map((paragraph) => (
+          {buildReading(visibleSectionText(part, level), glossary).map((paragraph) => (
             <p key={paragraph.start} className="tw-print-reading-text" {...contentLang}>
               {paragraph.runs.flatMap((run) => run.segments).map((segment, index) =>
                 segment.kind === 'term' ? <strong key={index}>{segment.text}</strong> : <Fragment key={index}>{segment.text}</Fragment>,

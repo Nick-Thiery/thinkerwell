@@ -8,7 +8,7 @@
  *
  *   {
  *     "format": "thinkerwell-work",     marker: this is a Thinkerwell work file
- *     "version": 1,                     WORK_FILE_VERSION; bump it when the shape changes
+ *     "version": 1,                     1, or 2 when it holds an Advanced reading level (workFileVersion)
  *     "savedAt": "2026-09-28T09:00:00.000Z",
  *     "learners": [
  *       { "learner": Learner, "progress": LessonProgress[], "quizAttempts": SectionQuizRecord[] }
@@ -25,6 +25,7 @@
  * fields are dropped), and it caps every string. Records for lessons or
  * section checks this version doesn't have are left out and counted.
  */
+import { isReadingLevel } from '../content/readingLevels';
 import { STAGES } from '../content/stages';
 import { LOCALE_CODE_PATTERN } from '../i18n/locales';
 import {
@@ -39,7 +40,14 @@ import {
 } from './types';
 
 export const WORK_FILE_FORMAT = 'thinkerwell-work';
-export const WORK_FILE_VERSION = 1;
+/**
+ * The newest version this Thinkerwell reads; bump it when the shape changes.
+ * Version 2 (January 2027) is version 1 with an Advanced reading level in it,
+ * which an older Thinkerwell doesn't know: the number makes it say the file is
+ * from a newer version, not that it is damaged. A file without one is still
+ * saved as version 1, so every older Thinkerwell can load it.
+ */
+export const WORK_FILE_VERSION = 2;
 
 /** At most this many words in a learner's "My words" (every course has fewer glossary words than this). */
 const MAX_WORD_REVIEWS = 2000;
@@ -73,7 +81,7 @@ export interface LearnerWork {
 
 export interface WorkFile {
   format: typeof WORK_FILE_FORMAT;
-  version: typeof WORK_FILE_VERSION;
+  version: 1 | typeof WORK_FILE_VERSION;
   savedAt: string;
   learners: LearnerWork[];
 }
@@ -111,11 +119,17 @@ export interface KnownContent {
 
 // --------------------------------------------------------------- making one
 
+/** The version a file with this work is saved as: the oldest one that can hold it. */
+function workFileVersion(learners: readonly LearnerWork[]): WorkFile['version'] {
+  const hasAdvanced = learners.some((work) => work.learner.readingLevel === 'advanced' || work.progress.some((p) => p.readLevel === 'advanced'));
+  return hasAdvanced ? 2 : 1;
+}
+
 /** A work file for these learners, saved now. */
 export function buildWorkFile(learners: readonly LearnerWork[], savedAt: Date = new Date()): WorkFile {
   return {
     format: WORK_FILE_FORMAT,
-    version: WORK_FILE_VERSION,
+    version: workFileVersion(learners),
     savedAt: savedAt.toISOString(),
     learners: learners.map((work) => ({
       learner: work.learner,
@@ -265,9 +279,8 @@ function checkLearner(value: unknown): Learner {
     learner.classCode = classCode;
   }
   if (source.readingLevel !== undefined) {
-    const level = source.readingLevel;
-    if (level !== 'standard' && level !== 'simpler') fail();
-    learner.readingLevel = level;
+    if (!isReadingLevel(source.readingLevel)) fail();
+    learner.readingLevel = source.readingLevel;
   }
   // Added after version 1 without a new version: older Thinkerwell drops it
   // (extra fields are ignored), and older files simply don't have it.
@@ -385,9 +398,8 @@ function checkProgress(value: unknown, learnerId: string): LessonProgress {
   // Added after version 1 without a new version: older Thinkerwell drops it
   // (extra fields are ignored), and older files simply don't have it.
   if (source.readLevel !== undefined) {
-    const level = source.readLevel;
-    if (level !== 'standard' && level !== 'simpler') fail();
-    progress.readLevel = level;
+    if (!isReadingLevel(source.readLevel)) fail();
+    progress.readLevel = source.readLevel;
   }
   if (source.wordsOpened !== undefined) {
     const opened = array(source.wordsOpened, 100);
@@ -499,7 +511,7 @@ export function checkWorkFile(textContent: string, known: KnownContent): WorkFil
 
     return {
       ok: true,
-      file: { format: WORK_FILE_FORMAT, version: WORK_FILE_VERSION, savedAt, learners },
+      file: { format: WORK_FILE_FORMAT, version: workFileVersion(learners), savedAt, learners },
       skipped,
     };
   } catch (error) {

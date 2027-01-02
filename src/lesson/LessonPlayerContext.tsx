@@ -50,6 +50,7 @@ import {
 import { useNavigate } from 'react-router';
 import { lessonPath } from '../app/lessonUrls';
 import { isStageId, type CourseLesson, type CourseSection, type LessonStep, type StageId } from '../content';
+import { levelShown } from '../content/readingLevels';
 import { useLessonContent } from '../content/useContent';
 import { useLearnerSession } from '../session';
 import {
@@ -117,8 +118,10 @@ export interface LessonPlayerValue {
   flush: () => Promise<void>;
   /** Reports something the learner did; marks the stage done (and completes the lesson) per progressRules.ts. Saves at once. */
   stageEvent: (event: StageEvent) => void;
-  /** Standard or Simpler: the learner's own choice, else the device's preferredReadingLevel. */
+  /** The level on screen: the one chosen, or Standard where this lesson has no Advanced in the language on screen. */
   readingLevel: ReadingLevel;
+  /** The learner's own choice, else the device's preferredReadingLevel. Kept even where this lesson can't show it. */
+  chosenReadingLevel: ReadingLevel;
   /** Remembers the choice for this learner (or, for a guest, in memory for this visit). */
   setReadingLevel: (level: ReadingLevel) => void;
   /** Device settings (save data, listening speed, ...). DEFAULT_SETTINGS until loaded. */
@@ -412,8 +415,9 @@ function PlayerForOwner({
     );
   }, [learnerId, flush, writtenUpTo]);
 
-  const readingLevel: ReadingLevel =
+  const chosenReadingLevel: ReadingLevel =
     (learnerId ? learner?.readingLevel : guestLevel) ?? settings.preferredReadingLevel;
+  const readingLevel = levelShown(lesson.read.sections, chosenReadingLevel);
 
   const stageEvent = useCallback(
     (event: StageEvent) => {
@@ -486,7 +490,8 @@ function PlayerForOwner({
   const { setLearnerReadingLevel } = session;
   const setReadingLevel = useCallback(
     (level: ReadingLevel) => {
-      if (level !== readingLevel) track('simpler_toggle', { lessonId: lesson.id, value: { level } });
+      // The agreed event has only these two levels, and the study is paused: Advanced is never reported.
+      if (level !== readingLevel && level !== 'advanced') track('simpler_toggle', { lessonId: lesson.id, value: { level } });
       if (learnerId) {
         void setLearnerReadingLevel(learnerId, level).catch((error: unknown) => {
           if (import.meta.env.DEV) console.error(error);
@@ -536,6 +541,7 @@ function PlayerForOwner({
       flush,
       stageEvent,
       readingLevel,
+      chosenReadingLevel,
       setReadingLevel,
       settings,
       setListeningSpeed,
@@ -554,6 +560,7 @@ function PlayerForOwner({
       flush,
       stageEvent,
       readingLevel,
+      chosenReadingLevel,
       setReadingLevel,
       settings,
       setListeningSpeed,

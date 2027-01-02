@@ -10,6 +10,7 @@
  * the Read stage highlights. Changing anything here changes what Listen
  * reads, so `npm run check:audio` will ask for the recordings to be made again.
  */
+import type { ReadingLevel } from '../content/readingLevels';
 import type { ReadSection } from '../content/schema';
 
 /** A piece to read aloud, with an optional silence after it. */
@@ -27,9 +28,22 @@ export interface TextRange {
   end: number;
 }
 
-/** The text of a section in the version on screen. Listen reads the same string. */
-export function visibleSectionText(section: Pick<ReadSection, 'text' | 'simpler'>, level: 'standard' | 'simpler'): string {
-  return level === 'simpler' ? section.simpler : section.text;
+/**
+ * The text of a section in the version on screen. Listen reads the same
+ * string, and so do the print view and the recordings. Ask for the level
+ * that is shown (levelShown in ../content/readingLevels.ts): a section with
+ * no Advanced text is a mistake here, never the Standard text under another name.
+ */
+export function visibleSectionText(section: Pick<ReadSection, 'text' | 'simpler' | 'advanced'>, level: ReadingLevel): string {
+  switch (level) {
+    case 'standard':
+      return section.text;
+    case 'simpler':
+      return section.simpler;
+    case 'advanced':
+      if (!section.advanced) throw new Error('This section has no Advanced text: use levelShown() first.');
+      return section.advanced;
+  }
 }
 
 /** Paragraph ranges in `text`: split on blank lines, with surrounding space trimmed off. */

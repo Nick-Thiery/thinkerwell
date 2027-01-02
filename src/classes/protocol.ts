@@ -2,7 +2,7 @@
  * Online classes (docs/notes/online-classes.md): what a device sends to
  * /api/classes and what the class views read back. Shared by the app and
  * the server (api/_lib/classes.ts), so both check the same shapes. Pure,
- * with no imports but the course list and ./sharing.ts, and checked by hand:
+ * with no imports but the course list, the reading levels and ./sharing.ts, and checked by hand:
  * the browser never runs zod.
  *
  * What leaves a device, and only for a learner who tapped "Join this class"
@@ -14,6 +14,7 @@
  * their recordings.
  */
 import { COURSES, DEFAULT_COURSE_ID } from '../content/courses.js';
+import { isReadingLevel, type ReadingLevel } from '../content/readingLevels.js';
 import { checkSharedList, checkShareKinds, type SharedData, type ShareKind } from './sharing.js';
 
 /** A class's join code, made by the server: three letters or digits, a hyphen, three more ("K7M-Q4P"). */
@@ -68,7 +69,7 @@ export interface SyncLearner {
   classCode: string;
   nickname: string;
   language: string | null;
-  readingLevel: 'standard' | 'simpler' | null;
+  readingLevel: ReadingLevel | null;
   progress: SyncProgress[];
   checks: SyncCheck[];
   /** Days (YYYY-MM-DD, the device's calendar) on which the learner worked, since the last send. */
@@ -131,7 +132,7 @@ export interface ViewLearner {
   name: string | null;
   number: number;
   language: string | null;
-  readingLevel: 'standard' | 'simpler' | null;
+  readingLevel: ReadingLevel | null;
   joinedAt: string;
   lastActiveAt: string | null;
   progress: ViewProgress[];
@@ -492,7 +493,7 @@ export function checkSyncLearner(value: unknown): SyncLearner | null {
   if (nickname.length < 1 || nickname.length > MAX_NICKNAME) return null;
   const language = v.language === null || v.language === undefined ? null : isString(v.language, 16) && LANGUAGE.test(v.language) ? v.language : undefined;
   if (language === undefined) return null;
-  const readingLevel = v.readingLevel === null || v.readingLevel === undefined ? null : v.readingLevel === 'standard' || v.readingLevel === 'simpler' ? v.readingLevel : undefined;
+  const readingLevel = v.readingLevel === null || v.readingLevel === undefined ? null : isReadingLevel(v.readingLevel) ? v.readingLevel : undefined;
   if (readingLevel === undefined) return null;
   if (!Array.isArray(v.progress) || v.progress.length > MAX_PROGRESS_PER_LEARNER) return null;
   const progress: SyncProgress[] = [];

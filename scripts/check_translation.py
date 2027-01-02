@@ -232,6 +232,17 @@ def check_lesson(lang, eng_path, tr_path):
     text = "\n".join(s["text"] for s in secs)
     simp = "\n".join(s["simpler"] for s in secs)
 
+    # The Advanced reading: optional, never English, never another level's text.
+    if any("advanced" in s for s in E["read"]["sections"]):
+        stats["advanced"] = 0
+    adv = "\n".join(s["advanced"] for s in secs if "advanced" in s)
+    if adv:
+        stats["advanced"] = len(words(adv))
+        for i, s in enumerate(secs):
+            for other, label in ((s["text"], "standard"), (s["simpler"], "simpler")):
+                if " ".join(s["advanced"].split()).lower() == " ".join(other.split()).lower():
+                    errs.append(f"read.sections.{i}.advanced is a copy of the {label} text")
+
     # Simpler must be simpler.
     n_t, n_s = len(words(text)), len(words(simp))
     avg_t = n_t / len(sentences(text))
@@ -268,6 +279,8 @@ def check_lesson(lang, eng_path, tr_path):
             where = [n for n, t in (("standard", text), ("simpler", simp)) if not has_form(t, forms)]
             errs.append(f'read.glossary.{i} "{g["word"]}" is not in both the standard and the simpler text of one section '
                         f'(missing from: {", ".join(where) or "the same section"}); add a form or reword')
+        if adv and not has_form(adv, forms):
+            errs.append(f'read.glossary.{i} "{g["word"]}" is not in the Advanced text; add a form or reword')
         if re.search(r"(?<!\w)" + re.escape(g["word"].lower()) + r"(?!\w)", g["definition"].lower()):
             warns.append(f'read.glossary.{i} "{g["word"]}": definition uses the word itself')
 
@@ -512,7 +525,10 @@ def main(argv):
         print(f"== {lang}/{name}: {len(errs)} errors, {len(warns)} warnings")
         if stats:
             print(f"   standard {stats['text_words']}w avg {stats['text_avg']} | simpler {stats['simple_words']}w "
-                  f"avg {stats['simple_avg']} longest {stats['simple_longest']}")
+                  f"avg {stats['simple_avg']} longest {stats['simple_longest']}"
+                  + (f" | advanced {stats['advanced']}w" if stats.get("advanced") else ""))
+            if "advanced" in stats and not stats["advanced"]:
+                print("   Advanced: not translated yet (this language shows Standard)")
         for e in errs:
             print("   ERROR", e)
         for w in warns:
