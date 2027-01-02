@@ -72,6 +72,7 @@ test('the three levels fit at 320px, in every language with its own long words',
     await fits(locale);
   }
   await page.goto('/settings?locale=en'); // turns the test language off
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   for (const [code, name] of [['id', 'Bahasa Indonesia'], ['ms', 'Bahasa Melayu'], ['vi', 'Tiếng Việt'], ['th', 'ไทย'], ['km', 'ខ្មែរ']] as const) {
     await page.goto('/settings');
     await page.locator('main').getByRole('radio', { name }).or(page.locator('main').getByRole('button', { name, exact: true })).first().click();

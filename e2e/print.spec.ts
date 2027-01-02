@@ -31,13 +31,14 @@ test('a lesson prints one reading level, or both on purpose, with every task, in
 
   // One level by default (nobody chosen: Standard); Simpler, or both, on purpose.
   const levels = page.getByRole('group', { name: 'Reading to print' });
-  await expect(levels.getByRole('button', { name: 'Standard' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(levels.getByRole('button', { name: 'Standard', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('heading', { level: 2, name: 'Reading: Standard English' })).toBeVisible();
   await expect(page.getByRole('heading', { level: 2, name: 'Reading: Simpler English' })).toHaveCount(0);
-  await levels.getByRole('button', { name: 'Simpler' }).click();
+  await levels.getByRole('button', { name: 'Simpler', exact: true }).click();
   await expect(page.getByRole('heading', { level: 2, name: 'Reading: Standard English' })).toHaveCount(0);
   await expect(page.getByRole('heading', { level: 2, name: 'Reading: Simpler English' })).toBeVisible();
-  await levels.getByRole('button', { name: 'Both' }).click();
+  // "Both", or "Standard and Simpler" where the lesson has an Advanced reading too.
+  await levels.getByRole('button', { name: /^(Both|Standard and Simpler)$/ }).click();
 
   await page.emulateMedia({ media: 'print' });
   await expect(page.getByRole('banner')).toBeHidden();
