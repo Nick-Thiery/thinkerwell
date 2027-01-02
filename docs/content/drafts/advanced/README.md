@@ -113,6 +113,25 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [DW14](DW.md#dw14), Checking a claim before you share it | 606 | 2 | Not approved |
 | [DW15](DW.md#dw15), What your feed shows you | 625 | 3 | Not approved |
 | [DW17](DW.md#dw17), Project: design an AI helper | 611 | 3 | Not approved |
+| [AAS02](AAS.md#aas02), What can cloth teach us about skill, work, and identity? | 695 | 3 | Not approved |
+| [AAS03](AAS.md#aas03), How do objects reveal connections between societies? | 666 | 3 | Not approved |
+| [AAS04](AAS.md#aas04), How does art communicate authority? | 681 | 4 | Not approved |
+| [AAS05](AAS.md#aas05), How can a court bring artistic traditions together? | 678 | 3 | Not approved |
+| [AAS06](AAS.md#aas06), How can a house express a community's life? | 653 | 4 | Not approved |
+| [AAS07](AAS.md#aas07), How can a sacred building shape a journey? | 657 | 4 | Not approved |
+| [AAS08](AAS.md#aas08), How can a monument connect belief, power and a wider landscape? | 644 | 4 | Not approved |
+| [AAS09](AAS.md#aas09), How do trading streets bring different lives together? | 690 | 3 | Not approved |
+| [AAS10](AAS.md#aas10), How can a landscape express a community's knowledge? | 696 | 3 | Not approved |
+| [AAS11](AAS.md#aas11), How can an image tell a story? | 696 | 3 | Not approved |
+| [AAS12](AAS.md#aas12), Whose work and everyday lives appear in art? | 691 | 4 | Not approved |
+| [AAS13](AAS.md#aas13), How can art show a changing modern world? | 684 | 3 | Not approved |
+| [AAS14](AAS.md#aas14), How do monuments shape public memory? | 664 | 4 | Not approved |
+| [AAS15](AAS.md#aas15), Who gets to picture a historical event? | 698 | 4 | Not approved |
+| [AAS16](AAS.md#aas16), What changes when an object enters a museum? | 681 | 4 | Not approved |
+| [AAS17](AAS.md#aas17), How can a building survive through change? | 677 | 4 | Not approved |
+| [AAS18](AAS.md#aas18), How do artists transform ideas that travel? | 679 | 4 | Not approved |
+| [AAS19](AAS.md#aas19), How can temporary art keep a community's memory alive? | 688 | 4 | Not approved |
+| [AAS20](AAS.md#aas20), How can we tell a fuller story about an artwork? | 691 | 4 | Not approved |
 
 ## Rules every draft follows
 
