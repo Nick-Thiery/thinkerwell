@@ -20,6 +20,7 @@ import {
   previewAssetFileName,
   previewChunkFileName,
 } from './src/courses/build.ts';
+import { advancedIsOffered, withoutAdvanced } from './src/content/advancedRelease.ts';
 import { checkLocalVideos, checkTranslation, loadContent, loadCourse, loadQuizzes, parseContentFile, type ContentFileKind } from './src/content/load.ts';
 import { onlyApprovedVideos } from './src/content/localVideos.ts';
 import type { Lesson, LocalVideosFile, QuizFile } from './src/content/schema.ts';
@@ -506,6 +507,21 @@ function stripTeamOnlyLessonFields(): Plugin {
   };
 }
 
+const ADVANCED_IN_THIS_BUILD = advancedIsOffered(process.env.VERCEL_ENV);
+
+/** Leaves every Advanced reading out of the live site's lessons, in every course and language, until it is released (src/content/advancedRelease.ts). */
+function stripUnreleasedAdvanced(): Plugin {
+  return {
+    name: 'thinkerwell:strip-unreleased-advanced',
+    apply: 'build',
+    enforce: 'pre',
+    transform(code, id) {
+      if (ADVANCED_IN_THIS_BUILD || !/[\\/]content[\\/](?:[^?]*[\\/])?lessons[\\/][^\\/]+\.json$/.test(id)) return null;
+      return { code: JSON.stringify(withoutAdvanced(JSON.parse(code) as unknown)), map: null };
+    },
+  };
+}
+
 /**
  * Leaves the words only the build uses out of the messages the browser
  * downloads: the pages' search descriptions and the share picture's
@@ -921,7 +937,8 @@ const packageJson = JSON.parse(readFileSync(path.join(import.meta.dirname, 'pack
 // dependency cache (for example .build-review/vite-cache-5301).
 export default defineConfig({
   // The app's version, sent with pilot measurement events (src/measurement/appVersion.ts).
-  define: { __APP_VERSION__: JSON.stringify(packageJson.version) },
+  // And whether this build offers the Advanced reading level (src/content/advancedRelease.ts).
+  define: { __APP_VERSION__: JSON.stringify(packageJson.version), __ADVANCED_READING__: JSON.stringify(ADVANCED_IN_THIS_BUILD) },
   plugins: [
     react(),
     testLocalVideos(),
@@ -929,6 +946,7 @@ export default defineConfig({
     lessonCatalog(),
     courseOutline(),
     stripTeamOnlyLessonFields(),
+    stripUnreleasedAdvanced(),
     stripBuildOnlyMessages(),
     hiddenCourseLanguages(),
     lazyMessages(),

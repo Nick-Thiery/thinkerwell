@@ -28,6 +28,13 @@ import { ReadStage } from './ReadStage';
 
 const L10 = getLesson('towns-near-rivers') as Lesson;
 
+/** Lesson 10 with a made-up Advanced version, so these tests don't hang on the wording of a real one. */
+const WITH_ADVANCED: Lesson = {
+  ...L10,
+  read: { ...L10.read, sections: L10.read.sections.map((section, i) => ({ ...section, advanced: `Advanced part ${i + 1}. Floods made the soil fertile, and they also carried homes away.` })) },
+};
+const NO_ADVANCED: Lesson = { ...L10, read: { ...L10.read, sections: L10.read.sections.map(({ heading, text, simpler }) => ({ heading, text, simpler })) } };
+
 interface Spies {
   update: (options: UpdateOptions | undefined) => void;
   stageEvent: (event: StageEvent) => void;
@@ -153,6 +160,34 @@ describe('ReadStage: reading parts', () => {
     const expected = glossaryEntriesIn(L10.read.sections[0]!.simpler, L10.read.glossary);
     expect(termButtons()).toHaveLength(expected.length);
     expect(termButtons().map((b) => b.textContent)).toEqual(['floods', 'fertile', 'Crops', 'settlements']);
+  });
+
+  it('offers Advanced only where the lesson has it', () => {
+    const { view } = renderRead({ lesson: NO_ADVANCED });
+    const names = () => within(screen.getByRole('group', { name: 'Reading level' })).getAllByRole('button').map((b) => b.textContent);
+    expect(names()).toEqual(['Standard', 'Simpler']);
+    view.unmount();
+    renderRead({ lesson: WITH_ADVANCED });
+    expect(names()).toEqual(['Standard', 'Simpler', 'Advanced']);
+  });
+
+  it('switches to Advanced by keyboard, in the same part, with its own text, label and glossary words, and marks nothing done', async () => {
+    const user = userEvent.setup();
+    const { spies } = renderRead({ lesson: WITH_ADVANCED, search: '?part=2' });
+    const before = latestProgress;
+    const advanced = screen.getByRole('button', { name: 'Advanced' });
+    advanced.focus();
+    await user.keyboard('{Enter}');
+    expect(spies.setReadingLevel).toHaveBeenCalledWith('advanced');
+    expect(advanced).toHaveAttribute('aria-pressed', 'true');
+    expect(advanced).toHaveFocus();
+    expect(readingText()).toBe('Advanced part 2. Floods made the soil fertile, and they also carried homes away.');
+    expect(screen.getByText('Read · 2 of 3 · Advanced')).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: L10.read.sections[1]!.heading })).toBeInTheDocument();
+    expect(termButtons().map((b) => b.textContent)).toEqual(['Floods', 'fertile']);
+    expect(screen.getByTestId('search')).toHaveTextContent('?part=2');
+    expect(spies.stageEvent).not.toHaveBeenCalled();
+    expect(latestProgress).toBe(before);
   });
 
   it('opens a definition from a glossary word', async () => {

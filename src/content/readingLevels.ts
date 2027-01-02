@@ -22,6 +22,11 @@ export function hasAdvanced(sections: readonly Part[]): boolean {
   return sections.length > 0 && sections.every((section) => !!section.advanced);
 }
 
+/** The levels to offer for a reading: Standard and Simpler, and Advanced only where it has one. */
+export function levelsOf(sections: readonly Part[]): ReadingLevel[] {
+  return READING_LEVELS.filter((level) => level !== 'advanced' || hasAdvanced(sections));
+}
+
 /** The level to show for the one that was chosen: the same, or Standard where the reading has no Advanced text. */
 export function levelShown(sections: readonly Part[], chosen: ReadingLevel): ReadingLevel {
   return chosen === 'advanced' && !hasAdvanced(sections) ? 'standard' : chosen;

@@ -1,6 +1,6 @@
 # The Advanced reading level
 
-Started 2 January 2027 (Nirvan Anand, from the Advanced reading implementation guide). **Not available to learners yet**: no lesson has an Advanced text and no page offers the choice. This note says what the code already supports and what has to be true before the choice is shown.
+Started 2 January 2027 (Nirvan Anand, from the Advanced reading implementation guide). **Not on the live site.** The choice is built and some lessons have a first English draft, but the live site leaves both out until the readings are approved. This note says how it works and what has to be true before learners see it.
 
 ## The rule
 
@@ -34,9 +34,32 @@ To withdraw Advanced, hide the choice and leave the database as it is: putting t
 
 A new database made from `db/classes.sql` has the old rule too, so it also needs step 2. Folding the change into `db/classes.sql` would make the server change the live database by itself on its next start: Nick's call.
 
+## Off on the live site until it is released
+
+`src/content/advancedRelease.ts` holds one switch, `ADVANCED_READING_LIVE`, which is `false`. While it is:
+
+- **The live site** (a Vercel production build, `VERCEL_ENV=production`) drops every `advanced` text from every lesson, in every course and language (`stripUnreleasedAdvanced` in `vite.config.ts`), and Settings has no such choice. With no text, no lesson offers it and nothing extra is downloaded.
+- **Everywhere else** (a preview of a branch, the dev server, tests, a build on a computer) it is on, so people can read and review it.
+
+To release it: approve the readings, do the three database steps above, set the switch to `true` in its own pull request, and update this note, `CLAUDE.md` and `docs/PRODUCT.md`. To withdraw it, set it back to `false`: a learner who chose Advanced then sees Standard, and the choice is kept.
+
+## Where a learner meets it
+
+- **Read**: a third button in the reading-level switch, only in a lesson that has one in the language on screen (`levelsOf`). Switching keeps the part, and Listen starts the part again with the new words.
+- **Settings**: the level lessons open in may be Advanced; the help says the other lessons open in Standard.
+- **Print**: Advanced prints on its own. "Standard and Simpler" replaces "Both" where there are three.
+- The names and lines are in `src/lesson/levelWords.ts`, and the new words in the five translations are AI drafts, flagged for native-speaker review like the rest.
+
+## Listen
+
+`tools/audio/utterances.ts` exports an Advanced part only where the lesson has one, under its own key (`<lesson id>/advanced/<part>`). `npm run check:audio` reports the ones without a recording and doesn't fail for them; once recorded, a changed text fails like any other. Until then Listen uses the device's voice, or is off where there is none. Record nothing before the text is approved.
+
+## Writing and reviewing the readings
+
+The text is in the lesson file; `docs/content/drafts/advanced/` has one review note per lesson (where each claim comes from, what a person must confirm, questions for the reviewer) and a table of what is approved. English is approved first. Only then is a reading adapted into the other five languages.
+
 ## Still to do before learners see it
 
-- The choice itself (lesson, Settings, print), its words in six languages, and its tests.
-- Lesson texts: English drafts are reviewed by a person first, then adapted into the other five languages.
-- Listen's recordings: with none, Listen uses the device's voice. `tools/audio/` doesn't know about Advanced yet.
-- The offline budgets (`docs/notes/slow-internet.md`).
+- People approve the English drafts, and then the translations are made and reviewed.
+- Nick: the database step, who makes and hosts the recordings, and the offline budget (`docs/notes/slow-internet.md`). Only Exploring Our World's readings are in the offline copy.
+- Justin: whether an Advanced reading may ask the learner questions.

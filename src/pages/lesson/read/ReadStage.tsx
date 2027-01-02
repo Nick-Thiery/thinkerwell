@@ -1,13 +1,13 @@
 /**
  * Read (docs/screens/LessonRead.dc.html, TabletLesson.dc.html,
  * LessonCheck.dc.html): the evidence, the warm-up about it right under it,
- * then the reading one part at a time with its tools (Listen, Standard or
- * Simpler) just above it and the key words folded away just below it, then
+ * then the reading one part at a time with its tools (Listen, and the
+ * reading level: Standard, Simpler, or Advanced where the lesson has it) just above it and the key words folded away just below it, then
  * the quick check (docs/notes/simpler-lessons.md). One template for every
  * lesson; all lesson text comes from `lesson` (content/lessons/*.json).
  *
  * - The current part is in the URL (?part=1..n, ?part=check), see useReadPart.
- * - Standard / Simpler follows the player's readingLevel (remembered per
+ * - Standard / Simpler / Advanced follows the player's readingLevel (remembered per
  *   learner). The part's text, its glossary marking and Listen all use the
  *   version on screen.
  * - Listen (./useListen.ts) plays the part's recording of a natural voice
@@ -33,9 +33,11 @@ import { ReadingSuggestion } from '../../../suggestions/ReadingSuggestion';
 import { useEffect, useId, useMemo, useRef } from 'react';
 import { recordingRef, sectionKey } from '../../../audio/recordings';
 import { ListenBar, ReadingCard, SegmentedControl, ToolToggle } from '../../../components/ds';
+import { levelsOf } from '../../../content/readingLevels';
 import { useLessonContent } from '../../../content/useContent';
 import { useI18n } from '../../../i18n';
 import { useLessonPlayer } from '../../../lesson';
+import { LEVEL_WORDS, PART_WORDS } from '../../../lesson/levelWords';
 import { track } from '../../../measurement/track';
 import { LessonSlot } from '../../../lesson/extras';
 import { isSaveDataOn } from '../../../offline';
@@ -180,7 +182,6 @@ export function ReadStage() {
   }
 
   const part = view;
-  const simpler = readingLevel === 'simpler';
   const isLast = part === total;
   const listening = listen.state !== 'off';
   const highlight = reading !== null && reading > 0 ? (sentences[reading - 1] ?? null) : null;
@@ -221,10 +222,7 @@ export function ReadStage() {
           ) : null}
           <SegmentedControl
             label={t('lessonPlayer.read.levelLabel')}
-            options={[
-              { label: t('lessonPlayer.read.levelStandard'), value: 'standard' },
-              { label: t('lessonPlayer.read.levelSimpler'), value: 'simpler' },
-            ]}
+            options={levelsOf(sections).map((level) => ({ label: t(LEVEL_WORDS[level]), value: level }))}
             value={readingLevel}
             onChange={(value) => setReadingLevel(value as ReadingLevel)}
           />
@@ -256,7 +254,7 @@ export function ReadStage() {
         ) : null}
 
         <ReadingCard
-          part={t(simpler ? 'lessonPlayer.read.partSimpler' : 'lessonPlayer.read.partLabel', { n: part, total })}
+          part={t(PART_WORDS[readingLevel], { n: part, total })}
           heading={section.heading}
         >
           {/* Keyed by part and version so open definitions close when either changes. */}

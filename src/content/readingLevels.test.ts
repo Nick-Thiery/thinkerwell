@@ -1,12 +1,18 @@
 import { describe, expect, it } from 'vitest';
 import { visibleSectionText } from '../speech/sentences';
-import { READING_LEVELS, hasAdvanced, isReadingLevel, levelShown } from './readingLevels';
+import { READING_LEVELS, hasAdvanced, isReadingLevel, levelShown, levelsOf } from './readingLevels';
 
 /** Three texts that can't be mistaken for each other. */
 const full = { heading: 'H', text: 'The standard text.', simpler: 'The simpler text.', advanced: 'The advanced text.' };
 const without = { heading: 'H', text: 'The standard text.', simpler: 'The simpler text.' };
 
 describe('reading levels', () => {
+  it('offer Advanced only where every part has it', () => {
+    expect(levelsOf([full, full])).toEqual(['standard', 'simpler', 'advanced']);
+    expect(levelsOf([full, without])).toEqual(['standard', 'simpler']);
+    expect(levelsOf([without])).toEqual(['standard', 'simpler']);
+  });
+
   it('are Standard, Simpler and Advanced, and nothing else', () => {
     expect(READING_LEVELS).toEqual(['standard', 'simpler', 'advanced']);
     for (const level of READING_LEVELS) expect(isReadingLevel(level)).toBe(true);

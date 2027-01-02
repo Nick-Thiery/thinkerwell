@@ -134,7 +134,9 @@ describe('loadContent reports problems', () => {
   });
 
   it('accepts an Advanced reading in every part, and refuses one in only some of them, or a copy of another level', () => {
-    const lesson = Object.values(lessonFiles)[0] as Lesson;
+    const real = Object.values(lessonFiles)[0] as Lesson;
+    // Without the Advanced text the real lesson may have.
+    const lesson: Lesson = { ...real, read: { ...real.read, sections: real.read.sections.map(({ heading, text, simpler }) => ({ heading, text, simpler })) } };
     const withTexts = (advanced: (section: Lesson['read']['sections'][number], i: number) => string | undefined) =>
       lessonSchema.safeParse({
         ...lesson,

@@ -245,6 +245,10 @@ describe('SettingsPage: reading and listening', () => {
     await user.click(within(level).getByRole('button', { name: 'Simpler' }));
     expect(within(level).getByRole('button', { name: 'Simpler' })).toHaveAttribute('aria-pressed', 'true');
     await waitFor(async () => expect((await storedSettings()).preferredReadingLevel).toBe('simpler'));
+    // Advanced is only in some lessons, and the setting says so.
+    expect(level).toHaveAccessibleDescription(/Advanced is only in some lessons. The others open in Standard/);
+    await user.click(within(level).getByRole('button', { name: 'Advanced' }));
+    await waitFor(async () => expect((await storedSettings()).preferredReadingLevel).toBe('advanced'));
   });
 
   it('sets the Listen speed, and says when this browser has no voice for Listen', async () => {

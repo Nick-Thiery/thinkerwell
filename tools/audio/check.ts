@@ -21,7 +21,7 @@
 // manifest, and src/audio/courseRecordings.json.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
-import { courseUtterances, listenUtterances, ROOT, SKIPPED_COURSES, type CourseUtterances, type LanguageUtterances } from './utterances.ts';
+import { courseUtterances, listenUtterances, ROOT, SKIPPED_COURSES, type CourseUtterances, type LanguageUtterances, type SectionUtterances } from './utterances.ts';
 
 interface ManifestPiece {
   hash: string;
@@ -66,6 +66,19 @@ function hasRecordingFiles(lang: string, root: string): boolean {
   return filesIn(path.join(root, 'public', 'audio', lang)).length > 0;
 }
 
+/**
+ * An Advanced reading may wait for its recording, until its text has been approved (docs/notes/advanced-reading.md):
+ * Listen uses the device's voice meanwhile. Once recorded it is checked like any other.
+ */
+function awaitsRecording(section: SectionUtterances): boolean {
+  return section.key.includes('/advanced/');
+}
+
+/** How many Advanced parts a track has that aren't recorded yet. */
+function waitingIn(language: LanguageUtterances, recorded: ManifestLanguage | undefined): number {
+  return recorded ? language.sections.filter((section) => awaitsRecording(section) && !recorded.sections[section.key]).length : 0;
+}
+
 /** One set of recordings against what Listen reads: Our World in one language ("id"), or a course in one ("id/digital-world"). */
 function trackProblems(track: string, language: LanguageUtterances, recorded: ManifestLanguage, root: string): string[] {
   const problems: string[] = [];
@@ -73,7 +86,7 @@ function trackProblems(track: string, language: LanguageUtterances, recorded: Ma
     const entry = recorded.sections[section.key];
     const where = `${track} ${section.key} (${section.label})`;
     if (!entry) {
-      problems.push(`${where}: no recording.`);
+      if (!awaitsRecording(section)) problems.push(`${where}: no recording.`);
       continue;
     }
     if (entry.hash !== section.hash) {
@@ -221,6 +234,10 @@ function main(): void {
       console.log(`${lang}/${course}: ${recorded.files} recordings match the lessons (${(recorded.bytes / 1e6).toFixed(1)} MB).`);
     }
   }
+  const advanced =
+    all.reduce((sum, language) => sum + waitingIn(language, manifest!.languages[language.lang]), 0) +
+    courses.reduce((sum, track) => sum + waitingIn(track, manifest!.courses?.[track.course]?.[track.lang]), 0);
+  if (advanced) console.log(`Advanced readings awaiting recording (Listen uses the device's voice): ${advanced} part${advanced === 1 ? '' : 's'}.`);
   const pending = courses
     .filter((track) => track.ready === false && !manifest?.courses?.[track.course]?.[track.lang])
     .map(({ course, lang }) => `${lang}/${course}`);
