@@ -37,13 +37,13 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [EAH01](EAH01.md), East Asia's first settlements | 419 | 3 | Not approved |
 | [AAS01](AAS01.md), How can an artwork help us understand a society? | 643 | 3 | Not approved |
 | [WG52](WG52.md), Averages and the places they hide | 432 | 0 | Not approved |
-| [DW16](DW16.md), Who makes the rules for AI? | 595 | 2 | Not approved |
+| [DW16](DW16.md), Who makes the rules for AI? | 597 | 2 | Not approved |
 | [SAT13](SAT.md#sat13), Rivers, islands and the seasons | 456 | 0 | Not approved |
 | [SAT01](SAT.md#sat01), Ban Chiang and the evidence of pottery | 583 | 2 | Not approved |
 | [SAT14](SAT.md#sat14), Austronesian voyages and the spread of farming | 453 | 1 | Not approved |
 | [SAT15](SAT.md#sat15), A trading port in the Mekong Delta | 440 | 2 | Not approved |
 | [SAT16](SAT.md#sat16), Trade, faith and royal rule | 439 | 2 | Not approved |
-| [SAT02](SAT.md#sat02), Building boats at Butuan | 533 | 1 | Not approved |
+| [SAT02](SAT.md#sat02), Building boats at Butuan | 534 | 1 | Not approved |
 | [SAT17](SAT.md#sat17), Srivijaya and the Strait of Melaka | 440 | 2 | Not approved |
 | [SAT18](SAT.md#sat18), Borobudur and Buddhist rule in Java | 445 | 1 | Not approved |
 | [SAT19](SAT.md#sat19), From Han rule to an independent kingdom | 443 | 3 | Not approved |
@@ -97,28 +97,28 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [SAT60](SAT.md#sat60), The Indian Ocean tsunami of 2004 | 445 | 3 | Not approved |
 | [SAT11](SAT.md#sat11), Conserving Borobudur | 499 | 3 | Not approved |
 | [SAT12](SAT.md#sat12), A history exhibition across borders | 541 | 3 | Not approved |
-| [DW01](DW.md#dw01), What AI is, and what it isn't | 578 | 2 | Not approved |
-| [DW02](DW.md#dw02), Dreams of thinking machines | 601 | 4 | Not approved |
-| [DW03](DW.md#dw03), How AI learns from examples | 556 | 3 | Not approved |
-| [DW04](DW.md#dw04), What a large language model is | 615 | 3 | Not approved |
-| [DW05](DW.md#dw05), The hidden work behind AI | 632 | 3 | Not approved |
+| [DW01](DW.md#dw01), What AI is, and what it isn't | 581 | 2 | Not approved |
+| [DW02](DW.md#dw02), Dreams of thinking machines | 602 | 4 | Not approved |
+| [DW03](DW.md#dw03), How AI learns from examples | 557 | 3 | Not approved |
+| [DW04](DW.md#dw04), What a large language model is | 616 | 3 | Not approved |
+| [DW05](DW.md#dw05), The hidden work behind AI | 635 | 3 | Not approved |
 | [DW06](DW.md#dw06), Chips, power and water | 611 | 4 | Not approved |
-| [DW07](DW.md#dw07), Does AI speak your language? | 623 | 3 | Not approved |
+| [DW07](DW.md#dw07), Does AI speak your language? | 625 | 3 | Not approved |
 | [DW08](DW.md#dw08), When AI gets it wrong | 622 | 4 | Not approved |
 | [DW09](DW.md#dw09), AI at work: jobs that change | 615 | 3 | Not approved |
-| [DW10](DW.md#dw10), AI in your community | 572 | 3 | Not approved |
+| [DW10](DW.md#dw10), AI in your community | 573 | 3 | Not approved |
 | [DW11](DW.md#dw11), AI at school: help or shortcut? | 595 | 3 | Not approved |
-| [DW12](DW.md#dw12), Cameras that know faces | 617 | 4 | Not approved |
-| [DW13](DW.md#dw13), Checking photos, videos and voices | 603 | 3 | Not approved |
-| [DW14](DW.md#dw14), Checking a claim before you share it | 606 | 2 | Not approved |
-| [DW15](DW.md#dw15), What your feed shows you | 625 | 3 | Not approved |
-| [DW17](DW.md#dw17), Project: design an AI helper | 611 | 3 | Not approved |
+| [DW12](DW.md#dw12), Cameras that know faces | 618 | 4 | Not approved |
+| [DW13](DW.md#dw13), Checking photos, videos and voices | 605 | 3 | Not approved |
+| [DW14](DW.md#dw14), Checking a claim before you share it | 607 | 2 | Not approved |
+| [DW15](DW.md#dw15), What your feed shows you | 627 | 3 | Not approved |
+| [DW17](DW.md#dw17), Project: design an AI helper | 613 | 3 | Not approved |
 | [AAS02](AAS.md#aas02), What can cloth teach us about skill, work, and identity? | 695 | 3 | Not approved |
 | [AAS03](AAS.md#aas03), How do objects reveal connections between societies? | 666 | 3 | Not approved |
 | [AAS04](AAS.md#aas04), How does art communicate authority? | 681 | 4 | Not approved |
 | [AAS05](AAS.md#aas05), How can a court bring artistic traditions together? | 678 | 3 | Not approved |
-| [AAS06](AAS.md#aas06), How can a house express a community's life? | 653 | 4 | Not approved |
-| [AAS07](AAS.md#aas07), How can a sacred building shape a journey? | 657 | 4 | Not approved |
+| [AAS06](AAS.md#aas06), How can a house express a community's life? | 654 | 4 | Not approved |
+| [AAS07](AAS.md#aas07), How can a sacred building shape a journey? | 658 | 4 | Not approved |
 | [AAS08](AAS.md#aas08), How can a monument connect belief, power and a wider landscape? | 644 | 4 | Not approved |
 | [AAS09](AAS.md#aas09), How do trading streets bring different lives together? | 690 | 3 | Not approved |
 | [AAS10](AAS.md#aas10), How can a landscape express a community's knowledge? | 696 | 3 | Not approved |
@@ -132,7 +132,7 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [AAS18](AAS.md#aas18), How do artists transform ideas that travel? | 679 | 4 | Not approved |
 | [AAS19](AAS.md#aas19), How can temporary art keep a community's memory alive? | 688 | 4 | Not approved |
 | [AAS20](AAS.md#aas20), How can we tell a fuller story about an artwork? | 691 | 4 | Not approved |
-| [WH21](WH.md#wh21), Early humans and migration from Africa | 497 | 1 | Not approved |
+| [WH21](WH.md#wh21), Early humans and migration from Africa | 498 | 1 | Not approved |
 | [WH01](WH.md#wh01), The origins and spread of farming | 483 | 2 | Not approved |
 | [WH02](WH.md#wh02), Mesopotamian cities and the origins of writing | 481 | 2 | Not approved |
 | [WH03](WH.md#wh03), Ancient Egypt and the Nile economy | 485 | 2 | Not approved |
