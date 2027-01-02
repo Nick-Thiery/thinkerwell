@@ -1,34 +1,8 @@
 # SAT03, Melaka and the spice routes: Advanced reading, English draft 1
 
-**For review. Not on the site, and not approved.** Drafted by AI on 2 January 2027 from the implementation guide's brief (page 175) and worked example (page 7). Once a person approves it, each part goes into `content/courses/southeast-asia-through-time/lessons/SAT03.json` as `read.sections[i].advanced`. The five translations start only after that.
+**For review. Not approved.** Drafted by AI on 2 January 2027 from the implementation guide's brief (page 175) and worked example (page 7). The text is in `content/courses/southeast-asia-through-time/lessons/SAT03.json` as `read.sections[i].advanced`; the live site leaves it out (`src/content/advancedRelease.ts`). The five translations start only after a person approves the English.
 
 Nothing else in the lesson changes: same headings, key words, questions, tasks and pictures.
-
-## The reading
-
-### Part 1: A place on a sea passage
-
-Melaka stands on the west coast of the Malay Peninsula, in today's Malaysia. Across the water is the island of Sumatra. Between them runs the Strait of Malacca, a narrow sea passage that ships could use to travel between East Asia and West Asia.
-
-This position gave a port an advantage. A crew on a long journey could stop there for water, food and trade. Each new group of traders also gave the next one a better reason to stop, because there were more people to buy from and sell to.
-
-But location explains only part of the story. The strait has two long coasts, and other places along them were also close to passing ships. The Malaysian government's history page gives a second reason: Melaka had strong leaders and a well-organised government. So the modern map shows why a busy port was possible here. It cannot show how people made it work, or who ruled it. For that, we need dates and other sources.
-
-### Part 2: What a heritage record tells us
-
-In the 1400s, Melaka was already an important port under a Malay sultanate. The Portuguese took it in 1511. Dutch rule began in 1641, and British rule in 1824. The order matters. A sign saying that the Portuguese first made Melaka a major port would leave out the sultanate.
-
-UNESCO's heritage record looks across all these periods. It describes more than 500 years of trade and exchange between East and West. It names Malay, Chinese and Indian cultures, and three European powers that ruled one after another.
-
-That long view also hides something. Imagine a trader who was 20 years old in 1500. They knew the sultanate's port, and were 31 when the Portuguese took it. Even at 80, they would still be 81 years away from Dutch rule. Nobody lived through all the history that UNESCO describes. A modern summary can show slow change. It cannot tell us how one change of ruler felt to a person who was there.
-
-### Part 3: A map from a later time
-
-The second picture is a plan of Melaka by Manuel Godinho de Erédia, dated 1604. That is about 90 years after the Portuguese took the city, so it is evidence about the Portuguese period.
-
-The large fort catches the eye first. Its name, "Fortaleza", is written beside its walls. There may be a reason. In his own life story, Erédia says he helped with Melaka's defences. But the plan is not only about the fort. It also names several places outside the walls. One label across the river reads "Campon China".
-
-So these places are not missing. But Erédia drew no people, and nothing that tells us about their work. A name shows that he thought a place was worth marking. It does not show how people lived there, or what they thought of the fort. The plan gives us one person's perspective. To learn about daily life in 1604, we would need another source. To learn about the sultanate's port, we would need an earlier one.
 
 ## What makes it Advanced
 
