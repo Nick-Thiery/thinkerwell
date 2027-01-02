@@ -3,13 +3,15 @@ import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Route, Routes, useParams } from 'react-router';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { getLesson, type Lesson, type LessonStep } from '../content';
+import { withoutAdvanced } from '../content/advancedRelease';
 import { LearnerSessionProvider, useLearnerSession } from '../session';
 import { deleteAllData, getStore } from '../storage';
 import { listUnsavedProgress, recoverUnsavedProgress } from '../storage/unsavedProgress';
 import { getGuestProgress } from './guestMemory';
 import { LessonPlayerProvider, SAVE_DEBOUNCE_MS, useLessonPlayer } from './LessonPlayerContext';
 
-const lesson = getLesson('towns-near-rivers') as Lesson;
+/** Without its own Advanced reading, so that the tests choose when there is one. */
+const lesson = withoutAdvanced(getLesson('towns-near-rivers') as Lesson);
 
 afterEach(async () => {
   await deleteAllData();

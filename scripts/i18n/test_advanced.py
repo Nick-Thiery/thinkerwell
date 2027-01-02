@@ -68,7 +68,10 @@ class LessonChecker(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, self.tmp)
+        # The real lesson has its own Advanced reading now; these tests start from one without.
         self.english = lesson("lessons", "L01.json")
+        for section in self.english["read"]["sections"]:
+            section.pop("advanced", None)
 
     def check(self, data):
         folder = os.path.join(self.tmp, "content", "lessons")

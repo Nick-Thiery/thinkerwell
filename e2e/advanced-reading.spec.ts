@@ -3,12 +3,11 @@ import { addLearnerViaUi as addLearner, horizontalOverflow, nextButton, pdfPages
 
 // The Advanced reading level (docs/notes/advanced-reading.md), against a build
 // that offers it: every build except the live site's, until it is released
-// (src/content/advancedRelease.ts). Lesson 1 and Melaka have one.
+// (src/content/advancedRelease.ts). Every lesson has one in English; none has one
+// in another language yet.
 
 const L01 = { id: 'finding-out-about-the-past', read: '/lesson/finding-out-about-the-past/read' };
 const MELAKA = '/lesson/sat-03-melaka-crossroads/read';
-/** A lesson with no Advanced reading yet. If this one gets it, name another. */
-const WITHOUT = '/lesson/wh-01/read';
 
 const levels = (page: Page) => page.getByRole('group', { name: 'Reading level' });
 const level = (page: Page, name: 'Standard' | 'Simpler' | 'Advanced') => levels(page).getByRole('button', { name, exact: true });
@@ -120,12 +119,9 @@ test('each learner on a shared device keeps their own level, and a guest changes
   await expect(level(page, 'Simpler')).toHaveAttribute('aria-pressed', 'true');
 });
 
-test('a lesson without Advanced opens in Standard, called Standard, and the choice is kept for one that has it', async ({ page }) => {
+test('a language without Advanced opens in Standard, called Standard, and the choice is kept for one that has it', async ({ page }) => {
   await addLearnerViaUi(page, 'Amina');
   await choose(page, 'Advanced');
-  await page.goto(WITHOUT);
-  await expect(level(page, 'Standard')).toHaveAttribute('aria-pressed', 'true');
-  await expect(level(page, 'Advanced')).toHaveCount(0);
   await page.goto(MELAKA);
   await expect(level(page, 'Advanced')).toHaveAttribute('aria-pressed', 'true');
   // A translation that has no Advanced text shows its own Standard, never the English.
@@ -138,6 +134,11 @@ test('a lesson without Advanced opens in Standard, called Standard, and the choi
   await expect(control.getByRole('button').first()).toHaveAttribute('aria-pressed', 'true');
   expect(await reading(page).innerText()).not.toBe(english);
   await expect(reading(page)).toContainText('Melaka');
+  // Back in English, the learner's choice is still there.
+  await page.getByRole('button', { name: /^Bahasa: / }).click();
+  await page.locator('.tw-language-switch-panel').getByRole('radio', { name: 'English' }).click();
+  await expect(level(page, 'Advanced')).toHaveAttribute('aria-pressed', 'true');
+  expect(await reading(page).innerText()).toBe(english);
 });
 
 test('finishing Read at Advanced is remembered, and reading Standard later takes nothing away', async ({ page }) => {
