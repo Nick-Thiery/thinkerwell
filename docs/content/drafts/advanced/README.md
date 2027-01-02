@@ -38,6 +38,65 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [AAS01](AAS01.md), How can an artwork help us understand a society? | 643 | 3 | Not approved |
 | [WG52](WG52.md), Averages and the places they hide | 432 | 0 | Not approved |
 | [DW16](DW16.md), Who makes the rules for AI? | 595 | 2 | Not approved |
+| [SAT13](SAT.md#sat13), Rivers, islands and the seasons | 456 | 0 | Not approved |
+| [SAT01](SAT.md#sat01), Ban Chiang and the evidence of pottery | 583 | 2 | Not approved |
+| [SAT14](SAT.md#sat14), Austronesian voyages and the spread of farming | 453 | 1 | Not approved |
+| [SAT15](SAT.md#sat15), A trading port in the Mekong Delta | 440 | 2 | Not approved |
+| [SAT16](SAT.md#sat16), Trade, faith and royal rule | 439 | 2 | Not approved |
+| [SAT02](SAT.md#sat02), Building boats at Butuan | 533 | 1 | Not approved |
+| [SAT17](SAT.md#sat17), Srivijaya and the Strait of Melaka | 440 | 2 | Not approved |
+| [SAT18](SAT.md#sat18), Borobudur and Buddhist rule in Java | 445 | 1 | Not approved |
+| [SAT19](SAT.md#sat19), From Han rule to an independent kingdom | 443 | 3 | Not approved |
+| [SAT20](SAT.md#sat20), Water and royal power at Angkor | 447 | 2 | Not approved |
+| [SAT21](SAT.md#sat21), Bagan and the building of Buddhist temples | 464 | 1 | Not approved |
+| [SAT22](SAT.md#sat22), Angkor Wat and the Bayon | 454 | 1 | Not approved |
+| [SAT23](SAT.md#sat23), Champa and Đại Việt on the coast of Vietnam | 459 | 1 | Not approved |
+| [SAT24](SAT.md#sat24), Sukhothai and the rise of Ayutthaya | 454 | 1 | Not approved |
+| [SAT25](SAT.md#sat25), Majapahit and the reach of a Javanese king | 472 | 1 | Not approved |
+| [SAT26](SAT.md#sat26), How Islam spread between ports | 463 | 1 | Not approved |
+| [SAT27](SAT.md#sat27), Brunei, a river port on Borneo | 481 | 2 | Not approved |
+| [SAT10](SAT.md#sat10), Hội An and its trading communities | 533 | 2 | Not approved |
+| [SAT28](SAT.md#sat28), The Portuguese conquest of Melaka | 430 | 3 | Not approved |
+| [SAT29](SAT.md#sat29), Spanish Manila and the galleon trade | 447 | 2 | Not approved |
+| [SAT30](SAT.md#sat30), Rival courts in Burma and Siam | 436 | 3 | Not approved |
+| [SAT31](SAT.md#sat31), The Dutch East India Company and Batavia | 480 | 3 | Not approved |
+| [SAT04](SAT.md#sat04), The Dutch monopoly in the Banda Islands | 479 | 3 | Not approved |
+| [SAT32](SAT.md#sat32), Lan Xang and the kingdoms of the Mekong | 456 | 2 | Not approved |
+| [SAT33](SAT.md#sat33), From Ayutthaya to Bangkok | 425 | 2 | Not approved |
+| [SAT34](SAT.md#sat34), The Tây Sơn uprising and the rise of the Nguyễn dynasty | 464 | 2 | Not approved |
+| [SAT35](SAT.md#sat35), Penang, Singapore and the Straits Settlements | 436 | 1 | Not approved |
+| [SAT36](SAT.md#sat36), The British conquest of Burma | 441 | 2 | Not approved |
+| [SAT37](SAT.md#sat37), Sugar and the Dutch Cultivation System in Java | 464 | 2 | Not approved |
+| [SAT38](SAT.md#sat38), How France built an empire in Indochina | 445 | 2 | Not approved |
+| [SAT39](SAT.md#sat39), Reform and independence in Siam | 462 | 3 | Not approved |
+| [SAT40](SAT.md#sat40), The Philippine Revolution and US colonial rule | 416 | 2 | Not approved |
+| [SAT41](SAT.md#sat41), Tin, migration and the ports of Malaya | 464 | 2 | Not approved |
+| [SAT05](SAT.md#sat05), Rubber estates and labour in Malaya | 512 | 2 | Not approved |
+| [SAT42](SAT.md#sat42), A free school and the printed word in Hanoi | 454 | 2 | Not approved |
+| [SAT06](SAT.md#sat06), Kartini and girls’ education in Java | 554 | 3 | Not approved |
+| [SAT43](SAT.md#sat43), Indonesian nationalism and the Youth Pledge | 441 | 2 | Not approved |
+| [SAT44](SAT.md#sat44), Rice prices and village protest in Vietnam | 457 | 3 | Not approved |
+| [SAT45](SAT.md#sat45), Japan’s advance into Southeast Asia, 1940–1942 | 431 | 2 | Not approved |
+| [SAT07](SAT.md#sat07), Singapore under Japanese occupation | 531 | 2 | Not approved |
+| [SAT46](SAT.md#sat46), Resistance in the Philippines and Burma | 462 | 3 | Not approved |
+| [SAT47](SAT.md#sat47), Indonesia’s revolution and the transfer of power | 436 | 2 | Not approved |
+| [SAT08](SAT.md#sat08), Independence in Indonesia and Malaya | 503 | 3 | Not approved |
+| [SAT48](SAT.md#sat48), The First Indochina War and the Geneva talks | 467 | 3 | Not approved |
+| [SAT49](SAT.md#sat49), The formation of Malaysia and Singapore’s separation | 446 | 3 | Not approved |
+| [SAT50](SAT.md#sat50), The founding and growth of ASEAN | 448 | 2 | Not approved |
+| [SAT51](SAT.md#sat51), The Vietnam War and reunification | 458 | 3 | Not approved |
+| [SAT52](SAT.md#sat52), The Secret War in Laos and its aftermath | 453 | 3 | Not approved |
+| [SAT53](SAT.md#sat53), The Khmer Rouge and genocide in Cambodia | 429 | 3 | Not approved |
+| [SAT54](SAT.md#sat54), Myanmar after independence | 429 | 3 | Not approved |
+| [SAT55](SAT.md#sat55), Martial law and People Power in the Philippines | 432 | 2 | Not approved |
+| [SAT56](SAT.md#sat56), Cambodia’s peace process and the 1993 elections | 446 | 2 | Not approved |
+| [SAT57](SAT.md#sat57), Vietnam’s Đổi Mới reforms and regional manufacturing | 472 | 2 | Not approved |
+| [SAT58](SAT.md#sat58), The Asian financial crisis of 1997 | 462 | 2 | Not approved |
+| [SAT09](SAT.md#sat09), Rebuilding schools in Timor-Leste | 531 | 3 | Not approved |
+| [SAT59](SAT.md#sat59), Reformasi and the vote in Indonesia | 428 | 2 | Not approved |
+| [SAT60](SAT.md#sat60), The Indian Ocean tsunami of 2004 | 445 | 3 | Not approved |
+| [SAT11](SAT.md#sat11), Conserving Borobudur | 499 | 3 | Not approved |
+| [SAT12](SAT.md#sat12), A history exhibition across borders | 541 | 3 | Not approved |
 
 ## Rules every draft follows
 
