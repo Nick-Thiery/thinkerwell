@@ -19,7 +19,7 @@ concurrency:
 jobs:
   point-at-newest:
     if: >-
-      (github.event.pull_request.user.login == 'nirananand145' || github.head_ref == 'nirvan-preview-link') &&
+      github.event.pull_request.user.login == 'nirananand145' &&
       github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
