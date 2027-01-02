@@ -3,7 +3,8 @@
 # branch is pointed at his newest commit and Vercel builds it there:
 # https://thinkerwell-git-nirvan-preview-nick-thierys-projects.vercel.app
 # With two pull requests open, it shows the one he updated last. It never touches main,
-# and nobody works on `nirvan-preview`: it is overwritten each time.
+# and nobody works on `nirvan-preview`: it is overwritten each time. Don't delete it either:
+# Vercel didn't build it when it was first made, only when it was updated.
 name: Nirvan's preview
 
 on:
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   point-at-newest:
     if: >-
-      (github.event.pull_request.user.login == 'nirananand145' || github.head_ref == 'nirvan-preview-link') &&
+      github.event.pull_request.user.login == 'nirananand145' &&
       github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 5
