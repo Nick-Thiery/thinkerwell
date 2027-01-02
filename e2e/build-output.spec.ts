@@ -136,7 +136,10 @@ import { expect, test, type APIRequestContext } from '@playwright/test';
 // include the new entries in six languages (about 1,891 kB total). The course media remain on demand.
 // World Geography adds 42 titles and source records in six languages to the offline index.
 // The activities and 84 new figures stay in the optional course download.
-const PRECACHE_BUDGET = 1_922_000;
+// Raised to 1,932 kB on 2 January 2027 (measured 1,927.3 kB, 1,911.7 kB before) for the English Advanced readings of
+// Exploring Our World's other 23 lessons, in the English lessons' own chunk. Only previews and tests have them: the
+// live site's build leaves them out until they are approved (docs/notes/slow-internet.md, "Advanced readings").
+const PRECACHE_BUDGET = 1_932_000;
 /**
  * Every file a first visit to the home page fetches, before and after the first screen: 204.5 kB when set (315.0 kB before),
  * 210.5 kB after the language and pilot-day merges, 212.7 kB with the header's language switch and the one language

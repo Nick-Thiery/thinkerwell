@@ -359,3 +359,7 @@ World History now has 60 lessons in 12 sections. Twenty extra lessons, four extr
 ### Southeast Asian History survey
 
 The existing course now has 60 lessons in 12 sections. The shared offline index includes 48 additional lesson titles, eight additional section checks, skills and reference information for all six languages. The local production build measured about 1,909 kB compressed for the precache. The budget is 1,914 kB. The first-visit limits stay unchanged. The service worker still excludes course pictures, readings, and recorded audio from the initial download.
+
+### Advanced readings
+
+The English Advanced readings of all 24 Exploring Our World lessons (January 2027, `docs/notes/advanced-reading.md`) are in the English lessons' chunk in every build except the live site's, which leaves them out until they are approved. In those builds the precache is 1,927.3 kB (1,911.7 kB with Lesson 1's alone), so the allowance goes from 1,922 to 1,932 kB. A first visit is unchanged. Each translated language will add about as much again when its readings are written: Nick decides then whether the offline copy should hold all three levels in every language.
