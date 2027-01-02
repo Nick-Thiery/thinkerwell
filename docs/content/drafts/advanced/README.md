@@ -245,6 +245,65 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [EAH53](EAH.md#eah53), Reform and urban growth in China | 573 | 3 | Not approved |
 | [EAH54](EAH.md#eah54), Hong Kong and Macao | 556 | 3 | Not approved |
 | [EAH55](EAH.md#eah55), East Asian history in review | 573 | 3 | Not approved |
+| [WG01](WG.md#wg01), How do map choices change what we notice? | 550 | 2 | Not approved |
+| [WG19](WG.md#wg19), Finding a place with coordinates | 559 | 2 | Not approved |
+| [WG20](WG.md#wg20), Measuring a journey on a map | 551 | 2 | Not approved |
+| [WG02](WG.md#wg02), How can a region cross national borders? | 619 | 3 | Not approved |
+| [WG03](WG.md#wg03), How can we explain a changing coastline? | 596 | 2 | Not approved |
+| [WG21](WG.md#wg21), Inside a moving Earth | 547 | 3 | Not approved |
+| [WG22](WG.md#wg22), What happens at plate boundaries? | 548 | 3 | Not approved |
+| [WG23](WG.md#wg23), One earthquake, different effects | 544 | 3 | Not approved |
+| [WG07](WG.md#wg07), Why do people live near mountains and volcanoes? | 608 | 3 | Not approved |
+| [WG24](WG.md#wg24), Reading a tsunami hazard map | 565 | 3 | Not approved |
+| [WG25](WG.md#wg25), How a rock becomes river sediment | 561 | 2 | Not approved |
+| [WG26](WG.md#wg26), Following a river bend | 546 | 3 | Not approved |
+| [WG04](WG.md#wg04), How do rivers build places and connect people? | 544 | 3 | Not approved |
+| [WG27](WG.md#wg27), A shoreline under pressure | 549 | 3 | Not approved |
+| [WG28](WG.md#wg28), Reading a valley on a contour map | 565 | 3 | Not approved |
+| [WG29](WG.md#wg29), Sunlight and moving air | 561 | 3 | Not approved |
+| [WG05](WG.md#wg05), Why do seasons bring different kinds of weather? | 559 | 2 | Not approved |
+| [WG30](WG.md#wg30), Why one side of a mountain gets more rain | 557 | 2 | Not approved |
+| [WG31](WG.md#wg31), Reading Singapore's climate graphs | 551 | 3 | Not approved |
+| [WG32](WG.md#wg32), How tropical cyclones grow | 555 | 3 | Not approved |
+| [WG33](WG.md#wg33), Tracing energy through a forest | 549 | 3 | Not approved |
+| [WG34](WG.md#wg34), Life above and below a rainforest canopy | 569 | 3 | Not approved |
+| [WG06](WG.md#wg06), How do coastal ecosystems support people and places? | 566 | 3 | Not approved |
+| [WG35](WG.md#wg35), What changes when a forest breaks up? | 552 | 3 | Not approved |
+| [WG36](WG.md#wg36), Connecting habitats across a busy landscape | 566 | 3 | Not approved |
+| [WG09](WG.md#wg09), Why do people live in some places more than others? | 554 | 4 | Not approved |
+| [WG37](WG.md#wg37), Comparing population densities on a map | 571 | 2 | Not approved |
+| [WG38](WG.md#wg38), Why populations grow or shrink | 526 | 3 | Not approved |
+| [WG39](WG.md#wg39), Reading a population pyramid | 535 | 3 | Not approved |
+| [WG40](WG.md#wg40), The demographic transition | 553 | 4 | Not approved |
+| [WG10](WG.md#wg10), Why do people move between places? | 565 | 3 | Not approved |
+| [WG41](WG.md#wg41), Mapping displacement with care | 570 | 3 | Not approved |
+| [WG42](WG.md#wg42), Money and care across distances | 573 | 3 | Not approved |
+| [WG43](WG.md#wg43), Languages on the street | 561 | 3 | Not approved |
+| [WG44](WG.md#wg44), Living across a national border | 580 | 3 | Not approved |
+| [WG11](WG.md#wg11), How do cities grow and change? | 576 | 3 | Not approved |
+| [WG45](WG.md#wg45), City land use and the cost of space | 574 | 3 | Not approved |
+| [WG13](WG.md#wg13), What makes a place accessible? | 559 | 2 | Not approved |
+| [WG46](WG.md#wg46), Improving services with residents | 562 | 3 | Not approved |
+| [WG47](WG.md#wg47), A faster journey across town | 586 | 2 | Not approved |
+| [WG12](WG.md#wg12), How are rural places and cities connected? | 607 | 2 | Not approved |
+| [WG14](WG.md#wg14), How does the food on a plate connect different places? | 594 | 3 | Not approved |
+| [WG17](WG.md#wg17), How do people share and change a landscape? | 567 | 3 | Not approved |
+| [WG48](WG.md#wg48), From small farms and large estates to one mill | 547 | 3 | Not approved |
+| [WG49](WG.md#wg49), Sharing a river in the dry season | 585 | 3 | Not approved |
+| [WG50](WG.md#wg50), What can output per person tell us? | 585 | 2 | Not approved |
+| [WG51](WG.md#wg51), Reading a human development profile | 585 | 3 | Not approved |
+| [WG53](WG.md#wg53), From a rice field to a market stall | 576 | 2 | Not approved |
+| [WG54](WG.md#wg54), Choosing a public investment | 588 | 3 | Not approved |
+| [WG55](WG.md#wg55), Choosing a site for a factory | 571 | 2 | Not approved |
+| [WG56](WG.md#wg56), The journey behind a cotton shirt | 584 | 3 | Not approved |
+| [WG16](WG.md#wg16), How do ports connect distant places? | 571 | 3 | Not approved |
+| [WG57](WG.md#wg57), When several trade routes share one weak point | 587 | 2 | Not approved |
+| [WG58](WG.md#wg58), A second life for a school bag | 565 | 3 | Not approved |
+| [WG59](WG.md#wg59), Earth's energy balance and climate action | 573 | 3 | Not approved |
+| [WG08](WG.md#wg08), How are communities adapting to a changing climate? | 588 | 3 | Not approved |
+| [WG15](WG.md#wg15), Why do places use different sources of energy? | 576 | 3 | Not approved |
+| [WG18](WG.md#wg18), How can we explain a place through its connections? | 475 | 3 | Not approved |
+| [WG60](WG.md#wg60), A clinic for two villages | 607 | 3 | Not approved |
 
 ## Rules every draft follows
 

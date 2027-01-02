@@ -1,6 +1,6 @@
 # The Advanced reading level
 
-Started 2 January 2027 (Nirvan Anand, from the Advanced reading implementation guide). **Not on the live site.** The choice is built and some lessons have a first English draft, but the live site leaves both out until the readings are approved. This note says how it works and what has to be true before learners see it.
+Started 2 January 2027 (Nirvan Anand, from the Advanced reading implementation guide). **Not on the live site.** The choice is built and every lesson in the seven courses has a first English draft (296 lessons, 669 sections; none approved yet), but the live site leaves both out until the readings are approved. This note says how it works and what has to be true before learners see it.
 
 ## The rule
 
