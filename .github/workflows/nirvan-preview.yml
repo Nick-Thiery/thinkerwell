@@ -1,0 +1,42 @@
+# Keeps one preview link for Nirvan that never changes. Vercel remembers who may open
+# a preview per branch, so when he opens or updates a pull request, the `nirvan-preview`
+# branch is given his newest version and Vercel builds it there:
+# https://thinkerwell-git-nirvan-preview-nick-thierys-projects.vercel.app
+# With two pull requests open, it shows the one he updated last. It never touches main,
+# and nobody works on `nirvan-preview`: it is overwritten each time.
+name: Nirvan's preview
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nirvan-preview
+
+jobs:
+  point-at-newest:
+    if: >-
+      github.event.pull_request.user.login == 'nirananand145' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Put this commit on nirvan-preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        # A new commit with the same files, because Vercel can skip a commit it has already seen.
+        run: |
+          tree=$(gh api "repos/$REPO/git/commits/$SHA" --jq .tree.sha)
+          copy=$(gh api -X POST "repos/$REPO/git/commits" -f message="Preview of #$NUMBER at $SHA" -f tree="$tree" -f "parents[]=$SHA" --jq .sha)
+          if gh api "repos/$REPO/git/ref/heads/nirvan-preview" --silent 2>/dev/null; then
+            gh api -X PATCH "repos/$REPO/git/refs/heads/nirvan-preview" -f sha="$copy" -F force=true --silent
+          else
+            gh api -X POST "repos/$REPO/git/refs" -f ref=refs/heads/nirvan-preview -f sha="$copy" --silent
+          fi
+          echo "nirvan-preview now shows #$NUMBER at $SHA"
