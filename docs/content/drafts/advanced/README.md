@@ -191,6 +191,60 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [WH40](WH.md#wh40), Container shipping and global trade | 546 | 3 | Not approved |
 | [WH59](WH.md#wh59), The Berlin Wall and the end of the Soviet Union | 509 | 2 | Not approved |
 | [WH60](WH.md#wh60), Trade and shared risks after 1991 | 534 | 4 | Not approved |
+| [EAH02](EAH.md#eah02), Shang cities and oracle bones | 519 | 3 | Not approved |
+| [EAH03](EAH.md#eah03), The Zhou and the Warring States | 542 | 2 | Not approved |
+| [EAH04](EAH.md#eah04), Qin unites the rival states | 523 | 2 | Not approved |
+| [EAH05](EAH.md#eah05), The First Emperor and the fall of Qin | 542 | 3 | Not approved |
+| [EAH06](EAH.md#eah06), Han China, the Xiongnu and the Silk Roads | 525 | 3 | Not approved |
+| [EAH07](EAH.md#eah07), The fall of Han and the Three Kingdoms | 535 | 3 | Not approved |
+| [EAH08](EAH.md#eah08), Early kingdoms on the Korean peninsula | 538 | 4 | Not approved |
+| [EAH09](EAH.md#eah09), From Yayoi villages to the Yamato court | 534 | 3 | Not approved |
+| [EAH10](EAH.md#eah10), Buddhism reaches the Japanese court | 551 | 4 | Not approved |
+| [EAH11](EAH.md#eah11), Reunification and the Grand Canal | 551 | 3 | Not approved |
+| [EAH12](EAH.md#eah12), The Tang capital and its travellers | 540 | 4 | Not approved |
+| [EAH13](EAH.md#eah13), Silla, Tang and Balhae | 518 | 3 | Not approved |
+| [EAH14](EAH.md#eah14), From Nara to Heian | 523 | 3 | Not approved |
+| [EAH15](EAH.md#eah15), The founding of Goryeo | 546 | 4 | Not approved |
+| [EAH16](EAH.md#eah16), A day in a Song city | 548 | 3 | Not approved |
+| [EAH17](EAH.md#eah17), Japan’s first shogunate | 548 | 3 | Not approved |
+| [EAH18](EAH.md#eah18), Genghis Khan and the Yuan dynasty | 529 | 2 | Not approved |
+| [EAH19](EAH.md#eah19), Two fleets sail for Japan | 555 | 3 | Not approved |
+| [EAH20](EAH.md#eah20), The shipwreck off Sinan | 557 | 3 | Not approved |
+| [EAH21](EAH.md#eah21), The founding of the Ming dynasty | 550 | 2 | Not approved |
+| [EAH22](EAH.md#eah22), Joseon Korea and King Sejong | 536 | 3 | Not approved |
+| [EAH23](EAH.md#eah23), Zheng He and the Ryukyu kingdom | 567 | 3 | Not approved |
+| [EAH24](EAH.md#eah24), From civil war to unification in Japan | 537 | 3 | Not approved |
+| [EAH25](EAH.md#eah25), The Japanese invasions of Korea | 544 | 3 | Not approved |
+| [EAH26](EAH.md#eah26), Tokugawa Ieyasu and the growth of Edo | 536 | 4 | Not approved |
+| [EAH27](EAH.md#eah27), Japan’s four gateways | 546 | 3 | Not approved |
+| [EAH28](EAH.md#eah28), The fall of the Ming and the rise of the Qing | 543 | 3 | Not approved |
+| [EAH29](EAH.md#eah29), Taiwan in the seventeenth century | 530 | 3 | Not approved |
+| [EAH30](EAH.md#eah30), A village school in Joseon Korea | 544 | 3 | Not approved |
+| [EAH31](EAH.md#eah31), Canton, opium and the treaty ports | 544 | 3 | Not approved |
+| [EAH32](EAH.md#eah32), The Taiping Rebellion and Qing reform | 526 | 2 | Not approved |
+| [EAH33](EAH.md#eah33), Perry’s ships and the Treaty of Kanagawa | 544 | 3 | Not approved |
+| [EAH34](EAH.md#eah34), The Meiji Restoration | 569 | 3 | Not approved |
+| [EAH35](EAH.md#eah35), Korea and the First Sino-Japanese War | 546 | 3 | Not approved |
+| [EAH36](EAH.md#eah36), Taiwan under Japanese rule | 540 | 3 | Not approved |
+| [EAH37](EAH.md#eah37), The Russo-Japanese War and Korea | 522 | 3 | Not approved |
+| [EAH38](EAH.md#eah38), The 1911 Revolution and the republic | 540 | 3 | Not approved |
+| [EAH39](EAH.md#eah39), The First World War and the events of 1919 | 532 | 3 | Not approved |
+| [EAH40](EAH.md#eah40), China’s divided republic | 534 | 3 | Not approved |
+| [EAH41](EAH.md#eah41), Manchuria and Japan in the 1930s | 559 | 3 | Not approved |
+| [EAH42](EAH.md#eah42), The war in China and the Nanjing Massacre | 566 | 3 | Not approved |
+| [EAH43](EAH.md#eah43), Wartime life in China, Korea and Japan | 564 | 3 | Not approved |
+| [EAH44](EAH.md#eah44), The Pacific War | 548 | 3 | Not approved |
+| [EAH45](EAH.md#eah45), The surrender of Japan | 574 | 3 | Not approved |
+| [EAH46](EAH.md#eah46), Occupation and reconstruction in Japan | 567 | 3 | Not approved |
+| [EAH47](EAH.md#eah47), The Chinese Civil War and 1949 | 521 | 3 | Not approved |
+| [EAH48](EAH.md#eah48), The division of Korea and the Korean War | 558 | 3 | Not approved |
+| [EAH49](EAH.md#eah49), The Great Leap Forward and famine | 560 | 4 | Not approved |
+| [EAH50](EAH.md#eah50), The Cultural Revolution | 572 | 4 | Not approved |
+| [EAH51](EAH.md#eah51), North and South Korea after the armistice | 576 | 3 | Not approved |
+| [EAH52](EAH.md#eah52), Taiwan after 1945 | 581 | 3 | Not approved |
+| [EAH53](EAH.md#eah53), Reform and urban growth in China | 573 | 3 | Not approved |
+| [EAH54](EAH.md#eah54), Hong Kong and Macao | 556 | 3 | Not approved |
+| [EAH55](EAH.md#eah55), East Asian history in review | 573 | 3 | Not approved |
 
 ## Rules every draft follows
 
