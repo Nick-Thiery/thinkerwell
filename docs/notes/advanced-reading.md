@@ -56,7 +56,7 @@ To release it: approve the readings, do the three database steps above, set the 
 
 ## Writing and reviewing the readings
 
-The text is in the lesson file; `docs/content/drafts/advanced/` has one review note per lesson (where each claim comes from, what a person must confirm, questions for the reviewer) and a table of what is approved. English is approved first. Only then is a reading adapted into the other five languages.
+The text is in the lesson file; `docs/content/drafts/advanced/` has the review notes (where each claim comes from, what a person must confirm, questions for the reviewer) and a table of what is approved. English is approved first. Only then is a reading adapted into the other five languages.
 
 ## Still to do before learners see it
 
