@@ -102,6 +102,15 @@ describe('online class sync', () => {
     expect(mine.days.length).toBeGreaterThan(0);
   });
 
+  it('sends Advanced as the level a learner chose, in a request the server takes', async () => {
+    const { store, learner } = await learnerWithWork();
+    await store.updateLearner(learner.id, { readingLevel: 'advanced' });
+    await joinClass(store, learner.id, FOUND);
+    expect(await syncClasses({ now: NOW })).toBe('sent');
+    expect(sent[0]!.learners[0]!.readingLevel).toBe('advanced');
+    expect(checkSyncRequest(sent[0])?.learners[0]!.readingLevel).toBe('advanced');
+  });
+
   it('sends nothing again until something changes', async () => {
     const { store, learner } = await learnerWithWork();
     await joinClass(store, learner.id, FOUND);

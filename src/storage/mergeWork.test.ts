@@ -42,6 +42,7 @@ describe('merging one lesson', () => {
     expect(merged(record(EARLY), record(LATE, { readLevel: 'simpler' })).readLevel).toBe('simpler');
     expect(merged(record(LATE, { readLevel: 'standard' }), record(EARLY, { readLevel: 'simpler' })).readLevel).toBe('standard');
     expect('readLevel' in merged(record(EARLY), record(LATE))).toBe(false);
+    expect(merged(record(EARLY, { readLevel: 'advanced' }), record(LATE, { readLevel: 'standard' })).readLevel).toBe('advanced');
   });
 
   it('keeps the earlier start and the later update (not the time of loading)', () => {

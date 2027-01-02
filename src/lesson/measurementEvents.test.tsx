@@ -57,6 +57,7 @@ function Probe() {
       </button>
       <button onClick={() => player.stageEvent({ stage: 'read', kind: 'continue' })}>Read done</button>
       <button onClick={() => player.setReadingLevel('simpler')}>Simpler</button>
+      <button onClick={() => player.setReadingLevel('advanced')}>Advanced</button>
     </div>
   );
 }
@@ -111,6 +112,15 @@ describe('the lesson player and pilot measurement', () => {
     await waitFor(() => expect(screen.getByTestId('status')).toHaveTextContent('ready'));
     await user.click(screen.getByText('Simpler'));
     expect(tracked()).toContainEqual({ type: 'simpler_toggle', lessonId: lesson.id, value: { level: 'simpler' } });
+  });
+
+  it('never reports Advanced: the agreed event has only Standard and Simpler', async () => {
+    const user = userEvent.setup();
+    await addCurrentLearner();
+    renderPlayer('read');
+    await waitFor(() => expect(screen.getByTestId('status')).toHaveTextContent('ready'));
+    await user.click(screen.getByText('Advanced'));
+    expect(tracked().filter((call) => call.type === 'simpler_toggle')).toEqual([]);
   });
 
   it('reports how many words were written, and never the words', async () => {

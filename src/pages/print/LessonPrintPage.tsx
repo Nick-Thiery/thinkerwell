@@ -15,6 +15,7 @@ import { lessonPath } from '../../app/lessonUrls';
 import { usePageTitle } from '../../app/usePageTitle';
 import { type CourseLesson, type GlossaryEntry, type ReadSection } from '../../content';
 import { SegmentedControl } from '../../components/ds';
+import { levelShown } from '../../content/readingLevels';
 import { useLessonContent } from '../../content/useContent';
 import { AlwaysEn, En, useI18n } from '../../i18n';
 import { formatDuration, splitParagraphs } from '../../lesson';
@@ -23,7 +24,7 @@ import { useLearnerSession } from '../../session';
 import type { ReadingLevel } from '../../storage';
 import { DEFAULT_COURSE_ID } from '../../content/courses';
 import { LessonEvidence } from '../lesson/evidence/LessonEvidence';
-import { buildReading } from '../lesson/read/readingPieces';
+import { buildReading, visibleSectionText } from '../lesson/read/readingPieces';
 import { AnswerLines, PrintToolbar } from './PrintToolbar';
 import './print.css';
 
@@ -34,7 +35,7 @@ export function LessonPrintPage({ lesson }: { lesson: CourseLesson }) {
   usePageTitle(t('print.lessonPageTitle', { number: lesson.number }));
   const { activeLearner } = useLearnerSession();
   const [chosen, setChosen] = useState<PrintLevels | null>(null);
-  const shown: PrintLevels = chosen ?? activeLearner?.readingLevel ?? 'standard';
+  const shown: PrintLevels = chosen ?? levelShown(lesson.read.sections, activeLearner?.readingLevel ?? 'standard');
   return (
     <div className="tw-print-page">
       <PrintToolbar backHref={lessonPath(lesson.id, 'read')} backLabel={t('print.backToLesson')} />
@@ -302,7 +303,7 @@ function Reading({ title, sections, level, glossary }: ReadingProps) {
       {sections.map((part, index) => (
         <Fragment key={index}>
           <h3 {...contentLang}>{part.heading}</h3>
-          {buildReading(level === 'simpler' ? part.simpler : part.text, glossary).map((paragraph) => (
+          {buildReading(visibleSectionText(part, level), glossary).map((paragraph) => (
             <p key={paragraph.start} className="tw-print-reading-text" {...contentLang}>
               {paragraph.runs.flatMap((run) => run.segments).map((segment, index) =>
                 segment.kind === 'term' ? <strong key={index}>{segment.text}</strong> : <Fragment key={index}>{segment.text}</Fragment>,

@@ -150,6 +150,8 @@ How to write `simpler`:
 - No idioms, no "which/whereas/however" chains, no long lists (three items at most).
 - Explain an idea instead of naming it, except for the glossary words, which stay.
 
+`advanced` is optional, in every part of a lesson or in none (`docs/notes/advanced-reading.md`): about 400–600 words in all, its own text with the same headings, facts and glossary words, and a harder judgement to make, not harder words.
+
 How to write `text`:
 - Clear and concrete, with an example in every section. Explain every idea you introduce.
 - Use the fictional evidence in the text so the lesson hangs together.

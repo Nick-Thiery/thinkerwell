@@ -18,7 +18,7 @@ import {
 import { assembleContent } from './assemble';
 import { ContentError } from './errors';
 import { loadContent, loadQuizzes, parseContentFile } from './load';
-import { courseFileSchema, lessonSchema, quizFileSchema, visualSchema } from './schema';
+import { courseFileSchema, lessonSchema, quizFileSchema, visualSchema, type Lesson } from './schema';
 
 const lessonFiles = import.meta.glob<unknown>('../../content/lessons/*.json', { eager: true, import: 'default' });
 const quizFiles = import.meta.glob<unknown>('../../content/quizzes/*.json', { eager: true, import: 'default' });
@@ -131,6 +131,30 @@ describe('loadContent reports problems', () => {
     const lesson = clone(firstLesson) as { read: { checks: Array<{ type: string; skill?: unknown }> } };
     lesson.read.checks.find((c) => c.type === 'think')!.skill = 'apply';
     expect(() => loadContent(courseJson, { ...lessonFiles, [firstPath]: lesson })).toThrow(ContentError);
+  });
+
+  it('accepts an Advanced reading in every part, and refuses one in only some of them, or a copy of another level', () => {
+    const lesson = Object.values(lessonFiles)[0] as Lesson;
+    const withTexts = (advanced: (section: Lesson['read']['sections'][number], i: number) => string | undefined) =>
+      lessonSchema.safeParse({
+        ...lesson,
+        read: {
+          ...lesson.read,
+          sections: lesson.read.sections.map((section, i) => {
+            const text = advanced(section, i);
+            return text === undefined ? section : { ...section, advanced: text };
+          }),
+        },
+      });
+    const messages = (result: ReturnType<typeof withTexts>) => (result.success ? [] : result.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`));
+    expect(messages(withTexts((_section, i) => `A reading of its own for part ${i + 1}.`))).toEqual([]);
+    expect(messages(withTexts(() => undefined))).toEqual([]);
+    expect(messages(withTexts((_section, i) => (i === 0 ? 'Only the first part.' : undefined)))).toEqual(
+      lesson.read.sections.slice(1).map((_section, i) => `read.sections.${i + 1}.advanced: every part needs its Advanced reading, or none of them`),
+    );
+    expect(messages(withTexts((section, i) => (i === 0 ? `  ${section.text.toUpperCase()} ` : `Part ${i + 1}.`)))).toEqual(['read.sections.0.advanced: is a copy of the Standard text']);
+    expect(messages(withTexts((section, i) => (i === 0 ? section.simpler : `Part ${i + 1}.`)))).toEqual(['read.sections.0.advanced: is a copy of the Simpler text']);
+    expect(withTexts(() => ' ').success).toBe(false);
   });
 
   it('rejects a lesson missing from course.json', () => {

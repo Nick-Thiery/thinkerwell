@@ -35,7 +35,7 @@ The code:
 }
 ```
 
-`format` marks it as ours. `version` is `WORK_FILE_VERSION`; bump it when the shape changes, and a device with an older Thinkerwell then says "This file was saved by a newer version of Thinkerwell. Update this device first". A learner who has done every lesson is about 50 kB.
+`format` marks it as ours. `version` is 1, or 2 when the file holds an Advanced reading level (below); `WORK_FILE_VERSION` is the newest one this Thinkerwell reads. Bump it when the shape changes, and a device with an older Thinkerwell then says "This file was saved by a newer version of Thinkerwell. Update this device first". A learner who has done every lesson is about 50 kB.
 
 **Left out:**
 
@@ -163,6 +163,10 @@ A learner's record can hold their interface language (`language`, a code such as
 ## Changed: the reading level a lesson was read at (pilot groundwork)
 
 A lesson's record can hold `readLevel` (`standard` or `simpler`): the reading level on screen when Read first counted as done. It is saved once and never changed. The checker refuses any other value. The file version stays 1: a file without it loads as before, and an older Thinkerwell loading a newer file drops the field. When the same lesson is combined from this device and a file, this device's `readLevel` is kept, else the file's.
+
+## Changed: the Advanced reading level (January 2027)
+
+`readingLevel` and `readLevel` may be `advanced` (`docs/notes/advanced-reading.md`). An older Thinkerwell checks these two values and would call such a file damaged, so a file with an Advanced level in it is saved as version 2, and an older Thinkerwell says it is from a newer version instead. Every other file is still saved as version 1 and loads everywhere, and version-1 files load as before.
 
 ## Changed: answers to suggestions (December 2026)
 

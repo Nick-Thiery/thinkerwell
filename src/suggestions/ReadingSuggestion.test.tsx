@@ -66,6 +66,16 @@ describe('the reading-level suggestion', () => {
     await waitFor(async () => expect((await store.getLearner(learner.id))?.suggestions?.['reading:simpler']).toMatchObject({ response: 'took', lessonsDone: 3 }));
   });
 
+  it('never moves a learner who chose Advanced, even in a lesson that has only the other two', async () => {
+    const { store, learner } = await setUp({ answers: [wrong, wrong] });
+    await store.updateLearner(learner.id, { readingLevel: 'advanced' });
+    renderRead();
+    expect(await screen.findByRole('toolbar', { name: 'Reading tools' })).toBeInTheDocument();
+    await new Promise((resolve) => setTimeout(resolve, 50));
+    expect(screen.queryByText(/Want to try Simpler reading\?/)).not.toBeInTheDocument();
+    expect((await store.getLearner(learner.id))?.readingLevel).toBe('advanced');
+  });
+
   it('offers Standard after three easy lessons at Simpler', async () => {
     await setUp({ answers: [right, right], level: 'simpler' });
     renderRead();

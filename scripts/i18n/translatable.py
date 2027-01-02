@@ -15,6 +15,9 @@ Rules:
   (Indonesian has different word forms from English): it may be left out,
   and may be added where the English entry has none.
 - Strings replace the English string. Only strings may be translated.
+- The Advanced reading (`advanced`) is never taken from the English: where the
+  translation leaves it out, the lesson has none in that language. A
+  translation has it for every part of the lesson or for none.
 
 Paths are dotted, with list indexes as numbers: read.sections.0.text.
 """
@@ -53,6 +56,9 @@ FIXED_PATHS = {
 
 # Arrays replaced whole rather than item by item.
 WHOLE_LIST_KEYS = {"forms"}
+
+# Text a translation may leave out, and that is then left out of the lesson rather than shown in English.
+NOT_INHERITED_KEYS = {"advanced"}
 
 
 def load(path):
@@ -175,15 +181,20 @@ def problems(english, translation, path=()):
 
 
 def missing(english, translation):
-    """Translatable paths the translation does not cover (forms may be left out)."""
-    out = []
+    """Translatable paths the translation does not cover (`forms` may be left
+    out, and `advanced` if it is left out everywhere)."""
+    out, not_inherited, some = [], set(), False
     for path, _ in translatable(english):
         if path[-1] in WHOLE_LIST_KEYS:
             continue
         value = get_path(translation, path)
-        if not isinstance(value, str) or not value.strip():
-            out.append(path_str(path))
-    return out
+        if isinstance(value, str) and value.strip():
+            some = some or path[-1] in NOT_INHERITED_KEYS
+            continue
+        out.append(path_str(path))
+        if path[-1] in NOT_INHERITED_KEYS:
+            not_inherited.add(path_str(path))
+    return out if some else [p for p in out if p not in not_inherited]
 
 
 def merge(english, translation):
@@ -193,6 +204,8 @@ def merge(english, translation):
         for key, value in english.items():
             # English forms never mark translated text.
             if key in WHOLE_LIST_KEYS and translation and key not in translation:
+                continue
+            if key in NOT_INHERITED_KEYS and not isinstance(translation.get(key), str):
                 continue
             out[key] = merge(value, translation[key]) if key in translation else value
         for key in WHOLE_LIST_KEYS:

@@ -19,10 +19,11 @@
  * the file's shape changes.
  */
 import type { ShareKind } from '../classes/sharing';
+import type { ReadingLevel } from '../content/readingLevels';
 import type { SectionId } from '../content/schema';
 import type { StageId } from '../content/stages';
 
-export type { SectionId, StageId };
+export type { ReadingLevel, SectionId, StageId };
 
 /**
  * Avatar colours a learner can pick on the NewLearner panel, matching the
@@ -258,7 +259,6 @@ export interface Recording {
   createdAt: string;
 }
 
-export type ReadingLevel = 'standard' | 'simpler';
 export type ListeningSpeed = 'slow' | 'normal';
 
 /**

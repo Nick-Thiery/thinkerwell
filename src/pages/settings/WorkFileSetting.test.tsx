@@ -11,7 +11,7 @@ import {
   getStore,
   openStore,
   serialiseWorkFile,
-  WORK_FILE_FORMAT,
+  WORK_FILE_FORMAT, WORK_FILE_VERSION,
   type Learner,
   type ThinkerwellStore,
 } from '../../storage';
@@ -286,7 +286,7 @@ describe('SettingsPage: loading work from a file', () => {
   it.each([
     ['text that is not JSON', jsonFile('Dear diary, today we learned about rivers.'), "This isn't a Thinkerwell work file"],
     ['JSON from something else', jsonFile({ name: 'Amina', score: 10 }), "This isn't a Thinkerwell work file"],
-    ['a newer version', jsonFile({ format: WORK_FILE_FORMAT, version: 2, learners: [] }), 'This file was saved by a newer version of Thinkerwell. Update this device first'],
+    ['a newer version', jsonFile({ format: WORK_FILE_FORMAT, version: WORK_FILE_VERSION + 1, learners: [] }), 'This file was saved by a newer version of Thinkerwell. Update this device first'],
     ['no learners', jsonFile({ format: WORK_FILE_FORMAT, version: 1, savedAt: '2026-09-28T09:00:00.000Z', learners: [] }), "There's no work in this file"],
     ['an empty file', jsonFile(''), "There's no work in this file"],
     [

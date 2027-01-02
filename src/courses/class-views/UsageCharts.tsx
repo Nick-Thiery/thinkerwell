@@ -1,6 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import type { UsageStats } from '../../classes/protocol';
 import type { I18nContextValue } from '../../i18n';
+import { isReadingLevel } from '../../content/readingLevels';
 import { findLocale } from '../../i18n/locales';
 import { ProblemNote } from './ClassView';
 import type { FlatCourses } from './courses';
@@ -33,7 +34,7 @@ export function UsageCharts({ stats, courses, scope, i18n }: { stats: UsageStats
         />
         <Bars
           title={t('classViews.admin.levelsTitle')}
-          rows={stats.readingLevels.map((row) => ({ key: row.level, label: t(`classViews.levels.${row.level === 'simpler' ? 'simpler' : 'standard'}`), value: row.learners }))}
+          rows={stats.readingLevels.map((row) => ({ key: row.level, label: t(`classViews.levels.${isReadingLevel(row.level) ? row.level : 'standard'}`), value: row.learners }))}
           i18n={i18n}
         />
         <Bars

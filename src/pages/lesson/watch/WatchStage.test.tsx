@@ -51,6 +51,7 @@ function Harness({
     flush: () => Promise.resolve(),
     stageEvent: (event) => setProgress((p) => applyStageEvent(lesson, p, event, new Date().toISOString())),
     readingLevel: 'standard',
+    chosenReadingLevel: 'standard',
     setReadingLevel: () => undefined,
     settings,
     setListeningSpeed: () => undefined,

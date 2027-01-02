@@ -84,6 +84,7 @@ function Harness({
       setProgress((p) => applyStageEvent(lesson, p, event, '2026-01-01T00:00:00.000Z'));
     },
     readingLevel,
+    chosenReadingLevel: readingLevel,
     setReadingLevel: (next) => {
       spies.setReadingLevel(next);
       setLevel(next);

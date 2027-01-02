@@ -5,7 +5,7 @@
  * one transaction at a time (store.changeSettings).
  */
 import { DEFAULT_COURSE_ID, previewCourseOfLesson } from '../content/courses';
-import type { ClassLink, Learner, LessonProgress, SectionQuizRecord, ThinkerwellStore } from '../storage';
+import type { ClassLink, Learner, LessonProgress, ReadingLevel, SectionQuizRecord, ThinkerwellStore } from '../storage';
 import { MAX_DAYS_PER_LEARNER, MAX_NICKNAME, type SyncLearner, type SyncStage } from './protocol';
 import { MAX_SHARED_TEXT, MAX_SHARED_WRITING, sharedNow, stillToAsk, type SharedData, type ShareKind } from './sharing';
 
@@ -163,7 +163,7 @@ export function snapshotFor(
   link: ClassLink,
   progress: readonly LessonProgress[],
   quizzes: readonly SectionQuizRecord[],
-  preferredLevel: 'standard' | 'simpler' | null,
+  preferredLevel: ReadingLevel | null,
 ): SyncLearner {
   const since = link.lastSentAt ?? null;
   const days = new Set<string>();

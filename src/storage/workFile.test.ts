@@ -128,12 +128,41 @@ describe('making a work file', () => {
       learners: [aminaWork],
     });
     expect(WORK_FILE_FORMAT).toBe('thinkerwell-work');
-    expect(WORK_FILE_VERSION).toBe(1);
+    // The newest version this Thinkerwell reads. Only a file with an Advanced reading in it is saved as version 2.
+    expect(WORK_FILE_VERSION).toBe(2);
+  });
+
+  it('is version 2 only when it holds an Advanced reading level, which an older Thinkerwell refuses', () => {
+    const version = (learner: Partial<Learner>, readLevel: LessonProgress['readLevel']) =>
+      buildWorkFile([{ ...aminaWork, learner: { ...AMINA, ...learner }, progress: [lesson('towns-near-rivers', { readLevel })] }]).version;
+    expect(version({ readingLevel: 'simpler' }, 'simpler')).toBe(1);
+    expect(version({ readingLevel: 'standard' }, 'standard')).toBe(1);
+    expect(version({ readingLevel: 'advanced' }, 'standard')).toBe(2);
+    expect(version({ readingLevel: 'standard' }, 'advanced')).toBe(2);
   });
 
   it('comes back from its own text exactly as it was', () => {
     const result = checkWorkFile(serialiseWorkFile(goodFile()), known);
     expect(result).toEqual({ ok: true, file: goodFile(), skipped: 0 });
+  });
+
+  it('carries Advanced there and back, on the learner and on the lesson', () => {
+    const work: LearnerWork = { ...aminaWork, learner: { ...AMINA, readingLevel: 'advanced' }, progress: [lesson('towns-near-rivers', { readLevel: 'advanced' })] };
+    const file = buildWorkFile([work], new Date('2027-01-02T07:30:00.000Z'));
+    expect(checkWorkFile(serialiseWorkFile(file), known)).toEqual({ ok: true, file, skipped: 0 });
+  });
+
+  it('loads a file from before Advanced, with Simpler or with no reading level at all', () => {
+    const old = parts();
+    expect(old.file.version).toBe(1);
+    const result = checkWorkFile(json(old.file), known);
+    expect(result.ok && result.file.learners[0]!.learner.readingLevel).toBe('simpler');
+    expect(result.ok && result.file.learners[0]!.progress[0]!.readLevel).toBe('simpler');
+    delete old.learner.readingLevel;
+    delete old.lesson.readLevel;
+    const without = checkWorkFile(json(old.file), known);
+    expect(without.ok && without.file.learners[0]!.learner.readingLevel).toBeUndefined();
+    expect(without.ok && without.file.learners[0]!.progress[0]!.readLevel).toBeUndefined();
   });
 
   it('holds no recordings and no device settings', () => {
@@ -178,7 +207,7 @@ describe('checking a work file', () => {
   });
 
   it('refuses a file from a newer version before looking at the rest', () => {
-    expect(problem(json({ format: WORK_FILE_FORMAT, version: 2, anything: 'else' }))).toBe('newer-version');
+    expect(problem(json({ format: WORK_FILE_FORMAT, version: 3, anything: 'else' }))).toBe('newer-version');
     expect(problem(json({ ...goodFile(), version: 7 }))).toBe('newer-version');
   });
 
@@ -316,7 +345,7 @@ describe('checking a work file', () => {
     expect(without.ok).toBe(true);
     expect(without.ok && without.file.learners[0]!.learner).not.toHaveProperty('language');
     // No new file version: older Thinkerwell drops fields it doesn't know.
-    expect(WORK_FILE_VERSION).toBe(1);
+    expect(goodFile().version).toBe(1);
   });
 
   it('never throws, whatever it is given', () => {

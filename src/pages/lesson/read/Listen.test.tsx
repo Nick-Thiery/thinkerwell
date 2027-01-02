@@ -54,6 +54,7 @@ function Harness({ level = 'standard', initialSettings = DEFAULT_SETTINGS }: { l
     flush: () => Promise.resolve(),
     stageEvent: () => undefined,
     readingLevel,
+    chosenReadingLevel: readingLevel,
     setReadingLevel,
     settings,
     setListeningSpeed: (listeningSpeed) =>

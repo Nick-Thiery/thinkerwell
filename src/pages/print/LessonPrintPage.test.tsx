@@ -5,6 +5,7 @@ import { describe, expect, it, vi } from 'vitest';
 import { routes } from '../../app/routes';
 import { getLesson, getLessons, getVisualUrl, type Lesson } from '../../content';
 import { LearnerSessionProvider } from '../../session';
+import { deleteAllData, getStore } from '../../storage';
 import { LessonPrintPage } from './LessonPrintPage';
 
 const L10 = getLesson('towns-near-rivers') as Lesson;
@@ -36,6 +37,18 @@ describe('LessonPrintPage', () => {
     expect(screen.getByRole('heading', { level: 2, name: 'Reading: Simpler English' })).toBeInTheDocument();
     // The choice is for the screen: it never goes on paper.
     expect(levels.closest('.tw-no-print')).not.toBeNull();
+  });
+
+  it('prints Standard, as Standard, for a learner who chose Advanced in a lesson that has none', async () => {
+    const store = await getStore();
+    const learner = await store.addLearner({ name: 'Amina', colour: 'lemon' });
+    await store.updateLearner(learner.id, { readingLevel: 'advanced' });
+    await store.setCurrentLearnerId(learner.id);
+    renderPrint(L10);
+    await waitFor(() => expect(within(screen.getByRole('group', { name: 'Reading to print' })).getByRole('button', { name: 'Standard' })).toHaveAttribute('aria-pressed', 'true'));
+    expect(screen.getByRole('heading', { level: 2, name: 'Reading: Standard English' })).toBeInTheDocument();
+    expect(screen.getByText((_, element) => element?.tagName === 'P' && !!element.textContent?.startsWith(opening(L10.read.sections[0]!.text)))).toBeInTheDocument();
+    await deleteAllData();
   });
 
   it('has the lesson, both reading levels when asked, the key words, the picture and every task', async () => {

@@ -53,6 +53,9 @@ READING_LIMITS = {
     "world-geography": {"text": (200, 360), "grade": (6.5, 9.0, 10.0), "simpler": (115, 240), "simpler_grade": (4.5, 5.5)},
 }
 
+# The Advanced reading's length in words, all parts together: a guide for the writer, so only a warning.
+ADVANCED_WORDS = {None: (380, 620), "art-architecture-society": (520, 700)}
+
 
 def words(t):
     return re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", t)
@@ -367,6 +370,31 @@ def check(path):
             warns.append(f"read.anotherWay average sentence {a_a} words (target ≤14)")
         if long_a > 22:
             warns.append(f"read.anotherWay has a sentence of {long_a} words (max 22)")
+    # The Advanced reading (optional; docs/notes/advanced-reading.md): every part or none, its own text, finished.
+    # Its grade is printed, never judged: harder thinking doesn't always show in a formula.
+    advanced = [s.get("advanced") for s in secs]
+    adv = "\n".join(a for a in advanced if isinstance(a, str))
+    if any(a is not None for a in advanced):
+        for i, a in enumerate(advanced):
+            if not isinstance(a, str) or not a.strip():
+                errs.append(f"read.sections[{i}].advanced missing: every part needs its Advanced reading, or none of them")
+                continue
+            for other, name in ((secs[i].get("text", ""), "Standard"), (secs[i].get("simpler", ""), "Simpler")):
+                said = {x.strip().lower() for x in sentences(other)}
+                own = [x for x in sentences(a) if len(words(x)) > 6]
+                same = [x for x in own if x.strip().lower() in said]
+                if same and len(same) * 2 >= len(own):
+                    errs.append(f"read.sections[{i}].advanced: {len(same)} of its {len(own)} sentences are copied from the {name} text")
+                elif len(same) > 1:
+                    warns.append(f"read.sections[{i}].advanced: {len(same)} sentences are copied from the {name} text")
+            m = re.search(r"\b(TODO|TBC|TBD|FIXME|XXX|lorem ipsum)\b|\[[^\]]*\]", a, re.I)
+            if m:
+                errs.append(f'read.sections[{i}].advanced is unfinished: "{m.group(0)}"')
+        g_v, n_v, a_v, long_v = fk(adv)
+        stats.update(advanced_words=n_v, advanced_grade=g_v, advanced_avg=a_v, advanced_longest=long_v)
+        v_lo, v_hi = ADVANCED_WORDS.get(course, ADVANCED_WORDS[None])
+        if not v_lo <= n_v <= v_hi:
+            warns.append(f"advanced length {n_v} words (aim for {v_lo}–{v_hi})")
     # copied sentences
     ts = {s.strip().lower() for s in sentences(text)}
     copied = [s for s in sentences(simp) if s.strip().lower() in ts and len(words(s)) > 6]
@@ -390,6 +418,8 @@ def check(path):
             if not has_word(text, forms): where.append("text")
             if not has_word(simp, forms): where.append("simpler")
             errs.append(f'glossary "{w}" does not appear in both text and simpler of one section (missing from: {", ".join(where) or "same section"})')
+        if adv and not has_word(adv, forms):
+            errs.append(f'glossary "{w}" does not appear in the Advanced text')
         if re.search(r"\b" + re.escape(w.lower()) + r"\b", gword.get("definition", "").lower()):
             warns.append(f'glossary "{w}": definition uses the word itself')
 
@@ -581,7 +611,7 @@ def check(path):
                 warns.append(f"{where} grade {g} (target ≤5.5): {s[:70]}...")
 
     # sensitivity and spelling, learner-facing only
-    blob_parts = [text, simp] + [s for _, s in learner_strings(L)]
+    blob_parts = [text, simp, adv] + [s for _, s in learner_strings(L)]
     blob_parts += wr.get("sentenceStarters") or []
     blob_parts += [sp.get("partnerTask", ""), sp.get("independentTask", "")]
     blob_parts += [g.get("definition", "") + " " + g.get("example", "") for g in gl]
@@ -612,7 +642,9 @@ def main(paths):
         if stats:
             print(f"   text {stats.get('text_words')}w grade {stats.get('text_grade')} avg {stats.get('text_avg')} | "
                   f"simpler {stats.get('simple_words')}w grade {stats.get('simple_grade')} avg {stats.get('simple_avg')} longest {stats.get('simple_longest')} | "
-                  f"correct at {[x + 1 for x in stats.get('correct_positions', [])]}"
+                  + (f"advanced {stats['advanced_words']}w grade {stats['advanced_grade']} avg {stats['advanced_avg']} longest {stats['advanced_longest']} | "
+                     if "advanced_words" in stats else "")
+                  + f"correct at {[x + 1 for x in stats.get('correct_positions', [])]}"
                   + (f" | activity grade {stats['activity_grade']}" if "activity_grade" in stats else ""))
             all_pos += stats.get("correct_positions", [])
             all_long += stats.get("longest_is_correct", 0)

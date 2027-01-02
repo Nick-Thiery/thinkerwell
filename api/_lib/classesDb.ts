@@ -348,7 +348,7 @@ export function classesDb(db: Runner): ClassesDb {
           name: withNames ? String(row.nickname) : null,
           number: n(row.number),
           language: (row.language as string | null) ?? null,
-          readingLevel: (row.reading_level as 'standard' | 'simpler' | null) ?? null,
+          readingLevel: (row.reading_level as ViewLearner['readingLevel']) ?? null,
           joinedAt: iso(row.joined_at)!,
           lastActiveAt: iso(row.last_active_at),
           progress: [],

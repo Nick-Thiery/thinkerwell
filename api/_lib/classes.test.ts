@@ -12,6 +12,8 @@ import { CLASSES_SCHEMA } from './classesSchema.js';
 const ADMIN = 'admin-token-for-the-tests-0123456789abcdef';
 const ENV = { DATABASE_URL: 'pglite://memory', CLASSES_ADMIN_TOKEN: ADMIN };
 const SCHEMA = readFileSync(new URL('../../db/classes.sql', import.meta.url), 'utf8');
+/** Run once by hand on a database that already has the tables (docs/notes/advanced-reading.md). */
+const ADVANCED_MIGRATION = readFileSync(new URL('../../db/classes-advanced-reading.sql', import.meta.url), 'utf8');
 const NOW = new Date('2026-11-19T04:00:00.000Z');
 const BASE = 'https://thinkerwell.example/api/classes';
 
@@ -417,6 +419,65 @@ describe('/api/classes', () => {
       now: () => clock,
     });
     expect(response.status).toBe(403);
+  });
+});
+
+describe('the Advanced reading level', () => {
+  const ids = ['11111111-1111-4111-8111-111111111111', '22222222-2222-4222-8222-222222222222', '33333333-3333-4333-8333-333333333333', '44444444-4444-4444-8444-444444444444'];
+  const LEVELS = ['standard', 'simpler', 'advanced', null] as const;
+  /** Four learners on one shared device, one at each level and one who never chose. */
+  const device = (code: string) => LEVELS.map((readingLevel, i) => learner(code, { id: ids[i], secret: 'abcd'[i]!.repeat(43), nickname: `Learner ${i + 1}`, readingLevel }));
+  const sync = (learners: unknown[]) => call('POST', '', { action: 'sync', learners, removals: [] });
+
+  it('reaches the teacher with every other learner on the device, and has a count of its own', async () => {
+    await pg.exec(ADVANCED_MIGRATION);
+    const { made } = await setUp();
+    const { results } = await ok<{ results: Record<string, string> }>(sync(device(made.code)));
+    expect(results).toEqual(Object.fromEntries(ids.map((id) => [id, 'saved'])));
+    const detail = await ok<ClassDetail>(call('GET', '?action=class', undefined, made.teacherKey));
+    expect(detail.learners.map((l) => [l.name, l.readingLevel])).toEqual(LEVELS.map((level, i) => [`Learner ${i + 1}`, level]));
+    // A learner who never chose a level reads Standard, so they are counted there, as before.
+    const stats = await ok<AdminStats>(call('GET', '?action=admin', undefined, ADMIN));
+    expect(Object.fromEntries(stats.readingLevels.map((row) => [row.level, row.learners]))).toEqual({ standard: 2, simpler: 1, advanced: 1 });
+  });
+
+  it('refuses a level that does not exist', async () => {
+    const { made } = await setUp();
+    for (const readingLevel of ['hard', 'Advanced', '', 3]) {
+      expect((await sync([{ ...learner(made.code), readingLevel }])).status).toBe(400);
+    }
+  });
+
+  it('needs the database changed first: one from before it takes the two older levels only', async () => {
+    await expect(pg.query(`insert into cv_orgs (name, key_hash) values ('Org', $1)`, ['a'.repeat(64)])).resolves.toBeTruthy();
+    const check = `select pg_get_constraintdef(oid) as def from pg_constraint where conrelid = 'cv_learners'::regclass and contype = 'c' and pg_get_constraintdef(oid) like '%reading_level%'`;
+    expect((await pg.query<{ def: string }>(check)).rows).toHaveLength(1);
+    expect((await pg.query<{ def: string }>(check)).rows[0]!.def).not.toContain('advanced');
+  });
+
+  it('is added to a database in use without touching a row, safely twice, and the server starting again never takes it back', async () => {
+    const { made } = await setUp();
+    const [standard, simpler, advanced, never] = device(made.code);
+    await ok(sync([standard, simpler, never]));
+    const rows = async () => (await pg.query('select * from cv_learners order by id')).rows;
+    const before = await rows();
+    expect(before.map((row) => (row as { reading_level: string | null }).reading_level)).toEqual(['standard', 'simpler', null]);
+
+    await pg.exec(ADVANCED_MIGRATION);
+    await pg.exec(ADVANCED_MIGRATION);
+    expect(await rows()).toEqual(before);
+
+    await ok(sync([advanced]));
+    await ensureClassesSchema(pgliteRunner(pg));
+    expect((await rows()).map((row) => (row as { reading_level: string | null }).reading_level)).toEqual(['standard', 'simpler', 'advanced', null]);
+    await expect(pg.query(`update cv_learners set reading_level = 'hard'`)).rejects.toThrow(/cv_learners_reading_level_check/);
+  });
+
+  it('is added whatever the old rule was called', async () => {
+    await pg.exec(`alter table cv_learners rename constraint cv_learners_reading_level_check to an_older_name`);
+    await pg.exec(ADVANCED_MIGRATION);
+    const { made } = await setUp();
+    await ok(sync([learner(made.code, { readingLevel: 'advanced' })]));
   });
 });
 
