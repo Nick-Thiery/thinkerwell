@@ -132,6 +132,65 @@ To approve a reading, a person changes its "State" below to "Approved by <name>,
 | [AAS18](AAS.md#aas18), How do artists transform ideas that travel? | 679 | 4 | Not approved |
 | [AAS19](AAS.md#aas19), How can temporary art keep a community's memory alive? | 688 | 4 | Not approved |
 | [AAS20](AAS.md#aas20), How can we tell a fuller story about an artwork? | 691 | 4 | Not approved |
+| [WH21](WH.md#wh21), Early humans and migration from Africa | 497 | 1 | Not approved |
+| [WH01](WH.md#wh01), The origins and spread of farming | 483 | 2 | Not approved |
+| [WH02](WH.md#wh02), Mesopotamian cities and the origins of writing | 481 | 2 | Not approved |
+| [WH03](WH.md#wh03), Ancient Egypt and the Nile economy | 485 | 2 | Not approved |
+| [WH04](WH.md#wh04), Urban planning in the Indus Valley | 503 | 2 | Not approved |
+| [WH05](WH.md#wh05), Shang kingship and bronze production | 532 | 2 | Not approved |
+| [WH22](WH.md#wh22), Olmec agriculture and ritual | 510 | 2 | Not approved |
+| [WH06](WH.md#wh06), Administration of the Persian Empire | 487 | 2 | Not approved |
+| [WH23](WH.md#wh23), Citizenship and democracy in Athens | 521 | 3 | Not approved |
+| [WH08](WH.md#wh08), Mauryan government and the spread of Buddhism | 514 | 3 | Not approved |
+| [WH25](WH.md#wh25), The Han Empire and its frontiers | 517 | 2 | Not approved |
+| [WH07](WH.md#wh07), Rome from republic to empire | 510 | 2 | Not approved |
+| [WH26](WH.md#wh26), Aksum and trade across the Red Sea | 528 | 3 | Not approved |
+| [WH24](WH.md#wh24), Irrigation and craft production in Moche society | 525 | 3 | Not approved |
+| [WH13](WH.md#wh13), The city-states of the Classic Maya | 516 | 2 | Not approved |
+| [WH41](WH.md#wh41), Roman rule in the east and west | 513 | 4 | Not approved |
+| [WH27](WH.md#wh27), The Umayyad Caliphate and monetary reform | 527 | 3 | Not approved |
+| [WH42](WH.md#wh42), Baghdad and the Abbasid caliphs | 511 | 4 | Not approved |
+| [WH09](WH.md#wh09), Tang China and the Silk Roads | 517 | 2 | Not approved |
+| [WH28](WH.md#wh28), Printing and education in Song China | 533 | 3 | Not approved |
+| [WH11](WH.md#wh11), West African states and trans-Saharan trade | 546 | 2 | Not approved |
+| [WH30](WH.md#wh30), Mongol rule and communications across Eurasia | 515 | 3 | Not approved |
+| [WH10](WH.md#wh10), Astronomy and scholarship in medieval Yemen | 509 | 2 | Not approved |
+| [WH36](WH.md#wh36), Polynesian settlement across the Pacific | 512 | 3 | Not approved |
+| [WH29](WH.md#wh29), Monsoon trade in the Indian Ocean | 510 | 3 | Not approved |
+| [WH43](WH.md#wh43), The Black Death and the price of work | 503 | 4 | Not approved |
+| [WH31](WH.md#wh31), The Mexica Empire and tribute | 508 | 3 | Not approved |
+| [WH32](WH.md#wh32), Inca administration in the Andes | 530 | 4 | Not approved |
+| [WH44](WH.md#wh44), Two ocean routes and the fall of Tenochtitlan | 502 | 4 | Not approved |
+| [WH14](WH.md#wh14), The Columbian Exchange after 1492 | 515 | 4 | Not approved |
+| [WH33](WH.md#wh33), The Reformation and European printing | 525 | 3 | Not approved |
+| [WH34](WH.md#wh34), Ottoman workshops and international trade | 521 | 3 | Not approved |
+| [WH35](WH.md#wh35), Mughal government under Akbar | 527 | 2 | Not approved |
+| [WH45](WH.md#wh45), Tokugawa Japan and Qing China | 533 | 3 | Not approved |
+| [WH15](WH.md#wh15), The Atlantic slave trade and abolition | 547 | 3 | Not approved |
+| [WH46](WH.md#wh46), Rights and the American Revolution | 515 | 3 | Not approved |
+| [WH47](WH.md#wh47), The French Revolution and the settlement at Vienna | 526 | 4 | Not approved |
+| [WH16](WH.md#wh16), The Haitian Revolution and independence | 511 | 4 | Not approved |
+| [WH48](WH.md#wh48), Britain’s mills and the spread of industry | 536 | 3 | Not approved |
+| [WH18](WH.md#wh18), Imperial rule in India and resistance in Ethiopia | 529 | 3 | Not approved |
+| [WH49](WH.md#wh49), The unification of Italy and Germany | 522 | 2 | Not approved |
+| [WH50](WH.md#wh50), Treaty ports and reform in China and Japan | 503 | 3 | Not approved |
+| [WH51](WH.md#wh51), The partition of Africa and resistance to empire | 532 | 4 | Not approved |
+| [WH17](WH.md#wh17), Industrial growth and child labour | 528 | 2 | Not approved |
+| [WH52](WH.md#wh52), The First World War, 1914–1918 | 543 | 4 | Not approved |
+| [WH37](WH.md#wh37), Global labour in the First World War | 521 | 3 | Not approved |
+| [WH53](WH.md#wh53), Revolution in Russia and the Soviet Union | 507 | 3 | Not approved |
+| [WH54](WH.md#wh54), Versailles and the League of Nations | 539 | 3 | Not approved |
+| [WH55](WH.md#wh55), The Great Depression and Nazi rule | 539 | 4 | Not approved |
+| [WH38](WH.md#wh38), Indian nationalism and the Salt March | 545 | 4 | Not approved |
+| [WH56](WH.md#wh56), The Second World War and the Holocaust | 519 | 3 | Not approved |
+| [WH19](WH.md#wh19), Civilian life during the world wars | 518 | 3 | Not approved |
+| [WH57](WH.md#wh57), Independence and partition in South Asia | 520 | 4 | Not approved |
+| [WH39](WH.md#wh39), The Cold War and the Berlin blockade | 541 | 2 | Not approved |
+| [WH20](WH.md#wh20), Decolonisation and the Bandung Conference | 523 | 3 | Not approved |
+| [WH58](WH.md#wh58), The wars in Korea and Vietnam | 539 | 2 | Not approved |
+| [WH40](WH.md#wh40), Container shipping and global trade | 546 | 3 | Not approved |
+| [WH59](WH.md#wh59), The Berlin Wall and the end of the Soviet Union | 509 | 2 | Not approved |
+| [WH60](WH.md#wh60), Trade and shared risks after 1991 | 534 | 4 | Not approved |
 
 ## Rules every draft follows
 
